@@ -35,6 +35,8 @@ The proof defines G'(U) for U in Ob(C), using plain C. The ambient category is m
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0148 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L86)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L267) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0149
 
 **Proposed** · index binding type error
@@ -63,6 +65,8 @@ The induced morphism f_{jj'} has target U_{alpha(i)} x_U U_{alpha(i')}, although
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0149 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L87)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L1273) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0150
 
@@ -93,6 +97,8 @@ The proof defines sections s_{j,i} and s_{j,i'} but then invokes s_{i,j} and s_{
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0150 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L88)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L1702) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0151
 
 **Proposed** · quantifier preposition error
@@ -121,6 +127,8 @@ The definition says 'for all coverings of {U_i -> U}'. The displayed family itse
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0151 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L89)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L1970) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0152
 
@@ -151,6 +159,8 @@ The proof says s and s' map to the same element of H^0 of the refined covering. 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0152 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L90)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L2009) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0153
 
 **Proposed** · domain type error
@@ -179,6 +189,8 @@ The sheaf property is stated as bijectivity of a map F -> H^0(U,F). For a coveri
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0153 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L91)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L2037) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0154
 
@@ -209,6 +221,8 @@ The text calls F -> F^+ a functor commuting with finite limits. An arrow denotes
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0154 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L92)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L2149) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0155
 
 **Proposed** · ambient category identifier error
@@ -238,6 +252,8 @@ The covering {U_{ijk} -> U_i x_U U_j} at line 2200 is said to be of site D. The 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0155 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L93)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L2200) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0156
 
 **Proposed** · proof circularity error
@@ -266,6 +282,8 @@ The proof says the pullbacks of t_i and t_j agree because 'we have the agreement
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0156 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L94)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L2221) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0157
 
@@ -297,6 +315,8 @@ The lemma begins with the sentence fragment 'In the situation of Lemma ... .'. T
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0157 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L95)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L2580) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0158
 
 **Proposed** · sentence fragment
@@ -327,6 +347,8 @@ The lemma repeats the sentence fragment 'In the situation of Lemma ... .'. As at
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0158 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L96)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L2595) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0159
 
 **Proposed** · typography spacing error
@@ -355,6 +377,8 @@ There is a space before the comma in '\\mathcal{D}$ , and'. The punctuation spac
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0159 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L97)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex) · The location needs a fresh comparison.
 
 ## MC-STK-ERR-0160
 
@@ -385,6 +409,8 @@ The sentence says that id_U 'lifts to a section of s_c of h_{U_{iota(c)}}^#'. Th
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0160 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L98)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3357) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0161
 
 **Proposed** · spelling error
@@ -413,6 +439,8 @@ The sentence begins 'Finite copoducts of sheaves'. The standard categorical noun
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0161 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L99)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3405) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0162
 
@@ -450,6 +478,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0162 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L100)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3472) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0163
 
 **Proposed** · duplicated auxiliary grammar error
@@ -478,6 +508,8 @@ The proof says 'This is done shown in the next paragraph'. The doubled auxiliary
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0163 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L101)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3626) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0164
 
@@ -508,6 +540,8 @@ The proof says 'Since the cardinality if I x I'. The preposition is a typographi
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0164 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L102)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3741) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0165
 
 **Proposed** · duplicated article error
@@ -537,6 +571,8 @@ The proof says 'we can pick a a : j -> i'. The indefinite article is duplicated.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0165 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L103)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3884) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0166
 
 **Proposed** · object domain type error
@@ -565,6 +601,8 @@ The representative V_j is declared to lie in Ob(mathcal C). The notation V_j and
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0166 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L104)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3885) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0167
 
@@ -607,6 +645,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0167 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L105)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3891) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0168
 
 **Proposed** · ill typed composition error
@@ -642,6 +682,8 @@ Both colimit terms use f_{b o a}^{-1} for a:j->i and b:k->j. The composition b o
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0168 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L106)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3905) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0169
 
@@ -679,6 +721,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0169 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L107)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3940) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0170
 
 **Proposed** · subject verb agreement error
@@ -707,6 +751,8 @@ The sentence has plural subject 'the functors f_a^{-1}' with singular verb 'comm
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0170 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L108)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3957) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0171
 
@@ -737,6 +783,8 @@ The formal colimit at line 3987 evaluates F_i on u_a(X_i). For a:j->i, u_a(X_i) 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0171 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L109)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3987) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0172
 
 **Proposed** · composition domain error
@@ -765,6 +813,8 @@ The cocycle check takes a:j->i and b:k->i while declaring c=a o b. The compositi
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0172 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L110)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L4022) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0173
 
@@ -806,6 +856,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0173 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L111)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L4028) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0174
 
 **Proposed** · omitted functor and undefined sheaf error
@@ -842,6 +894,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0174 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L112)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L4035) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0175
 
 **Proposed** · sentence fragment
@@ -872,6 +926,8 @@ The lemma opens with the standalone fragment 'In the situation of Lemma ... .'. 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0175 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L113)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L4388) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0176
 
 **Proposed** · ambient object target error
@@ -900,6 +956,8 @@ The family {E_i -> v(u(U))} is called a covering of U in E. U is an object of C,
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0176 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L114)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L4479) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0177
 
@@ -930,6 +988,8 @@ The question reads 'shouldn't any covering of U cap Z it come'. The pronoun 'it'
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0177 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L115)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L4801) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0178
 
 **Proposed** · unbound index error
@@ -958,6 +1018,8 @@ The image covering {v(V_j) -> v(u(U))} is indexed by i in I. The source covering
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0178 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L116)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L4935) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0179
 
@@ -988,6 +1050,8 @@ The adjective is spelled 'cocontinous'. The defined term throughout the chapter 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0179 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L117)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L4956) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0180
 
 **Proposed** · missing copula error
@@ -1016,6 +1080,8 @@ The sentence reads 'where j_{U!}^{PSh} G the presheaf defined by the formula'. T
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0180 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L118)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L5360) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0181
 
@@ -1046,6 +1112,8 @@ The sentence reads 'The value of the presheaf ... is on X is'. The first 'is' is
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0181 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L119)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L5385) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0182
 
 **Proposed** · reversed localization indices error
@@ -1074,6 +1142,8 @@ The relocalization functor is defined as j_{V/U}: C/V -> C/U, but the later inve
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0182 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L120)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L5555) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0183
 
@@ -1104,6 +1174,8 @@ The sentence says two functors 'which are right, left adjoint' to j_U^{-1}. The 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0183 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L121)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L5600) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0184
 
 **Proposed** · missing copula error
@@ -1133,6 +1205,8 @@ The construction says 'where restriction along f ... given by'. The copula is mi
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0184 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L122)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L5983) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0185
 
 **Proposed** · comma splice error
@@ -1161,6 +1235,8 @@ The declaration 'Let (s_i,varphi_i)...' ends with a comma before a new sentence 
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0185 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L123)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6072) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0186
 
@@ -1206,6 +1282,8 @@ Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0186 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L124)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6077) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0187
 
 **Proposed** · malformed nominalization error
@@ -1234,6 +1312,8 @@ The proof uses the phrase 'equivalent to the fully faithfulness'. The standard n
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0187 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L125)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6172) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0188
 
@@ -1264,6 +1344,8 @@ The functor u':C/U -> D/V sends U'/U to V'/V, but V' is not defined. The commuta
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0188 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L126)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6543) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0189
 
 **Proposed** · wrong base object error
@@ -1292,6 +1374,8 @@ The morphisms phi_i:u(U_i')->V_{alpha(i)} are called morphisms over U'. Both obj
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0189 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L127)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6569) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0190
 
@@ -1322,6 +1406,8 @@ The citation attributes SGA 4 Proposition 4.9.4 to Expose III. The native French
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0190 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L128)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6771) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0191
 
 **Proposed** · distinguished component index error
@@ -1350,6 +1436,8 @@ The constructed limit element is said to satisfy s_{(U,psi)}=s. The category's f
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0191 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L129)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6866) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0192
 
@@ -1380,6 +1468,8 @@ The final equality says u(c_{ik})=c composed with u(f_{ik}). Here f_{ik}:U''_{ik
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0192 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L130)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6966) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0193
 
 **Proposed** · extraneous verb grammar error
@@ -1409,6 +1499,8 @@ The warning says statements 'may look be a bit confusing'. The verb 'be' is extr
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0193 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L131)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7013) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0194
 
 **Proposed** · inductive sequence index error
@@ -1437,6 +1529,8 @@ The displayed increasing sequence repeats C_2: C_1 subset C_2 subset C_2 subset 
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0194 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L132)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7119) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0195
 
@@ -1482,6 +1576,8 @@ Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0195 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L133)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7213) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0196
 
 **Proposed** · number agreement error
@@ -1511,6 +1607,8 @@ The prose says 'Lemmas' but cites a single lemma-topos-good-site reference. Only
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0196 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L134)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7244) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0197
 
 **Proposed** · missing relative marker error
@@ -1539,6 +1637,8 @@ The sentence says the functor 'is the one associates to' an arrow a sheaf. The r
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0197 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L135)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7379) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0198
 
@@ -1572,6 +1672,8 @@ After defining F=h_{u(V)}, the localization diagram suddenly uses C/U and j_U al
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0198 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L136)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7658) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0199
 
 **Proposed** · number agreement error
@@ -1600,6 +1702,8 @@ The proof contrasts a singular choice of morphism of sites with 'the morphisms o
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0199 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L137)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7699) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0200
 
@@ -1630,6 +1734,8 @@ The localized morphism f' is typed with codomain Sh(D)/F. F is a sheaf on C, not
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0200 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L138)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7725) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0201
 
 **Proposed** · false representable equality error
@@ -1652,6 +1758,8 @@ For an arbitrary morphism c:U->u(V), the source states h_U^#=f^{-1}h_V^#. In gen
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0201 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L139)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7793) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0202
 
@@ -1682,6 +1790,8 @@ Two representatives of an element of (h_U)_p are said to determine the same obje
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0202 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L140)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7930) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0203
 
 **Proposed** · equivalence relation terminology error
@@ -1710,6 +1820,8 @@ The equivalence relation is said to require 'chains of identities like this'. Th
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0203 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L141)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7933) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0204
 
@@ -1741,6 +1853,8 @@ The lemma statement ends 'For any functor ... Sets.' and starts a new fragment '
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0204 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L142)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7959) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0205
 
 **Proposed** · missing predicative link error
@@ -1770,6 +1884,8 @@ The definition reads 'we define p_*E=u^sE the sheaf described'. The predicative 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0205 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L143)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8025) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0206
 
 **Proposed** · subject verb agreement error
@@ -1798,6 +1914,8 @@ The singular subject 'the pair of functors' takes the plural verb 'define'. The 
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0206 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L144)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8047) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0207
 
@@ -1836,6 +1954,9 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0207 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L145)
 
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8204) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
+
 ## MC-STK-ERR-0208
 
 **Proposed** · duplicated article error
@@ -1864,6 +1985,8 @@ The conclusion begins 'Then the the category'. The article is accidentally dupli
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0208 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L146)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8277) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0209
 
@@ -1894,6 +2017,8 @@ The functor is said to commute with 'product and fibred products'. The criterion
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0209 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L147)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8396) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0210
 
 **Proposed** · wrong condition number error
@@ -1922,6 +2047,8 @@ After conditions (1) and (2) are checked, the exactness condition is again calle
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0210 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L148)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8496) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0211
 
@@ -1952,6 +2079,8 @@ The example assumes the chaotic topology but the final sentence calls it discret
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0211 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L149)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8497) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0212
 
 **Proposed** · missing predicate error
@@ -1980,6 +2109,8 @@ The explanation begins 'The first equality since f^{-1}=u_s'. The predicate is m
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0212 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L150)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8584) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0213
 
@@ -2010,6 +2141,8 @@ The display has i_*E(v(u(U)) with one missing closing parenthesis before the equ
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0213 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L151)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8617) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0214
 
 **Proposed** · malformed formula reference prose error
@@ -2032,6 +2165,8 @@ The sentence reads 'this is the same as the formula for which is equal to (v com
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0214 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L152)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8622) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0215
 
@@ -2062,6 +2197,8 @@ The functor right-adjoint to g_*i_* is called the stalk functor F maps to F_q. H
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0215 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L153)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8628) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0216
 
 **Proposed** · undefined localization morphism error
@@ -2090,6 +2227,8 @@ The proof uses q^{-1} composed with j^{-1}=p^{-1}. The localization morphism thr
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0216 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L154)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8804) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0217
 
@@ -2120,6 +2259,8 @@ Line 6515 identifies h_{u(V')}^# as the fibre-product base and c' as its structu
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0217 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6513) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0218
 
 **Proposed** · false final-object assertion
@@ -2148,6 +2289,8 @@ The indexing objects allow arbitrary psi:u(U')->u(U), which need not be u(alpha)
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0218 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6821) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0219
 
@@ -2178,6 +2321,8 @@ English names a morphism with the construction 'denote by'.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0219 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7054) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0220
 
 **Proposed** · sentence-initial capitalization
@@ -2207,6 +2352,8 @@ The lemma sentence begins at this token.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0220 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9139) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0221
 
 **Proposed** · missing predicate
@@ -2235,6 +2382,8 @@ The explanatory clause requires 'holds' before 'since'.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0221 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9223) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0222
 
@@ -2276,6 +2425,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0222 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9315) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0223
 
 **Proposed** · wrong transition-map symbol
@@ -2304,6 +2455,8 @@ The refinement is introduced and used with transition maps f_{ii'}.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0223 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9348) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0224
 
@@ -2334,6 +2487,8 @@ The coproduct is asserted in Sh(C); the exact sheafified analogue occurs at line
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0224 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9442) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0225
 
 **Proposed** · dropped mathematical qualifier
@@ -2362,6 +2517,8 @@ Only weakly contractible objects are defined and used in this section.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0225 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9532) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0226
 
@@ -2392,6 +2549,8 @@ The subject alpha is one morphism.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0226 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9840) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0227
 
 **Proposed** · malformed site description
@@ -2420,6 +2579,8 @@ The sentence defines the sites and then their covering families; 'with coverings
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0227 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9864) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0228
 
@@ -2450,6 +2611,8 @@ The lemma is applied to an argument.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0228 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9948) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0229
 
 **Proposed** · missing covered object
@@ -2478,6 +2641,8 @@ Every displayed arrow in the reduced family targets u(U).
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0229 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10014) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0230
 
@@ -2508,6 +2673,8 @@ After 'Let', the indexed assignment must be declared to be a diagram.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0230 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10041) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0231
 
 **Proposed** · case-inconsistent operator notation
@@ -2536,6 +2703,8 @@ Line 10046 defines the presheaf colimit notation as Psh and adjacent uses retain
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0231 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L15)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10056) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0232
 
@@ -2566,6 +2735,8 @@ The source explicitly introduces two parallel morphisms a and b.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0232 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L16)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10284) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0233
 
 **Proposed** · subject-verb agreement
@@ -2594,6 +2765,8 @@ The antecedent is the plural pair of pushforward and pullback functors.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0233 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L17)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10325) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0234
 
@@ -2624,6 +2797,8 @@ The full gerund phrase is the subject of 'works'.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0234 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10328) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0235
 
 **Proposed** · lexical typo
@@ -2652,6 +2827,8 @@ The infinitive construction is 'trying to define'.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0235 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L19)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10383) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0236
 
@@ -2682,6 +2859,8 @@ The quoted construction is 'espece de structure algebrique'.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0236 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10461) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0237
 
 **Proposed** · French adjective agreement
@@ -2711,6 +2890,8 @@ The adjective agrees with plural 'limites'.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0237 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10462) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0238
 
 **Proposed** · duplicated direction syntax
@@ -2739,6 +2920,8 @@ The displayed arrow already expresses the morphism's source and target.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0238 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10478) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0239
 
@@ -2776,6 +2959,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0239 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10544) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0240
 
 **Proposed** · article agreement
@@ -2804,6 +2989,8 @@ The following noun begins with a consonant sound.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0240 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L24)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10548) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0241
 
@@ -2834,6 +3021,8 @@ The grammatical subject is plural 'global sections'.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0241 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L25)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10605) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0242
 
 **Proposed** · object-morphism type error
@@ -2862,6 +3051,8 @@ The declarations a,b:V->U and the coequalizer diagram require parallel morphisms
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0242 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L26)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10621) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0243
 
@@ -2892,6 +3083,8 @@ The diagram uses only ordinary topoi and f_*,g^{-1}; the parallel composition re
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0243 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L27)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10760) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0244
 
 **Proposed** · malformed and shadowed sieve definition
@@ -2920,6 +3113,8 @@ The preceding definition identifies the sieve generated by a covering family, wh
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0244 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L28)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11272) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0245
 
@@ -2957,6 +3152,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0245 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L29)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11275) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0246
 
 **Proposed** · spelling error
@@ -2985,6 +3182,8 @@ The adverb is one word.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0246 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L30)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11292) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0247
 
@@ -3015,6 +3214,8 @@ T is an object of the ambient site C on which the sieve S is evaluated.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0247 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L31)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11298) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0248
 
 **Proposed** · wrong factorization index
@@ -3043,6 +3244,8 @@ The second chosen factorization is indexed by i' and must use f_{i'}.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0248 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L32)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11303) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0249
 
@@ -3073,6 +3276,8 @@ Each Cov_k(C) is a set or system of covering families, as the surrounding defini
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0249 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L33)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11344) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0250
 
 **Proposed** · wrong object of enlargement
@@ -3101,6 +3306,8 @@ Adding covering families enlarges Cov(C), not the objects and morphisms of C.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0250 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L34)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11362) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0251
 
@@ -3131,6 +3338,8 @@ The exact label exists in categories.tex and line 524 uses the correct ref comma
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0251 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L35)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11502) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0252
 
 **Proposed** · wrong representative codomain
@@ -3159,6 +3368,8 @@ The representatives are maps into F, and equality after refinement must be estab
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0252 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L36)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11597) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0253
 
@@ -3189,6 +3400,8 @@ Both S and LF are presheaves on C.
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0253 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L37)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11605) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0254
 
 **Proposed** · missing text-math boundary space
@@ -3217,6 +3430,8 @@ The prose word and following inline-math variable require a separating space.
 ~~~~
 
 [Source](../../SOURCES.md#src-da0cce36ba49b1) · MC-STK-ERR-0254 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl#L38)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11625) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1759
 
@@ -3261,6 +3476,8 @@ Single proposal with 3 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1759 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L1635) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1760
 
 **Proposed** · source correction
@@ -3289,6 +3506,8 @@ Write v:V_c to U_alpha(c) for the refinement map. Applying sheafification to the
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1760 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3342) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1762
 
@@ -3319,6 +3538,8 @@ At X the presheaf extension of G is the disjoint union of G(X,a) over a:X to U. 
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1762 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L5362) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1772
 
 **Proposed** · source correction
@@ -3347,6 +3568,8 @@ The supplied J-system has transition maps g_{j j_0}:V_j to V_{j_0}. With f prime
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1772 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L19)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9302) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1779
 
@@ -3387,6 +3610,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1779 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L26)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11483) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1754
 
 **Editorial** · copyedit
@@ -3415,6 +3640,8 @@ Insert the missing possessive apostrophe and state that the two constructed maps
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1754 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L583) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1755
 
@@ -3445,6 +3672,8 @@ Remove the singular article before the coordinated plural nouns presheaves and s
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1755 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L781) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1756
 
 **Editorial** · copyedit
@@ -3473,6 +3702,8 @@ Delete the first by in replace by G-Sets by a full subcategory, leaving the inte
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1756 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L801) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1757
 
@@ -3503,6 +3734,8 @@ Use the plural categories as the subject of are equal, referring to the two shea
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1757 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L1310) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1758
 
 **Editorial** · copyedit
@@ -3532,6 +3765,8 @@ Attach the refinement data to the chosen family with with the refinement given b
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1758 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L1333) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1761
 
 **Editorial** · copyedit
@@ -3560,6 +3795,8 @@ The plural subject compatibilities takes imply, preserving the exact adjunction 
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1761 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L3939) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1763
 
@@ -3604,6 +3841,8 @@ Single proposal with 3 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1763 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L5844) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1764
 
 **Editorial** · copyedit
@@ -3632,3 +3871,5 @@ The coordinated objects of the hypotheses are the site and the object of localiz
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1764 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6047) · The passage has the earlier wording.

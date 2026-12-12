@@ -35,6 +35,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1298 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10957) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1299
 
 **Proposed** · source defect correction
@@ -66,6 +68,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1299 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10967) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1300
 
 **Proposed** · source defect correction
@@ -94,6 +98,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 ~~~~
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1300 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L11054) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1301
 
@@ -126,6 +132,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1301 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L11073) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1302
 
 **Proposed** · source defect correction
@@ -154,6 +162,9 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 ~~~~
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1302 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L8)
+
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L11197) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
 
 ## MC-STK-ERR-1303
 
@@ -184,6 +195,9 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1303 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L9)
 
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L11341) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
+
 ## MC-STK-ERR-1304
 
 **Proposed** · source defect correction
@@ -212,6 +226,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 ~~~~
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1304 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex) · The location needs a fresh comparison.
 
 ## MC-STK-ERR-1305
 
@@ -242,6 +258,9 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1305 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L11)
 
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L11353) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
+
 ## MC-STK-ERR-1306
 
 **Proposed** · source defect correction
@@ -271,6 +290,9 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1306 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L12)
 
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L11510) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
+
 ## MC-STK-ERR-1307
 
 **Proposed** · source defect correction
@@ -299,6 +321,9 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 ~~~~
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1307 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L13)
+
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L11663) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
 
 ## MC-STK-ERR-1308
 
@@ -331,6 +356,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1308 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-1309
 
 **Proposed** · source defect correction
@@ -359,6 +386,9 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 ~~~~
 
 [Source](../../SOURCES.md#src-f0cec493580d2d) · MC-STK-ERR-1309 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r35/source-map.jsonl#L1)
+
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L11734) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
 
 ## MC-STK-ERR-1310
 
@@ -389,6 +419,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-f0cec493580d2d) · MC-STK-ERR-1310 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r35/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12015) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1311
 
 **Proposed** · source defect correction
@@ -417,6 +449,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 ~~~~
 
 [Source](../../SOURCES.md#src-f0cec493580d2d) · MC-STK-ERR-1311 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r35/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12083) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1313
 
@@ -447,6 +481,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1313 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L112) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1314
 
 **Proposed** · source defect correction
@@ -475,6 +511,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1314 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L115) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1315
 
@@ -505,6 +543,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1315 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L684) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1316
 
 **Proposed** · source defect correction
@@ -534,6 +574,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1316 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L990) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1317
 
 **Proposed** · source defect correction
@@ -562,6 +604,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1317 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L2087) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1318
 
@@ -603,6 +647,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1318 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L2161) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1319
 
 **Proposed** · source defect correction
@@ -631,6 +677,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1319 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L2189) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1320
 
@@ -661,6 +709,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1320 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L2315) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1321
 
 **Proposed** · source defect correction
@@ -689,6 +739,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1321 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L2362) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1322
 
@@ -730,6 +782,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1322 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L2420) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1323
 
 **Proposed** · source defect correction
@@ -761,6 +815,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1323 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L2625) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1324
 
 **Proposed** · source defect correction
@@ -789,6 +845,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1324 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L2733) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1325
 
@@ -819,6 +877,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1325 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L2749) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1326
 
 **Proposed** · source defect correction
@@ -847,6 +907,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1326 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L3145) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1327
 
@@ -884,6 +946,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1327 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L3549) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1328
 
 **Proposed** · source defect correction
@@ -912,6 +976,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1328 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L5534) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1329
 
@@ -942,6 +1008,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1329 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L5555) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1330
 
 **Proposed** · source defect correction
@@ -970,6 +1038,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1330 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L5587) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1331
 
@@ -1000,6 +1070,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1331 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L5597) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1332
 
 **Proposed** · source defect correction
@@ -1028,6 +1100,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1332 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L6011) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1333
 
@@ -1058,6 +1132,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1333 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L6626) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1334
 
 **Proposed** · source defect correction
@@ -1086,6 +1162,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1334 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L6750) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1335
 
@@ -1116,6 +1194,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 
 [Source](../../SOURCES.md#src-8fdc1eeded6b09) · MC-STK-ERR-1335 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L6781) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1359
 
 **Proposed** · source defect
@@ -1144,6 +1224,8 @@ At6814 f:X→Y; εY in6821 must land in the τ′ topos over Y. The lower-left c
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1359 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L6823) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1360
 
@@ -1181,6 +1263,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1360 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L7301) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1361
 
 **Proposed** · source defect
@@ -1216,6 +1300,8 @@ Equation7321 computes H^n throughout. The next equality must retain n in both H(
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1361 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L7322) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1362
 
@@ -1261,6 +1347,8 @@ Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1362 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L7548) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1363
 
 **Proposed** · source defect
@@ -1289,6 +1377,8 @@ The union covers the whole fibre by7596. Its complement is closed and misses tha
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1363 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L7600) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1364
 
@@ -1319,6 +1409,8 @@ The right vertical map of7939–7944 has target Sh(Y). Its factors are εY and �
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1364 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L7948) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1365
 
 **Proposed** · source defect
@@ -1348,6 +1440,8 @@ From7948 aX=πX∘εX. Contravariance gives aX^-1=εX^-1∘πX^-1. Repeating aX^
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1365 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L8085) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1366
 
 **Proposed** · source defect
@@ -1376,6 +1470,8 @@ The arrows go LCqc/X→LCZar/X→Sh(X); thus aX=πX∘εX. This is also what the
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1366 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L8117) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1367
 
@@ -1429,6 +1525,8 @@ Single proposal with 6 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1367 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L8291) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1368
 
 **Proposed** · source defect
@@ -1457,6 +1555,8 @@ The opening left/right parentheses at8507–8509 are already balanced. The next 
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1368 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L8513) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1369
 
@@ -1487,6 +1587,8 @@ Each vertex is a pair (Sh(site),structure sheaf). The C vertex alone has the com
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1369 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L8534) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1370
 
 **Proposed** · source defect
@@ -1515,6 +1617,8 @@ The lower-left vertex is the tensor product of two derived direct images, the so
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1370 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L8549) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1372
 
@@ -1545,6 +1649,8 @@ This is the localized morphism at U′ with U=u(U′). The arrow g′ and πU ha
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1372 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L9803) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1373
 
 **Proposed** · source defect
@@ -1573,6 +1679,8 @@ The fibred categories have common base D;9780–9788 and9820–9824 confirm it. 
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1373 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L15)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L9819) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1374
 
@@ -1610,6 +1718,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1374 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L16)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10220) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1375
 
 **Proposed** · source defect
@@ -1638,6 +1748,8 @@ A morphism between two sheaves of rings is a map of sheaves of rings. The source
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1375 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L17)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10490) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1376
 
@@ -1668,6 +1780,8 @@ The element is explicitly in K_n at10586, and10594 defines its summands by chain
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1376 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10591) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1377
 
 **Proposed** · source defect
@@ -1696,6 +1810,8 @@ The argument needs distinct chains so a direct-sum element vanishes coefficientw
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1377 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L19)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10595) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1379
 
@@ -1726,6 +1842,8 @@ The value is a sheaf on D obtained by varying V∈D, as10574–10577 and10626–
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1379 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10625) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1380
 
 **Proposed** · source defect
@@ -1754,6 +1872,8 @@ The math fragment is U over V=p(U) in D. No opening parenthesis precedes D; remo
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1380 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10642) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1381
 
@@ -1784,6 +1904,8 @@ Only β_i is defined at12198; the cohomology assertion belongs to each local map
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1381 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12282) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1382
 
 **Proposed** · source defect
@@ -1812,6 +1934,8 @@ The source/target in the following commutative square12209–12210 are K_i and L
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1382 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L24)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12286) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1383
 
@@ -1849,6 +1973,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1383 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L25)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12340) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1384
 
 **Proposed** · source defect
@@ -1877,6 +2003,8 @@ is can be generated has two incompatible verb forms. Removing is leaves the inte
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1384 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L26)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12408) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1385
 
@@ -1907,6 +2035,8 @@ The proof defines the strictly perfect script-E complex12332 and inducts on its 
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1385 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L27)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12422) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1386
 
 **Proposed** · source defect
@@ -1935,6 +2065,8 @@ The bounded-above flat resolution is script-K at12451–12460; its truncation an
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1386 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L28)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12543) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1387
 
@@ -1965,6 +2097,8 @@ The By Lemma introductory phrase continues with the complex on12539. Replacing t
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1387 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L29)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12620) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1388
 
 **Proposed** · source defect
@@ -1993,6 +2127,8 @@ represent $E$ by a complex
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1388 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L30)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12637) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1389
 
@@ -2023,6 +2159,8 @@ the modules $f^*\mathcal{E}^i$ are flat
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1389 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L31)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L12642) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1390
 
 **Proposed** · source defect
@@ -2051,6 +2189,8 @@ After will the verb is use. us is a spelling omission.
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1390 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L32)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L13148) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1391
 
@@ -2092,6 +2232,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1391 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L33)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L13155) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1392
 
 **Proposed** · source defect
@@ -2121,6 +2263,8 @@ a:R→Tot and b:Tot→R at13604–13605. dh+hd is an endomorphism of Tot, so it 
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1392 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L34)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L13691) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1393
 
 **Proposed** · source defect
@@ -2149,6 +2293,8 @@ Item2 is the derived-limit assertion for K; item3 at13813–13816 is exactly the
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1393 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L35)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L13939) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1394
 
@@ -2190,6 +2336,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1394 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L36)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L14043) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1395
 
 **Proposed** · source defect
@@ -2218,6 +2366,8 @@ The predicate L^i a finite direct sum lacks is; insert it without changing the d
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1395 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L37)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L14066) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1396
 
@@ -2255,6 +2405,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1396 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L38)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L14093) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1397
 
 **Proposed** · source defect
@@ -2284,6 +2436,8 @@ Injectives have zero positive cohomology, not necessarily zero sections. On a on
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1397 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L39)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L14171) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1398
 
 **Proposed** · source defect
@@ -2312,6 +2466,8 @@ The direct-sum commutation identifies Γ(U,⊕I_i) with ⊕Γ(U,I_i); a second i
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1398 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L40)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L14184) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1399
 
@@ -2349,6 +2505,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1399 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L41)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L14357) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2505
 
 **Proposed** · mathematical source correction
@@ -2383,6 +2541,8 @@ Specify the degree-lowering boundary and cite the chain sequence; the note prove
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2505 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L35)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10074) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1371
 
 **Editorial** · editorial or notational clarification
@@ -2405,6 +2565,8 @@ The displayed diagonal map8686–8689 depends only on K and L and8691 says both 
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1371 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L8683) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1378
 
@@ -2435,6 +2597,8 @@ The vanishing is degree n as stated10586–10589, so K_n is precise. K_bullet ma
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1378 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L10597) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1400
 
 **Editorial** · editorial or notational clarification
@@ -2464,6 +2628,8 @@ The section explicitly defines D(C,Λ) at14243–14244 for modules over underlin
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1400 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L42)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L14379) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1401
 
 **Editorial** · editorial or notational clarification
@@ -2492,3 +2658,5 @@ The distinguished triangle14282–14283 already has underline(Λ^r). The map cit
 ~~~~
 
 [Source](../../SOURCES.md#src-f52f9962519fcf) · MC-STK-ERR-1401 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl#L43)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-cohomology.tex#L14381) · The passage has the earlier wording.

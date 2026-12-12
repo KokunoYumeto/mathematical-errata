@@ -35,6 +35,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1247 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L69) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1248
 
 **Proposed** · source defect correction
@@ -63,6 +65,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1248 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L71) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1249
 
@@ -95,6 +99,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1249 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L110) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1250
 
 **Proposed** · source defect correction
@@ -124,6 +130,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1250 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L172) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1251
 
 **Proposed** · source defect correction
@@ -152,6 +160,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1251 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L446) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1252
 
@@ -183,6 +193,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1252 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L506) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1253
 
@@ -217,6 +229,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1253 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L675) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1254
 
 **Proposed** · source defect correction
@@ -245,6 +259,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1254 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L741) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1255
 
@@ -277,6 +293,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1255 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L781) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1256
 
 **Proposed** · source defect correction
@@ -306,6 +324,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1256 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L913) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1257
 
 **Proposed** · source defect correction
@@ -334,6 +354,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1257 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L936) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1258
 
@@ -366,6 +388,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1258 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L959) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1259
 
 **Proposed** · source defect correction
@@ -396,6 +420,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1259 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L973) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1260
 
@@ -428,6 +454,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1260 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1230) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1261
 
 **Proposed** · source defect correction
@@ -459,6 +487,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1261 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1233) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1262
 
 **Proposed** · source defect correction
@@ -487,6 +517,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1262 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1371) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1263
 
@@ -517,6 +549,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1263 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1494) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1264
 
 **Proposed** · source defect correction
@@ -545,6 +579,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1264 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1606) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1265
 
@@ -575,6 +611,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1265 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1644) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1266
 
 **Proposed** · source defect correction
@@ -603,6 +641,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1266 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1663) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1267
 
@@ -635,6 +675,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1267 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1711) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1268
 
 **Proposed** · source defect correction
@@ -663,6 +705,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1268 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1758) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1269
 
@@ -693,6 +737,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1269 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1760) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1270
 
 **Proposed** · source defect correction
@@ -721,6 +767,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1270 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L24)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1794) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1271
 
@@ -751,6 +799,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1271 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L25)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1833) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1272
 
 **Proposed** · source defect correction
@@ -779,6 +829,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1272 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L26)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1835) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1273
 
@@ -809,6 +861,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1273 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L27)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1869) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1274
 
 **Proposed** · source defect correction
@@ -837,6 +891,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1274 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L28)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1882) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1275
 
@@ -867,6 +923,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1275 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L29)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1883) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1276
 
 **Proposed** · source defect correction
@@ -895,6 +953,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1276 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L30)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1920) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1277
 
@@ -925,6 +985,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1277 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L31)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L1956) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1278
 
 **Proposed** · source defect correction
@@ -953,6 +1015,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1278 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L32)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L2149) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1279
 
@@ -983,6 +1047,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1279 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L33)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L2206) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1280
 
 **Proposed** · source defect correction
@@ -1011,6 +1077,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1280 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L34)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L2214) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1281
 
@@ -1045,6 +1113,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1281 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L35)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L2247) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1282
 
 **Proposed** · source defect correction
@@ -1078,6 +1148,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1282 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L36)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L2316) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1283
 
 **Proposed** · source defect correction
@@ -1106,6 +1178,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1283 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L37)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L2410) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1284
 
@@ -1138,6 +1212,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1284 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L38)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L2560) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1285
 
 **Proposed** · source defect correction
@@ -1167,6 +1243,8 @@ provisional_acceptance_after_exact_frozen_authority_replay
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1285 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L39)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L2578) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1286
 
 **Proposed** · source defect correction
@@ -1195,3 +1273,5 @@ provisional_acceptance_after_exact_frozen_authority_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-c74b4ff40e3d51) · MC-STK-ERR-1286 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl#L40)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/injectives.tex#L2786) · The passage has the earlier wording.

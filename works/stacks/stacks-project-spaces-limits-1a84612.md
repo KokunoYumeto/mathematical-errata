@@ -35,6 +35,8 @@ The reverse implication fixes y_T in G(T), and the fibre functor is F_{y_T}. The
 
 [Source](../../SOURCES.md#src-aac2329bf2e8ae) · MC-STK-ERR-1574 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r50/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-limits.tex#L178) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1575
 
 **Proposed** · source defect
@@ -63,3 +65,5 @@ The displayed comparison is a fibre product over a varying set. In the frozen Ca
 ~~~~
 
 [Source](../../SOURCES.md#src-aac2329bf2e8ae) · MC-STK-ERR-1575 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r50/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-limits.tex#L269) · The passage has the earlier wording.

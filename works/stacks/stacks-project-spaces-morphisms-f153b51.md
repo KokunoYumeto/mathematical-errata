@@ -35,6 +35,8 @@ accepted_after_independent_exact_preimage_context_and_alias_replay
 
 [Source](../../SOURCES.md#src-4aef705a3ea0a8) · MC-STK-ERR-1288 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r33/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-morphisms.tex#L10129) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1289
 
 **Proposed** · source defect correction
@@ -63,6 +65,8 @@ accepted_after_independent_exact_preimage_context_and_alias_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-4aef705a3ea0a8) · MC-STK-ERR-1289 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r33/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-morphisms.tex#L10188) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1290
 
@@ -93,6 +97,8 @@ accepted_after_independent_exact_preimage_context_and_alias_replay
 
 [Source](../../SOURCES.md#src-4aef705a3ea0a8) · MC-STK-ERR-1290 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r33/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-morphisms.tex#L10252) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1291
 
 **Proposed** · source defect correction
@@ -121,6 +127,8 @@ accepted_after_independent_exact_preimage_context_and_alias_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-4aef705a3ea0a8) · MC-STK-ERR-1291 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r33/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-morphisms.tex#L10311) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1292
 
@@ -151,6 +159,8 @@ accepted_after_independent_exact_preimage_context_and_alias_replay
 
 [Source](../../SOURCES.md#src-4aef705a3ea0a8) · MC-STK-ERR-1292 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r33/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-morphisms.tex#L10377) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1293
 
 **Proposed** · source defect correction
@@ -180,6 +190,8 @@ accepted_after_independent_exact_preimage_context_and_alias_replay
 
 [Source](../../SOURCES.md#src-4aef705a3ea0a8) · MC-STK-ERR-1293 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r33/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-morphisms.tex#L10408) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1294
 
 **Proposed** · source defect correction
@@ -208,3 +220,5 @@ accepted_after_independent_exact_preimage_context_and_alias_replay
 ~~~~
 
 [Source](../../SOURCES.md#src-4aef705a3ea0a8) · MC-STK-ERR-1294 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r33/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-morphisms.tex#L10425) · The passage has the earlier wording.

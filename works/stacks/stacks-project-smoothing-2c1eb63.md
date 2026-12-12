@@ -29,6 +29,8 @@ let A = ... and c
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0001 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0002
 
 **Proposed** · source correction
@@ -51,6 +53,8 @@ R[y_1, ..., y_m] lifting
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0002 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0003
 
@@ -75,6 +79,8 @@ There exists a finite type
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0003 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0005
 
 **Proposed** · source correction
@@ -97,6 +103,8 @@ Choose an enumeration
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0005 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0006
 
@@ -121,6 +129,8 @@ correspond to a_i/1
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0006 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-1177
 
 **Proposed** · source defect correction
@@ -143,6 +153,8 @@ there is an exact sequence
 ~~~~
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1177 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L378) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1178
 
@@ -182,6 +194,8 @@ Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1178 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L991) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1179
 
 **Proposed** · source defect correction
@@ -212,6 +226,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1179 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L1163) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1180
 
 **Proposed** · source defect correction
@@ -234,6 +250,8 @@ over $R/\pi R$
 ~~~~
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1180 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L1167) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1181
 
@@ -258,6 +276,8 @@ $K$ is separable
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1181 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L1206) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1182
 
 **Proposed** · source defect correction
@@ -280,6 +300,8 @@ kills $h_n$
 ~~~~
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1182 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L1333) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1183
 
@@ -304,6 +326,8 @@ $(a_k)^N + b_k$
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1183 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L1481) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1184
 
 **Proposed** · source defect correction
@@ -327,6 +351,8 @@ h_{k, \ell}^j, g_{k, \ell}
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1184 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L1491) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1185
 
 **Proposed** · source defect correction
@@ -349,6 +375,8 @@ Pinned source SHA-256 fd28cf874bb7dad3c5c5ff03314d1c83701613a8a98730a99b9ca7a4bc
 ~~~~
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1185 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L1976) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1186
 
@@ -384,6 +412,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1186 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2268) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1187
 
 **Proposed** · source defect correction
@@ -413,6 +443,8 @@ Then there exist
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1187 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2308) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1188
 
@@ -444,6 +476,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1188 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2370) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1189
 
 **Proposed** · source defect correction
@@ -466,6 +500,8 @@ smooth over $R$ because it is
 ~~~~
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1189 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2374) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1190
 
@@ -490,6 +526,8 @@ diagram below
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1190 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2379) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1191
 
 **Proposed** · source defect correction
@@ -512,6 +550,8 @@ $\lambda_{ij} \in \Lambda$
 ~~~~
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1191 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L15)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2387) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1192
 
@@ -536,6 +576,8 @@ F'[x_1, \ldots, x_d]
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1192 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L16)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2492) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1193
 
 **Proposed** · source defect correction
@@ -559,6 +601,8 @@ t_1, \ldots, t_d
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1193 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2737) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1194
 
 **Proposed** · source defect correction
@@ -581,6 +625,8 @@ A_{a_j}
 ~~~~
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1194 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2873) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1195
 
@@ -620,6 +666,8 @@ Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1195 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2880) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1196
 
 **Proposed** · source defect correction
@@ -650,6 +698,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1196 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2893) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1197
 
 **Proposed** · source defect correction
@@ -673,6 +723,8 @@ we conclude
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1197 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L2990) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1198
 
 **Proposed** · source defect correction
@@ -695,6 +747,8 @@ of (\ref{item-fifth-resolve})
 ~~~~
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1198 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L3054) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1199
 
@@ -726,6 +780,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1199 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-1200
 
 **Proposed** · source defect correction
@@ -756,6 +812,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1200 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L24)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L3191) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1201
 
 **Proposed** · source defect correction
@@ -778,6 +836,8 @@ A \to B
 ~~~~
 
 [Source](../../SOURCES.md#src-46c29f2d0dfdc1) · MC-STK-ERR-1201 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r26/source-map.jsonl#L25)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L3425) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1216
 
@@ -807,3 +867,5 @@ accepted_after_independent_counterexample_and_localization_reproof
 ~~~~
 
 [Source](../../SOURCES.md#src-7d878bb15eebb6) · MC-STK-ERR-1216 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r28/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/smoothing.tex#L1481) · The passage has the earlier wording.

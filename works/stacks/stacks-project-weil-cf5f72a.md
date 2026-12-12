@@ -44,3 +44,5 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2504 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L34)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/weil.tex#L1713) · The passage has the earlier wording.

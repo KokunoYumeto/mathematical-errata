@@ -34,3 +34,5 @@ Retain the factor x inverse on the original coefficient a_j.
 ~~~~
 
 [Source](../../SOURCES.md#src-2efaa178885162) · MC-STK-ERR-2466 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/examples.tex#L1481) · The passage has the earlier wording.

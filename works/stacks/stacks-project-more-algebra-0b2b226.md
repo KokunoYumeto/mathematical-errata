@@ -29,6 +29,8 @@ L[z]/(z^p - x^p)
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0916 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L11414) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0917
 
 **Proposed** · wrong terminal variable index
@@ -51,6 +53,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0917 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L11560) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0918
 
@@ -75,6 +79,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0918 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L12177) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0919
 
 **Proposed** · wrong completion prime
@@ -97,6 +103,8 @@ C_\mathfrak q^\wedge \otimes_C L
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0919 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L12343) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0920
 
@@ -121,6 +129,8 @@ as $\kappa(\mathfrak p)$-algebras
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0920 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L12905) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0921
 
 **Proposed** · undefined product terminal index
@@ -143,6 +153,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0921 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex) · The location needs a fresh comparison.
 
 ## MC-STK-ERR-0922
 
@@ -167,6 +179,8 @@ left derived functor
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0922 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L14017) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0924
 
 **Proposed** · wrong filtered stage index
@@ -189,6 +203,8 @@ H^n(F^if_m)
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0924 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L15712) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0925
 
@@ -213,6 +229,8 @@ d_{P_{m + 1}}(\eta_z)
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0925 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L15723) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0926
 
 **Proposed** · wrong limit map subscript
@@ -235,6 +253,8 @@ H^n(F^if)
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0926 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L15755) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0927
 
@@ -259,6 +279,8 @@ with $F^{n - 1}$ a finite free $R$-module
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0927 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L16078) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0928
 
 **Proposed** · reversed complex differential
@@ -281,6 +303,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0928 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L16121) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0929
 
@@ -305,6 +329,8 @@ We extend our map of complexes to
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0929 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L16123) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0930
 
 **Proposed** · spelling
@@ -327,6 +353,8 @@ Denote again
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0930 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L16135) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0931
 
@@ -353,6 +381,8 @@ to $\xi_i$
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0931 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L16145) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0932
 
 **Proposed** · wrong projectivity ring
@@ -376,6 +406,8 @@ projective $A$-modules
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0932 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L16375) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0933
 
 **Proposed** · unmatched opening parenthesis
@@ -398,6 +430,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0933 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L19)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L17256) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0934
 
@@ -424,6 +458,8 @@ complex
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0934 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L17461) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0935
 
 **Proposed** · wrong ext ring
@@ -446,6 +482,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0935 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L21)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L17638) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0936
 
@@ -470,6 +508,8 @@ a_{ji}
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0936 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L22)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L17756) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0937
 
 **Proposed** · wrong identity object
@@ -492,6 +532,8 @@ its identity
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0937 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L23)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L17763) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0938
 
@@ -516,6 +558,8 @@ $\Ext^1_R(P, N) = 0$
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0938 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L24)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L17781) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0939
 
 **Proposed** · wrong sign indices
@@ -538,6 +582,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0939 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L25)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L18293) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0940
 
@@ -562,6 +608,8 @@ hom(L^\bullet, M^\bullet)
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0940 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L26)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L18322) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0941
 
 **Proposed** · wrong cohomological index form
@@ -584,6 +632,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0941 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L27)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L18495) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0942
 
@@ -615,6 +665,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0942 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L19069) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0943
 
 **Proposed** · duplicated equivalence node
@@ -637,6 +689,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0943 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L29)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L20088) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0944
 
@@ -672,6 +726,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0944 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L30)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L20324) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0945
 
 **Proposed** · extraneous copula
@@ -695,6 +751,8 @@ with $L^i$ finite free
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0945 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L31)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L20466) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0946
 
 **Proposed** · orphaned citation fragment
@@ -711,6 +769,8 @@ Derived Categories.
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0946 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L32)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L20640) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0947
 
@@ -735,6 +795,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0947 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L33)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L20730) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0948
 
 **Proposed** · wrong localized module
@@ -757,6 +819,8 @@ $M_g$
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0948 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L34)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L21046) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0949
 
@@ -781,6 +845,8 @@ $(x_0f - 1)I_t$
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0949 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L35)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L21049) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0950
 
 **Proposed** · undefined base change algebra
@@ -803,6 +869,8 @@ M \otimes_A (A \otimes_R R')
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0950 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L36)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L21059) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0951
 
@@ -827,6 +895,8 @@ R[x_1
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0951 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L37)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L21099) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0952
 
 **Proposed** · wrong localization element
@@ -850,6 +920,8 @@ A_g
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0952 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L38)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L21532) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0953
 
 **Proposed** · wrong polynomial variable bound
@@ -872,6 +944,8 @@ A[y_1, \ldots, y_m]
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0953 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L39)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L21589) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0954
 
@@ -903,6 +977,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0954 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L40)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L21713) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0955
 
 **Proposed** · reversed surjection
@@ -925,6 +1001,8 @@ $B \to A$ is surjective
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0955 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L41)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L21917) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0956
 
@@ -949,6 +1027,8 @@ h^0 \circ d^{-1}_M
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0956 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L42)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L22358) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0957
 
 **Proposed** · wrong enumeration reference
@@ -972,6 +1052,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0957 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L43)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L22367) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0958
 
 **Proposed** · lost subscripts in exponent
@@ -994,6 +1076,8 @@ I^{c_2c_3}
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0958 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L44)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L22711) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0959
 
@@ -1025,6 +1109,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0959 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L45)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L22723) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0960
 
 **Proposed** · wrong matrix case
@@ -1047,6 +1133,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0960 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L46)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L22736) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0961
 
@@ -1071,6 +1159,8 @@ if $R^1\lim_n
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0961 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L47)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-0962
 
 **Proposed** · undefined derived functor symbol
@@ -1093,6 +1183,8 @@ $R\lim$
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0962 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L48)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L22991) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0963
 
@@ -1117,6 +1209,8 @@ An inverse system
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0963 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L49)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L23053) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0964
 
 **Proposed** · spelling
@@ -1139,6 +1233,8 @@ transition
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0964 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L50)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L23112) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0965
 
@@ -1163,6 +1259,8 @@ then we obtain
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0965 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L51)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L23215) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0966
 
 **Proposed** · wrong participle
@@ -1185,6 +1283,8 @@ can also be seen
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0966 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L52)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L23404) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0967
 
@@ -1209,6 +1309,8 @@ is to show
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0967 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L53)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L27173) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0968
 
 **Proposed** · wrong inverse system exponent
@@ -1231,6 +1333,8 @@ A/(f_1^n, \ldots, f_r^n)
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0968 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L54)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L27189) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0969
 
@@ -1255,6 +1359,8 @@ $H^n(K)$ is a finite $A$-module
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0969 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L55)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L27274) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0970
 
 **Proposed** · malformed equivalence wording
@@ -1277,6 +1383,8 @@ the usual (equivalently, derived) completions
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0970 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L56)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L27377) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0971
 
@@ -1301,6 +1409,8 @@ Thus we get a surjection
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0971 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L57)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L27513) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0972
 
 **Proposed** · spelling
@@ -1324,6 +1434,8 @@ composition
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0972 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L58)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L27721) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0973
 
 **Proposed** · missing complex component grouping
@@ -1346,6 +1458,8 @@ $(\eta_fM)^i$
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0973 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L59)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L28105) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0974
 
@@ -1377,6 +1491,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0974 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L60)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L28124) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0975
 
 **Proposed** · wrong complex in principality conclusion
@@ -1400,6 +1516,8 @@ $I_i(N^\bullet, f)$ is a principal ideal
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0975 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L61)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L28181) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0976
 
 **Proposed** · wrong local obstruction conclusion
@@ -1422,6 +1540,8 @@ $J(M^\bullet, f)_\mathfrak p = 0$
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0976 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L62)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L28265) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0977
 
@@ -1453,6 +1573,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0977 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L63)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L28284) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0978
 
 **Proposed** · wrong cohomology quotient degree
@@ -1475,6 +1597,8 @@ $K^i/L^{i - 1}$
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0978 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L64)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L28311) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0979
 
@@ -1506,6 +1630,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0979 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L65)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L28849) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0980
 
 **Proposed** · spelling
@@ -1528,6 +1654,8 @@ the class of $z$
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0980 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L66)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L28959) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0981
 
@@ -1552,6 +1680,8 @@ the left exact functor $\Hom_A(-, N)$
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0981 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L67)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29091) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0983
 
 **Proposed** · malformed relative clause
@@ -1574,6 +1704,8 @@ these maps witness
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0983 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L69)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29233) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0984
 
@@ -1598,6 +1730,8 @@ annihilated by $I^c$
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0984 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L70)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29309) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0985
 
 **Proposed** · wrong ext base ring
@@ -1620,6 +1754,8 @@ I^c\Ext^i_{A_m}(M_m, N_m)/I^n\Ext^i_{A_m}(M_m, N_m) \to
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0985 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L71)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29322) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0986
 
@@ -1644,6 +1780,8 @@ $N_n[x^{n - 1}] = \Ker(x^{n - 1} : N_n \to N_n)$
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0986 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L72)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29358) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0987
 
 **Proposed** · wrong quantifier index
@@ -1666,6 +1804,8 @@ for all $n$
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0987 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L73)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29368) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0988
 
@@ -1690,6 +1830,8 @@ Let $M, N$ be finite $B$-modules.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0988 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L74)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29383) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0989
 
 **Proposed** · spelling
@@ -1712,6 +1854,8 @@ $B$-modules
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0989 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L75)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29398) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0990
 
@@ -1747,6 +1891,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0990 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L76)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29602) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0991
 
 **Proposed** · wrong participle
@@ -1769,6 +1915,8 @@ can also be seen
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0991 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L77)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29752) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0992
 
@@ -1793,6 +1941,8 @@ H^i(N_2^\bullet)
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0992 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L78)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29923) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0993
 
 **Proposed** · undefined cardinality operand
@@ -1815,6 +1965,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0993 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L79)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29934) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0994
 
@@ -1839,6 +1991,8 @@ $F^i \subset N_1(E, F)^i$
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0994 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L80)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29952) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0995
 
 **Proposed** · wrong generated subcomplex bound
@@ -1862,6 +2016,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0995 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L81)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29957) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0996
 
 **Proposed** · wrong cochain index form
@@ -1884,6 +2040,8 @@ by free $A$-modules $F^i$ with $|F^i| \leq \kappa$
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0996 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L82)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29969) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0997
 
@@ -1915,6 +2073,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0997 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L83)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29992) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0998
 
 **Proposed** · wrong vanishing sign
@@ -1937,6 +2097,8 @@ $i < -r$
 ~~~~
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-0998 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L26557) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0999
 
@@ -1961,6 +2123,8 @@ Q \otimes_K L
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-0999 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L31046) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1000
 
 **Proposed** · wrong strict henselization superscript
@@ -1983,6 +2147,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-1000 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L31375) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1001
 
@@ -2014,6 +2180,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-1001 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L31388) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1002
 
 **Proposed** · undefined residue field
@@ -2036,6 +2204,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-1002 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L31427) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1003
 
@@ -2067,6 +2237,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-1003 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L31663) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1004
 
 **Proposed** · overstated unique prime
@@ -2089,6 +2261,8 @@ a unique minimal prime ideal
 ~~~~
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-1004 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L31919) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1005
 
@@ -2113,6 +2287,8 @@ $A \otimes_{R^G} R$
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-1005 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L32678) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1006
 
 **Proposed** · wrong polynomial reference
@@ -2136,6 +2312,8 @@ image of $Q$
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-1006 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L32772) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1007
 
 **Proposed** · wrong extended automorphism
@@ -2158,6 +2336,8 @@ $\tau \circ \sigma'$
 ~~~~
 
 [Source](../../SOURCES.md#src-39cd61d37155ae) · MC-STK-ERR-1007 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r23/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L32862) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1336
 
@@ -2188,6 +2368,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1336 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L36671) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1337
 
 **Proposed** · missing localization preposition
@@ -2217,6 +2399,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1337 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L37901) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1338
 
 **Proposed** · extraneous preposition
@@ -2245,6 +2429,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 ~~~~
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1338 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L37917) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1339
 
@@ -2282,6 +2468,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1339 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L37932) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1340
 
 **Proposed** · undefined principal kernel generator
@@ -2310,6 +2498,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 ~~~~
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1340 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L37933) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1341
 
@@ -2340,6 +2530,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1341 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L37951) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1342
 
 **Proposed** · missing preposition
@@ -2368,6 +2560,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 ~~~~
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1342 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38003) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1343
 
@@ -2405,6 +2599,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1343 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-1344
 
 **Proposed** · repeated wrong associated prime terminal index
@@ -2441,6 +2637,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1344 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-1345
 
 **Proposed** · malformed summation range
@@ -2469,6 +2667,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 ~~~~
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1345 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38276) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1346
 
@@ -2505,6 +2705,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1346 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38330) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1347
 
@@ -2550,6 +2752,8 @@ Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1347 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-1348
 
 **Proposed** · undefined parameter ideal symbol
@@ -2578,6 +2782,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 ~~~~
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1348 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38396) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1349
 
@@ -2608,6 +2814,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1349 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38466) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1350
 
 **Proposed** · wrong quotient dimension
@@ -2636,6 +2844,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 ~~~~
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1350 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L15)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38477) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1351
 
@@ -2673,6 +2883,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1351 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L16)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38520) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1352
 
 **Proposed** · extraneous indefinite article
@@ -2701,6 +2913,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 ~~~~
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1352 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L17)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38594) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1353
 
@@ -2731,6 +2945,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1353 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38634) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1354
 
 **Proposed** · missing relative clause verb
@@ -2759,6 +2975,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 ~~~~
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1354 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L19)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38766) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1355
 
@@ -2789,6 +3007,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1355 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38929) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1356
 
 **Proposed** · missing preposition
@@ -2817,6 +3037,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 ~~~~
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1356 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L21)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L38935) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1357
 
@@ -2847,6 +3069,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1357 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L22)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L39072) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1358
 
 **Proposed** · spelling typo
@@ -2876,6 +3100,8 @@ Independent authority replay confirmed exact preimages, mathematical or grammati
 
 [Source](../../SOURCES.md#src-826082cecc2819) · MC-STK-ERR-1358 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r38/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L39155) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2467
 
 **Proposed** · mathematical source correction
@@ -2904,6 +3130,8 @@ Append the coordinate vectors after the original n-k kernel vectors.
 ~~~~
 
 [Source](../../SOURCES.md#src-2efaa178885162) · MC-STK-ERR-2467 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L1385) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2468
 
@@ -2946,6 +3174,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-2efaa178885162) · MC-STK-ERR-2468 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L8508) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2502
 
 **Proposed** · mathematical source correction
@@ -2975,6 +3205,8 @@ The specified tensor representative has only E1 bounded under the cohomological 
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2502 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L32)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L15537) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0915
 
 **Editorial** · editorial placeholder
@@ -2991,6 +3223,8 @@ Pinned source SHA-256 0106554339e8966fe04411b2ae9f9cd856b165849feef0c7bc37634819
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0915 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L11366) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0923
 
@@ -3009,6 +3243,8 @@ future reference here)
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0923 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L15405) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0982
 
@@ -3032,6 +3268,8 @@ by part (6)
 ~~~~
 
 [Source](../../SOURCES.md#src-3bf2ce58a57262) · MC-STK-ERR-0982 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r22/source-map.jsonl#L68)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L29107) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2503
 
@@ -3117,3 +3355,5 @@ Preserve the existential proposition's stronger statement by choosing finite fil
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2503 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L33)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-algebra.tex#L15803) · The passage has the earlier wording.

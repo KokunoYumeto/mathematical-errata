@@ -35,6 +35,8 @@ The refined cover is D(f_i) at 1301 and phi_i at 1303 identifies the sheaf on th
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1578 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L1373) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1581
 
 **Proposed** · diagram source correction
@@ -63,6 +65,8 @@ The cartesian square has one bottom edge, the diagonal T to T times_S T. The sec
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1581 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L4252) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1582
 
@@ -93,6 +97,8 @@ GL_2 is represented by matrices whose determinant ad-bc is a unit. Its coordinat
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1582 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L4434) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1589
 
 **Proposed** · mathematical source correction
@@ -121,6 +127,8 @@ The sheaf O_V lives on V, and the declared map with codomain V is f': X to V. Li
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1589 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L267) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1579
 
@@ -151,6 +159,8 @@ The property named immediately above is universally closed; the adverb modifies 
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1579 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L3754) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1580
 
 **Editorial** · copyedit
@@ -179,6 +189,8 @@ The equivalence phrase has a missing final d in and.
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1580 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L4078) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1583
 
@@ -209,6 +221,8 @@ The morphism has two scheme objects; the standard category description is morphi
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1583 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L4452) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1584
 
 **Editorial** · copyedit
@@ -237,6 +251,8 @@ The title omits of between criterion and separatedness; the section heading alre
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1584 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L4498) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1585
 
@@ -267,6 +283,8 @@ The subject names the kernel and cokernel, two objects, and takes a plural verb.
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1585 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L4742) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1586
 
 **Editorial** · copyedit
@@ -295,6 +313,8 @@ The paired restriction-sheaf symbols form a plural subject.
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1586 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L4811) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1587
 
@@ -325,6 +345,8 @@ The preceding line says second and, so the pair of numbered terms needs the plur
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1587 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L4817) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1588
 
 **Editorial** · copyedit
@@ -353,6 +375,8 @@ The sentence introduces f and g, two morphisms.
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1588 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L145) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1590
 
@@ -383,6 +407,8 @@ The printed subject restriction mapping is singular, so is restores agreement wi
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1590 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L922) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1591
 
 **Editorial** · copyedit
@@ -411,6 +437,8 @@ The paragraph varies x, and both the predicate maps and the following relative c
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1591 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L1103) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1592
 
@@ -441,6 +469,8 @@ The existential asserts one R-module M, requiring exists.
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1592 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L1356) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1593
 
 **Editorial** · copyedit
@@ -469,3 +499,5 @@ The comma immediately after Because separates the conjunction from its subject r
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1593 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/schemes.tex#L2964) · The passage has the earlier wording.

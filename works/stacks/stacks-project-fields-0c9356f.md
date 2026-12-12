@@ -35,6 +35,8 @@ prior_acceptance_replayed_against_frozen_authority
 
 [Source](../../SOURCES.md#src-c3f08d65103c47) · MC-STK-ERR-0338 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r32/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1646) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0339
 
 **Proposed** · source defect correction
@@ -63,6 +65,8 @@ prior_acceptance_replayed_against_frozen_authority
 ~~~~
 
 [Source](../../SOURCES.md#src-c3f08d65103c47) · MC-STK-ERR-0339 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r32/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L2367) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0340
 
@@ -93,6 +97,8 @@ prior_acceptance_replayed_against_frozen_authority
 
 [Source](../../SOURCES.md#src-c3f08d65103c47) · MC-STK-ERR-0340 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r32/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3219) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0341
 
 **Proposed** · source defect correction
@@ -121,6 +127,8 @@ prior_acceptance_replayed_against_frozen_authority
 ~~~~
 
 [Source](../../SOURCES.md#src-c3f08d65103c47) · MC-STK-ERR-0341 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r32/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L2574) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0342
 
@@ -151,6 +159,8 @@ prior_acceptance_replayed_against_frozen_authority
 
 [Source](../../SOURCES.md#src-c3f08d65103c47) · MC-STK-ERR-0342 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r32/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3639) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0343
 
 **Proposed** · source defect correction
@@ -180,6 +190,8 @@ prior_acceptance_replayed_against_frozen_authority
 
 [Source](../../SOURCES.md#src-c3f08d65103c47) · MC-STK-ERR-0343 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r32/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1758) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0344
 
 **Proposed** · source defect correction
@@ -208,6 +220,8 @@ prior_acceptance_replayed_against_frozen_authority
 ~~~~
 
 [Source](../../SOURCES.md#src-c3f08d65103c47) · MC-STK-ERR-0344 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r32/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1548) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0345
 
@@ -245,6 +259,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-c3f08d65103c47) · MC-STK-ERR-0345 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r32/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1731) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1864
 
 **Proposed** · source correction
@@ -274,6 +290,8 @@ The quotient belongs to the finite field k(alpha,beta) only when its denominator
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1864 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L732) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1865
 
 **Proposed** · source correction
@@ -302,6 +320,8 @@ The finite set S of polynomial coefficients lies in E and generates k(S) between
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1865 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L748) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1868
 
@@ -377,6 +397,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1868 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L550) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1873
 
 **Proposed** · source correction
@@ -406,6 +428,8 @@ The roots belong to the algebraically closed field K fixed in this paragraph; lo
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1873 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1081) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1874
 
 **Proposed** · source correction
@@ -434,6 +458,8 @@ For nonzero P the product of the displayed monic factors has leading coefficient
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1874 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1081) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1882
 
@@ -465,6 +491,8 @@ The union of an empty chain is not a field containing F. Give that chain the exi
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1882 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L24)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1000) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1883
 
@@ -507,6 +535,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1883 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L25)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1034) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1884
 
 **Proposed** · source correction
@@ -535,6 +565,8 @@ The finite complete root factorization with a leading coefficient requires a non
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1884 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L26)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1077) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1885
 
@@ -574,6 +606,8 @@ The original contradiction used a strict degree bound for a generator of (P,P pr
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1885 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L27)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1146) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1886
 
 **Proposed** · source correction
@@ -607,6 +641,8 @@ A nonconstant common factor over E contradicts the Bezout identity for the separ
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1886 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1202) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1887
 
 **Proposed** · source correction
@@ -638,6 +674,8 @@ The definition allows only the identity purely inseparable extension in characte
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1887 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L29)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1658) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1888
 
 **Proposed** · source correction
@@ -666,6 +704,8 @@ The cited irreducible-polynomial lemma gives a separable irreducible polynomial 
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1888 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L30)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1721) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1889
 
@@ -716,6 +756,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1889 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L31)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1853) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1891
 
 **Proposed** · source correction
@@ -746,6 +788,8 @@ Treat the trivial group before choosing a first nontrivial invariant factor. For
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1891 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L33)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L2241) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1892
 
 **Proposed** · source correction
@@ -774,6 +818,8 @@ Restrict the quotient to a nonzero denominator. For q double prime at least both
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1892 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L34)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1665) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1894
 
@@ -804,6 +850,8 @@ The extension, minimal polynomial and algebraic closure in the proof all have ba
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1894 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L36)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L2576) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1895
 
 **Proposed** · source correction
@@ -832,6 +880,8 @@ The orbit polynomial has coefficients in K^G, and K=K^G(alpha). Its degree bound
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1895 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L37)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L2777) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1896
 
@@ -862,6 +912,8 @@ The primitive element in this paragraph generates K over K^G; L was the auxiliar
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1896 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L38)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L2779) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1897
 
 **Proposed** · source correction
@@ -890,6 +942,8 @@ Bind s to every element of the finite set S. Equality of restrictions c(h)=c(g) 
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1897 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L39)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3098) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1899
 
@@ -936,6 +990,8 @@ Single proposal with 3 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1899 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L41)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3288) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1904
 
 **Proposed** · source correction
@@ -967,6 +1023,8 @@ Restore the identity-extension case explicitly included in definition-purely-ins
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1904 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L46)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3731) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1859
 
 **Editorial** · copyedit
@@ -995,6 +1053,8 @@ Insert the missing conjunction between the two predicates finite and equal to th
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1859 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L221) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1860
 
@@ -1025,6 +1085,8 @@ Remove the extra preposition before the displayed arrow describing the morphisms
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1860 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L295) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1861
 
 **Editorial** · copyedit
@@ -1053,6 +1115,8 @@ Give the singular subject class a singular verb while retaining exactly the exte
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1861 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L605) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1862
 
@@ -1083,6 +1147,8 @@ Restore the missing verb in the let-construction introducing the nonconstant mer
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1862 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L636) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1863
 
 **Editorial** · copyedit
@@ -1111,6 +1177,8 @@ Make the grammatical subject the numbers that receive the name algebraic numbers
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1863 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L712) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1866
 
@@ -1141,6 +1209,8 @@ Insert the missing verb introducing the algebraic field extension.
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1866 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L808) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1867
 
 **Editorial** · copyedit
@@ -1170,6 +1240,8 @@ Separate the two independent clauses with a semicolon.
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1867 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L897) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1869
 
 **Editorial** · clarification
@@ -1198,6 +1270,8 @@ Choose the annihilating polynomial nonzero, as guaranteed by algebraicity, so th
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1869 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L818) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1870
 
@@ -1238,6 +1312,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1870 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L991) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1871
 
 **Editorial** · copyedit
@@ -1266,6 +1342,8 @@ Correct the participial adjective and indefinite article in the Zorn argument.
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1871 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1003) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1872
 
@@ -1296,6 +1374,8 @@ Restore the consequence marker after choosing alpha outside the maximal intermed
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1872 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1040) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1875
 
 **Editorial** · copyedit
@@ -1324,6 +1404,8 @@ Capitalize the opening word of the second complete sentence in the enumeration.
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1875 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L17)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1192) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1876
 
@@ -1354,6 +1436,8 @@ Use the plural sets for the two root sets compared by the Frobenius bijection, p
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1876 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1228) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1877
 
 **Editorial** · copyedit
@@ -1383,6 +1467,8 @@ Correct the finite verb in the declarative introduction of the situation.
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1877 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1270) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1878
 
 **Editorial** · copyedit
@@ -1411,6 +1497,8 @@ Add the missing preposition in the naming construction.
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1878 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1277) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1879
 
@@ -1451,6 +1539,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1879 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1313) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1880
 
 **Editorial** · copyedit
@@ -1479,6 +1569,8 @@ Restore the past participle in the reference to the part already established.
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1880 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1379) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1881
 
@@ -1509,6 +1601,8 @@ Bind the omitted index of the vanishing coefficient.
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1881 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1473) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1890
 
 **Editorial** · copyedit
@@ -1537,6 +1631,8 @@ Insert the missing preposition naming the field whose normal closure is taken.
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1890 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L32)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L2127) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1893
 
@@ -1570,6 +1666,8 @@ Separate the characteristic-zero identity case before invoking the finite purely
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1893 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L35)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L1757) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1898
 
 **Editorial** · copyedit
@@ -1598,6 +1696,8 @@ Use the same compound noun as the definition and the proof below.
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1898 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L40)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3284) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1900
 
@@ -1745,6 +1845,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1900 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L42)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3674) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1901
 
 **Editorial** · copyedit
@@ -1774,6 +1876,8 @@ Insert the missing preposition in the introduction of the minimal polynomial.
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1901 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L43)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3702) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1902
 
 **Editorial** · copyedit
@@ -1802,6 +1906,8 @@ Give the greater-than relation its explicit left operand p.
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1902 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L44)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3716) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1903
 
@@ -1833,6 +1939,8 @@ The definition of Galois requires normality in addition to algebraicity and sepa
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1903 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L45)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L2753) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1905
 
@@ -1878,3 +1986,5 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1905 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L47)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/fields.tex#L3399) · The passage has the earlier wording.

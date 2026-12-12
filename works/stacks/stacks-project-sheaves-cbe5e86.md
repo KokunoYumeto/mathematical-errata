@@ -35,6 +35,8 @@ The display types zero as an element and negation as a map; the plural head misc
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0077 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L193) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0078
 
 **Proposed** · agreement/number
@@ -64,6 +66,8 @@ A fixed inclusion supplies one restriction mapping and one image.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0078 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L16)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L325) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0079
 
 **Proposed** · substantive definition gap
@@ -92,6 +96,8 @@ Composition alone permits nonidentity idempotent self-restrictions, so the direc
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0079 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L17)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L349) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0080
 
@@ -129,6 +135,8 @@ A natural transformation requires a component for every open and compatibility; 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0080 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L351) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0081
 
 **Proposed** · duplicated word
@@ -160,6 +168,8 @@ The phrase repeats 'structure' in the same syntactic role.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0081 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L409) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0082
 
 **Proposed** · missing grammatical relation
@@ -188,6 +198,8 @@ The bare singular 'open set' lacks a determiner or copula.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0082 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L601) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0083
 
@@ -218,6 +230,8 @@ A set contains morphisms, requiring the plural count noun.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0083 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L874) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0084
 
 **Proposed** · substantive object misclassification
@@ -246,6 +260,8 @@ The hypotheses provide only a presheaf; allowed examples need not satisfy the sh
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0084 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1127) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0085
 
@@ -278,6 +294,8 @@ The presheaf contains all continuous functions; the singular count noun after 'o
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0085 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1544) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0086
 
 **Proposed** · subject-verb agreement
@@ -306,6 +324,8 @@ The singular subject 'Lemma ...' requires 'shows'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0086 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L24)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1750) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0087
 
@@ -336,6 +356,8 @@ A singular predicative count noun requires an article.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0087 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L25)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1767) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0088
 
 **Proposed** · grammar/mathematical prose
@@ -365,6 +387,8 @@ The target module is G viewed as an O-module by restriction of scalars; the orig
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0088 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L26)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1851) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0089
 
 **Proposed** · missing preposition
@@ -393,6 +417,8 @@ The established object is a sheaf of O-modules.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0089 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L27)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1952) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0090
 
@@ -425,6 +451,8 @@ G(U) requires U open in Y, but the paragraph does not bind the newly switched U.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0090 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2100) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0091
 
 **Proposed** · missing copula
@@ -453,6 +481,8 @@ After 'let', the predicate adjective requires 'be'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0091 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L29)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2118) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0092
 
@@ -485,6 +515,8 @@ The singular head 'family' requires the definite article and singular verb.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0092 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L30)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2272) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0093
 
 **Proposed** · typographical
@@ -513,6 +545,8 @@ The map is a restriction map; 'restruction' is a typo.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0093 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L31)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2303) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0094
 
@@ -550,6 +584,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0094 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L32)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2320) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0095
 
 **Proposed** · assignment notation/type
@@ -578,6 +614,8 @@ The parallel object assignments require mapsto; a right arrow would assert a non
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0095 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L33)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2436) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0096
 
@@ -615,6 +653,8 @@ The source gives one subject two uncoordinated finite predicates; the displayed 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0096 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L34)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2460) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0097
 
 **Proposed** · substantive typing
@@ -643,6 +683,8 @@ f_*psi has source f_*f_pG; precomposition with the unit is required to land in M
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0097 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L35)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2474) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0098
 
@@ -675,6 +717,8 @@ For f:X→Y, F is on X and f_*F is on Y; the source reverses both.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0098 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L36)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2479) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0099
 
 **Proposed** · punctuation
@@ -703,6 +747,8 @@ A comma cannot separate the complete subject from its predicate.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0099 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L37)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2688) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0100
 
@@ -733,6 +779,8 @@ Imperative 'Let' selects 'be', not finite 'is'.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0100 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L38)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2709) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0101
 
 **Proposed** · grammar
@@ -761,6 +809,8 @@ Imperative 'Let' selects 'be', not finite 'is'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0101 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L39)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2742) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0102
 
@@ -791,6 +841,8 @@ The display-final period makes the following lowercase citation phrase a fragmen
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0102 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L40)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2806) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0103
 
 **Proposed** · substantive object misclassification
@@ -819,6 +871,8 @@ The lemma assumes presheaves and all Hom sets are in PMod; allowed inputs need n
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0103 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L41)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2873) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0104
 
@@ -851,6 +905,8 @@ Lowercase 'where' follows a completed display, and plural 'Lemmas' introduces on
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0104 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L42)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2960) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0105
 
 **Proposed** · sentence fragment
@@ -879,6 +935,8 @@ Lowercase 'which' starts a fragment after a completed display.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0105 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L43)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L2996) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0106
 
@@ -919,6 +977,8 @@ The second conjunct lacks a governing verb; parallel clauses must identify the u
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0106 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L44)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3123) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0107
 
 **Proposed** · grammar/coordination
@@ -954,6 +1014,8 @@ Three governed hypotheses require parallel coordination; the third is otherwise 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0107 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L45)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3206) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0108
 
 **Proposed** · punctuation
@@ -982,6 +1044,8 @@ The comma must close the introductory data before the main subject, not split it
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0108 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L46)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3233) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0109
 
@@ -1012,6 +1076,8 @@ The notation-setting clause requires 'Let ... be ...' or 'denote ... by'.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0109 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L47)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3276) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0110
 
 **Proposed** · missing copula
@@ -1040,6 +1106,8 @@ The predicate nominative after 'let' requires 'be'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0110 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L48)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3333) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0111
 
@@ -1070,6 +1138,8 @@ A two-item list requires a coordinator.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0111 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L49)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3342) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0112
 
 **Proposed** · substantive free index
@@ -1098,6 +1168,8 @@ The proof reindexes the chosen finite cover by 1,…,m, but later quantifies j,j
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0112 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L50)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3513) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0113
 
@@ -1137,6 +1209,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0113 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L51)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3582) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0114
 
 **Proposed** · substantive composition typing
@@ -1165,6 +1239,8 @@ For a:j→i and b:k→j, only a∘b is composable; b∘a is undefined.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0114 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L52)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3591) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0115
 
@@ -1195,6 +1271,8 @@ The coordinated plural subject needs 'are' and plural 'opens'.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0115 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L53)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3607) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0116
 
 **Proposed** · missing complement marker
@@ -1223,6 +1301,8 @@ Notation-setting 'write symbol for expression' requires 'for'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0116 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L54)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3615) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0117
 
@@ -1254,6 +1334,8 @@ Two complete axiomatic predicates run together without punctuation or conjunctio
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0117 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L55)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3705) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0118
 
@@ -1288,6 +1370,8 @@ The display is a colimit and directedness belongs to the neighbourhood index sys
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0118 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L56)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3723) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0119
 
 **Proposed** · substantive undefined restrictions
@@ -1316,6 +1400,8 @@ Equality of germs supplies a basis neighbourhood contained in U_i∩U_j; without
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0119 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L57)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3919) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0120
 
@@ -1357,6 +1443,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0120 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L58)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3983) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0121
 
 **Proposed** · subject-verb agreement
@@ -1388,6 +1476,8 @@ Singular subject 'The analogue' requires 'needs'.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0121 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L59)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4044) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0122
 
 **Proposed** · wrong local condition label
@@ -1416,6 +1506,8 @@ The underlying-set construction above is defined by condition (*), while (**) la
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0122 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L60)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4090) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0123
 
@@ -1453,6 +1545,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0123 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L61)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-0124
 
 **Proposed** · grammar
@@ -1481,6 +1575,8 @@ Let us first prove this
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0124 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L62)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4351) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0125
 
@@ -1511,6 +1607,8 @@ phi_V^U exists only for V in the basis; the proof evaluates it before extending 
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0125 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L63)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4352) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0126
 
 **Proposed** · substantive map-kind/variance error
@@ -1539,6 +1637,8 @@ The constructed cross-space object is an f-map, not an ordinary same-space sheaf
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0126 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L64)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4379) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0127
 
@@ -1571,6 +1671,8 @@ Plural maps on stalks require plural verb and complement.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0127 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L65)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4389) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0128
 
 **Proposed** · sentence fragment
@@ -1600,6 +1702,8 @@ The proof note lacks both subject and finite copula.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0128 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L66)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4436) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0129
 
 **Proposed** · substantive parenthesization/type
@@ -1628,6 +1732,8 @@ The intended object is the stalk of the restricted sheaf; the unparenthesized pa
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0129 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L67)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4467) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0130
 
@@ -1681,6 +1787,8 @@ Single proposal with 6 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0130 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L68)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4469) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0131
 
 **Proposed** · missing definite article
@@ -1709,6 +1817,8 @@ The particular singular collection requires 'the'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0131 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L69)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4478) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0132
 
@@ -1742,6 +1852,8 @@ Part (4) concerns presheaf inverse image j_p, while part (5) concerns sheaf inve
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0132 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L70)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4486) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0133
 
 **Proposed** · coordination/object-kind list
@@ -1772,6 +1884,8 @@ Moving 'on X' after all value kinds restores parallel typing.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0133 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L71)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4503) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0134
 
@@ -1821,6 +1935,8 @@ Single proposal with 5 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0134 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L72)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4569) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0135
 
 **Proposed** · presheaf/sheaf object-kind conflation
@@ -1849,6 +1965,8 @@ The paired calculations concern one presheaf and one sheaf, so 'the sheaf' is fa
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0135 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L73)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4595) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0136
 
@@ -1888,6 +2006,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0136 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L74)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4600) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0137
 
 **Proposed** · typographical
@@ -1916,6 +2036,8 @@ The attributive modifier must be the participle 'given'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0137 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L75)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4650) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0138
 
@@ -1946,6 +2068,8 @@ Bare word subscripts are products of italic variables rather than semantic label
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0138 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L76)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4675) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0139
 
 **Proposed** · number/established phrase
@@ -1974,6 +2098,8 @@ The established object-kind phrase is '(pre)sheaves of algebraic structures'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0139 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L77)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4733) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0140
 
@@ -2004,6 +2130,8 @@ On U the acting ring is O restricted to U, as the surrounding categories repeate
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0140 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L78)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4794) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0141
 
 **Proposed** · wrong part of speech
@@ -2032,6 +2160,8 @@ The nominal property is 'full faithfulness'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0141 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L79)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4837) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0142
 
@@ -2069,6 +2199,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0142 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L80)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4942) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0143
 
 **Proposed** · wrong part of speech
@@ -2097,6 +2229,8 @@ The nominal property is 'full faithfulness'; 'fully' is adverbial.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0143 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L81)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4991) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0144
 
@@ -2127,6 +2261,8 @@ s_V is undefined and phi_V requires an element of F(V), namely s restricted to V
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0144 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L82)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L5134) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0145
 
 **Proposed** · missing article/linking syntax
@@ -2155,6 +2291,8 @@ The singular count phrase 'open subset' lacks a determiner or copula.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0145 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L83)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L5138) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0146
 
@@ -2200,6 +2338,8 @@ Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0146 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L84)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L5188) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0147
 
 **Proposed** · spurious article
@@ -2230,6 +2370,8 @@ After 'by', the gerund directly introduces the means; 'the' has no head.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0147 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L85)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L5225) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1742
 
@@ -2270,6 +2412,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1742 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L535) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1743
 
 **Editorial** · copyedit
@@ -2298,6 +2442,8 @@ Close the parenthetical indexing phrase with a comma, preserving the family of d
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1743 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L841) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1744
 
@@ -2328,6 +2474,8 @@ Insert by before the notation s_x so the sentence correctly relates the germ sym
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1744 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L926) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1745
 
 **Editorial** · copyedit
@@ -2356,6 +2504,8 @@ Use the singular verb determines with the head noun pair. The two functions repr
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1745 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1025) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1746
 
@@ -2396,6 +2546,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1746 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1277) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1747
 
 **Editorial** · copyedit
@@ -2424,6 +2576,8 @@ Capitalize the first word of the lemma statement.
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1747 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1419) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1748
 
@@ -2454,6 +2608,8 @@ End the final proof sentence with a period after the Example reference.
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1748 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1447) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1749
 
 **Editorial** · copyedit
@@ -2482,6 +2638,8 @@ For the fixed inclusion V subset U the display is one projection map. Use the si
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1749 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1492) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1750
 
@@ -2512,6 +2670,8 @@ Remove the redundant as why construction and write for the same reason that.
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1750 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1544) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1751
 
 **Editorial** · copyedit
@@ -2540,6 +2700,8 @@ The parenthetical adverb however needs its opening comma as well as its existing
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1751 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L1807) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1752
 
@@ -2584,6 +2746,8 @@ Single proposal with 3 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1752 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L3972) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1753
 
 **Editorial** · copyedit
@@ -2607,3 +2771,5 @@ Item (4) already specifies the restricted module presheaf, its restricted scalar
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1753 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sheaves.tex#L4518) · The passage has the earlier wording.

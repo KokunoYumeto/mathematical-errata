@@ -35,6 +35,8 @@ The statement lists six topologies in order but only five corresponding precompo
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1402 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L6663) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1404
 
 **Proposed** · source defect
@@ -63,6 +65,8 @@ For f:X->Y and Xi->X, the named compositions are Xi->X->Y. The proof compares th
 ~~~~
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1404 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L6876) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1405
 
@@ -93,6 +97,8 @@ Here xi lies in Xi and fi:Xi->Yi is the base change; f has domain X. The next li
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1405 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7081) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1406
 
 **Proposed** · source defect
@@ -122,6 +128,8 @@ Since fi=f composed with hi has domain Xi, the specialization of xi must start a
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1406 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7105) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1409
 
 **Proposed** · source defect
@@ -150,6 +158,8 @@ The diagram identifies X and X'=f_Y^{-1}(Y') as the two pieces covering X times_
 ~~~~
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1409 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7481) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1416
 
@@ -184,6 +194,8 @@ For the etale morphism X'->X times_Y Y' at x', source locality compares x' in W(
 
 [Source](../../SOURCES.md#src-f06c93c135d279) · MC-STK-ERR-1416 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r41/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7718) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1420
 
 **Proposed** · source defect
@@ -212,6 +224,8 @@ The vertical etale maps give finite separable residue-field extensions kappa(u')
 ~~~~
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1420 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8051) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1422
 
@@ -242,6 +256,8 @@ Line 8355 defines mathcal V as the family {V_j -> S}; S' is instead the target o
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1422 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8362) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1423
 
 **Proposed** · source defect
@@ -270,6 +286,8 @@ The displayed system is indexed by i and obtained by pulling the V-data to U_i v
 ~~~~
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1423 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8370) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1427
 
@@ -307,6 +325,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1427 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-1428
 
 **Proposed** · source defect
@@ -338,6 +358,8 @@ The hypothesis is that X -> S is an fpqc covering. Surjectivity, flatness, and q
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1428 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8718) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1429
 
 **Proposed** · source defect
@@ -366,6 +388,8 @@ The family morphisms are g_i:U_i->V_{alpha(i)} indexed by i in I, while alpha(i)
 ~~~~
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1429 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8766) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1435
 
@@ -396,6 +420,8 @@ The proof shrinks the affine base opens S_i covering S so that their pullbacks X
 
 [Source](../../SOURCES.md#src-9cc3eefb080eaf) · MC-STK-ERR-1435 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r43/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L9125) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1403
 
 **Editorial** · editorial or notational clarification
@@ -424,6 +450,8 @@ The sentence introducing the displayed predicate requires the definite article; 
 ~~~~
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1403 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L6790) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1407
 
@@ -454,6 +482,8 @@ The construction introduces two evident morphisms a and b, so the copula and plu
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1407 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7132) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1408
 
 **Editorial** · editorial or notational clarification
@@ -482,6 +512,8 @@ The copula is missing. Condition (g) combines the target-cover and source-cover 
 ~~~~
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1408 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7292) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1410
 
@@ -512,6 +544,8 @@ The standard property, and the cited lemma name immediately below it, are 'local
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1410 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7511) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1411
 
 **Editorial** · editorial or notational clarification
@@ -540,6 +574,8 @@ Line 7606 already names the restriction f'|_{U'}:U'->V'; after composition with 
 ~~~~
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1411 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7609) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1412
 
@@ -570,6 +606,8 @@ The restriction is to the open U' in X'. Braces are required so the prime belong
 
 [Source](../../SOURCES.md#src-09dd323316fe40) · MC-STK-ERR-1412 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7622) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1413
 
 **Editorial** · editorial or notational clarification
@@ -598,6 +636,8 @@ English requires 'denote by T the automorphism'; the full-line guard distinguish
 ~~~~
 
 [Source](../../SOURCES.md#src-f06c93c135d279) · MC-STK-ERR-1413 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r41/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7632) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1414
 
@@ -628,6 +668,8 @@ Line 7650 defines the chosen point as xi=(xi_1,...,xi_n), and line 7666 immediat
 
 [Source](../../SOURCES.md#src-f06c93c135d279) · MC-STK-ERR-1414 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r41/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7652) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1415
 
 **Editorial** · editorial or notational clarification
@@ -656,6 +698,8 @@ The morphism g:Y'->Y is assumed smooth at the domain point y'; the proof then wo
 ~~~~
 
 [Source](../../SOURCES.md#src-f06c93c135d279) · MC-STK-ERR-1415 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r41/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7712) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1417
 
@@ -686,6 +730,8 @@ English requires 'denote by T the automorphism'; this full-line guard is unique 
 
 [Source](../../SOURCES.md#src-f06c93c135d279) · MC-STK-ERR-1417 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r41/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7779) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1418
 
 **Editorial** · editorial or notational clarification
@@ -714,6 +760,8 @@ No standalone W is introduced in this proof; lines 7748--7753 establish W(f_n), 
 ~~~~
 
 [Source](../../SOURCES.md#src-f06c93c135d279) · MC-STK-ERR-1418 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r41/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7814) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1419
 
@@ -744,6 +792,8 @@ The associated property is defined as mathcal Q at lines 7856--7865 and item (2)
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1419 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L7896) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1421
 
 **Editorial** · editorial or notational clarification
@@ -772,6 +822,8 @@ The sentence lacks its finite copula; inserting 'is' yields the grammatical expl
 ~~~~
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1421 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8141) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1424
 
@@ -802,6 +854,8 @@ English requires 'denote by O this datum'; inserting 'by' is the minimal grammat
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1424 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8423) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1425
 
 **Editorial** · editorial or notational clarification
@@ -830,6 +884,8 @@ English requires 'denote this datum by O'; inserting 'by' is the minimal grammat
 ~~~~
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1425 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8453) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1426
 
@@ -860,6 +916,8 @@ The standard noun corresponding to 'fully faithful' is 'full faithfulness'; 'ful
 
 [Source](../../SOURCES.md#src-6f3551f77f369b) · MC-STK-ERR-1426 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8472) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1430
 
 **Editorial** · editorial or notational clarification
@@ -888,6 +946,8 @@ Full faithfulness already implies faithfulness, so the phrase 'faithful and full
 ~~~~
 
 [Source](../../SOURCES.md#src-9cc3eefb080eaf) · MC-STK-ERR-1430 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r43/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8830) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1431
 
@@ -920,6 +980,8 @@ The sentence refers to one collection of gluing isomorphisms satisfying the cocy
 
 [Source](../../SOURCES.md#src-9cc3eefb080eaf) · MC-STK-ERR-1431 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r43/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8955) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1432
 
 **Editorial** · editorial or notational clarification
@@ -948,6 +1010,8 @@ The initialism 'fpqc' begins with a vowel sound, so the indefinite article is 'a
 ~~~~
 
 [Source](../../SOURCES.md#src-9cc3eefb080eaf) · MC-STK-ERR-1432 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r43/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8976) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1433
 
@@ -978,6 +1042,8 @@ The adverb modifying the recurring condition is 'sometimes'; 'sometime' denotes 
 
 [Source](../../SOURCES.md#src-9cc3eefb080eaf) · MC-STK-ERR-1433 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r43/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L8986) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1434
 
 **Editorial** · editorial or notational clarification
@@ -1007,6 +1073,8 @@ The phrasal verb is 'pull back'; the closed compound 'pullback' is a noun or adj
 
 [Source](../../SOURCES.md#src-9cc3eefb080eaf) · MC-STK-ERR-1434 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r43/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L9060) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1436
 
 **Editorial** · editorial or notational clarification
@@ -1035,3 +1103,5 @@ English requires 'denote by F_i the sheaf'; inserting 'by' is the minimal gramma
 ~~~~
 
 [Source](../../SOURCES.md#src-9cc3eefb080eaf) · MC-STK-ERR-1436 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r43/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/descent.tex#L9395) · The passage has the earlier wording.

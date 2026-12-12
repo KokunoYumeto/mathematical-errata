@@ -8,11 +8,13 @@ We have collected these notes in the hope that they will be useful to others rea
 
 We are grateful to the authors, editors and readers whose work we draw on. If we have misunderstood a passage or overlooked an earlier correction, we would welcome a [note with the relevant reference](https://github.com/KokunoYumeto/mathematical-errata/issues).
 
-[Browse by work](WORKS.md) · [Source records](SOURCES.md) · [Search all entries](#search) · [Data files](data/) · [Earlier reviews](registers/README.md)
+[Browse by work](WORKS.md) · [Source records](SOURCES.md) · [Search all entries](#search) · [Data files](data/) · [Earlier reviews](registers/README.md) · [External comparisons](comparisons/README.md)
 
 For example, the [note on Frobenius and valuation rings](works/resolution/frobenius-and-valuation-rings-a822c77.md#res-ds1) explains which implication remains valid and where the authors give the corrected statement. In [Pursuing Stacks](works/pursuing/pursuing-stacks-ii-test-categories-and-test-f-03450d0.md#ps-err-0060), Grothendieck himself points the reader to a later section that corrects the claim.
 
 The 35 collections contain **23,138 entries**. Several entries can concern one passage. The totals include unresolved questions, editorial suggestions and proposals that were later rejected. The [supplementary registers](registers/README.md) include overlapping observations and are counted separately.
+
+**[Comparison by passage](comparisons/author.md)** · **[Google Formal Papers](comparisons/formal-papers.md)** · **[Stacks and Open Logic](comparisons/projects.md)**
 
 ## Collections
 

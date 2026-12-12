@@ -29,6 +29,8 @@ affine schemes over S
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0018 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0019
 
 **Proposed** · source correction
@@ -51,6 +53,8 @@ phi : p(x) -> y_i|V
 ~~~~
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0019 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0020
 
@@ -75,6 +79,8 @@ fibre categories of [U/R]
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0020 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0021
 
 **Proposed** · source correction
@@ -97,6 +103,8 @@ Y_i is quasi-compact and quasi-separated
 ~~~~
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0021 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0022
 
@@ -121,6 +129,8 @@ two morphisms
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0022 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0023
 
 **Proposed** · source correction
@@ -143,6 +153,8 @@ a proper morphism
 ~~~~
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0023 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0024
 
@@ -167,6 +179,8 @@ this morphism is the same as
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0024 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0025
 
 **Proposed** · source correction
@@ -189,6 +203,8 @@ T' subset |mathcal X times_Y Z'|
 ~~~~
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0025 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0026
 
@@ -213,6 +229,8 @@ Pinned source SHA-256 f4f5ebf02bb5922a8dff70ea507ed6f821f992c697d9c9a984b9513c39
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0026 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0027
 
 **Proposed** · source correction
@@ -236,6 +254,8 @@ mathcal X times_mathcal Y V
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0027 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0028
 
 **Proposed** · source correction
@@ -258,3 +278,5 @@ top-left mathcal X; top-right A^n times mathcal X; bottom-right A^n times Y
 ~~~~
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0028 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/stacks-limits.tex) · No byte offsets available for comparison.

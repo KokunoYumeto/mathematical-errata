@@ -37,6 +37,8 @@ A relation is the subset R itself; 'a subset of R subset A times A' is malformed
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1480 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L71) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1481
 
 **Proposed** · source defect
@@ -68,6 +70,8 @@ The construction 'denote by X the morphisms' requires 'by'.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1481 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L172) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1482
 
 **Proposed** · source defect
@@ -96,6 +100,8 @@ $j$ is unramified
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1482 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L229) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1483
 
@@ -126,6 +132,8 @@ The indefinite article before i(g) must be 'an'.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1483 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L264) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1485
 
 **Proposed** · source defect
@@ -154,6 +162,8 @@ The comultiplication entry for matrix multiplication sums over the repeated inde
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1485 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L510) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1486
 
@@ -184,6 +194,8 @@ The lemma introduces its data rather than stating a conditional. Replacing the i
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1486 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L749) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1487
 
 **Proposed** · source defect
@@ -212,6 +224,8 @@ quasi-compact
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1487 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L991) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1488
 
@@ -242,6 +256,8 @@ closed subgroup scheme
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1488 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L1028) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1489
 
 **Proposed** · source defect
@@ -271,6 +287,8 @@ The next sentence uses left G^0-invariance of W to infer g^{-1}U is contained in
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1489 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L1150) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1490
 
 **Proposed** · source defect
@@ -299,6 +317,8 @@ The domain is U times T and the formula uses u in U and t in T, so the displayed
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1490 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L1164) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1491
 
@@ -338,6 +358,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1491 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L1534) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1492
 
 **Proposed** · source defect
@@ -369,6 +391,8 @@ The sentence has two competing predicates joined without a conjunction. The comp
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1492 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L1554) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1493
 
 **Proposed** · source defect
@@ -397,6 +421,8 @@ The let-construction requires 'be'.
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1493 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L1567) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1494
 
@@ -428,6 +454,8 @@ For d=0 and positive-dimensional A, multiplication by d is not finite and the di
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1494 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L1771) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1495
 
 **Proposed** · source defect
@@ -456,6 +484,8 @@ The pronounced initial consonant in G requires 'a', not 'an'.
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1495 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L2132) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1496
 
@@ -486,6 +516,8 @@ The plural subject 'answers' requires 'are'.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1496 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L2220) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1497
 
 **Proposed** · source defect
@@ -514,6 +546,8 @@ The clause 'verify that' is followed only by a diagram and where-clause. Naming 
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1497 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L2314) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1498
 
@@ -544,6 +578,8 @@ Coassociativity sends f_n tensor x^n to f_n tensor x^n tensor x^n. The printed r
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1498 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L2360) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1499
 
 **Proposed** · source defect
@@ -572,6 +608,8 @@ The displayed object is a commutative diagram, not 'a commutative'.
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1499 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L2643) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1500
 
@@ -611,6 +649,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1500 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L2849) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1501
 
 **Proposed** · source defect
@@ -639,6 +679,8 @@ Because j=(t,s), the equivalence-relation groupoid on R has source pr_1 and targ
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1501 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L2860) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1502
 
@@ -669,6 +711,8 @@ The infinitive is 'to show'; 'the show' is a typographical substitution.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1502 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L2991) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1503
 
 **Proposed** · source defect
@@ -698,6 +742,8 @@ The article and predicate select one quasi-coherent module.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1503 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L24)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L3145) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1504
 
 **Proposed** · source defect
@@ -726,6 +772,8 @@ The symbolic relation greater-than-or-equal already supplies the comparison; 'th
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1504 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L25)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L3183) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1505
 
@@ -758,6 +806,8 @@ The identity-overlap convention has j=i, hence k lies in I_ii and m lies in M_i.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1505 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L26)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L3215) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1506
 
 **Proposed** · source defect
@@ -786,6 +836,8 @@ The conditional clause requires the displayed action as its main subject; deleti
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1506 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L27)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L3432) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1507
 
@@ -816,6 +868,8 @@ The adverb is 'sometimes'.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1507 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L3518) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1508
 
 **Proposed** · source defect
@@ -844,6 +898,8 @@ The inverse image s^{-1}(W) is open by continuity; its image is open because t i
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1508 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L29)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L3614) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1509
 
@@ -874,6 +930,8 @@ The let-construction requires 'be'.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1509 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L30)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L3865) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1510
 
 **Proposed** · source defect
@@ -902,6 +960,8 @@ The nonrestrictive parenthetical 'which we omit' requires a closing comma.
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1510 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L31)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4050) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1511
 
@@ -932,6 +992,8 @@ The preceding paragraph proves that condition (b) gives the identity-section pro
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1511 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L32)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4172) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1513
 
 **Proposed** · source defect
@@ -960,6 +1022,8 @@ The fibre product is formed using the source morphism s and target morphism t, a
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1513 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L34)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4276) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1514
 
@@ -990,6 +1054,8 @@ The symbolic biconditional and the words 'if and only if' duplicate the same con
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1514 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L35)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4309) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1515
 
 **Proposed** · source defect
@@ -1018,6 +1084,8 @@ U' was defined as Spec(A tensor_C C') and A' abbreviates that ring. Spec(C') map
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1515 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L36)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4421) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1517
 
@@ -1048,6 +1116,8 @@ A groupoid-scheme tuple includes composition c. The source groupoid therefore re
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1517 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L38)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4570) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1518
 
 **Proposed** · source defect
@@ -1076,6 +1146,8 @@ The sentence requires the sequencing adverb 'Then', not the article 'The'.
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1518 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L39)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4641) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1519
 
@@ -1106,6 +1178,8 @@ the two left squares
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1519 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L40)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4777) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1520
 
 **Proposed** · source defect
@@ -1135,6 +1209,8 @@ The phrase requires the definite article 'the'; 'then' has no syntactic role.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1520 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L41)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4788) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1521
 
 **Proposed** · source defect
@@ -1163,6 +1239,8 @@ The subsequent closedness, containment W' subset W, and invariant-orbit descript
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1521 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L42)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4941) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1522
 
@@ -1194,6 +1272,8 @@ The tuple length d is unbound in the statement. Quantifying over every positive 
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1522 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L43)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L5049) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1564
 
@@ -1227,6 +1307,8 @@ If d=0 the fibre over the unit is the positive-dimensional abelian variety A, so
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1564 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L1836) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1565
 
 **Proposed** · source defect
@@ -1255,6 +1337,8 @@ The convention alpha:t*F to s*F and the displayed tensors require t(W_ijk) subse
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1565 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L21)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L3179) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1566
 
@@ -1285,6 +1369,8 @@ After base change the rank component produces its polynomial over C'_r, not C_r.
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1566 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L22)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4425) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1567
 
 **Proposed** · source defect
@@ -1314,6 +1400,8 @@ The two displayed support equalities lie respectively in M_ijk and M_j tensor_{A
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1567 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L23)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L3214) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1568
 
@@ -1353,6 +1441,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1568 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L24)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L2671) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1484
 
 **Editorial** · editorial or notational clarification
@@ -1376,6 +1466,8 @@ Add more as needed.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1484 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L375) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1512
 
 **Editorial** · editorial or notational clarification
@@ -1398,6 +1490,8 @@ The unresolved authoring placeholder is not a citation and contributes no mathem
 ~~~~
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1512 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L33)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4224) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1516
 
@@ -1433,3 +1527,5 @@ Both parentheticals are unresolved authoring placeholders, not valid references.
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-9b2dd65725c422) · MC-STK-ERR-1516 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r46/source-map.jsonl#L37)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/groupoids.tex#L4537) · The passage has the earlier wording.

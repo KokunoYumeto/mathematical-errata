@@ -35,6 +35,8 @@ Close the outer argument of H^i(RF(tau_{<=a}E)); the displayed source cohomology
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1545 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L492) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1546
 
 **Proposed** · source defect
@@ -63,6 +65,8 @@ The bound fixed by the lemma is N, and the stated truncation interval gives b+N;
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1546 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L552) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1547
 
@@ -93,6 +97,8 @@ Use the indexed affine member V_{p,i} throughout the induction. A statement only
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1547 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L1418) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1548
 
 **Proposed** · source defect
@@ -121,6 +127,8 @@ Delete the redundant connector 'where' while retaining 'such that' and the full 
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1548 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L1498) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1549
 
@@ -151,6 +159,8 @@ The proof defines W_p by union and U_{n+1} is empty; W union U_{n+1} equals W, w
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1549 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L1524) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1550
 
 **Proposed** · source defect
@@ -179,6 +189,8 @@ The defined input is an elementary distinguished square; its derived constructio
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1550 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L1563) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1551
 
@@ -209,6 +221,8 @@ Contravariant Hom gives the displayed left-exact sequence. The subsequent Ext^1 
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1551 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L1724) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1552
 
 **Proposed** · source defect
@@ -237,6 +251,8 @@ V to X is etale, not necessarily an inclusion. The overlap is U times_X V as alr
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1552 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L1785) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1553
 
@@ -267,6 +283,8 @@ Replace the unbound Y by X in V to X: the lemma restricts sheaves from X and for
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1553 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L1904) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1554
 
 **Proposed** · source defect
@@ -295,6 +313,8 @@ The stipulated morphism is j:V to W. Both its underived functor and the diagram 
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1554 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex) · The location needs a fresh comparison.
 
 ## MC-STK-ERR-1555
 
@@ -332,6 +352,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1555 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-1556
 
 **Proposed** · source defect
@@ -360,6 +382,8 @@ Repair 'reside field' to 'residue field', matching the following kappa(p) and th
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1556 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L2543) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1557
 
@@ -397,6 +421,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1557 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L2549) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1558
 
 **Proposed** · source defect
@@ -425,6 +451,8 @@ The sheaves (Z_n to S)_*G_n live on S=Spec(A), as specified by the lemma. X is u
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1558 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L2552) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1559
 
@@ -455,6 +483,8 @@ Restore mathcal G_n in its defining phrase, matching the preceding pushforward a
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1559 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L2554) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1560
 
 **Proposed** · source defect
@@ -483,6 +513,8 @@ The refined etale neighbourhood X'' must still contain a point above x; repeatin
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1560 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L2772) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1561
 
@@ -513,6 +545,8 @@ The stalk is at the chosen geometric point overline{x}, not the whole space X; t
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1561 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L2921) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1562
 
 **Proposed** · source defect
@@ -541,6 +575,8 @@ Supply the base X in W times_X V, the overlap used by every adjacent restriction
 ~~~~
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1562 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L3514) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1563
 
@@ -571,6 +607,8 @@ The chosen functions and Koszul complex both end at s; the same sequence's zero 
 
 [Source](../../SOURCES.md#src-832303e802099d) · MC-STK-ERR-1563 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex#L3693) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2569
 
 **Proposed** · mathematical source correction
@@ -599,3 +637,5 @@ Quantify over the actual input object in the algebraic-space adjoint criterion.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2569 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L64)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex) · The location needs a fresh comparison.

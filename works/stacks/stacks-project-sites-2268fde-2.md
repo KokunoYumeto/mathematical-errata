@@ -35,6 +35,8 @@ The subject contains two coordinated restrictions, so its verb is produce. The s
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1765 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6155) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1766
 
 **Editorial** · copyedit
@@ -63,6 +65,8 @@ The introduction refers to the specific relation treated by the following lemma,
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1766 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L6261) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1767
 
@@ -93,6 +97,8 @@ The imperative names the inverse equivalence a; Denote by a the inverse functor 
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1767 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L7366) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1768
 
 **Editorial** · copyedit
@@ -121,6 +127,8 @@ The first condition names u(X)={*} and then describes it as a singleton. Inserti
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1768 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L15)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L8350) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1769
 
@@ -151,6 +159,8 @@ The naming construction denotes the composite point by q_j. Inserting by after d
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1769 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L16)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9177) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1770
 
 **Editorial** · copyedit
@@ -179,6 +189,8 @@ The grammatical subject each of the functors is singular, so its verb is does. T
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1770 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L17)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9264) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1771
 
@@ -209,6 +221,8 @@ The definition gives three simultaneous conditions, including the assertion that
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1771 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9269) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1773
 
 **Editorial** · copyedit
@@ -237,6 +251,8 @@ The naming imperative uses Denote by S the class of all pairs. Adding by repairs
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1773 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9354) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1774
 
@@ -267,6 +283,8 @@ The clause introduces one surjective map of sheaves and needs the article a. The
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1774 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9698) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1775
 
 **Editorial** · copyedit
@@ -295,6 +313,8 @@ The concessive phrase while not exact on sheaves of sets interrupts the subject 
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1775 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9973) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1776
 
@@ -335,6 +355,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1776 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L9215) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1777
 
 **Editorial** · clarification
@@ -363,6 +385,8 @@ Write Delta=(id,id):F to F times F. The two endomorphisms lambda_r and lambda_r 
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1777 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L24)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L10557) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1778
 
@@ -393,6 +417,8 @@ The naming clause denotes the set of sieves by J(U). The insertion completes den
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1778 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L25)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11116) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1780
 
 **Editorial** · copyedit
@@ -421,6 +447,8 @@ The naming clause denotes the common restriction by psi. Inserting by relates th
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1780 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L27)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11635) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1781
 
@@ -451,6 +479,8 @@ The lemma adopts the category and both topologies from the preceding theorem. As
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1781 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11762) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1782
 
 **Editorial** · clarification
@@ -479,3 +509,5 @@ The second arrow describes the image of an object F under the stalk functor, so 
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1782 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L29)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites.tex#L11839) · The passage has the earlier wording.

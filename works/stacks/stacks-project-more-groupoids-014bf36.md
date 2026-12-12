@@ -35,6 +35,8 @@ The equalizer descent is along the split projection to U-prime, and sigma has so
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1526 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L345) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1530
 
 **Proposed** · source defect
@@ -71,6 +73,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1530 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L769) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1531
 
 **Proposed** · source defect
@@ -99,6 +103,8 @@ The outer ordered pair on the right-hand side lacks its final closing parenthesi
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1531 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L854) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1532
 
@@ -129,6 +135,8 @@ The projection is the base change of t along g; tau is a topology, not a morphis
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1532 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L896) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1533
 
 **Proposed** · source defect
@@ -158,6 +166,9 @@ The preceding construction defines sigma on the rational function field inside k
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1533 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L11)
 
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L1083) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
+
 ## MC-STK-ERR-1534
 
 **Proposed** · source defect
@@ -186,6 +197,8 @@ The fibre product is not canonically a subscheme of Z; the proof needs only that
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1534 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L1737) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1535
 
@@ -227,6 +240,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1535 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L1945) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1536
 
 **Proposed** · source defect
@@ -255,6 +270,8 @@ The dimension expression needs its outer closing parenthesis, and the relevant B
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1536 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L1958) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1537
 
@@ -285,6 +302,8 @@ The minimal primes are indexed by j before and after this line; i is unbound her
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1537 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L1975) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1538
 
 **Proposed** · source defect
@@ -313,6 +332,8 @@ The element of B whose nonzerodivisor property is established is t(f), not the e
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1538 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L1999) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1539
 
@@ -343,6 +364,8 @@ The fibre and stabilizer belong to the restricted groupoid, whose identity point
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1539 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L2048) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1540
 
 **Proposed** · source defect
@@ -371,6 +394,8 @@ A section e:U to R splits the O_U-algebra map O_U to s_*O_R; O_S is not the dire
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1540 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L2438) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1541
 
@@ -401,6 +426,8 @@ The construction has just defined W_1 and W-prime_1; W_0 and W-prime_0 do not ex
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1541 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L2480) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1542
 
 **Proposed** · source defect
@@ -429,6 +456,8 @@ The orbit of u_j was named {u_{j1},...,u_{jn_j}} and is consistently indexed fir
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1542 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L2662) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1543
 
@@ -459,6 +488,8 @@ Orbits of the groupoid are subsets of U, and the proof immediately chooses r in 
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1543 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L2751) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1544
 
 **Proposed** · source defect
@@ -487,6 +518,8 @@ The principal open in Spec(A_h) is defined by f-prime, the image of f in A_h, ex
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1544 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L2945) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1523
 
@@ -517,6 +550,8 @@ The definite statement established by the lemma requires the article: 'to prove 
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1523 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L228) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1524
 
 **Editorial** · editorial or notational clarification
@@ -545,6 +580,8 @@ The parenthesis introduced by '(see' is distinct from the inner parenthesis arou
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1524 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L250) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1525
 
@@ -590,6 +627,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1525 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L269) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1527
 
 **Editorial** · editorial or notational clarification
@@ -618,6 +657,8 @@ The two morphisms form a plural subject and must be described as open immersions
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1527 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L524) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1528
 
@@ -648,6 +689,8 @@ The clause introduced by 'show that' otherwise ends with a noun phrase; adding '
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1528 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L599) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1529
 
 **Editorial** · editorial or notational clarification
@@ -676,3 +719,5 @@ The sentence begins on the previous line with 'such that'; deleting the stray 'L
 ~~~~
 
 [Source](../../SOURCES.md#src-059dd9dd051e52) · MC-STK-ERR-1529 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r47/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/more-groupoids.tex#L655) · The passage has the earlier wording.

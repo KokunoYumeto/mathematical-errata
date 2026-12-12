@@ -29,6 +29,8 @@ calligraphic S_tau
 
 [Source](../../SOURCES.md#src-65f1ce7cd5c39d) · MC-STK-ERR-0029 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r3/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sets.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0030
 
 **Proposed** · source correction
@@ -51,6 +53,8 @@ recursive clause (3) takes Cov_{kappa,f(alpha)}; application uses f(beta(U) + 1)
 ~~~~
 
 [Source](../../SOURCES.md#src-65f1ce7cd5c39d) · MC-STK-ERR-0030 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r3/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sets.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0031
 
@@ -75,6 +79,8 @@ two Cov_{kappa,alpha} inputs, beta < beta_2, and beta increased to bound outer U
 
 [Source](../../SOURCES.md#src-65f1ce7cd5c39d) · MC-STK-ERR-0031 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r3/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sets.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0032
 
 **Proposed** · source correction
@@ -97,6 +103,8 @@ W_{a,i}
 ~~~~
 
 [Source](../../SOURCES.md#src-65f1ce7cd5c39d) · MC-STK-ERR-0032 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r3/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sets.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-1576
 
@@ -127,6 +135,8 @@ beta_0 is already determined at 989–993 by representative covers of each suppo
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1576 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sets.tex#L1049) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1577
 
 **Editorial** · copyedit
@@ -155,3 +165,5 @@ The indefinite article precedes alpha, which begins with a vowel sound. Changing
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1577 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sets.tex#L203) · The passage has the earlier wording.

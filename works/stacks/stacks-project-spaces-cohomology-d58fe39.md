@@ -29,6 +29,8 @@ X -> Y
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0009 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-cohomology.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0010
 
 **Proposed** · source correction
@@ -51,6 +53,8 @@ B_ybar
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0010 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-cohomology.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0011
 
@@ -75,6 +79,8 @@ finite morphism
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0011 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-cohomology.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0012
 
 **Proposed** · source correction
@@ -97,6 +103,8 @@ h_{U'}
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0012 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-cohomology.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0013
 
@@ -121,6 +129,8 @@ the sheaf f_!G is
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0013 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-cohomology.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0014
 
 **Proposed** · source correction
@@ -144,6 +154,8 @@ Z(chi_p)
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0014 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-cohomology.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0015
 
 **Proposed** · source correction
@@ -166,3 +178,5 @@ Ab(U_{p,etale})
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0015 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-cohomology.tex) · No byte offsets available for comparison.

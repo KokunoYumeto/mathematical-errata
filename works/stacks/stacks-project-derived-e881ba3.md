@@ -35,6 +35,8 @@ Independent canon replay: confirmed_wrong_factorization_arrow. Use the triangle 
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0812 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1340) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0813
 
 **Proposed** · wrong shifted vertical morphism
@@ -63,6 +65,8 @@ Independent canon replay: confirmed_wrong_shifted_arrow. Use k[1], induced by th
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0813 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1423) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0814
 
@@ -93,6 +97,8 @@ Independent canon replay: confirmed_wrong_result_noun. Refer to the enclosing pr
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0814 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1445) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0815
 
 **Proposed** · duplicated copula
@@ -121,6 +127,8 @@ Independent canon replay: confirmed_duplicated_word. Delete the second occurrenc
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0815 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1521) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0816
 
@@ -151,6 +159,8 @@ Independent canon replay: confirmed_grammar_error. Delete the auxiliary 'is' bef
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0816 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2061) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0817
 
 **Proposed** · missing indefinite article
@@ -179,6 +189,8 @@ Independent canon replay: confirmed_grammar_error. Insert the article before the
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0817 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2204) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0818
 
@@ -209,6 +221,8 @@ Independent canon replay: confirmed_category_typing_error. The representable fun
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0818 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2361) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0819
 
 **Proposed** · wrong yoneda test category
@@ -237,6 +251,8 @@ Independent canon replay: confirmed_category_typing_error. The Yoneda test objec
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0819 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2362) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0820
 
@@ -267,6 +283,8 @@ Independent canon replay: confirmed_category_typing_error. Both Hom sets are com
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0820 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2364) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0821
 
 **Proposed** · malformed definition clause
@@ -295,6 +313,8 @@ Independent canon replay: confirmed_grammar_error. Use 'We let ... be' for the d
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0821 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2424) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0822
 
@@ -325,6 +345,8 @@ Independent canon replay: confirmed_grammar_error. Use the singular verb 'shows'
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0822 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2533) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0823
 
 **Proposed** · number and article error
@@ -353,6 +375,8 @@ Independent canon replay: confirmed_grammar_error. The displayed object is one t
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0823 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2855) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0824
 
@@ -383,6 +407,8 @@ Independent canon replay: confirmed_incomplete_triangle_tuple. Restore f so the 
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0824 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3129) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0825
 
 **Proposed** · missing triangle arrow
@@ -411,6 +437,8 @@ Independent canon replay: confirmed_incomplete_triangle_tuple. Restore tilde f i
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0825 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3130) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0826
 
@@ -441,6 +469,8 @@ Independent canon replay: confirmed_grammar_error. Use 'a' before the consonant-
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0826 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3422) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0828
 
 **Proposed** · missing preposition
@@ -469,6 +499,8 @@ Independent canon replay: confirmed_grammar_error. Insert 'by' in the constructi
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0828 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L17)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3702) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0829
 
@@ -499,6 +531,8 @@ Independent canon replay: confirmed_grammar_error. Add 'above' to identify the p
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0829 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3968) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0830
 
 **Proposed** · article number disagreement
@@ -527,6 +561,8 @@ Independent canon replay: confirmed_grammar_error. Use singular 'sequence' for t
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0830 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L19)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4056) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0831
 
@@ -557,6 +593,8 @@ Independent canon replay: confirmed_grammar_error. Use singular 'sequence' for t
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0831 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4062) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0832
 
 **Proposed** · stray noun phrase
@@ -585,6 +623,8 @@ Independent canon replay: confirmed_stray_noun_phrase. The words 'the statement'
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0832 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4361) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0833
 
@@ -615,6 +655,8 @@ Independent canon replay: confirmed_missing_indefinite_article. The singular cou
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0833 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5260) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0834
 
 **Proposed** · singular plural disagreement
@@ -643,6 +685,8 @@ Independent canon replay: confirmed_singular_plural_disagreement. The displayed 
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0834 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5454) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0835
 
@@ -673,6 +717,8 @@ Independent canon replay: confirmed_wrong_morphism_property. The stated goal at 
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0835 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5459) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0836
 
 **Proposed** · missing outer parenthesis
@@ -701,6 +747,8 @@ Independent canon replay: confirmed_missing_outer_parenthesis. The cohomology ex
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0836 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5580) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0837
 
@@ -731,6 +779,8 @@ Independent canon replay: confirmed_missing_copula. The let-construction require
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0837 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5922) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0838
 
 **Proposed** · duplicated noun phrase
@@ -759,6 +809,8 @@ Independent canon replay: confirmed_duplicated_noun_phrase. Each direct summand 
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0838 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5948) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0839
 
@@ -789,6 +841,8 @@ Independent canon replay: confirmed_extra_closing_parenthesis. The displayed inl
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0839 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6128) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0840
 
 **Proposed** · wrong property name
@@ -817,6 +871,8 @@ Independent canon replay: confirmed_wrong_property_name. The preceding argument 
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0840 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6197) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0841
 
@@ -847,6 +903,8 @@ Independent canon replay: confirmed_reversed_index_arrow. The definition of Y/S 
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0841 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4727) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0842
 
 **Proposed** · undefined functor
@@ -875,6 +933,8 @@ Independent canon replay: confirmed_undefined_functor. Only F is defined in the 
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0842 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4842) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0843
 
@@ -905,6 +965,8 @@ Independent canon replay: confirmed_undefined_functor. Only F is defined in the 
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0843 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4845) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0844
 
 **Proposed** · undefined subscripted object
@@ -933,6 +995,8 @@ Independent canon replay: confirmed_undefined_subscripted_object. A is embedded 
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0844 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6297) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0845
 
@@ -986,6 +1050,8 @@ Single proposal with 6 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0845 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6326) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0846
 
 **Proposed** · missing complex bullet
@@ -1022,6 +1088,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0846 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6412) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0847
 
 **Proposed** · ill typed homotopy coboundary
@@ -1050,6 +1118,8 @@ Independent canon replay: confirmed_ill_typed_homotopy_coboundary. The degree-n 
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0847 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6532) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0849
 
@@ -1087,6 +1157,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0849 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6844) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0850
 
 **Proposed** · singular plural disagreement
@@ -1115,6 +1187,8 @@ Independent canon replay: confirmed_singular_plural_disagreement. The singular a
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0850 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L19)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6962) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0851
 
@@ -1145,6 +1219,8 @@ Independent canon replay: confirmed_indefinite_article. Independent replay confi
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0851 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7113) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0852
 
 **Proposed** · malformed hypothesis
@@ -1173,6 +1249,8 @@ Independent canon replay: confirmed_malformed_hypothesis. Independent replay con
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0852 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L21)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7278) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0853
 
@@ -1210,6 +1288,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0853 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L22)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7303) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0854
 
 **Proposed** · unmatched parenthesis
@@ -1238,6 +1318,8 @@ Independent canon replay: confirmed_unmatched_parenthesis. Independent replay co
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0854 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L23)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7320) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0855
 
@@ -1275,6 +1357,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0855 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L24)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7330) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0856
 
 **Proposed** · ill typed composition and category
@@ -1311,6 +1395,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0856 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L25)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7575) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0857
 
 **Proposed** · wrong noun form
@@ -1339,6 +1425,8 @@ Independent canon replay: confirmed_wrong_noun_form. Independent replay confirms
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0857 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L26)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7396) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0858
 
@@ -1369,6 +1457,8 @@ Independent canon replay: confirmed_wrong_functor_name. Independent replay confi
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0858 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L27)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7570) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0859
 
 **Proposed** · wrong verb
@@ -1397,6 +1487,8 @@ Independent canon replay: confirmed_wrong_verb. Independent replay confirms the 
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0859 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L28)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7676) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0861
 
@@ -1434,6 +1526,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0861 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L30)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7707) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0862
 
 **Proposed** · missing terminal punctuation
@@ -1462,6 +1556,8 @@ Independent canon replay: confirmed_missing_terminal_punctuation. Independent re
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0862 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L31)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7780) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0863
 
@@ -1492,6 +1588,8 @@ Independent canon replay: confirmed_reversed_functor_tuple. Independent replay c
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0863 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L32)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7782) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0864
 
 **Proposed** · undefined resolution argument
@@ -1520,6 +1618,8 @@ Independent canon replay: confirmed_undefined_resolution_argument. Independent r
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0864 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L33)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7978) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0865
 
@@ -1557,6 +1657,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0865 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L34)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7946) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0866
 
 **Proposed** · wrong map source
@@ -1586,6 +1688,8 @@ Independent canon replay: confirmed_wrong_map_source. Independent replay confirm
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0866 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L35)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8092) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0867
 
 **Proposed** · missing preposition
@@ -1614,6 +1718,8 @@ Independent canon replay: confirmed_missing_preposition. Independent replay conf
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0867 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L36)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8176) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0868
 
@@ -1651,6 +1757,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0868 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L37)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8288) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0869
 
 **Proposed** · possessive typography
@@ -1679,6 +1787,8 @@ Independent canon replay: confirmed_possessive_typography. Independent replay co
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0869 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L38)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8364) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0870
 
@@ -1709,6 +1819,8 @@ Independent canon replay: confirmed_missing_copula. Independent replay confirms 
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0870 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L39)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8573) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0871
 
 **Proposed** · malformed idiom
@@ -1738,6 +1850,8 @@ Independent canon replay: confirmed_malformed_idiom. Independent replay confirms
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0871 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L40)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8603) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0872
 
 **Proposed** · wrong singular plural reference noun
@@ -1766,6 +1880,8 @@ Independent canon replay: confirmed_wrong_singular_plural_reference_noun. Indepe
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0872 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L41)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8447) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0873
 
@@ -1803,6 +1919,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0873 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L42)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8530) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0874
 
 **Proposed** · wrong cross chapter reference
@@ -1832,6 +1950,8 @@ Independent canon replay: confirmed_wrong_cross_chapter_reference. The unprefixe
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0874 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L43)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8044) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0875
 
 **Proposed** · reversed truncation inequality
@@ -1860,6 +1980,8 @@ Independent canon replay: confirmed_reversed_truncation_inequality. After replac
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0875 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8739) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0876
 
@@ -1901,6 +2023,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0876 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L9386) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0877
 
 **Proposed** · wrong localization categories
@@ -1937,6 +2061,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0877 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L9556) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0878
 
 **Proposed** · missing closing parenthesis
@@ -1965,6 +2091,8 @@ Independent canon replay: confirmed_missing_closing_parenthesis. The source omit
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0878 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L9993) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0879
 
@@ -1995,6 +2123,8 @@ Independent canon replay: confirmed_ill_typed_maximum_scope. The maximum must be
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0879 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10017) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0880
 
 **Proposed** · missing closing parenthesis
@@ -2023,6 +2153,8 @@ Independent canon replay: confirmed_missing_closing_parenthesis. The dual statem
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0880 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10119) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0881
 
@@ -2053,6 +2185,8 @@ Independent canon replay: confirmed_ill_typed_naturality_equation. For a morphis
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0881 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10208) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0882
 
 **Proposed** · wrong product index
@@ -2081,6 +2215,8 @@ Independent canon replay: confirmed_wrong_product_index. Here p is the fixed coh
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0882 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10681) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0883
 
@@ -2111,6 +2247,8 @@ Independent canon replay: confirmed_wrong_indefinite_article. The indefinite art
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0883 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L9709) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0884
 
 **Proposed** · wrong indefinite article
@@ -2139,6 +2277,8 @@ Independent canon replay: confirmed_wrong_indefinite_article. The indefinite art
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0884 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L9870) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0885
 
@@ -2169,6 +2309,8 @@ Independent canon replay: confirmed_subject_verb_agreement. The plural subject c
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0885 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10328) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0886
 
 **Proposed** · spelling
@@ -2197,6 +2339,8 @@ Independent canon replay: confirmed_spelling. Occurrence is misspelled with two 
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0886 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10541) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0887
 
@@ -2227,6 +2371,8 @@ Independent canon replay: confirmed_double_connector. The source combines and wi
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0887 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10561) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0888
 
 **Proposed** · subject verb agreement
@@ -2255,6 +2401,8 @@ Independent canon replay: confirmed_subject_verb_agreement. The plural subject o
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0888 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10798) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0889
 
@@ -2285,6 +2433,8 @@ Independent canon replay: confirmed_unbound_cohomological_index. In the base cas
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0889 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10872) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0890
 
 **Proposed** · wrong canonical truncation triangle
@@ -2313,6 +2463,8 @@ Independent canon replay: confirmed_wrong_canonical_truncation_triangle. The pro
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0890 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10876) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0891
 
@@ -2343,6 +2495,8 @@ Independent canon replay: confirmed_false_cohomological_bound. Every shifted gen
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0891 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-0892
 
 **Proposed** · missing preposition
@@ -2371,6 +2525,8 @@ Independent canon replay: confirmed_missing_preposition. The English constructio
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0892 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10914) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0893
 
@@ -2401,6 +2557,8 @@ Independent canon replay: confirmed_unmatched_bracket. The expression has one un
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0893 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10967) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0894
 
 **Proposed** · wrong additive closure subject
@@ -2429,6 +2587,8 @@ Independent canon replay: confirmed_wrong_additive_closure_subject. The proof ch
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0894 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11004) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0895
 
@@ -2459,6 +2619,8 @@ Independent canon replay: confirmed_wrong_factorization_object_prime_count. The 
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0895 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11259) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0896
 
 **Proposed** · wrong support index prime count
@@ -2487,6 +2649,8 @@ Independent canon replay: confirmed_wrong_support_index_prime_count. The new obj
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0896 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11260) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0897
 
@@ -2517,6 +2681,8 @@ Independent canon replay: confirmed_wrong_result_type_noun. The enclosing number
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0897 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11310) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0898
 
 **Proposed** · ordinary colimit in place of homotopy colimit
@@ -2545,6 +2711,8 @@ Independent canon replay: confirmed_ordinary_colimit_in_place_of_homotopy_colimi
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0898 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L24)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11626) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0899
 
@@ -2575,6 +2743,9 @@ Independent canon replay: confirmed_spelling. Subcategories is misspelled.
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0899 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L25)
 
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11745) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
+
 ## MC-STK-ERR-0900
 
 **Proposed** · spelling
@@ -2603,6 +2774,9 @@ Independent canon replay: confirmed_spelling. Inclusion is misspelled.
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0900 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L26)
+
+**External comparison**  
+[Proposed text present](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11891) · The 12 December source contains the proposed wording in the same context. This establishes textual agreement only.
 
 ## MC-STK-ERR-0901
 
@@ -2633,6 +2807,8 @@ Independent canon replay: confirmed_wrong_primed_Postnikov_target. The second ar
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0901 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L27)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L12279) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0902
 
 **Proposed** · missing let clause
@@ -2662,6 +2838,8 @@ Independent canon replay: confirmed_missing_let_clause. The displayed subject A_
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0902 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L12552) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0903
 
 **Proposed** · subject verb agreement
@@ -2690,6 +2868,8 @@ Independent canon replay: confirmed_subject_verb_agreement. The singular head no
 ~~~~
 
 [Source](../../SOURCES.md#src-2bda7679d04a15) · MC-STK-ERR-0903 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl#L29)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L12561) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2510
 
@@ -2723,6 +2903,8 @@ The first three are distinguished as drawn; negate the last arrow to obtain a di
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2510 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1049) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2513
 
 **Proposed** · mathematical source correction
@@ -2753,6 +2935,8 @@ Require the localization functor to have the identity translation comparison, as
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2513 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1365) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2516
 
 **Proposed** · mathematical source correction
@@ -2781,6 +2965,8 @@ Insert a[1] and retain the original cone matrix and homotopy.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2516 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2535) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2518
 
@@ -2814,6 +3000,8 @@ define morphisms of triangles in $K(\mathcal{A})$
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2518 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3292) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2520
 
 **Proposed** · mathematical source correction
@@ -2842,6 +3030,8 @@ Precomposing the previous isomorphism of triangles with $-1$ on $X$
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2520 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L15)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3350) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2522
 
@@ -2886,6 +3076,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2522 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3572) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2523
 
 **Proposed** · mathematical source correction
@@ -2914,6 +3106,8 @@ Use D^b(Gr(A)), with a common cochain bound across graded components.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2523 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4379) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2527
 
@@ -2945,6 +3139,8 @@ Say it need not be an isomorphism for a given X; the note proves the zero-object
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2527 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4982) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2528
 
@@ -2993,6 +3189,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2528 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5056) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2529
 
 **Proposed** · mathematical source correction
@@ -3021,6 +3219,8 @@ Use the full K/Qis(A); its indicated bounded-target subcategory is cofinal.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2529 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L24)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5515) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2531
 
@@ -3079,6 +3279,8 @@ Use the acyclic complex zero-object value and the already proved Leray lemma. Th
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2531 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L26)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5856) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2533
 
 **Proposed** · mathematical source correction
@@ -3126,6 +3328,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2533 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6118) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2534
 
 **Proposed** · mathematical source correction
@@ -3164,6 +3368,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2534 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L29)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6524) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2536
 
@@ -3204,6 +3410,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2536 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L31)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7248) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2537
 
 **Proposed** · mathematical source correction
@@ -3233,6 +3441,8 @@ Evaluate at I[0] and identify RF(I[0]) with F(I)[0]; this gives the actual acycl
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2537 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L32)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7311) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2538
 
 **Proposed** · mathematical source correction
@@ -3261,6 +3471,8 @@ Describe the displayed strict monomorphism as the pushout of u by f; retain the 
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2538 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L33)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7906) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2539
 
@@ -3339,6 +3551,8 @@ Single proposal with 3 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2539 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L34)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8826) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2540
 
 **Proposed** · mathematical source correction
@@ -3371,6 +3585,8 @@ Ext^i(B,A) times Ext^j(C,B) maps to Ext^(i+j)(C,A).
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2540 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L35)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8913) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2541
 
@@ -3414,6 +3630,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2541 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L36)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L8990) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2543
 
@@ -3482,6 +3700,8 @@ Single proposal with 4 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2543 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L38)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L9712) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2544
 
 **Proposed** · mathematical source correction
@@ -3530,6 +3750,8 @@ Choose a cutoff a below every remaining infinite dimension, resolve the tail fro
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2544 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L39)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L9909) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2546
 
 **Proposed** · mathematical source correction
@@ -3558,6 +3780,8 @@ The exact spectral-sequence support ends at i-2, making both adjacent cone cohom
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2546 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L41)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10048) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2548
 
@@ -3616,6 +3840,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2548 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L43)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10263) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2549
 
 **Proposed** · mathematical source correction
@@ -3661,6 +3887,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2549 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L44)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10278) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2550
 
 **Proposed** · mathematical source correction
@@ -3694,6 +3922,8 @@ Equality of their isomorphism closures, using the given shift comparison of the 
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2550 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L45)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10800) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2551
 
 **Proposed** · mathematical source correction
@@ -3723,6 +3953,8 @@ The actual lift is E_i[m] to X_1[-1] to (hocolim X_n)[-1].
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2551 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L46)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11210) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2553
 
 **Proposed** · mathematical source correction
@@ -3751,6 +3983,8 @@ Their composites into Y_(n-1)[1] agree. The exact Hom sequence then lifts their 
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2553 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L48)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11256) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2556
 
@@ -3900,6 +4134,8 @@ Prove the restricted Yoneda countable-coproduct comparison by evaluation present
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2556 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L51)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11548) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2557
 
 **Proposed** · mathematical source correction
@@ -3960,6 +4196,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2557 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L52)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11977) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-2558
 
 **Proposed** · mathematical source correction
@@ -3988,6 +4226,8 @@ Use Y_(n-2) as the preceding stage receiving the Postnikov lift.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2558 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L53)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L12161) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2559
 
@@ -4019,3 +4259,5 @@ All three conditions imply terminal-map uniqueness; condition (3) additionally i
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2559 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L54)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L12254) · The passage has the earlier wording.

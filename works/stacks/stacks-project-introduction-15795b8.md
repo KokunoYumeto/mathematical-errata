@@ -34,3 +34,5 @@ Use singular agreement with a key feature while preserving the following hyperli
 ~~~~
 
 [Source](../../SOURCES.md#src-37a4abd2985474) · MC-STK-ERR-1688 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r53/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/introduction.tex#L41) · The passage has the earlier wording.

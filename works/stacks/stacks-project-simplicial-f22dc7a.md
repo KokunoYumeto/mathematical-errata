@@ -35,6 +35,8 @@ Independent canon replay: confirmed_wrong_simplicial_map_source_target. The disp
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0904 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L277) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0905
 
 **Proposed** · undefined category symbol
@@ -63,6 +65,8 @@ Independent canon replay: confirmed_undefined_category_symbol. The standing cate
 ~~~~
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0905 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L510) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0906
 
@@ -93,6 +97,8 @@ Independent canon replay: confirmed_missing_preposition. The English constructio
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0906 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L527) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0907
 
 **Proposed** · ill typed identity object
@@ -121,6 +127,8 @@ Independent canon replay: confirmed_ill_typed_identity_object. The composite sig
 ~~~~
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0907 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L545) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0908
 
@@ -151,6 +159,8 @@ Independent canon replay: confirmed_wrong_index_and_missing_terminal_case. The d
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0908 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L546) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0909
 
 **Proposed** · missing preposition
@@ -179,6 +189,8 @@ Independent canon replay: confirmed_missing_preposition. The noun phrase require
 ~~~~
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0909 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L1338) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0910
 
@@ -209,6 +221,8 @@ Independent canon replay: confirmed_wrong_cosimplicial_map_source_target. The di
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0910 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L477) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0911
 
 **Proposed** · unmatched closing parenthesis
@@ -237,6 +251,8 @@ Independent canon replay: confirmed_unmatched_closing_parenthesis. The final Mor
 ~~~~
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0911 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L1726) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0912
 
@@ -267,6 +283,8 @@ Independent canon replay: confirmed_wrong_pullback_operator_for_pushout. Both ma
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0912 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L1731) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0913
 
 **Proposed** · wrong indefinite article
@@ -296,6 +314,8 @@ Independent canon replay: confirmed_wrong_indefinite_article. Final begins with 
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0913 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L2301) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0914
 
 **Proposed** · undefined simplicial set symbol
@@ -324,3 +344,5 @@ Independent canon replay: confirmed_undefined_simplicial_set_symbol. The proof f
 ~~~~
 
 [Source](../../SOURCES.md#src-f730cffe36d96a) · MC-STK-ERR-0914 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/simplicial.tex#L2762) · The passage has the earlier wording.

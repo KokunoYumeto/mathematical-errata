@@ -39,6 +39,8 @@ Compute both off-diagonal blocks. Constant-to-pro-zero vanishes at every index; 
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2560 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L55)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L12452) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0827
 
 **Editorial** · unresolved editorial placeholder
@@ -61,6 +63,8 @@ Independent canon replay: confirmed_reader_placeholder. Delete the placeholder t
 ~~~~
 
 [Source](../../SOURCES.md#src-c3fca50ecf9a68) · MC-STK-ERR-0827 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3651) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0848
 
@@ -92,6 +96,8 @@ Independent canon replay: confirmed_editorial_placeholder_and_dangling_conjuncti
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0848 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6599) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0860
 
 **Editorial** · editorial placeholder
@@ -114,6 +120,8 @@ Independent canon replay: confirmed_editorial_placeholder. Independent replay co
 ~~~~
 
 [Source](../../SOURCES.md#src-889242fb816eb1) · MC-STK-ERR-0860 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl#L29)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L7759) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2506
 
@@ -143,6 +151,8 @@ Delete the spurious article before isomorphic.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2506 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L737) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2507
 
@@ -185,6 +195,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2507 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L893) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2508
 
 **Editorial** · clarification
@@ -224,6 +236,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2508 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L917) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2509
 
 **Editorial** · clarification
@@ -252,6 +266,8 @@ Use the actual arrows G(a) and G(b) between the displayed image objects.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2509 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1011) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2511
 
@@ -284,6 +300,8 @@ Restore application of TR4 and agreement of conclusion with is; the octahedral a
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2511 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1068) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2512
 
 **Editorial** · copyedit
@@ -314,6 +332,8 @@ Remove the period interrupting the compound subject of are morphisms of triangle
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2512 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1080) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2514
 
@@ -356,6 +376,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2514 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1787) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2515
 
 **Editorial** · copyedit
@@ -384,6 +406,8 @@ End the completed sentence with its missing period.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2515 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L1976) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2517
 
@@ -423,6 +447,8 @@ State the original split-sequence factorization b=alpha*pi*b and its zero compos
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2517 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L2934) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2519
 
 **Editorial** · copyedit
@@ -452,6 +478,8 @@ of the bottom split sequence in the diagram provide a splitting
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2519 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3306) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2521
 
 **Editorial** · copyedit
@@ -480,6 +508,8 @@ bounded (above, below) complexes is bounded (above, below).
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2521 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L3396) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2524
 
@@ -514,6 +544,8 @@ Display Hom(W,C) to the colimit, the direction actually constructed; its inverse
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2524 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4792) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2525
 
 **Editorial** · copyedit
@@ -542,6 +574,8 @@ Repair the grammatical agreement in the derived-functor argument.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2525 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4891) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2526
 
@@ -586,6 +620,8 @@ Single proposal with 3 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2526 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L4933) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2530
 
 **Editorial** · copyedit
@@ -614,6 +650,8 @@ Insert the article in is a quotient of while retaining the stated conclusion.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2530 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L25)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L5826) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2532
 
@@ -662,6 +700,8 @@ Single proposal with 4 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2532 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L27)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6063) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2535
 
 **Editorial** · copyedit
@@ -701,6 +741,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2535 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L30)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L6543) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2542
 
 **Editorial** · copyedit
@@ -730,6 +772,8 @@ Use objects of the category in the second occurrence.
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2542 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L37)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L9067) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2545
 
 **Editorial** · copyedit
@@ -758,6 +802,8 @@ Insert the missing article before finite sequence.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2545 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L40)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L9968) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2547
 
@@ -791,6 +837,8 @@ State for every integer c; retain the general cutoff and its later specializatio
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2547 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L42)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L10064) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2552
 
 **Editorial** · copyedit
@@ -822,6 +870,8 @@ Join the introductory With-assumptions phrase to its complete if/then sentence.
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2552 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L47)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11217) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2554
 
 **Editorial** · copyedit
@@ -851,6 +901,8 @@ Insert there is to complete the sentence asserting the natural transformation.
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2554 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L49)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11387) · The passage has the earlier wording.
+
 ## MC-STK-ERR-2555
 
 **Editorial** · copyedit
@@ -879,3 +931,5 @@ Insert there is to complete the sentence asserting the natural transformation.
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2555 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L50)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derived.tex#L11537) · The passage has the earlier wording.

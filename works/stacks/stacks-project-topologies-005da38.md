@@ -42,6 +42,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1461 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L664) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1462
 
 **Proposed** · source defect
@@ -120,6 +122,8 @@ Single proposal with 5 linked edits.
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1462 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L860) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1464
 
 **Proposed** · source defect
@@ -155,6 +159,8 @@ Each following line declares f : X -> Y and g : Y -> Z. The second Y in the sche
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1464 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L1251) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1465
 
@@ -193,6 +199,8 @@ As in candidate 1, \Sh denotes the topos, not the site on which the presheaf is 
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1465 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L1324) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1467
 
@@ -246,6 +254,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1467 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L1955) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1468
 
 **Proposed** · source defect
@@ -274,6 +284,8 @@ The lemma has only items (1) and (2); this paragraph proves the iterated-cover r
 ~~~~
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1468 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L2353) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1469
 
@@ -304,6 +316,8 @@ The affine cover has j-indexed outer members and the next line has l=1,...,n_j i
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1469 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L2517) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1470
 
 **Proposed** · source defect
@@ -332,6 +346,8 @@ The ambient polynomial ring, the f_i, and the cited construction use t_i through
 ~~~~
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1470 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L2964) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1471
 
@@ -362,6 +378,8 @@ The proof defines U -> T and g : Spec(V) -> T. X is undefined here, and properne
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1471 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L3470) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1472
 
 **Proposed** · source defect
@@ -390,6 +408,8 @@ As in candidate 9, the j-indexed finite outer cover requires terminal member U'_
 ~~~~
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1472 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L3595) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1473
 
@@ -424,6 +444,8 @@ The available arrows are X -> Y and Spec(V) -> U -> Y. Both products over X are 
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1473 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L3798) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1474
 
 **Proposed** · source defect
@@ -455,6 +477,8 @@ Containment was defined by Cov(Sch_tau) being a subset of Cov(Sch'_tau'), so tau
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1474 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L4000) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1475
 
 **Proposed** · source defect
@@ -484,6 +508,8 @@ F is on the smaller site and F' is on the larger site. The preceding sentence de
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1475 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L4072) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1476
 
 **Proposed** · source defect
@@ -512,6 +538,8 @@ Condition (a) is the sheaf condition and condition (b) is continuity under direc
 ~~~~
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1476 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L4201) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1477
 
@@ -569,6 +597,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1477 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L4271) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1478
 
 **Proposed** · source defect
@@ -618,6 +648,8 @@ Both assertions start with coverings V_i and V'_i of T_i. The unindexed V is und
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1478 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L4312) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1479
 
@@ -697,6 +729,8 @@ Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1479 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L4408) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1463
 
 **Editorial** · editorial or notational clarification
@@ -725,6 +759,8 @@ The site is consistently denoted S_{affine, \etale}; this is the sole use of the
 ~~~~
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1463 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L942) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1466
 
@@ -793,3 +829,5 @@ Each marker is followed immediately by a further lemma. The same-source conventi
 Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-cdf5d7d3d4ddf5) · MC-STK-ERR-1466 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/topologies.tex#L1585) · The passage has the earlier wording.
