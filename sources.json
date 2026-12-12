@@ -407,6 +407,12 @@
     "title": "Stacks Project · correction proposals 28",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r28/source-map.jsonl"
   },
+  "src-7f15f4fb721bd2": {
+    "attribution": "AI-produced mathematical observations during work on operator algebras. See the cited text and passage in each entry.",
+    "sha256": "7f15f4fb721bd2ede12ac1a859de7c2f79dc34a1c7d05b281527ed13ad29b5ce",
+    "title": "Operator algebras · probability, metric spaces and measurable structures",
+    "url": ""
+  },
   "src-7f7c50a01f5e7d": {
     "attribution": "",
     "sha256": "7f7c50a01f5e7dda7afe203bd049e7cbc44254268e4de774b3d183b1b1d228d4",
@@ -557,6 +563,12 @@
     "title": "CLP-3 · Multivariable Calculus · Indonesian edition",
     "url": ""
   },
+  "src-b49dc88cc0b43c": {
+    "attribution": "AI-produced mathematical notes, including earlier observations and corrections by authors of the works cited. The source notes credit GPT-6 Astra Pro among the readers. The work, edition and passage are given separately for each item.",
+    "sha256": "b49dc88cc0b43c625dda1e8c8b094d4cfefe1704a6d13df27fb407800553a150",
+    "title": "Operator algebras, analysis and related literature · S01–S156",
+    "url": ""
+  },
   "src-b65e37d2bf1cad": {
     "attribution": "Seminar directed by Alexander Grothendieck, edited by Luc Illusie. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
     "sha256": "b65e37d2bf1cad4e5af7a28627274865b35072bb97f86d18d6cc579fce5c5571",
@@ -574,6 +586,12 @@
     "sha256": "b819ac6300a598b1810e75b0e61338e2e48185bd36c392ed63220b30da9b3443",
     "title": "EGA I and II · other proposed readings of the French printing",
     "url": ""
+  },
+  "src-b819f3de652c03": {
+    "attribution": "Alexander Grothendieck. English transcription, annotations and preface by “the scrivener”. The source archive includes a CC0 1.0 notice. AI-produced observations from the Chinese, Japanese and Korean editions distinguish suggestions from corrections in the source itself.",
+    "sha256": "b819f3de652c03b0d72fc8dc77dcc186bfe0270d62c132cd28f5769f410831d9",
+    "title": "Pursuing Stacks · annotations on the English text during translation",
+    "url": "https://arxiv.org/abs/2111.01000v2"
   },
   "src-b902aa7574510a": {
     "attribution": "Federigo Enriques. The AI-produced transcription review distinguishes misprints, transcription issues and questions of reading.",
@@ -671,6 +689,12 @@
     "title": "Stacks Project · correction proposals 5",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl"
   },
+  "src-df54477bde55ca": {
+    "attribution": "Alexander Grothendieck. English transcription, annotations and preface by “the scrivener”. The source archive includes a CC0 1.0 notice. AI-produced observations from the Chinese, Japanese and Korean editions distinguish suggestions from corrections in the source itself.",
+    "sha256": "df54477bde55ca4246955c7afcc48114e9a8b6ac639906e3b9f42c207f026a1e",
+    "title": "Pursuing Stacks · cross-references in the bibliography",
+    "url": "https://arxiv.org/abs/2111.01000v2"
+  },
   "src-df5b50180672fd": {
     "attribution": "Alexander Grothendieck, with Jean Dieudonné. AI-produced notes on the printed French original.",
     "sha256": "df5b50180672fd2282b5fd6b1603de04eea6046a0ab2a62def1a3ebaf27d3d3d",
@@ -682,6 +706,12 @@
     "sha256": "e085adc08f7d02fb8099700f85aaaf48269ba488cdd50d5760bb9515f86a891b",
     "title": "Stacks Project · correction proposals 57",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl"
+  },
+  "src-e1e14a1c1032dd": {
+    "attribution": "AI-produced mathematical observations during work on operator algebras. See the cited text and passage in each entry.",
+    "sha256": "e1e14a1c1032ddbf2e42a350b3448089966d28a8fb563c8e87f1f54ca71206d9",
+    "title": "Operator algebras · probability, metric spaces and measurable structures",
+    "url": ""
   },
   "src-e3ef042873e7ab": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -772,6 +802,12 @@
     "sha256": "f8d99c9cd6a4fd275f9d3b4495a2b9e03898b6038b6cfb0c36b6333f1addda96",
     "title": "Stacks Project · correction proposals 12",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r12/source-map.jsonl"
+  },
+  "src-fcc664601eec95": {
+    "attribution": "AI-produced mathematical observations during work on operator algebras. See the cited text and passage in each entry.",
+    "sha256": "fcc664601eec954d308b97369001dc40aa7834f0c35cec2f8c568ab4ef3da408",
+    "title": "Operator algebras · probability, metric spaces and measurable structures",
+    "url": ""
   },
   "src-fd2ccbff594ccc": {
     "attribution": "Open Logic Project authors and contributors. Finding identifiers preserve the edition reports.",

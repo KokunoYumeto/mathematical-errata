@@ -272,6 +272,38 @@ Open Logic Project authors and contributors. Finding identifiers preserve the ed
 
 fd2ccbff594cccf5981f97e82804ce1ffeed22d76bdb935e0f6a6faecc068999
 
+## src-fcc664601eec95
+
+Operator algebras · probability, metric spaces and measurable structures
+
+AI-produced mathematical observations during work on operator algebras. See the cited text and passage in each entry.
+
+fcc664601eec954d308b97369001dc40aa7834f0c35cec2f8c568ab4ef3da408
+
+## src-7f15f4fb721bd2
+
+Operator algebras · probability, metric spaces and measurable structures
+
+AI-produced mathematical observations during work on operator algebras. See the cited text and passage in each entry.
+
+7f15f4fb721bd2ede12ac1a859de7c2f79dc34a1c7d05b281527ed13ad29b5ce
+
+## src-e1e14a1c1032dd
+
+Operator algebras · probability, metric spaces and measurable structures
+
+AI-produced mathematical observations during work on operator algebras. See the cited text and passage in each entry.
+
+e1e14a1c1032ddbf2e42a350b3448089966d28a8fb563c8e87f1f54ca71206d9
+
+## src-b49dc88cc0b43c
+
+Operator algebras, analysis and related literature · S01–S156
+
+AI-produced mathematical notes, including earlier observations and corrections by authors of the works cited. The source notes credit GPT-6 Astra Pro among the readers. The work, edition and passage are given separately for each item.
+
+b49dc88cc0b43c625dda1e8c8b094d4cfefe1704a6d13df27fb407800553a150
+
 ## src-f263fa90d8e903
 
 Partial differential equations · course notes and Indonesian text
@@ -287,6 +319,22 @@ f263fa90d8e903c8084ef7abdb3146cc65c901086a2970e5ee5e10c63f1d46d1
 Kyle Siegrist, Random, and QuantEcon contributors. AI-produced adaptations and corrections.
 
 7130ce5c55ac84158e268acf1778ea15c76290ae659d17c2c77494c0946511a3
+
+## src-b819f3de652c03
+
+[Pursuing Stacks · annotations on the English text during translation](https://arxiv.org/abs/2111.01000v2)
+
+Alexander Grothendieck. English transcription, annotations and preface by “the scrivener”. The source archive includes a CC0 1.0 notice. AI-produced observations from the Chinese, Japanese and Korean editions distinguish suggestions from corrections in the source itself.
+
+b819f3de652c03b0d72fc8dc77dcc186bfe0270d62c132cd28f5769f410831d9
+
+## src-df54477bde55ca
+
+[Pursuing Stacks · cross-references in the bibliography](https://arxiv.org/abs/2111.01000v2)
+
+Alexander Grothendieck. English transcription, annotations and preface by “the scrivener”. The source archive includes a CC0 1.0 notice. AI-produced observations from the Chinese, Japanese and Korean editions distinguish suggestions from corrections in the source itself.
+
+df54477bde55ca4246955c7afcc48114e9a8b6ac639906e3b9f42c207f026a1e
 
 ## src-57ce984312b429
 

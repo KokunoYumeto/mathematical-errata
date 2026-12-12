@@ -32,3 +32,13 @@ The [OpenStax](openstax.jsonl) file contains 304 proposals about [Prealgebra 2e]
 | [p10](p10.jsonl) | 804 | 4364df651d1d4b47dc4e0665c3a4709af5f45e4b7fe1a3fb93c572246083c83c |
 | [p11](p11.jsonl) | 629 | a0a9d53ae17e743dd05839c3c17d0512dccee26a1d4f21ea9c936cde1a33190f |
 | [p12](p12.jsonl) | 564 | 3225af9c45722207edaf917c4dcff2ab695f41934ad35acae7e1b7a18e1349b4 |
+
+## Pursuing Stacks
+
+The [notes on the English text](../works/pursuing/README.md) include five passages with a correction in the source itself. The [Korean register](pursuing-ko.jsonl) gives 1,011 observations from the Korean translation of Alexander Grothendieck’s *Pursuing Stacks* in the [transcription by “the scrivener”](https://arxiv.org/abs/2111.01000v2). The notes are in Korean. The register gives the file and lines of the English text. It groups 23 repeated identifiers by passage and retains variant explanations. For 778 entries, the field `same_lines` identifies catalogue entries whose checked byte ranges fall on at least one of the same lines. Two observations on one line can concern different words or formulas.
+
+SHA-256 of the register of Korean observations · 9a8772b425ea4a82ac218b314f2efd255c79d4376378aa827406ba03e7a70baf
+
+## Notes from the French translation
+
+The [French translation register](stacks-fr.md) contains 7,160 observations on 110 chapters. Explanations appear in English or French. These entries may overlap with the other Stacks registers and with one another.

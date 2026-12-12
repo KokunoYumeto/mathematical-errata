@@ -2,7 +2,7 @@
 
 [All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/enriques.jsonl)
 
-Select a work or section. Each entry gives the reviewed reading, the disposition and the available evidence.
+Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 
 | Work or section | Author | Entries |
 | --- | --- | ---: |

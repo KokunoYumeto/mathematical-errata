@@ -10,9 +10,9 @@ We are grateful to the authors, editors and readers whose work we draw on. If we
 
 [Browse by work](WORKS.md) · [Source records](SOURCES.md) · [Search all entries](#search) · [Data files](data/) · [Earlier reviews](registers/README.md)
 
-**21,237 records** in 33 collections. These totals count entries. More than one entry may discuss the same passage, including a proposed correction and a later decision to keep the original wording.
+For example, the [note on Frobenius and valuation rings](works/resolution/frobenius-and-valuation-rings-a822c77.md#res-ds1) explains which implication remains valid and where the authors give the corrected statement. In [Pursuing Stacks](works/pursuing/pursuing-stacks-ii-test-categories-and-test-f-03450d0.md#ps-err-0060), Grothendieck himself points the reader to a later section that corrects the claim.
 
-
+The 35 collections contain **23,138 entries**. Several entries can concern one passage. The totals include unresolved questions, editorial suggestions and proposals that were later rejected. The [supplementary registers](registers/README.md) include overlapping observations and are counted separately.
 
 ## Collections
 
@@ -32,6 +32,7 @@ We are grateful to the authors, editors and readers whose work we draw on. If we
 | [Gelʹfand seminar · Russian records and companion readings](works/gelfand/README.md) | 1,493 | 293 | 630 | 0 |
 | [Grothendieck and Dieudonné · Éléments de géométrie algébrique](works/ega/README.md) | 221 | 0 | 0 | 0 |
 | [Grothendieck and Dieudonné · Éléments de géométrie algébrique I and II, printed readings](works/ega-i/README.md) | 18 | 0 | 34 | 0 |
+| [Grothendieck · Pursuing Stacks, First Episode](works/pursuing/README.md) | 665 | 0 | 1,076 | 0 |
 | [Illusie · Complexe cotangent et déformations](works/illusie/README.md) | 1 | 0 | 0 | 0 |
 | [Individual articles and lecture notes](works/papers/README.md) | 73 | 0 | 6 | 0 |
 | [Lebl · Analysis](works/lebl/README.md) | 110 | 148 | 0 | 3 |
@@ -40,6 +41,7 @@ We are grateful to the authors, editors and readers whose work we draw on. If we
 | [Li · Methods of Algebra](works/li/README.md) | 125 | 15 | 0 | 2 |
 | [Nonliftable surfaces · manuscript corrections](works/surfaces/README.md) | 37 | 5 | 0 | 0 |
 | [Open Logic Project · English text](works/logic/README.md) | 1,297 | 0 | 0 | 0 |
+| [Operator algebras and related literature](works/operators/README.md) | 158 | 0 | 0 | 2 |
 | [Partial differential equations · source notes](works/pde/README.md) | 474 | 25 | 1 | 0 |
 | [Resolution of singularities and related literature](works/resolution/README.md) | 319 | 0 | 0 | 0 |
 | [Schlicker · Topology, An Inquiry-Based Approach](works/schlicker/README.md) | 234 | 36 | 2 | 0 |
@@ -56,19 +58,19 @@ We are grateful to the authors, editors and readers whose work we draw on. If we
 
 Start with the exact source version. The reading may be a quotation, a restatement of the claim, or a note comparing two readings. The correction and evidence fields preserve the original mathematical notation. A blank field means the underlying record did not supply a separate value. A gap in one proof can leave the result true.
 
-- **Documented** (536)  
+- **Documented** (537)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
-- **Reported** (13,010)  
+- **Reported** (13,168)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
-- **Proposed** (3,156)  
+- **Proposed** (3,815)  
   A proposed change to a specific text. It may concern exposition or typography.
-- **Historical** (287)  
+- **Historical** (292)  
   An erratum already recorded in the source tradition, including authors’ own lists.
 - **Editorial** (2,298)  
   Style, notation, interpretation or clarification. Kept apart from claims of mathematical error.
-- **Unresolved** (1,862)  
+- **Unresolved** (2,938)  
   An ambiguity, uncertain reading or open question.
-- **Rejected** (88)  
+- **Rejected** (90)  
   The review discarded the allegation. Any proposed replacement is recorded for identification only.
 
 ## Search
