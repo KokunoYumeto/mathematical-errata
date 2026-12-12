@@ -1,6 +1,10 @@
 # Mathematical errata
 
-Find a passage by **work, edition and locator**. Follow the argument for the correction and check whether it applies to the version you are using.
+This repository collects errors and proposed corrections in mathematics papers, books and lecture notes. The reports come from our work checking proofs, preparing editions and translating mathematical texts. It also brings together corrections published by the original authors.
+
+Some errors change which cases a theorem covers. Others affect a step in the proof, a formula, or just the wording. Each entry points to the passage in a particular version and gives the available evidence and proposed repair. The catalogue distinguishes errors in the original from slips in a transcription or translation.
+
+For example, [Theorem 5.1 in *Frobenius and valuation rings*](works/resolution/frobenius-and-valuation-rings-a822c77.md#res-ds2) was stated too broadly. The entry gives a counterexample and explains which implications survive in Datta and Smith’s correction.
 
 [Browse by work](WORKS.md) · [Source records](SOURCES.md) · [Search all entries](#search) · [Data files](data/)
 
