@@ -4,22 +4,6 @@
 
 Each key identifies one comparison file by SHA-256. A link leads to the exact GitHub version where one is available. The file fingerprint distinguishes witnesses even where the upstream title is unchanged.
 
-## src-04f53cde2f1a3d
-
-Algebraic geometry · comparisons with the literature · run-HEXAGON\_SERIES\_IV\_COMBINATORIAL
-
-OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.
-
-04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771
-
-## src-1c4ff32a43c755
-
-Algebraic geometry · comparisons with the literature · run-HEXAGON\_SERIES\_V\_TAME
-
-OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.
-
-1c4ff32a43c755a8efe0fb8db962601317e68b008520f313f76e872db8d6a46f
-
 ## src-839946b7810ace
 
 Analysis · printed readings from the operator algebra study
@@ -83,6 +67,14 @@ Complexe cotangent et déformations I · review of the printed original
 Luc Illusie. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.
 
 449491eff2efc76d3e1e78551331591959cef3c78a2c22c8ee78221c283cab76
+
+## src-fe751470051e55
+
+Crystalline cohomology and binomial rings · observations on the literature
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
+
+fe751470051e55acaa711b1be3c73c8e55f77e9c9b0bc5ec8cdc11fa8366f517
 
 ## src-b98af80ad91df3
 
@@ -178,6 +170,14 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produ
 
 8918133bccf7e54e446e5589bb78e49f80907b68b6634ceb3e18428e57a3dd83
 
+## src-04f53cde2f1a3d
+
+Gauss composition · observations on the literature
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.
+
+04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771
+
 ## src-4bef34007cee75
 
 Gelʹfand seminar · readings, corrected edition and unresolved passages
@@ -248,6 +248,14 @@ Collected source reports and proof challenges. Original authors and editions are
 
 2fca5dc20e41674c6508ec4431c7b132e2eec6c8348b334793e3dafdd36cabf5
 
+## src-34af52516347a1
+
+Matlis reflexive modules · observations on the literature
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
+
+34af52516347a155f72695b79c1f3222620cacaf8413edc94a17d8d76cd0d518
+
 ## src-07c48e230f0ca3
 
 Microlocal analysis · course source comparisons
@@ -303,6 +311,14 @@ Operator algebras, analysis and related literature · S01–S156
 AI-produced mathematical notes, including earlier observations and corrections by authors of the works cited. The source notes credit GPT-6 Astra Pro among the readers. The work, edition and passage are given separately for each item.
 
 b49dc88cc0b43c625dda1e8c8b094d4cfefe1704a6d13df27fb407800553a150
+
+## src-1c4ff32a43c755
+
+Orthogonality spaces of posets · observations on the literature
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.
+
+1c4ff32a43c755a8efe0fb8db962601317e68b008520f313f76e872db8d6a46f
 
 ## src-f263fa90d8e903
 
@@ -483,22 +499,6 @@ Source and proof comparisons · algebraic geometry · dga-additions
 OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
 
 c5e4ba0e1694d7cf8f95179bee543dea240b639d50120e0fcb1fe95935410e19
-
-## src-fe751470051e55
-
-Source and proof comparisons · algebraic geometry · run-HEXAGON\_SERIES\_II\_MOTIVES\_2
-
-OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
-
-fe751470051e55acaa711b1be3c73c8e55f77e9c9b0bc5ec8cdc11fa8366f517
-
-## src-34af52516347a1
-
-Source and proof comparisons · algebraic geometry · run-HEXAGON\_SERIES\_W\_CAMP
-
-OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
-
-34af52516347a155f72695b79c1f3222620cacaf8413edc94a17d8d76cd0d518
 
 ## src-1fcee0db6b9b39
 

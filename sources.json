@@ -8,7 +8,7 @@
   "src-04f53cde2f1a3d": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",
     "sha256": "04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771",
-    "title": "Algebraic geometry · comparisons with the literature · run-HEXAGON_SERIES_IV_COMBINATORIAL",
+    "title": "Gauss composition · observations on the literature",
     "url": ""
   },
   "src-059dd9dd051e52": {
@@ -74,7 +74,7 @@
   "src-1c4ff32a43c755": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",
     "sha256": "1c4ff32a43c755a8efe0fb8db962601317e68b008520f313f76e872db8d6a46f",
-    "title": "Algebraic geometry · comparisons with the literature · run-HEXAGON_SERIES_V_TAME",
+    "title": "Orthogonality spaces of posets · observations on the literature",
     "url": ""
   },
   "src-1fcee0db6b9b39": {
@@ -158,7 +158,7 @@
   "src-34af52516347a1": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.",
     "sha256": "34af52516347a155f72695b79c1f3222620cacaf8413edc94a17d8d76cd0d518",
-    "title": "Source and proof comparisons · algebraic geometry · run-HEXAGON_SERIES_W_CAMP",
+    "title": "Matlis reflexive modules · observations on the literature",
     "url": ""
   },
   "src-35dc1e62898ec5": {
@@ -824,7 +824,7 @@
   "src-fe751470051e55": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.",
     "sha256": "fe751470051e55acaa711b1be3c73c8e55f77e9c9b0bc5ec8cdc11fa8366f517",
-    "title": "Source and proof comparisons · algebraic geometry · run-HEXAGON_SERIES_II_MOTIVES_2",
+    "title": "Crystalline cohomology and binomial rings · observations on the literature",
     "url": ""
   }
 }

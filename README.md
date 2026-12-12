@@ -77,13 +77,14 @@ Start with the exact source version. The reading may be a quotation, a restateme
 
 ## Search
 
-With a local copy, use Python 3 to search the entire catalogue. The search folds accents and matches all supplied terms. Add --full to see the argument and the source.
+With a local copy, use Python 3 to search the catalogue. The search ignores accents and matches all the words you enter. Use `--all` to include the supplementary registers or `--register` to search those alone. Add `--full` to see the argument and the source.
 
 ~~~sh
 python find.py "missing hypothesis" --full
 python find.py 07P2
 python find.py "Granville" --collection resolution
 python find.py --status rejected
+python find.py --all "valuation rings"
 python find.py --register bisimulation
 ~~~
 

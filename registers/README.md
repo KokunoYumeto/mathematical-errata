@@ -2,7 +2,7 @@
 
 [Catalogue](../README.md)
 
-These registers retain the history of proposed readings, including negative decisions. They overlap the work index and are excluded from its totals. Search them with python find.py --register and one or more keywords.
+These registers include earlier proposals and reasons for keeping the printed wording. Some entries overlap the work index and each other. Their counts are separate from the main catalogue. Search them together with the catalogue using `python find.py --all` followed by one or more search terms.
 
 ## Open Logic Project
 
@@ -41,4 +41,4 @@ SHA-256 of the register of Korean observations · 9a8772b425ea4a82ac218b314f2efd
 
 ## Notes from the French translation
 
-The [French translation register](stacks-fr.md) contains 7,160 observations on 110 chapters. Explanations appear in English or French. These entries may overlap with the other Stacks registers and with one another.
+The [French translation register](stacks-fr.md) contains 7,181 observations on 110 chapters. Explanations appear in English or French. These entries may overlap with the other Stacks registers and with one another.

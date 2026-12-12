@@ -41,7 +41,7 @@ Each reference identifies the source record by SHA-256 and item number. The fiel
 | [examples-defos.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/examples-defos.tex) | [Register](stacks-fr-e.jsonl) | 33 |
 | [examples-stacks.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/examples-stacks.tex) | [Register](stacks-fr-e.jsonl) | 14 |
 | [examples.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/examples.tex) | [Register](stacks-fr-e.jsonl) | 16 |
-| [exercises.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/exercises.tex) | [Register](stacks-fr-e.jsonl) | 105 |
+| [exercises.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/exercises.tex) | [Register](stacks-fr-e.jsonl) | 107 |
 | [fields.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/fields.tex) | [Register](stacks-fr-f.jsonl) | 41 |
 | [flat.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/flat.tex) | [Register](stacks-fr-f.jsonl) | 63 |
 | [formal-defos.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/formal-defos.tex) | [Register](stacks-fr-f.jsonl) | 91 |
@@ -49,7 +49,7 @@ Each reference identifies the source record by SHA-256 and item number. The fiel
 | [functors.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/functors.tex) | [Register](stacks-fr-f.jsonl) | 31 |
 | [groupoids-quotients.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/groupoids-quotients.tex) | [Register](stacks-fr-g.jsonl) | 8 |
 | [groupoids.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/groupoids.tex) | [Register](stacks-fr-g.jsonl) | 47 |
-| [guide.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/guide.tex) | [Register](stacks-fr-g.jsonl) | 12 |
+| [guide.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/guide.tex) | [Register](stacks-fr-g.jsonl) | 17 |
 | [homology.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/homology.tex) | [Register](stacks-fr-h.jsonl) | 59 |
 | [hypercovering.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/hypercovering.tex) | [Register](stacks-fr-h.jsonl) | 35 |
 | [injectives.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/injectives.tex) | [Register](stacks-fr-i.jsonl) | 53 |
@@ -65,7 +65,7 @@ Each reference identifies the source record by SHA-256 and item number. The fiel
 | [more-groupoids.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/more-groupoids.tex) | [Register](stacks-fr-m.jsonl) | 58 |
 | [more-morphisms.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/more-morphisms.tex) | [Register](stacks-fr-m.jsonl) | 83 |
 | [morphisms.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/morphisms.tex) | [Register](stacks-fr-m.jsonl) | 1 |
-| [obsolete.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/obsolete.tex) | [Register](stacks-fr-o.jsonl) | 90 |
+| [obsolete.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/obsolete.tex) | [Register](stacks-fr-o.jsonl) | 93 |
 | [perfect.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/perfect.tex) | [Register](stacks-fr-p.jsonl) | 110 |
 | [pic.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/pic.tex) | [Register](stacks-fr-p.jsonl) | 38 |
 | [pione.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/pione.tex) | [Register](stacks-fr-p.jsonl) | 68 |
@@ -108,7 +108,7 @@ Each reference identifies the source record by SHA-256 and item number. The fiel
 | [stacks-introduction.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/stacks-introduction.tex) | [Register](stacks-fr-s.jsonl) | 5 |
 | [stacks-limits.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/stacks-limits.tex) | [Register](stacks-fr-s.jsonl) | 16 |
 | [stacks-more-morphisms.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/stacks-more-morphisms.tex) | [Register](stacks-fr-s.jsonl) | 130 |
-| [stacks-morphisms.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/stacks-morphisms.tex) | [Register](stacks-fr-s.jsonl) | 107 |
+| [stacks-morphisms.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/stacks-morphisms.tex) | [Register](stacks-fr-s.jsonl) | 118 |
 | [stacks-perfect.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/stacks-perfect.tex) | [Register](stacks-fr-s.jsonl) | 11 |
 | [stacks-properties.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/stacks-properties.tex) | [Register](stacks-fr-s.jsonl) | 22 |
 | [stacks-sheaves.tex](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/stacks-sheaves.tex) | [Register](stacks-fr-s.jsonl) | 27 |

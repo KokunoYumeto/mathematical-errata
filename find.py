@@ -15,12 +15,15 @@ def main():
     parser.add_argument('--status', help='e.g. documented, historical, rejected')
     parser.add_argument('--full', action='store_true', help='show all fields')
     parser.add_argument('--json', action='store_true', help='print JSON Lines')
-    parser.add_argument('--register', action='store_true', help='search earlier reports instead of the catalogue')
+    scope = parser.add_mutually_exclusive_group()
+    scope.add_argument('--register', action='store_true', help='search the supplementary registers')
+    scope.add_argument('--all', action='store_true', help='search the catalogue and supplementary registers together')
     args = parser.parse_args()
     terms = [fold(x) for x in args.terms]
-    folder = pathlib.Path(__file__).resolve().parent/('registers' if args.register else 'data')
+    root = pathlib.Path(__file__).resolve().parent
+    folders = ('data', 'registers') if args.all else ('registers',) if args.register else ('data',)
     count = 0
-    for p in sorted(folder.glob('*.jsonl')):
+    for p in (path for folder in folders for path in sorted((root / folder).glob('*.jsonl'))):
         if args.collection and p.stem != args.collection:
             continue
         with p.open(encoding='utf-8') as f:
@@ -32,6 +35,8 @@ def main():
                 if not all(word in text for word in terms):
                     continue
                 count += 1
+                if args.all and not args.json:
+                    print('[' + p.parent.name + '] ', end='')
                 if args.json:
                     print(line.rstrip())
                 elif args.full:
