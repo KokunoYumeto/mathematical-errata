@@ -4,7 +4,39 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 reported
+4 reported
+
+## TAG-32ab3a0da13
+
+**Reported** · tagged passage
+
+017U · simplicial.tex · 2005 · simplicial-lemma-splitting-simplicial-groups
+
+*Version*  
+2026-11-29
+
+**Reading or claim**
+
+~~~~text
+$z_i$ already is in the kernel of $d_0, \ldots, d_i$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$z_i$ already is in the kernel of $d_0, \ldots, d_{i-1}$
+~~~~
+
+**Evidence**
+
+~~~~text
+The construction at1913-1937 and the direct-sum formula1973-1985 place z_i in the intersection of ker(d_j) for0<=j<i. The next decomposition at2000 therefore starts at s_i. For an exact i=0 witness take the constant simplicial abelian group Z,all faces and degeneracies identity, n=1 and x=1 in U2. Then z0=d0x=1 in U1 and x0=x-s0z0=0. Thus d0z0=1,so the printed additional kernel condition is false, while the intended empty intersection at i=0 is all of U1. Replacing only the final index restores the stated recursive decomposition and leaves the lemma unchanged.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 40 · [Original passage or record](https://stacks.math.columbia.edu/tag/017U)
 
 ## TAG-b62e30e69af
 

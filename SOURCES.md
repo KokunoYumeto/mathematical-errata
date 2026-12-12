@@ -4,6 +4,94 @@
 
 Each key identifies one comparison file by SHA-256. A link leads to the exact GitHub version where one is available. The file fingerprint distinguishes witnesses even where the upstream title is unchanged.
 
+## src-04f53cde2f1a3d
+
+Algebraic geometry · comparisons with the literature · run-HEXAGON\_SERIES\_IV\_COMBINATORIAL
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.
+
+04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771
+
+## src-1c4ff32a43c755
+
+Algebraic geometry · comparisons with the literature · run-HEXAGON\_SERIES\_V\_TAME
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.
+
+1c4ff32a43c755a8efe0fb8db962601317e68b008520f313f76e872db8d6a46f
+
+## src-839946b7810ace
+
+Analysis · printed readings from the operator algebra study
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Unverified leads are marked individually.
+
+839946b7810ace1496395742b264bfa005db110b8903a9718654910c4a7c8295
+
+## src-7672d402780207
+
+Arithmetic dynamics · source comparisons and local repairs
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+7672d402780207a6cfdbb57a6f80699d4e9fbe30b1501b34537b132a6847fe04
+
+## src-23a2f4afa6955e
+
+[Brenner · Algebraische Kurven and Bündel, Garben und Kohomologie · source readings and Indonesian edition](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/blob/e331b0add51a05adf32608c636d9331b773ccc12/00_control/CORRECTIONS.csv)
+
+AI-translated edition and AI-produced editorial annotations. The original authors retain credit for the works. Consult the linked edition for contributors, source versions and terms.
+
+23a2f4afa6955ecd729e1716dfa19610b7c0b728668b694f27af5aad409242b7
+
+## src-e9d2cafc1df364
+
+CLP-2 · Integral Calculus · Indonesian edition
+
+Joel Feldman, Andrew Rechnitzer and Elyse Yeager. AI-translated edition and AI-produced editorial annotations.
+
+e9d2cafc1df364c000fadbb9058b5cb37254a348a3c2e4b8c176aa3921116f5a
+
+## src-b2d3327695eb73
+
+CLP-3 · Multivariable Calculus · Indonesian edition
+
+Joel Feldman, Andrew Rechnitzer and Elyse Yeager. AI-translated edition and AI-produced editorial annotations.
+
+b2d3327695eb730401e42382c11a67d67e6873df3c8a65839a03405113994fd6
+
+## src-124f626fe9e867
+
+CLP-4 · Vector Calculus · Indonesian edition
+
+Joel Feldman, Andrew Rechnitzer and Elyse Yeager. AI-translated edition and AI-produced editorial annotations.
+
+124f626fe9e86719512b8214ca4dce19e6c5f15e69c446aca984eee0c2923a53
+
+## src-e9ba4255f50c99
+
+[Collatz · critical edition of Siegel’s work on Hydra maps and related literature](https://github.com/KokunoYumeto/collatz-workbench/blob/f5ee6fa82a5c5b39d40e94e48e7632f49f3474c0/siegel_edition/maxwell_siegel_critical_expository_edition_source/apparatus/CLAIM_LEDGER.jsonl)
+
+Maxwell C. Siegel and the authors named in each reference. The Collatz workbench contains the AI-produced exposition, mathematical checks and qualifications.
+
+e9ba4255f50c99b1763c136d6307b27ee554146eccfa283e3bd711e5577a2b8c
+
+## src-449491eff2efc7
+
+Complexe cotangent et déformations I · review of the printed original
+
+Luc Illusie. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.
+
+449491eff2efc76d3e1e78551331591959cef3c78a2c22c8ee78221c283cab76
+
+## src-b98af80ad91df3
+
+Des catégories dérivées des catégories abéliennes · review of the printed original
+
+Jean-Louis Verdier. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.
+
+b98af80ad91df32e274e5634a8d24a2248b657e25791ff76ee2d9dc6abc3c79f
+
 ## src-0a4709162345c3
 
 [Discrete Mathematics · author’s errata for edition 2](https://github.com/KokunoYumeto/discrete-mathematics-open-introduction-id/blob/47497b6f257972eb99f6095fba2577c65b460015/errata2.md)
@@ -20,6 +108,22 @@ Oscar Levin and contributors listed in the original errata.
 
 e867f64232278cdad353c234ea9fbf4544e4ded2d6744b4fabd1870b3d39e74c
 
+## src-b819ac6300a598
+
+EGA I and II · other proposed readings of the French printing
+
+Alexander Grothendieck, with Jean Dieudonné. AI-produced observations in the Chinese edition.
+
+b819ac6300a598b1810e75b0e61338e2e48185bd36c392ed63220b30da9b3443
+
+## src-df5b50180672fd
+
+EGA I · edition decisions on the French printing
+
+Alexander Grothendieck, with Jean Dieudonné. AI-produced notes on the printed French original.
+
+df5b50180672fd2282b5fd6b1603de04eea6046a0ab2a62def1a3ebaf27d3d3d
+
 ## src-eb715ed46cff87
 
 Erdman · comparison with the source of 4 October 2015
@@ -28,17 +132,137 @@ Ledger by OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the 
 
 eb715ed46cff87c5472de468271db08f7e0b1ff51a886851320def5781d480fa
 
+## src-5e06c9d20f41bc
+
+Faisceaux algébriques cohérents · review of the printed original
+
+Jean-Pierre Serre. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.
+
+5e06c9d20f41bcb06ff2014c9c321685dbc0dc5851bd6d3af1431c7374058bbc
+
+## src-177ec9f424310e
+
+Fondements de la géométrie algébrique · review of the printed original
+
+Alexander Grothendieck. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.
+
+177ec9f424310e8f88d7a585e73b0f5d6d7e9ccea2f2aa79777efb828802ab4e
+
+## src-75270bded9626b
+
+[Fremlin · Measure Theory · source readings and Indonesian edition](https://github.com/KokunoYumeto/fremlin-measure-theory-id/blob/c005fb14e4fab3b0d3cca6be0210e9da99d49d3d/00_control/SOURCE_CORRECTIONS.csv)
+
+AI-translated edition and AI-produced editorial annotations. The original authors retain credit for the works. Consult the linked edition for contributors, source versions and terms.
+
+75270bded9626bbfa7a3733fdd62859578cc101a47bca1dedcb64eb2d906dfa6
+
+## src-e804a72b9b6095
+
+Further source comparisons · Fürnsinn and Pannier
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.
+
+e804a72b9b6095ef04afc3b1d9abece7ab315b254a5fc5dc12b6438caa5b1384
+
+## src-3a085cde3808a1
+
+Further source comparisons · McMullen
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.
+
+3a085cde3808a16dc0a4f6fb9eb654179eac3b5b0d95c50bca52f06f34bae429
+
 ## src-8918133bccf7e5
 
 [Galois · critical catalogue of the 1897 edition](https://github.com/KokunoYumeto/evariste-galois-fr/blob/c66b6dda49009b2dd7c388d1aa54ba384f909cae/evidence/post_p13/r2_authority/ledgers/CRITICAL_ERRATA_CATALOGUE.csv)
 
 8918133bccf7e54e446e5589bb78e49f80907b68b6634ceb3e18428e57a3dd83
 
+## src-4bef34007cee75
+
+Gelʹfand seminar · readings, corrected edition and unresolved passages
+
+Seminar of I. M. Gelʹfand. The speakers and writers of the individual seminar records are credited in the underlying edition. AI-produced comparison and commentary.
+
+4bef34007cee75584d6c94d5e45034579accff39d55e890a9bd9f071c8a82569
+
+## src-419dcc496216b2
+
+Géométrie algébrique et géométrie analytique · review of the printed original
+
+Jean-Pierre Serre. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.
+
+419dcc496216b22ad62fca5b84dcc5e7f99905a5e4eec9284129d0aa6ffdfb5d
+
+## src-fe3754be9e3c3b
+
+Jiří Lebl · Basic Analysis and Guide to Cultivating Complex Analysis · review of 4 December 2026
+
+OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.
+
+fe3754be9e3c3b75ace768dbf863a38e8cd925d360277c1ed79c2daed008af18
+
+## src-124b6f5bb0cdc1
+
+Joceline Lega · Introduction to Mathematical Modeling · review of 4 December 2026
+
+OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.
+
+124b6f5bb0cdc13f4d792e53033f7ef50621df9d37563210419c8b0cdbe0f505
+
+## src-b902aa7574510a
+
+Le superficie algebriche · 1949 print and transcription
+
+Federigo Enriques. The AI-produced transcription review distinguishes misprints, transcription issues and questions of reading.
+
+b902aa7574510a893cd2eafe99ab384ac9a466235f9f1522c136af1fdf60793d
+
+## src-e8cbf5f91965a3
+
+[Lega · Introduction to Mathematical Modeling · source readings and Indonesian edition](https://github.com/KokunoYumeto/mathematical-modeling-nonlinear-dynamics-id/blob/f8dcfcb93c0be160ef6f963c90be6b5fa00e5b5b/00_control/SOURCE_CORRECTIONS.csv)
+
+AI-translated edition and AI-produced editorial annotations. The original authors retain credit for the works. Consult the linked edition for contributors, source versions and terms.
+
+e8cbf5f91965a3db09d9c5bf11136c4390fc60f8e9ece0bc729f81b80852cd51
+
+## src-6ad5b7ea73f9e8
+
+Leon Q. Brin · Tea Time Numerical Analysis · review of 4 December 2026
+
+OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.
+
+6ad5b7ea73f9e83a7617973bc31994e8d445dfd663a4c26835a571c8ee5219bb
+
 ## src-9d799071101e39
 
 [Luc Illusie · volume I, printed erratum](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/illusie_volume_I/erratum-p005.json)
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
+
+## src-2fca5dc20e4167
+
+Mathematical literature · comparisons by work and passage, December 2026
+
+Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
+
+2fca5dc20e41674c6508ec4431c7b132e2eec6c8348b334793e3dafdd36cabf5
+
+## src-07c48e230f0ca3
+
+Microlocal analysis · course source comparisons
+
+AI-produced observations and local counterexamples. These records have no independent certification.
+
+07c48e230f0ca32d2b01a6d6942ee1dd144bc87f3d6696e2b25fd41bd97137aa
+
+## src-bdfafbd909209e
+
+Nonliftable surfaces · manuscript, bibliography and source comparisons
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). The original manuscripts and the cited literature are distinguished for each item.
+
+bdfafbd909209e922c46c61bced277c92ed32507e8bf1b401b5c7481e2a9194b
 
 ## src-fd2ccbff594ccc
 
@@ -48,6 +272,22 @@ Open Logic Project authors and contributors. Finding identifiers preserve the ed
 
 fd2ccbff594cccf5981f97e82804ce1ffeed22d76bdb935e0f6a6faecc068999
 
+## src-f263fa90d8e903
+
+Partial differential equations · course notes and Indonesian text
+
+AI-translated edition and AI-produced annotations. Source-specific readings identify Dionne and Ivrii separately.
+
+f263fa90d8e903c8084ef7abdb3146cc65c901086a2970e5ee5e10c63f1d46d1
+
+## src-7130ce5c55ac84
+
+[Probability and stochastic processes · Indonesian edition](https://github.com/KokunoYumeto/measure-theoretic-probability-stochastic-processes-id/blob/c1e622ae0c5e459dde89e0278bbe02304144850f/backend/corrections.csv)
+
+Kyle Siegrist, Random, and QuantEcon contributors. AI-produced adaptations and corrections.
+
+7130ce5c55ac84158e268acf1778ea15c76290ae659d17c2c77494c0946511a3
+
 ## src-57ce984312b429
 
 Resolution of singularities · source findings and Appendix B, 12 December 2026
@@ -56,17 +296,183 @@ The individual records distinguish original reporters from readers. Two readings
 
 57ce984312b429d1696d635262fc46f820d2f2aaa60a3800ff9c2a1b35fff580
 
+## src-23c3fc8eea576a
+
+[Schlicker · Topology, An Inquiry-Based Approach · source readings and Indonesian edition](https://github.com/KokunoYumeto/program-matematika-indonesia/blob/43222b97d817628a37d5d1f81f12ef6e7d143b74/backend/course-capsule-v1/adapters/topology-capability-v1/input/00_control/SOURCE_CORRECTIONS.csv)
+
+AI-translated edition and AI-produced editorial annotations. The original authors retain credit for the works. Consult the linked edition for contributors, source versions and terms.
+
+23c3fc8eea576a939a78e7948dc9e15efe90c80809316484750a98cab4af801e
+
+## src-756912855d5c1c
+
+SGA 4 · further edition decisions
+
+Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators. AI-produced review of individually proposed readings. Each report preserves its original identifier.
+
+756912855d5c1c411226303d5f11ab67a1e8647c459afe28eaab5e59d74f16b6
+
+## src-7c37767b324a24
+
+SGA 4 · individually proposed readings
+
+Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators. AI-produced by the Opus and Sol readers as indicated by the original identifiers.
+
+7c37767b324a247effd5c13a292ae5c811e85a4043a8a53de174ec0750a88a42
+
+## src-a152fcbd39b6d8
+
+[SGA 4 · Théorie des topos et cohomologie étale des schémas · MISPRINTS 4](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
+
+Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+a152fcbd39b6d8888939193fd165d6c63d26d28399ea45c93c8697f275894470
+
+## src-491fa373e4d54f
+
+[SGA 4½ · Cohomologie étale](https://github.com/KokunoYumeto/sga-en/blob/041058173def352e0291171648d550ecafffe01e/raw/pro_returns/SGA4HALF_READERS_20261113/RECORDS/work/records/MISPRINTS_45.tsv)
+
+Pierre Deligne, with the collaboration of J.-F. Boutot, A. Grothendieck, L. Illusie and J.-L. Verdier. Printed readings from the AI-produced comparison.
+
+491fa373e4d54f1050dd166dfc21bc7fa7d7c30e0d06bab97a2f83e6fd76ff57
+
 ## src-b277fa4c328c5b
 
 [SGA 5 · Cohomologie ℓ-adique et fonctions L · discrepancies in print](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/26900f2c7436639b229a69380e3c4f9ba436eefe/sources/sga/sga5-english-sourcechecked-working-20260717/03_source_controls/French_workpass_control/ERRATA_LNM589.md)
 
 b277fa4c328c5bd0f2a4267edc3ff58a0fd99d2c58d8fc8120eb35993fae797e
 
+## src-b65e37d2bf1cad
+
+[SGA 5 · Cohomologie ℓ-adique et fonctions L · MISPRINTS 5](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga5/MISPRINTS_5.json)
+
+Seminar directed by Alexander Grothendieck, edited by Luc Illusie. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+b65e37d2bf1cad4e5af7a28627274865b35072bb97f86d18d6cc579fce5c5571
+
+## src-6a72347eb96d36
+
+[SGA 6 · printed readings](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga6/MISPRINTS_6.json)
+
+Pierre Berthelot, Alexander Grothendieck, Luc Illusie and collaborators. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+6a72347eb96d361dabd4765262dc6ef4af4bee2fc5659e9c065cd066974be0f7
+
 ## src-7f7c50a01f5e7d
 
 [SGA 6 · Théorie des intersections et théorème de Riemann–Roch · discrepancies in print](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/26900f2c7436639b229a69380e3c4f9ba436eefe/sources/sga/sga6-french-source-rescribe-idx684-20260718/ERRATA_SGA6.md)
 
 7f7c50a01f5e7dda7afe203bd049e7cbc44254268e4de774b3d183b1b1d228d4
+
+## src-8131878cc0ed12
+
+SGA 6 · Théorie des intersections et théorème de Riemann–Roch · edition decisions
+
+Pierre Berthelot, Alexander Grothendieck, Luc Illusie and collaborators. AI-produced comparison. Earlier proposals may have been rejected on inspection of the original pages.
+
+8131878cc0ed12b0ec6bf759be0ab6ceda877d0696824b7cba058b87c212fd71
+
+## src-6bd5fbc75e4e9a
+
+SGA 7I · additional printed reading on page 316
+
+Alexander Grothendieck, with Michel Raynaud and Dock Sang Rim. AI-produced comparison with the French printing.
+
+6bd5fbc75e4e9abd607170c8b22ce995ebfad7ddeb0695d64c726c79eeb40aea
+
+## src-6d8a6939ee91d6
+
+[SGA 7I · Groupes de monodromie en géométrie algébrique I · decisions about printed readings](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7_misprint_pass/MISPRINT_PASS_LOG_7I.jsonl)
+
+Alexander Grothendieck, with Michel Raynaud and Dock Sang Rim. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+6d8a6939ee91d69f3e78631740a4d0e4ddf3a5f308a26a4e0810c074a809f7c2
+
+## src-56d95f6050cccf
+
+[SGA 7I · Groupes de monodromie en géométrie algébrique I · MISPRINTS 7I](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7i/MISPRINTS_7I.json)
+
+Alexander Grothendieck, with Michel Raynaud and Dock Sang Rim. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+56d95f6050cccf199843c3d41d5f7ce56f296a2bbbe4cbb25ccefa9fbb7a4497
+
+## src-bd3472669dc12f
+
+SGA 7II · additional printed reading on page 342
+
+Pierre Deligne, Nicholas Katz and collaborators. AI-produced comparison with the French printing.
+
+bd3472669dc12f988a3d3feecec38c062acdb3169b5d1ee6d746224590f68347
+
+## src-3f21e4377174ce
+
+[SGA 7II · Groupes de monodromie en géométrie algébrique II · decisions about printed readings](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7_misprint_pass/MISPRINT_PASS_LOG_7II.jsonl)
+
+Pierre Deligne, Nicholas Katz and collaborators. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+3f21e4377174ced3f3a38e45a9aec82ea0741b1d5c416b9f7361eb3abbd3a7cc
+
+## src-3b3b8434487945
+
+[SGA 7II · Groupes de monodromie en géométrie algébrique II · MISPRINTS 7II](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7ii/MISPRINTS_7II.json)
+
+Pierre Deligne, Nicholas Katz and collaborators. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+3b3b843448794582b26a51cea9e508c9dd6ca01db11ab8b681c867f698a131b8
+
+## src-d02ababaae3e61
+
+Source and proof comparisons · algebraic geometry · brauer-additions
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
+
+d02ababaae3e6114d0f526063880168fac372f82657b5b756ce4b66e631a9267
+
+## src-c5e4ba0e1694d7
+
+Source and proof comparisons · algebraic geometry · dga-additions
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
+
+c5e4ba0e1694d7cf8f95179bee543dea240b639d50120e0fcb1fe95935410e19
+
+## src-fe751470051e55
+
+Source and proof comparisons · algebraic geometry · run-HEXAGON\_SERIES\_II\_MOTIVES\_2
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
+
+fe751470051e55acaa711b1be3c73c8e55f77e9c9b0bc5ec8cdc11fa8366f517
+
+## src-34af52516347a1
+
+Source and proof comparisons · algebraic geometry · run-HEXAGON\_SERIES\_W\_CAMP
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
+
+34af52516347a155f72695b79c1f3222620cacaf8413edc94a17d8d76cd0d518
+
+## src-1fcee0db6b9b39
+
+Source and proof comparisons · partial differential equations · MA.5.05
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
+
+1fcee0db6b9b3958a944fb0ef107d9d5e52d523507da8257f7d502f3ef7ebe99
+
+## src-94999b180ae371
+
+Source readings · analysis, commutative algebra, geometry and valuations
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.
+
+94999b180ae37163fb4df9a57f8df94d584d22aba2eb729d28ff7f6b59375f4e
+
+## src-d77c273a32c361
+
+Stacks Project · algebraic geometry comparisons by tag
+
+d77c273a32c3619a98696e157f19ab8ce9260b62520a715115e7c6ccc6162fc4
 
 ## src-2c37cf2793840e
 
@@ -574,6 +980,38 @@ Stacks Project · Schemes
 
 32685e7c19764e633b1fb37cfe3825dbb98a60b50611cf8b220fcb527931b468
 
+## src-94e02f79955e55
+
+Sur quelques points d’algèbre homologique · review of the printed original
+
+Alexander Grothendieck. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.
+
+94e02f79955e558df521da6f65fed48cb2b64558b6be2ca1ea48c4aa15ea69b2
+
+## src-00d5d07b2384a7
+
+Wen-Wei Li · 代数学方法 · Methods of Algebra · Volume 1 · review of 4 December 2026
+
+OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.
+
+00d5d07b2384a7dafff82d2770ea3484b1e4c8dc209b443a88b30a69ef0d5191
+
+## src-548f4ef136d322
+
+Wen-Wei Li · 代数学方法 · Methods of Algebra · Volume 2 · review of 4 December 2026
+
+OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.
+
+548f4ef136d3223c88de5556c50538d38c9b0e20865c97b31678bb065efd5df1
+
+## src-6bbddda29d1e68
+
+[Éléments de géométrie algébrique · decisions about printed readings](https://github.com/KokunoYumeto/ega-fr/blob/1b47ea7d87fe/raw/scan_check_20261101/MISPRINT_PASS_LOG.jsonl)
+
+Alexander Grothendieck, with Jean Dieudonné. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+6bbddda29d1e6862dde0c1919d6a7f93786293c8f0b9ec54cd65a4c5b66deccc
+
 ## src-33a91f0d0dff2f
 
 Éléments de géométrie algébrique · French errata lists, indexed in the Portuguese edition
@@ -581,3 +1019,27 @@ Stacks Project · Schemes
 Alexander Grothendieck, with Jean Dieudonné. The historical corrections predate this index.
 
 33a91f0d0dff2f7a132fdb93c4064c9638ec367176aa5adcdc7c386d558de5af
+
+## src-caed813f38f71d
+
+[Éléments de géométrie algébrique · MISPRINTS](https://github.com/KokunoYumeto/ega-fr/blob/1b47ea7d87fe/raw/scan_check_20261101/MISPRINTS.json)
+
+Alexander Grothendieck, with Jean Dieudonné. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+caed813f38f71d67a72153e40d5fd19db01a20045a9884b81750a2b80336a7ef
+
+## src-2d65ef47fa69e1
+
+[Éléments de géométrie algébrique · MISPRINTS 090 097](https://github.com/KokunoYumeto/ega-fr/blob/1b47ea7d87fe/raw/scan_check_20261101/MISPRINTS_090_097.json)
+
+Alexander Grothendieck, with Jean Dieudonné. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+2d65ef47fa69e133e895e3fe6024214271c0d137a4ba9a3232694b4b1aa9e049
+
+## src-5a72997da51983
+
+[Éléments de géométrie algébrique · MISPRINTS 098 109](https://github.com/KokunoYumeto/ega-fr/blob/1b47ea7d87fe/raw/scan_check_20261101/MISPRINTS_098_109.json)
+
+Alexander Grothendieck, with Jean Dieudonné. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
+
+5a72997da519832ba82c8c8a4f8ced9b9d972b3d64e0ca981ee427ee002df4d7

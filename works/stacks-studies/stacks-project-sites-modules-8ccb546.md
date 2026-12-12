@@ -30,7 +30,7 @@ and $\phi$ is a morphism $\phi : U \to u(V)$ of $\mathcal{C}$
 **Evidence**
 
 ~~~~text
-u:D to C, U in C and V in D, so both source and target of phi are objects of C; the lemma statement and argument are unchanged. Root and this worker independently read the complete pinned and current official units; no recursive dependency or upstream edit claim.
+u:D to C, U in C and V in D, so both source and target of phi are objects of C; the lemma statement and argument are unchanged.
 ~~~~
 
 **Attribution**  
@@ -62,7 +62,7 @@ $B''_i \circ (f''_1, \ldots, f''_n)|_{V_i} = 0$.
 **Evidence**
 
 ~~~~text
-The factorization on V_i is named B double-prime. Its image B_i on U_i is defined only in the next sentence; no flatness claim changes. Root and this worker independently read the complete pinned and current official units; no recursive dependency or upstream edit claim.
+The factorization on V_i is named B double-prime. Its image B_i on U_i is defined only in the next sentence; no flatness claim changes.
 ~~~~
 
 **Attribution**  
@@ -94,7 +94,7 @@ f^{-1}\mathcal{F}|_{U_i}
 **Evidence**
 
 ~~~~text
-This is the displayed pulled-back factorization on U_i in C; the original F is a sheaf on D, and the listed t_ij are sections of f inverse F. Root and this worker independently read the complete pinned and current official units; no recursive dependency or upstream edit claim.
+This is the displayed pulled-back factorization on U_i in C; the original F is a sheaf on D, and the listed t_ij are sections of f inverse F.
 ~~~~
 
 **Attribution**  

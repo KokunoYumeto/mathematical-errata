@@ -4,7 +4,7 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 reported
+11 reported
 
 ## TAG-37eed94e221
 
@@ -165,6 +165,102 @@ The displayed distinguished triangle is the truncation triangle of K_n, so its d
 OpenAI GPT-6 Astra (ChatGPT Pro mode)
 
 [Source](../../SOURCES.md#src-14dbc76345807f) · row 8 · [Original passage or record](https://stacks.math.columbia.edu/tag/0921)
+
+## TAG-94ec8724ade
+
+**Reported** · tagged passage
+
+0A61 · more-algebra.tex · 18316 · more-algebra-remark-sign-explanation
+
+*Version*  
+2026-11-28
+
+**Reading or claim**
+
+~~~~text
+$hom(L^\bullet, K^\bullet) \otimes L^\bullet \to M^\bullet$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$hom(L^\bullet, M^\bullet) \otimes L^\bullet \to M^\bullet$.
+~~~~
+
+**Evidence**
+
+~~~~text
+The composite starts at hom(L,M) tensor K tensor hom(K,L),then swaps the last two factors and evaluates hom(K,L) tensor K to L. Its remaining source is therefore hom(L,M) tensor L. Evaluation is the degreewise map g tensor l -> g(l) in M. The printed hom(L,K) instead evaluates to K, and no map K->M is among the data. Replacing only that K by M matches both the displayed original source and the claimed target;the sign calculation and all other statements remain as printed. This is a typed-arrow correction found in statement/context comparison,not an independent proof audit.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 26 · [Original passage or record](https://stacks.math.columbia.edu/tag/0A61)
+
+## TAG-9fdbbf82eb2
+
+**Reported** · tagged passage
+
+0AFY · more-algebra.tex · 36538;36547;36561;36569-36570 · more-algebra-lemma-perfect-to-K-group
+
+*Version*  
+2026-11-29
+
+**Reading or claim**
+
+~~~~text
+N^{a+3} as cokernel of N^{a+1}->M^{a+2}; sum(-1)[M^n]; cone(f) quotient K[1] and subsequent c(K[1]),c(K)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+N^{a+2} as that cokernel; sum(-1)^n[M^n]; cone(f) quotient M[1] and subsequent c(M[1]),c(M)
+~~~~
+
+**Evidence**
+
+~~~~text
+Define N^i=coker(M^{i-1}->M^i), with the endpoint conventions forced by acyclicity. The sequence through M^{a+2} then ends in N^{a+2}. The exponent n is fixed by the definition in line36512; the two-term identity complex R->R in degrees0,1 has Euler class[R]-[R]=0, whereas the printed unexponentiated sum is -2[R], nonzero for a nonzero local R by00JJ. Finally f is explicitly M->L in36557. In each degree the cone is L^i direct-sum M^{i+1}; projection to its second summand has kernel L^i and quotient M^{i+1}, giving 0->L->C(f)->M[1]->0. Substitution in the next equation yields c(L)-c(M). K was the kernel of the preceding separate surjection and is not this cone quotient. The stated Euler-class lemma is unchanged.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 32 · [Original passage or record](https://stacks.math.columbia.edu/tag/0AFY)
+
+## TAG-90d417189d0
+
+**Reported** · tagged passage
+
+0D2I · more-algebra.tex · 816 · more-algebra-lemma-flat-module-over-fibre-product
+
+*Version*  
+2026-11-30
+
+**Reading or claim**
+
+~~~~text
+$L' = (L \otimes_{B'} B) \times_{(L \otimes_{B'} A)} (L \otimes_{B'} A')$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$L' = (L' \otimes_{B'} B) \times_{(L' \otimes_{B'} A)} (L' \otimes_{B'} A')$
+~~~~
+
+**Evidence**
+
+~~~~text
+The immediately preceding quantifier fixes a flat B'-module L'. The proof at884-885 tensors0 to B' to B direct-sum A' to A to0 with that L'. The map l' to (l' tensor1,l' tensor1) identifies L' with the kernel of the difference from (L' tensor B) direct-sum (L' tensor A') to L' tensor A. All three RHS factors therefore use L'. The displayed unprimed L is undeclared at this assertion. Replace those three instances only, keeping the surrounding equivalence and original source bytes.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 42 · [Original passage or record](https://stacks.math.columbia.edu/tag/0D2I)
 
 ## TAG-6d0bcbe2f21
 

@@ -15,9 +15,10 @@ def main():
     parser.add_argument('--status', help='e.g. documented, historical, rejected')
     parser.add_argument('--full', action='store_true', help='show all fields')
     parser.add_argument('--json', action='store_true', help='print JSON Lines')
+    parser.add_argument('--register', action='store_true', help='search earlier reports instead of the catalogue')
     args = parser.parse_args()
     terms = [fold(x) for x in args.terms]
-    folder = pathlib.Path(__file__).resolve().parent/'data'
+    folder = pathlib.Path(__file__).resolve().parent/('registers' if args.register else 'data')
     count = 0
     for p in sorted(folder.glob('*.jsonl')):
         if args.collection and p.stem != args.collection:
@@ -36,7 +37,7 @@ def main():
                 elif args.full:
                     print('\n'.join(f'{k}  {v}' for k,v in rec.items() if v), end='\n\n')
                 else:
-                    print(' · '.join(rec[k] for k in ('id','status','work','locator')))
+                    print(' · '.join(rec.get(k,'') for k in ('id','status','work','locator')))
     if not args.json:
         print(f'{count} matching records')
 

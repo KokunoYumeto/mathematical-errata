@@ -4,7 +4,7 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 reported
+3 reported
 
 ## TAG-27a1bca8ad5
 
@@ -69,3 +69,35 @@ For any positive-dimensional abelian variety, [0] has the whole variety as its f
 OpenAI GPT-6 Astra (ChatGPT Pro mode)
 
 [Source](../../SOURCES.md#src-14dbc76345807f) · row 18 · [Original passage or record](https://stacks.math.columbia.edu/tag/0BFG)
+
+## TAG-d325d2567d0
+
+**Reported** · tagged passage
+
+0BFG · groupoids.tex · 1770-1772 · groupoids-lemma-degree-multiplication-by-d
+
+*Version*  
+2026-11-28
+
+**Reading or claim**
+
+~~~~text
+Let $k$ be a field. Let $A$ be an abelian variety over $k$. Let $[d] : A \to A$ be the multiplication by $d$. Then $[d]$ is finite locally free of degree $d^{2\dim(A)}$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Let $k$ be a field. Let $A$ be an abelian variety over $k$ and let $d \geq 1$ be an integer. Let $[d] : A \to A$ be multiplication by $d$. Then $[d]$ is finite locally free of degree $d^{2\dim(A)}$.
+~~~~
+
+**Evidence**
+
+~~~~text
+The statement does not specify a nonzero or positive multiplication integer. At d=0 on a positive-dimensional abelian variety, [0] is the constant identity-point map and its fibre over that point is the whole positive-dimensional variety, so it is not finite. The neighbouring review03RP explicitly uses n>=1 at1911. The proposed edit makes that intended positive-integer scope explicit; it does not certify the proof of a repaired lemma.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 19 · [Original passage or record](https://stacks.math.columbia.edu/tag/0BFG)

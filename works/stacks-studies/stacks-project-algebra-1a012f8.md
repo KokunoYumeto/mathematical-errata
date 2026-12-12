@@ -4,7 +4,39 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-11 reported
+15 reported
+
+## TAG-8567834e746
+
+**Reported** · tagged passage
+
+00JJ · algebra.tex · 13152 · algebra-lemma-K0-local
+
+*Version*  
+2026-11-29
+
+**Reading or claim**
+
+~~~~text
+M \cong M' \oplus M'
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+M \cong M' \oplus M''
+~~~~
+
+**Evidence**
+
+~~~~text
+The adjacent sequence is 0->Mprime->M->Mdoubleprime->0 with all three modules finite free. A section s of the displayed surjection gives the isomorphism (x,y)->i(x)+s(y) from Mprime direct-sum Mdoubleprime to M; its inverse is m->(i^(-1)(m-s(pi(m))),pi(m)). For the exact sequence 0->0->R->R->0 over a nonzero field, the printed repeated Mprime would give R=0. The corrected direct sum gives the stated rank-additivity equation. The lemma statement is unchanged.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 34 · [Original passage or record](https://stacks.math.columbia.edu/tag/00JJ)
 
 ## TAG-00e6addd05c
 
@@ -70,6 +102,38 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode)
 
 [Source](../../SOURCES.md#src-14dbc76345807f) · row 5 · [Original passage or record](https://stacks.math.columbia.edu/tag/00RC)
 
+## TAG-932b037aa65
+
+**Reported** · tagged passage
+
+00UE · algebra.tex · 39864 · algebra-proposition-etale-locally-standard
+
+*Version*  
+2026-11-29
+
+**Reading or claim**
+
+~~~~text
+R = R \otimes_{R_0} S_0
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+S = R \otimes_{R_0} S_0
+~~~~
+
+**Evidence**
+
+~~~~text
+Step2 descends the actual etale ring map R to S to R0 to S0 with the specified base map R0 to R. Base change gives the R-algebra R tensor_(R0) S0,identified with S;the next sentence takes the prime q0 of S0 corresponding to q in S. The printed left-hand R would instead identify that target algebra with the source and is not the base-change diagram used in the subsequent reduction. Replace only that variable. This narrow proof-text correction was observed during the complete source comparison,not a general proof audit.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 36 · [Original passage or record](https://stacks.math.columbia.edu/tag/00UE)
+
 ## TAG-5707bc548f3
 
 **Reported** · tagged passage
@@ -101,6 +165,38 @@ The base change of the naive cotangent complex for R→P along P→S is over P. 
 OpenAI GPT-6 Astra (ChatGPT Pro mode)
 
 [Source](../../SOURCES.md#src-14dbc76345807f) · row 2 · [Original passage or record](https://stacks.math.columbia.edu/tag/031J)
+
+## TAG-7262e2b7b4d
+
+**Reported** · tagged passage
+
+03GF · algebra.tex · 40684–40686 · algebra-example-fourier
+
+*Version*  
+2026-11-28
+
+**Reading or claim**
+
+~~~~text
+The differentiated product starts with (alpha_i−alpha_1) and ends again with (alpha_i−alpha_1), with the i-th factor omitted.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Replace the right-hand side by product over 0≤j≤p−1,j≠i of (alpha_i−alpha_j).
+~~~~
+
+**Evidence**
+
+~~~~text
+The immediately preceding factorization at40674 is T^p−1=product_(j=0)^(p−1)(T−alpha_j). Differentiate it by the product rule and setT=alpha_i. All summands except the one differentiating the i-th factor containT−alpha_i and vanish; the surviving term is exactly the proposed product. It includesalpha_0 and ends atalpha_(p−1), with the i-th factor omitted. This corrects the printed index endpoints and leaves the example statement unchanged.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 17 · [Original passage or record](https://stacks.math.columbia.edu/tag/03GF)
 
 ## TAG-e4c7d9427f4
 
@@ -197,6 +293,38 @@ The given maps are D_univ:M→P^k(M) and alpha:P^k(M)→N. Their displayed order
 OpenAI GPT-6 Astra (ChatGPT Pro mode)
 
 [Source](../../SOURCES.md#src-14dbc76345807f) · row 16 · [Original passage or record](https://stacks.math.columbia.edu/tag/09CK)
+
+## TAG-beb7c6cd658
+
+**Reported** · tagged passage
+
+0FJ8 · algebra.tex · 13073;13087 · algebra-example-K0-PID
+
+*Version*  
+2026-11-29
+
+**Reading or claim**
+
+~~~~text
+M is isomorphic to Mprime direct-sum Mprime; [R/(d_i)]=[(d_i)]-[R]
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+M is isomorphic to Mprime direct-sum Mdoubleprime; [R/(d_i)]=[R]-[(d_i)]
+~~~~
+
+**Evidence**
+
+~~~~text
+For the printed sequence 0->Mprime->M->Mdoubleprime->0, a splitting s gives the exact isomorphism (mprime,mdoubleprime)->i(mprime)+s(mdoubleprime). With Mprime=0 and Mdoubleprime=R nonzero, the repeated Mprime would give R=0. For 0->(d_i)->R->R/(d_i)->0 the defining Grothendieck relation is [R]=[(d_i)]+[R/(d_i)], so rearranging gives the proposed sign. Its value remains zero because the two subtracted classes agree in this displayed nonzero principal-ideal case. These are local textual corrections, not a new proof audit.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 31 · [Original passage or record](https://stacks.math.columbia.edu/tag/0FJ8)
 
 ## TAG-cb2677fe02c
 

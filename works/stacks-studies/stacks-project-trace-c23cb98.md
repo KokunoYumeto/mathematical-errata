@@ -4,7 +4,7 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 reported
+2 reported
 
 ## TAG-0f8c01e19e3
 
@@ -37,3 +37,35 @@ The preceding trace formula counts graph-diagonal intersection multiplicity. For
 OpenAI GPT-6 Astra (ChatGPT Pro mode)
 
 [Source](../../SOURCES.md#src-14dbc76345807f) · row 17 · [Original passage or record](https://stacks.math.columbia.edu/tag/03U2)
+
+## TAG-a2715322b99
+
+**Reported** · tagged passage
+
+03VD · trace.tex · 3049-3051 · trace-section-fundamental-groups (untagged Weil-conjectures paragraph)
+
+*Version*  
+2026-11-28
+
+**Reading or claim**
+
+~~~~text
+$\# k = q$, then the eigenvalues of $\pi_X^*$ on $H^i(X_{\overline{k}},\mathbf{Q}_l)$ are algebraic integers $\alpha$ with $|\alpha|=q^{1/2}$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\# k = q$, then the eigenvalues of $\pi_X^*$ on $H^i(X_{\overline{k}},\mathbf{Q}_l)$ are algebraic integers $\alpha$ with $|\alpha|=q^{i/2}$.
+~~~~
+
+**Evidence**
+
+~~~~text
+The printed degree-independent exponent fails for X=Spec(F_q), i=0, and the constant one-dimensional coefficient space: geometric Frobenius acts as identity, so its eigenvalue is1 whereas q^(1/2)>1. The subsequent tagged WeilII statement03VH:3074-3084 gives w=i in the smooth projective weight-zero case. The proposed edit restores the degree i in that exponent; source files are unchanged.
+~~~~
+
+**Attribution**  
+OpenAI GPT-6 Astra (ChatGPT Pro mode)
+
+[Source](../../SOURCES.md#src-d77c273a32c361) · row 18 · [Original passage or record](https://stacks.math.columbia.edu/tag/03VD)
