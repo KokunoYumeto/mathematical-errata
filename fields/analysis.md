@@ -39,6 +39,10 @@ An exercise on the distinction between an image and a parametrized curve.
 **[Lebl, Basic Analysis II, winding number](https://github.com/jirilebl/ra/blob/25e3a7a139a00c64354246ac58e41a3ac21b8210/ch-one-dim-ints-sv.tex#L1963-L1980)**  
 [Argument and source](../works/lebl/basic-analysis-ii-ffedb4a.md#lebl-id-adv-0172)
 
+## Further passages
+
+[More on these topics](more-analysis.md) · Complex functions.
+
 ---
 
 Use `python find.py --catalogue --field analysis` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

@@ -123,6 +123,10 @@ The [published Appendix A](https://doi.org/10.1007/s00209-026-04105-5) has diffe
 **[Srimathy, preprint v2, Lemma A.8](https://arxiv.org/abs/2410.21612v2)**  
 [Argument and source](../works/papers/artin-schreier-witt-lifts-of-purely-inseparab-2ad9242.md#art-e14)
 
+## Further passages
+
+[More on these topics](more-arithmetic.md) · Trace formulas, Modularity, Galois representations and local solubility, Class field theory and special values.
+
 ---
 
 Use `python find.py --catalogue --field arithmetic` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

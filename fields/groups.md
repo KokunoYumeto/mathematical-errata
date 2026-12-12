@@ -65,6 +65,10 @@ Remark 4.6 in the same paper points out the real-place obstruction.
 **[Gherman and Moss, Theorem 4.3](https://arxiv.org/abs/2611.08942v1)**  
 [Argument and source](../works/studies/bounds-on-negligible-thresholds-in-group-coho-ea6f34d.md#note-real)
 
+## Further passages
+
+[More on these topics](more-groups.md) · Stabilizers, flags and symmetric functions.
+
 ---
 
 Use `python find.py --catalogue --field groups` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

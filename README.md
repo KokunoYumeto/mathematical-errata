@@ -45,6 +45,10 @@ Within each field we start with changes to what you can conclude or calculate. W
 | [Arithmetic dynamics and Collatz maps](fields/dynamics.md) | [Using a Dirichlet functional equation](fields/dynamics.md#col-clm-0003) | The first coefficient differs by x/2. |
 | [Logic and foundations](fields/logic.md) | [Relativizing Separation](fields/logic.md#olp-1805c0a86d9) | The ordinal 3 is transitive but lacks the required subset of 2. |
 
+## Further passages
+
+[Browse additional mathematical notes by subject](fields/further.md) for hypotheses, calculations and proof steps whose earlier publication has yet to be checked systematically.
+
 ## Reading a record
 
 A counterexample may concern one implication or a single auxiliary claim. Each field note explains the consequence and links to the argument, the exact version and the passage. The [archive](CATALOGUE.md#reading-a-record) also includes typographical and editorial notes, historical corrections, open questions and rejected suggestions. Those stay outside the field guide.

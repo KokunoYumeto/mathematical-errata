@@ -43,6 +43,10 @@ This is the classical distinction between index and nullity. The note applies it
 **[Takesaki, Volume I, Chapter I, exercise 1(f)](https://doi.org/10.1007/978-1-4612-6188-9)**  
 [Argument and source](../works/operators/theory-of-operator-algebras-i-7195682.md#oa-s01)
 
+## Further passages
+
+[More on these topics](more-operators.md) · Singular values and trace inequalities, Operator algebras and group actions.
+
 ---
 
 Use `python find.py --catalogue --field operators` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

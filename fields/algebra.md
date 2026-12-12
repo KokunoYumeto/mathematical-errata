@@ -189,6 +189,10 @@ The square of (x,y) has two different irredundant irreducible decompositions if 
 **[Miller, §2.1](https://arxiv.org/abs/2609.25409v1)**  
 [Argument and source](../works/papers/primary-decompositions-via-exponent-matrices-cc2e846.md#art-e11)
 
+## Further passages
+
+[More on these topics](more-algebra.md) · Integral closure and valuation tests, Modules, completions and graded rings, Field extensions, forms and group schemes, Localizations, monoids and topological modules.
+
 ---
 
 Use `python find.py --catalogue --field algebra` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

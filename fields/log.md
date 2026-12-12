@@ -65,6 +65,10 @@ The [authors’ erratum](../comparisons/author.md) addresses a different issue. 
 **Abramovich, Matsuki and Rashid, Proposition 5.9**  
 [Passage 1](../works/resolution/a-note-on-the-factorization-theorem-of-toric-56e241d.md#res-amr3) · [Passage 2](../works/resolution/a-note-on-the-factorization-theorem-of-toric-56e241d.md#res-amr4) · [Passage 3](../works/resolution/a-note-on-the-factorization-theorem-of-toric-56e241d.md#res-amr5)
 
+## Further passages
+
+[More on these topics](more-log.md) · Log discrepancies and Cartier operators, Subdivisions, characteristic monoids and descent, Reduction to a local model.
+
 ---
 
 Use `python find.py --catalogue --field log` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

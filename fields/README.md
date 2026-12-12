@@ -1,6 +1,6 @@
 # Field guide
 
-[Start with the mathematical questions](../README.md) · [Kinds of problem](types.md) · [Prior notice searches](notices.md) · [Earlier notices](earlier.md)
+[Start with the mathematical questions](../README.md) · [Kinds of problem](types.md) · [Further passages](further.md) · [Prior notice searches](notices.md) · [Earlier notices](earlier.md)
 
 There are 115 questions in 20 fields linked to 138 passage records. Several passages can concern the same question. The guide focuses on changes to statements, proofs or calculations. Routine spelling and typesetting changes are in the [full archive](../CATALOGUE.md).
 

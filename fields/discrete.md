@@ -117,6 +117,10 @@ The [discussion of the formula on Mathematics Stack Exchange](https://math.stack
 **Granville, §1 and Theorem 1**  
 [Argument and source](../works/resolution/binomial-coefficients-modulo-prime-powers-ff60a47.md#res-gv1)
 
+## Further passages
+
+[More on these topics](more-discrete.md) · Carrying out the prime-power calculation, Constructing a regular refinement, Order and orthogonality, Farey maps and modular subgroups.
+
 ---
 
 Use `python find.py --catalogue --field discrete` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

@@ -279,6 +279,10 @@ Ostrowski gives the correction in Mathematische Zeitschrift 39 (1934), p. 283, f
 **Ostrowski, §5, Hilfssatz, p. 197**  
 [Argument and source](../works/resolution/uber-sogenannte-perfekte-korper-a861de3.md#res-ost17)
 
+## Further passages
+
+[More on these topics](more-valuation.md) · Defect, elementary equivalence and relative closure, Extensions, approximation and spherical completeness, Key polynomials and monomialization, Norm estimates, perturbations and tensor products, Power series, Tate algebras and Gauss seminorms, Frobenius, additive polynomials and field norms, Approximation by functions.
+
 ---
 
 Use `python find.py --catalogue --field valuation` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

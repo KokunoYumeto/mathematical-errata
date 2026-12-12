@@ -41,6 +41,10 @@ Use local finiteness for the preperiodic-or-escaping dichotomy. Impose integrali
 **Siegel, The Hydra Map and Numen Formalisms**  
 [Passage 1](../works/collatz/the-hydra-map-and-numen-formalisms-for-collat-bed3eea.md#col-clm-0018) · [Passage 2](../works/collatz/the-hydra-map-and-numen-formalisms-for-collat-bed3eea.md#col-clm-0187) · [Passage 3](../works/collatz/the-hydra-map-and-numen-formalisms-for-collat-bed3eea.md#col-clm-0188) · [Passage 4](../works/collatz/the-hydra-map-and-numen-formalisms-for-collat-bed3eea.md#col-clm-0048)
 
+## Further passages
+
+[More on these topics](more-dynamics.md) · Local heights and counting orbits.
+
 ---
 
 Use `python find.py --catalogue --field dynamics` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

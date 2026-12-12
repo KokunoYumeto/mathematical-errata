@@ -39,6 +39,10 @@ The lemma only needs a small change to its proof.
 **[Bastl et al., Lemma 6.2](https://doi.org/10.2140/agt.2026.26.3017)**  
 [Argument and source](../works/studies/algorithms-in-4-manifold-topology-2309039.md#note-pivot)
 
+## Further passages
+
+[More on these topics](more-topology.md) · Transformation groups and manifolds.
+
 ---
 
 Use `python find.py --catalogue --field topology` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

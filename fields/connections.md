@@ -117,6 +117,10 @@ The distinction is classical for irregular connections.
 **[Xu, Proposition 5](https://arxiv.org/abs/2507.22056v1)**  
 [Argument and source](../works/studies/p-integrability-81a8a95.md#note-regular)
 
+## Further passages
+
+[More on these topics](more-connections.md) · Curvature, brackets and changes of trivialization, Monodromy and differential equations.
+
 ---
 
 Use `python find.py --catalogue --field connections` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

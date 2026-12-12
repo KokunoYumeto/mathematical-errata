@@ -28,6 +28,10 @@ The ordinary p-stabilization of E₄ has slope zero and nonzero constant term. C
 **[Bringmann, Guerzhoy, Kane, Mertens and Rolen, Proposition 2.4](https://arxiv.org/abs/2606.14020v1)**  
 [Argument and source](../works/studies/on-u-p-congruences-for-meromorphic-modular-fo-99a2497.md#note-slope) · [Prior notice search](notices.md#note-slope)
 
+## Further passages
+
+[More on these topics](more-modular.md) · Hecke characters, L-functions and zeta functions, Congruences and sieves.
+
 ---
 
 Use `python find.py --catalogue --field modular` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

@@ -99,6 +99,10 @@ In a six-chart affine localization atlas the primitive degree-two cocycle has a 
 **[Flores, Lorscheid and Szczesny, Theorem A](https://arxiv.org/abs/1511.06875v1)**  
 [Argument and source](../works/papers/cech-cohomology-over-mathbb-f-1-2-0ac771e.md#art-01)
 
+## Further passages
+
+[More on these topics](more-geometry.md) · Pulling back modifications, Inertia and étale neighbourhoods.
+
 ---
 
 Use `python find.py --catalogue --field geometry` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

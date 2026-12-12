@@ -26,6 +26,10 @@ For boundary value one on the unit ball use the lift 2−‖x‖². One sign giv
 **[Vessella, equation (4.3.11) and following definition](https://arxiv.org/abs/2305.04765v1)**  
 [Argument and source](../works/papers/notes-on-unique-continuation-properties-for-p-06170b7.md#art-5208ea12760) · [Prior notice search](notices.md#art-5208ea12760)
 
+## Further passages
+
+[More on these topics](more-pde.md) · Boundary projections and resolvents.
+
 ---
 
 Use `python find.py --catalogue --field pde` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

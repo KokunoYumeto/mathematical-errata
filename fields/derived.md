@@ -119,6 +119,10 @@ A question about the proof, with no counterexample to the comparison theorem.
 **[Ertl and Sprang, Theorem 6](https://doi.org/10.1090/bproc/38)**  
 [Argument and source](../works/studies/integral-comparison-of-monskywashnitzer-and-o-792d71f.md#note-lifts)
 
+## Further passages
+
+[More on these topics](more-derived.md) · Actions and filtrations on divided powers, Homotopy limits and differential operators.
+
 ---
 
 Use `python find.py --catalogue --field derived` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.
