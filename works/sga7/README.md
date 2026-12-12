@@ -1,0 +1,10 @@
+# SGA 7 · Groupes de monodromie en géométrie algébrique
+
+[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/sga7.jsonl)
+
+Select a work or section. Each entry gives the reviewed reading, the disposition and the available evidence.
+
+| Work or section | Author | Entries |
+| --- | --- | ---: |
+| [SGA 7I · Groupes de monodromie en géométrie algébrique I](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069.md) | Alexander Grothendieck, with Michel Raynaud and Dock Sang Rim | [1–120](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069.md), [121–240](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069-2.md), [241–360](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069-3.md), [361–480](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069-4.md), [481–600](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069-5.md), [601–720](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069-6.md), [721–840](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069-7.md), [841–960](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069-8.md), [961–1080](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069-9.md), [1081–1148](sga-7i-groupes-de-monodromie-en-geometrie-alg-1f11069-10.md) |
+| [SGA 7II · Groupes de monodromie en géométrie algébrique II](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6.md) | Pierre Deligne, Nicholas Katz and collaborators | [1–120](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6.md), [121–240](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6-2.md), [241–360](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6-3.md), [361–480](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6-4.md), [481–600](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6-5.md), [601–720](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6-6.md), [721–840](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6-7.md), [841–960](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6-8.md), [961–1080](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6-9.md), [1081–1133](sga-7ii-groupes-de-monodromie-en-geometrie-al-579cec6-10.md) |

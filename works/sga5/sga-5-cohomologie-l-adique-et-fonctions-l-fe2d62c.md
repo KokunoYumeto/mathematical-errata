@@ -1443,7 +1443,7 @@ Exposé III B — \*Calculs de termes locaux\* (Illusie), scan p138–203 (trace
 *Version*  
 Lecture Notes in Mathematics 589
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1462,7 +1462,7 @@ Exposé III B — \*Calculs de termes locaux\* (Illusie), scan p138–203 (trace
 *Version*  
 Lecture Notes in Mathematics 589
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1600,7 +1600,7 @@ Exposé VII — \*Cohomologie de quelques schémas classiques &amp; classes de C
 *Version*  
 Lecture Notes in Mathematics 589
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 

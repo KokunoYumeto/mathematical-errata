@@ -34,7 +34,7 @@ There is no \(N\) in the hypotheses. Even if one allows a second definable norma
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-fibre-nilpotence
+Used in the resolution argument · prop:c3-fibre-nilpotence
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

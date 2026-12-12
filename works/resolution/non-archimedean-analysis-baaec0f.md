@@ -34,7 +34,7 @@ Take \(a_0=-1,\ a_1=1\) with all later coefficients zero. The displayed tests ho
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-residue-root-count
+Used in the resolution argument · lem:c2-residue-root-count
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ With one variable and \(g=X\) this gives \(\varepsilon=0\). For any \(\pi\) with
 ~~~~
 
 **Scope**  
-Use in the proof: prop:exists-weierstrass-fact
+Used in the resolution argument · prop:exists-weierstrass-fact
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

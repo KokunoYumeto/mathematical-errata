@@ -34,7 +34,7 @@ For \(R=\mathbf F_2[t]_{(t)}\) and \(e=1\), the basis \(1,t\) over \(R^2\) gives
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Set \(Q=p^e\). Every strictly smaller nonzero power ideal also maps into \(\varp
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ For \(R=\mathbf F_3[t]_{(t)}\), \(\varpi=t\), \(v=\operatorname{ord}_t\) and \(\
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Over \(k=\overline{\mathbf F}_p\), put \(x=t,\ y=b(t)\) in \(k((t))\), choosing 
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ Let \(X=\mathbb A^1_k\) over algebraically closed \(k\) of characteristic \(p\),
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -209,7 +209,7 @@ Even over algebraically closed \(k\), take \(X=Y=\mathbb A_k^2,\ \Delta=0,\ D=(x
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -244,7 +244,7 @@ Local generators are defined only up to units. Even for the identity model with 
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -279,7 +279,7 @@ Let \(R=\mathbf F_2[t]_{(t)}\), \(\mathfrak p=(0)\), \(\zeta=\operatorname{ord}_
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-frobenius
+Used in the resolution argument · cor:c6-frobenius
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -314,7 +314,7 @@ On \(L=\mathbf F_2(t)\) with \(v=\operatorname{ord}_t\), take \(\psi(a^2+tb^2)=a
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-frobenius
+Used in the resolution argument · cor:c6-frobenius
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -349,7 +349,7 @@ Take \(L=\mathbf F_2(t),\ v=\operatorname{ord}_t,\ \psi(a^2+tb^2)=a,\ n=2,\ f=t\
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-frobenius
+Used in the resolution argument · cor:c6-frobenius
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -384,7 +384,7 @@ In \(k[[x_1,\ldots,x_n]]\) with \(k\) perfect of characteristic \(p\) and \(n>0\
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -419,7 +419,7 @@ The choice is impossible at \(+\infty\). On \(\mathbb A^2_k\), \(k=\overline{\ma
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -454,7 +454,7 @@ Take a smooth affine line in characteristic three, \(\Delta=0,\ K_X=0,\ D=[0],\ 
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-local-discrepancy
+Used in the resolution argument · cor:c6-local-discrepancy
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

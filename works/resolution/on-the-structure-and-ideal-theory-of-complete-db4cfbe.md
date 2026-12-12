@@ -34,7 +34,7 @@ Raising a rational expression with coefficients in \(P\) to its \(p\)-th power s
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-gauss-vector
+Used in the resolution argument · thm:c3-gauss-vector
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
@@ -69,7 +69,7 @@ Fields are admitted as local rings with maximal ideal zero. Take the whole compl
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-gauss-vector
+Used in the resolution argument · thm:c3-gauss-vector
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.

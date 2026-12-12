@@ -34,7 +34,7 @@ The degree over \(K\) is one. For example take complex conjugation on \(K=\mathb
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-intersection-pairs
+Used in the resolution argument · thm:c3-intersection-pairs
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The lifts are in \(A_m[T]\) and reduce to \(g_n,h_n\) at the earlier level. It i
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-fraction-pair
+Used in the resolution argument · thm:c7-fraction-pair
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ The trivial group satisfies both hypotheses for every \(n\ge1\), but then \(r=0\
 ~~~~
 
 **Scope**  
-Use in the proof: lem:root-of-unity-avg
+Used in the resolution argument · lem:root-of-unity-avg
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

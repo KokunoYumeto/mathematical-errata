@@ -34,7 +34,7 @@ Adding \(x^3\) to the generator \(x^2\) changes the additive semigroup. Even usi
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-germ-common
+Used in the resolution argument · thm:c3-germ-common
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ There are \(n-m\) transverse variables, and the next formula itself uses \(x_n+c
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-germ-common
+Used in the resolution argument · thm:c3-germ-common
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ The term with zero boundary multi-index has constant character \(1\), outside th
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-germ-common
+Used in the resolution argument · thm:c3-germ-common
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

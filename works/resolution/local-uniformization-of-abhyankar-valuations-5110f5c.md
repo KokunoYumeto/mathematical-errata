@@ -34,7 +34,7 @@ Take \(K=k(t)\), the \(t\)-adic valuation, \(R=k[t]_{(t)}\), and \(I=0\). This i
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-translation-of-stabilization
+Used in the resolution argument · thm:c3-translation-of-stabilization
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

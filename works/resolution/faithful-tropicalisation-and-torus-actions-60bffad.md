@@ -34,7 +34,7 @@ The exponent of target coordinate \(i\) is \(a_i\), hence row \(i\) of the matri
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-retract
+Used in the resolution argument · thm:c7-retract
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

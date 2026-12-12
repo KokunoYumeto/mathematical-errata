@@ -34,7 +34,7 @@ The coefficient \(x\) is outside \(L\). The expression does not define a polynom
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-SIMPLE-RADICIAL-FIBRATION
+Used in the resolution argument · PFF-SIMPLE-RADICIAL-FIBRATION
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.

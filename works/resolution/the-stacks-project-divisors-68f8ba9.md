@@ -34,7 +34,7 @@ The printed link to Tag \texttt{01OG} gives the scheme definition by relative pr
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-mc-product-model
+Used in the resolution argument · lem:c3-mc-product-model
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

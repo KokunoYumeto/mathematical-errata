@@ -34,7 +34,7 @@ Definition~10.120.1 does not exclude zero for associates. For \(x=y=f=g=0\) over
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-smooth-nodes
+Used in the resolution argument · thm:c7-smooth-nodes
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ In \(R=k[[t]]\), take \(f=tT\) and \((g_0,h_0)=(0,1)\). The factors generate the
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-window-cover
+Used in the resolution argument · lem:c7-window-cover
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Take \(R=\mathbf Z,\ S=\mathbf Z[\sqrt{2}],\ \mathfrak p=(0),\ \mathfrak q^{\pri
 ~~~~
 
 **Scope**  
-Use in the proof: thm:subst-cut-not-isolated
+Used in the resolution argument · thm:subst-cut-not-isolated
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ For \(g=1\) and \(Q=T-1\) in characteristic zero this would give \(1=-1\).
 ~~~~
 
 **Scope**  
-Use in the proof: thm:subst-cut-not-isolated
+Used in the resolution argument · thm:subst-cut-not-isolated
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ Take \(R=S=k\) a field and \(P=k[T]\to k\) at \(T=0\). The conormal sequence for
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-smooth-nodes
+Used in the resolution argument · thm:c7-smooth-nodes
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -209,7 +209,7 @@ The codomain of \(g\) is \(T\), whereas \(j\circ j^\prime\) has domain \(T^\prim
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-diagonal
+Used in the resolution argument · thm:c7-diagonal
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -244,7 +244,7 @@ For \(k=\mathbf F_2\) and \(V=ke\), the tensor square has basis \(e\otimes e\), 
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c7-diagonal-local
+Used in the resolution argument · cor:c7-diagonal-local
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

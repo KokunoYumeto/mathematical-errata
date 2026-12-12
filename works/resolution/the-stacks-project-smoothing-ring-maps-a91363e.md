@@ -34,7 +34,7 @@ Only \(d_1,\ldots,d_M\), generators of \(\mathfrak m^N\), have been chosen. The 
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-ordinary-contraction
+Used in the resolution argument · lem:c3-ordinary-contraction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

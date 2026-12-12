@@ -34,7 +34,7 @@ For \(f=X^2-1\), \(a=4\), \(\alpha=1\) over \(\mathbf Q_3\), \(|f(4)|_3=1/3<|8|_
 ~~~~
 
 **Scope**  
-Use in the proof: eq:pd-final-gauss
+Used in the resolution argument · eq:pd-final-gauss
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.

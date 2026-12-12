@@ -34,7 +34,7 @@ The expression on the right takes a component of the source stalk. For example, 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-q-log
+Used in the resolution argument · thm:c3-q-log
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

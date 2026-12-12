@@ -34,7 +34,7 @@ Over algebraically closed \(k\) of characteristic zero let \(A=k[x,z,w]\), \(K=\
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c5-fol-chart-model
+Used in the resolution argument · prop:c5-fol-chart-model
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Take \(A=k[t]\), \(V=O_y=k[t]_{(t)}\), the same polynomial ring for the old repr
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-fol-place
+Used in the resolution argument · thm:c5-fol-place
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Choose \(p_s\) of value \(s\) and let \(\delta=p_s^{-1} D_g\). Then \(|\delta f|
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-fol-split
+Used in the resolution argument · thm:c5-fol-split
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
@@ -139,7 +139,7 @@ Over any characteristic-zero \(k\), inside \(k((x))\) put \(y=\sum_{n\ge1}x^{n!}
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-dense-curve
+Used in the resolution argument · thm:c5-dense-curve
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -174,7 +174,7 @@ Take characteristic zero, \(a=x\sqrt{1+x}\) with constant term \(1\) in the squa
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c5-fol-real
+Used in the resolution argument · lem:c5-fol-real
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ Let \(K=\mathbf F_p(s,t)\) for independent \(s,t\), with fields \(K^p(t)\) and \
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-unfolded-obstruction
+Used in the resolution argument · prop:c6-unfolded-obstruction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The argument has independent input lengths \(n,m\) and no such \(d\). For \(n=1,
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-unfolded-obstruction
+Used in the resolution argument · prop:c6-unfolded-obstruction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

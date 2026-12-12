@@ -34,7 +34,7 @@ For \(A=K[X_1,\ldots,X_n]\), \(m=1\), the dimension is \(\binom{\lfloor r\rfloor
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-IMMEDIATE
+Used in the resolution argument · PFF-IMMEDIATE
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ For \(L=K(X_1,X_2)\) every \(X_1(X_2/X_1)^j\), \(j\ge0\), has pole order one. A 
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-IMMEDIATE
+Used in the resolution argument · PFF-IMMEDIATE
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

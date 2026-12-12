@@ -34,7 +34,7 @@ Take \(K\) trivially valued, two value variables \(x_1,x_2\) and no residue vari
 ~~~~
 
 **Scope**  
-Use in the proof: thm:pcr-level
+Used in the resolution argument · thm:pcr-level
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

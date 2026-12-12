@@ -34,7 +34,7 @@ Take \(A=\mathbf F_p[t,t^{-1}]\), \(B=\{t\}\). Grouping Laurent exponents modulo
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c7-absolute-saturation
+Used in the resolution argument · prop:c7-absolute-saturation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ For odd \(p\), let \(A=\mathbf F_p[t]\), \(B=\{t\}\), \(u=t-1\), \(\mathfrak q=(
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c7-absolute-saturation
+Used in the resolution argument · prop:c7-absolute-saturation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Fix \(n\ge1\), \(m=n+1\), \(k=\mathbf F_p\). Glue \(U=\mathrm{Spec}\,k[x,x^{-1},
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c7-absolute-saturation
+Used in the resolution argument · prop:c7-absolute-saturation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

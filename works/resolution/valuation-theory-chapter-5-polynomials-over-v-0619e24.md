@@ -34,7 +34,7 @@ The display has only one equality. It says that the sum of these terms has the v
 ~~~~
 
 **Scope**  
-Use in the proof: lem:hahn-residue-gauss
+Used in the resolution argument · lem:hahn-residue-gauss
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Take \(K=\mathbf Q((t))\), \(vt=1\), no new independent values and one variable 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-gauss-values
+Used in the resolution argument · thm:c7-gauss-values
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ The polynomial \(X(X-1)\) has two simple roots of distinct values, \(+\infty\) a
 ~~~~
 
 **Scope**  
-Use in the proof: lem:ffa-hasse
+Used in the resolution argument · lem:ffa-hasse
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Over \(\mathbf F_p((t))\) with \(vt=1\), the Gauss value of \(1+tX\) is \(0\), w
 ~~~~
 
 **Scope**  
-Use in the proof: lem:ffa-hasse
+Used in the resolution argument · lem:ffa-hasse
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ Over \(\mathbf Q_p\), \(v(p)=1\), let \(f=p^{-1}(X-1)\). The upper bound would g
 ~~~~
 
 **Scope**  
-Use in the proof: lem:ffa-hasse
+Used in the resolution argument · lem:ffa-hasse
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ The theorem concerns the absolute value of the given field \(K\), with no distin
 ~~~~
 
 **Scope**  
-Use in the proof: ffb:c8
+Used in the resolution argument · ffb:c8
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

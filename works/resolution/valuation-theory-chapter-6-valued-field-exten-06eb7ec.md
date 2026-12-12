@@ -34,7 +34,7 @@ Take \(\Gamma=\{0\}\) and \(k=\mathbf F_p\). The trivial group cannot contain \(
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-gauss-values
+Used in the resolution argument · thm:c7-gauss-values
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Lemma~6.39 requires \(vc<0\) and \(v(a^p-a-c)\ge0\). If \(a^p=c\) and \(vc<0\), 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-gauss-values
+Used in the resolution argument · thm:c7-gauss-values
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Take \(K=\mathbf F_p(t)^{\mathrm{sep}}\) with the trivial valuation. It is separ
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-gauss-values
+Used in the resolution argument · thm:c7-gauss-values
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Take \(K=\mathbf Q_p\), \(v(p)=1\), \(\Gamma=p^{-1}\mathbf Z\) and \(k=\mathbf F
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-gauss-values
+Used in the resolution argument · thm:c7-gauss-values
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ Over \(\mathbf Q_2\) the residue characteristic is \(2\). With \(c=-1/4\), one g
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-gauss-values
+Used in the resolution argument · thm:c7-gauss-values
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

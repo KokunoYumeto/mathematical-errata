@@ -34,7 +34,7 @@ Take the ordinary Gauss valuation \(\nu\) over \(\mathbf Q_3\) and its Gauss ext
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

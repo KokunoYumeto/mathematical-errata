@@ -34,7 +34,7 @@ Here \(0<\tau<1\). For \(c_{i+1}=\tau\ell_i\), \(\ell_i\ge c_i\) and \(c_{i+1}>\
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-order-drop
+Used in the resolution argument · thm:c3-order-drop
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The proof uses a log blowup on a log regular open. Take torus rank zero, \(X=U=X
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c7-seeing
+Used in the resolution argument · prop:c7-seeing
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ A log function in \S11.5 has the form \(\log|I|/d\) for a stable admissible idea
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-fill
+Used in the resolution argument · thm:c3-fill
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Take \(X=W_a=\mathbf A^1_{\mathbf Z_p}\) with coordinate \(h\), boundary \((p)\)
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-enlarged-ratio
+Used in the resolution argument · lem:c3-enlarged-ratio
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ Take \(p=2,\ k=\mathbf F_2(s)^{\mathrm{perf}}\) and the valuation ring \(O^\flat
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-mc-roots
+Used in the resolution argument · lem:c3-mc-roots
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -209,7 +209,7 @@ Over \(\Lambda=\mathbf Z_p[[t]]\) take the rank-zero frame \(\operatorname{Spec}
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-mc-representative
+Used in the resolution argument · lem:c3-mc-representative
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -244,7 +244,7 @@ Over a perfect field of characteristic \(p\), take \(k[x,y]\) with weights \(1,0
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c7-two-tests
+Used in the resolution argument · prop:c7-two-tests
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -279,7 +279,7 @@ At zero shift such a product for nonempty index set and positive exponents gives
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-mc-sup
+Used in the resolution argument · lem:c3-mc-sup
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -314,7 +314,7 @@ For a field \(R=k\), \(J=0\), \(g=1\), the indicated valuations do not exist and
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-mc-links
+Used in the resolution argument · thm:c3-mc-links
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ Let \(R=k[X]_{(X)}\) over a field \(k\). Its maximal ideal \((X)\) is principal.
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c7-diagonal-local
+Used in the resolution argument · cor:c7-diagonal-local
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

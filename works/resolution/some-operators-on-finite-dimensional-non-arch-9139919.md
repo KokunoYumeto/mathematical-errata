@@ -34,7 +34,7 @@ In \(K^3\) with the maximum norm, the two nonzero coordinates of the vectors \(e
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-action-approximation
+Used in the resolution argument · lem:c3-action-approximation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.
@@ -69,7 +69,7 @@ Take \(K=\mathbf Q_2\), \(E=K^2\) with \(\|(x,y)\|=\sqrt2\max(|x|_2,|y|_2)\), \(
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-action-approximation
+Used in the resolution argument · lem:c3-action-approximation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra.
@@ -104,7 +104,7 @@ Put \(t=|\pi|\in(0,1)\). In the maximum norm let \(u=(1,0,0)\), \(v=(1,\pi,0)\),
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-action-approximation
+Used in the resolution argument · lem:c3-action-approximation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.
@@ -139,7 +139,7 @@ Each successive distance bound controls the norm of the last vector and the prec
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-action-approximation
+Used in the resolution argument · lem:c3-action-approximation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.

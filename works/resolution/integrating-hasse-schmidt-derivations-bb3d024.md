@@ -34,7 +34,7 @@ Use \(R=k=\mathbf F_p\) and the trivial truncated additive action, with \(\parti
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-formal-curve
+Used in the resolution argument · thm:c3-formal-curve
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ By \((*)\), \(\partial_1(x)=1\). The element \(y\) lies in the constant field \(
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-formal-kernel
+Used in the resolution argument · lem:c3-formal-kernel
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Take \(m=1\) and \(f(v,w)=v\). It lies in \((v,w)\), satisfies \(f^p=0\) and is 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-formal-curve
+Used in the resolution argument · thm:c3-formal-curve
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Use \(R=\mathbf F_3[t]\) with the additive translation \(t\mapsto t+X\) truncate
 ~~~~
 
 **Scope**  
-Use in the proof: lem:outer-toric-coefficients
+Used in the resolution argument · lem:outer-toric-coefficients
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ The two vectors are in \(K+aK\subset F\). The argument uses \(\widetilde F=\wide
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-terminal-column
+Used in the resolution argument · prop:c6-terminal-column
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

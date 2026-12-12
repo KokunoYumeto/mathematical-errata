@@ -34,7 +34,7 @@ The variable \(f\) has not been supplied. Even setting \(f=g=x^2\) and \(h=y^2\)
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-generic-words
+Used in the resolution argument · lem:c3-generic-words
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

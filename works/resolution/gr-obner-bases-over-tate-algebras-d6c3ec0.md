@@ -34,7 +34,7 @@ For \(m=1\) and \(f=h_1=1\) the first cancellation sets \(f=0\) exactly. The nex
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-APPROX
+Used in the resolution argument · PFF-APPROX
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.
@@ -69,7 +69,7 @@ For \(f=1\) and the single input \(h_1=0\), the test would ask if \(\operatornam
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-APPROX
+Used in the resolution argument · PFF-APPROX
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra.
@@ -104,7 +104,7 @@ Only the selected divisor is known to divide the current leading term. To preser
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-APPROX
+Used in the resolution argument · PFF-APPROX
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.
@@ -139,7 +139,7 @@ The first index of \(q_{m,j}\) selects the divisor and \(j\) counts the steps. T
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-APPROX
+Used in the resolution argument · PFF-APPROX
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.

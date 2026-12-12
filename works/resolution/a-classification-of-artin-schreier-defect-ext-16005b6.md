@@ -34,7 +34,7 @@ The lower set requires first coordinate at most \(-1\).
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-normalized-frobenius-distance
+Used in the resolution argument · lem:c2-normalized-frobenius-distance
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ For \(K=\mathbf F_3((t))\), \(v(t)=1\), \(z=t^{1/2}\), \(y=t^{3/2}\), the inters
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-normalized-frobenius-distance
+Used in the resolution argument · lem:c2-normalized-frobenius-distance
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ For \(K=\mathbf F_2((t))\), \(v(t)=1\), \(z=t^{1/2}\) the purely inseparable deg
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-normalized-frobenius-distance
+Used in the resolution argument · lem:c2-normalized-frobenius-distance
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Lemma~2.17(1) gives the first comparison for centres of the first argument. The 
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-normalized-frobenius-distance
+Used in the resolution argument · lem:c2-normalized-frobenius-distance
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ In \(K=\mathbf F_p((t))\), \(vt=1\), take \(z\) of value zero with residue outsi
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-exchange-scale
+Used in the resolution argument · lem:c2-exchange-scale
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -209,7 +209,7 @@ In the correction take independent \(t,x,y\) over \(\mathbf F_p\), \(s=x^p+ty^p,
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-d03-core
+Used in the resolution argument · prop:c6-d03-core
 
 **Attribution**
 
@@ -247,7 +247,7 @@ If \(S\ne\varnothing\), the lower set is empty and its complement is all of \(S\
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-normalized-frobenius-distance
+Used in the resolution argument · lem:c2-normalized-frobenius-distance
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

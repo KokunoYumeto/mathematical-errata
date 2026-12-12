@@ -34,7 +34,7 @@ For \(f=1\) and \(A=\varnothing\), the cardinality is zero, equal to the degree.
 ~~~~
 
 **Scope**  
-Use in the proof: cor:additive-echelon
+Used in the resolution argument · cor:additive-echelon
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

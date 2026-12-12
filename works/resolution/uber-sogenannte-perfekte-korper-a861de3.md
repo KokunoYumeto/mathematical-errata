@@ -34,7 +34,7 @@ Take \(K=\mathbf Q_3\), \(f=X^2+1\) and \(E=K(i)\). The reduction of \(f\) has n
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-d06-finite
+Used in the resolution argument · lem:c3-d06-finite
 
 **Attribution**
 

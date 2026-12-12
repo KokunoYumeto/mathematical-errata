@@ -34,7 +34,7 @@ The inverse has domain \(\iota K(T)\), which need not even contain the source. E
 ~~~~
 
 **Scope**  
-Use in the proof: lem:hahn-maximal-values
+Used in the resolution argument · lem:hahn-maximal-values
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ For the \(t\)-adic valuation on \(K(t)\) trivial on \(K\), \(T=\{t\}\) satisfies
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-gauss-values
+Used in the resolution argument · thm:c7-gauss-values
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

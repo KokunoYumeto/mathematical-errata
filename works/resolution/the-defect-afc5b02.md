@@ -34,7 +34,7 @@ Take a Laurent series \(a\) transcendental over \(\mathbf F_p(t)\). Such a serie
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c3-attained-over-extension
+Used in the resolution argument · cor:c3-attained-over-extension
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ For \(a=1,2\), inside a valued algebraic closure of \(\mathbf Q_3\) take the uni
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-immediate-basis
+Used in the resolution argument · lem:c3-immediate-basis
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ In the paper \(vK\) is the ordered additive value group and \(Kv\) the residue f
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-immediate-basis
+Used in the resolution argument · lem:c3-immediate-basis
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

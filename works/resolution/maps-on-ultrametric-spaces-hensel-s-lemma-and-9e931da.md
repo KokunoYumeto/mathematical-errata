@@ -34,7 +34,7 @@ Over the spherically complete field \(\mathbf F_p((t))\), take \(n=1,\ b=0,\ f(X
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c3-disc-det
+Used in the resolution argument · cor:c3-disc-det
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The conjugates are nearby by henselianity. Membership in \(L\) has not yet been 
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c3-disc-det
+Used in the resolution argument · cor:c3-disc-det
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ The printed Jacobian has no determinant. Even repairing its size alone, with \(m
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c3-disc-det
+Used in the resolution argument · cor:c3-disc-det
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ The second printed interval is empty. The binary fraction \(0.10\) equals \(1/2\
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-flat-range
+Used in the resolution argument · prop:c6-flat-range
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ For \(S=\{0\}\) the sole radius is zero. Even the identity would require \(0<\al
 ~~~~
 
 **Scope**  
-Use in the proof: prop:research-endpoint-translation
+Used in the resolution argument · prop:research-endpoint-translation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ No separate \(k\) is specified. For the uniqueness assertion it matters that the
 ~~~~
 
 **Scope**  
-Use in the proof: prop:research-endpoint-translation
+Used in the resolution argument · prop:research-endpoint-translation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ At \(x=0\) both inequalities read \(0<0\), including for identical embeddings.
 ~~~~
 
 **Scope**  
-Use in the proof: prop:research-endpoint-translation
+Used in the resolution argument · prop:research-endpoint-translation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Let \(K=\mathbf F_p((u))\), \(0<|u|<\alpha<1\), and \(L\) the completion of \(K(
 ~~~~
 
 **Scope**  
-Use in the proof: prop:research-endpoint-translation
+Used in the resolution argument · prop:research-endpoint-translation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ With \(K=\mathbf F_3((t))\), \(v(t)=1\), \(z=t^{1/2}\), \(y=t^{3/2}\), one has \
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-normalized-frobenius-distance
+Used in the resolution argument · lem:c2-normalized-frobenius-distance
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ At \(c=0\), \(vc=+\infty\) is outside the ordered group acting on cuts by transl
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-normalized-frobenius-distance
+Used in the resolution argument · lem:c2-normalized-frobenius-distance
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ In the example \(z=t^{1/2}\), \(y=t^{3/2}\) over \(\mathbf F_3((t))\), the modif
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-normalized-frobenius-distance
+Used in the resolution argument · lem:c2-normalized-frobenius-distance
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

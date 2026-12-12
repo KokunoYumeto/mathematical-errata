@@ -34,7 +34,7 @@ The displayed Taylor series has constant term zero. Its linear coefficient is no
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c4-lc-common
+Used in the resolution argument · prop:c4-lc-common
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ At \(r=2\) the factor would be \(4012009\) instead of \(4006\). This contradicts
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c4-lc-common
+Used in the resolution argument · prop:c4-lc-common
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ The local ring is \(O\) as in \S5.1, p.~24. The 8 December PDF, p.~28, uses an i
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c4-lc-selected
+Used in the resolution argument · prop:c4-lc-selected
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -139,7 +139,7 @@ In \(K[[z,x]]\) take the prime \((x^2-z)\). The quotient is \(K[[x]]\), finite o
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c4-lc-zero
+Used in the resolution argument · prop:c4-lc-zero
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ Let \(D=k[[t]]\), \(e_1=t^2\), over an infinite field of permitted positive char
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-opt-all
+Used in the resolution argument · thm:c5-opt-all
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

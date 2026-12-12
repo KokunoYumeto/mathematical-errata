@@ -34,7 +34,7 @@ If the zero ordered group is allowed, take a trivially valued field \(K\) and \(
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Let \(\mu=v_{0,0}\) over \(\mathbf Q_3\), \(v(3)=1\). The root \(1/3\) lies outs
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ The initial coefficient belongs to the graded algebra. The set of key polynomial
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ For \(f=x\) and \(a=b=c=0,\ \delta=0\) over \(\mathbf Q_3\), one has \(c\in B^\c
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ Over \(\mathbf Q_3\), \(v(3)=1\), take \(\mu=v_{0,0}\) and \(\eta=v_{0,1}\) rest
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -209,7 +209,7 @@ The pair supplied by the lemma is \(\mu,\eta\). There is no \(\nu\) in its hypot
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -244,7 +244,7 @@ Work over \(\mathbf Q_3\) with \(\Gamma=\mathbf Q\), \(\Lambda=\mathbf R\) and \
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -279,7 +279,7 @@ On p.~6 the function \(\epsilon_\mu\) is defined for nonconstant polynomials. Fo
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -314,7 +314,7 @@ Use \(K=\mathbf Q_3\) with \(v(3)=1\), \(\Gamma=\mathbf Q\) embedded as the seco
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -349,7 +349,7 @@ Over \(\mathbf Q_3\) let \(\mu=v_{0,0}\) and \(\eta=v_{0,1}\) on ground polynomi
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-disc-degree
+Used in the resolution argument · lem:c7-disc-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

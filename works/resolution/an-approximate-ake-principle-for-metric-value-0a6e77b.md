@@ -34,7 +34,7 @@ Take a free ultrafilter on the positive integers and the complete fields \(K_i=\
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-MAX
+Used in the resolution argument · PFF-MAX
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ For the constant representatives \(x=y=1\) both residues are one, yet the printe
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-MAX
+Used in the resolution argument · PFF-MAX
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.

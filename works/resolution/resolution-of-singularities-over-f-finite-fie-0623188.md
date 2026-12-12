@@ -34,7 +34,7 @@ Let \(k=\mathbf F_p(z)\), \(A=k[x,y]\), \(K=k(x,y)\), \(S=\mathbf F_p[x,y,(x+y)z
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-hf-field
+Used in the resolution argument · thm:c5-hf-field
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Let \(R=S=\mathbf F_p[[y]]\), \(A_0=\mathbf F_p\), \(b_0=1\), and take empty tup
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-hf-field
+Used in the resolution argument · thm:c5-hf-field
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
@@ -104,7 +104,7 @@ These are defined before the twist. For the logarithmic coordinate law, \(a'=1+w
 ~~~~
 
 **Scope**  
-Use in the proof: prop:ffa-exchange
+Used in the resolution argument · prop:ffa-exchange
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ The weak test on \(t^{j-1}f^{[j]}(a)/f^{\prime}(a)\) does not give division by \
 ~~~~
 
 **Scope**  
-Use in the proof: thm:prop14-14-A
+Used in the resolution argument · thm:prop14-14-A
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ The list runs over arrows and tests the source parameters. The terminal chart ne
 ~~~~
 
 **Scope**  
-Use in the proof: lem:max-ideal-div-z
+Used in the resolution argument · lem:max-ideal-div-z
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -209,7 +209,7 @@ For \(1+Y\) truncated at degree zero and \(0<|u|<1\), both satisfy the coefficie
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c2-rouche
+Used in the resolution argument · prop:c2-rouche
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -244,7 +244,7 @@ Take \(K=\mathbf F_p\), \(S=\mathbb Z/p^2\mathbb Z\), \(\mathfrak n=(p)\), with 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c2-full-chart-steps
+Used in the resolution argument · thm:c2-full-chart-steps
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -279,7 +279,7 @@ Use an uncountable algebraically closed coefficient field of characteristic two,
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-ordinary-contraction
+Used in the resolution argument · lem:c3-ordinary-contraction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

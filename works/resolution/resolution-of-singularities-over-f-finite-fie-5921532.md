@@ -34,7 +34,7 @@ The identity of \(\operatorname{Spec}k[x]=\operatorname{Spec}k[\mathbf N]\) is a
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-pff
+Used in the resolution argument · thm:c3-pff
 
 **Attribution**  
 The anonymous 7 December revision already makes the distinction. Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra.

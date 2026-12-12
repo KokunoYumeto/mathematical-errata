@@ -34,7 +34,7 @@ Take \(k\) the perfect closure of \(\mathbf F_p(z)\), \(A=k[x,y]\), identity flo
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-hf-field
+Used in the resolution argument · thm:c5-hf-field
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

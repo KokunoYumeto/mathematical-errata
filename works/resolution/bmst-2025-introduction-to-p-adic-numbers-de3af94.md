@@ -34,7 +34,7 @@ The zero series over \(\mathbb Q_p\) converges everywhere and vanishes on the in
 ~~~~
 
 **Scope**  
-Use in the proof: prop:exists-weierstrass-fact
+Used in the resolution argument · prop:exists-weierstrass-fact
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The norm is an upper bound for every coefficient. In \(f=T^n\), the last index a
 ~~~~
 
 **Scope**  
-Use in the proof: prop:exists-weierstrass-fact
+Used in the resolution argument · prop:exists-weierstrass-fact
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Over \(K=\mathbb Q_p\), \(1-pT\) is a unit of the Tate algebra, yet as a polynom
 ~~~~
 
 **Scope**  
-Use in the proof: prop:exists-weierstrass-fact
+Used in the resolution argument · prop:exists-weierstrass-fact
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Put \(K=\mathbb Q_p\), \(\alpha\in\mathbb C_K\setminus K\), and \(f=\alpha\prod_
 ~~~~
 
 **Scope**  
-Use in the proof: prop:exists-weierstrass-fact
+Used in the resolution argument · prop:exists-weierstrass-fact
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ Subtracting \(q'g+r'\) from \(qg+r\) gives \((q-q')g+(r-r')\). Reversing only th
 ~~~~
 
 **Scope**  
-Use in the proof: prop:exists-weierstrass-fact
+Used in the resolution argument · prop:exists-weierstrass-fact
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -209,7 +209,7 @@ For \(g=T\) one has \(n=1\) and \(\varepsilon=0\). The choice \(f=\sum_{m\ge0}\p
 ~~~~
 
 **Scope**  
-Use in the proof: prop:exists-weierstrass-fact
+Used in the resolution argument · prop:exists-weierstrass-fact
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ The exponent now lies outside the argument of \(g\). For \(n=2\) and \(g(Y_1,Y_2
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-flat-range
+Used in the resolution argument · prop:c6-flat-range
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Take the extremal field \(K=\mathbf F_p((t))\), \(vt=1\), with \([K:K^p]=p\) by 
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-flat-range
+Used in the resolution argument · prop:c6-flat-range
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -104,7 +104,7 @@ Proposition 3.3 only identifies the image sets. For example over \(\mathbf F_p((
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-flat-range
+Used in the resolution argument · prop:c6-flat-range
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

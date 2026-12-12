@@ -34,7 +34,7 @@ For prime \(p\), a union containing \(1\) contains every \(p^{-i}\), a strictly 
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-pf-critical
+Used in the resolution argument · prop:c3-pf-critical
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

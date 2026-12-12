@@ -34,7 +34,7 @@ In characteristic two take \(\alpha=(X+XY+Y^2,Y+Y^2)\) and start the first coord
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-FORMAL-PBASIS
+Used in the resolution argument · PFF-FORMAL-PBASIS
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Take the transposition matrix for \(S\) and \(\alpha=(Y,X)\). Then \(\widetilde\
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-FORMAL-PBASIS
+Used in the resolution argument · PFF-FORMAL-PBASIS
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ Lift \(e_1,e_2,e_1+e_2,e_3\) to heights \(0,0,1,0\) over a positive orthant. The
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c2-j04-codefinite
+Used in the resolution argument · thm:c2-j04-codefinite
 
 **Attribution**  
 Matsuki’s erratum, which credits Laurent Bonavero collectively for most miscellaneous corrections Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ In Karu’s example subdivide the cone on \(v_1,v_2,v_3\) successively at \(v_1+
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c2-j04-preservation
+Used in the resolution argument · thm:c2-j04-preservation
 
 **Attribution**  
 Kalle Karu as credited in Matsuki’s erratum Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Definition~5.2 sets \(c=0\) when \(b=0\) and \(d=0\) when \(c=0\). These conditi
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-j04-profile-rigidity
+Used in the resolution argument · lem:c2-j04-profile-rigidity
 
 **Attribution**  
 Recorded in the prior monograph Appendix B and the circuit calculation following the profile rigidity lemma. The prior Appendix records Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort. Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
@@ -139,7 +139,7 @@ Use the four standard lattice vectors in \(\mathbf Z^4\) and \((2,2,-2,-1)\), wi
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-j04-profile-rigidity
+Used in the resolution argument · lem:c2-j04-profile-rigidity
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
@@ -174,7 +174,7 @@ Take projected columns \((1,0),(0,1),(1,1)\) with heights \(1,0,0\). Their norma
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c2-j04-profile-rigidity
+Used in the resolution argument · lem:c2-j04-profile-rigidity
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.

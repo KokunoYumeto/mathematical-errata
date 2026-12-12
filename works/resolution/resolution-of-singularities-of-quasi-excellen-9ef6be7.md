@@ -34,7 +34,7 @@ For \(R=\mathbf F_p[X]\), the maps \(X\mapsto0,\epsilon\) into the dual numbers 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-hf-global
+Used in the resolution argument · thm:c5-hf-global
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The \(D_i\) are contained in the nowhere dense boundary \(B\). A generic point o
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-hf-global
+Used in the resolution argument · thm:c5-hf-global
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Over a field \(k\) take \(R=k[t]\times k\), \(\varpi=(t,0)\), \(I=((1,0))\). The
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-hf-global
+Used in the resolution argument · thm:c5-hf-global
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

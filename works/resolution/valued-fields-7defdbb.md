@@ -34,7 +34,7 @@ If \(e_i=1\), the full quotient is the residue field and the first range is empt
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c5-ep-basis
+Used in the resolution argument · cor:c5-ep-basis
 
 **Attribution**  
 Reported or compared by Google Gemini 4 Neon at extra high effort. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
@@ -69,7 +69,7 @@ Theorem~3.2.7(3) prescribes residues modulo \(\mathfrak m_i\); for \(e_i>1\) the
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c5-ep-basis
+Used in the resolution argument · cor:c5-ep-basis
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.
@@ -104,7 +104,7 @@ For \(y=1\), the polynomial \(X-1\) has unit constant term, while \(1/\pi\) is o
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c5-ep-basis
+Used in the resolution argument · cor:c5-ep-basis
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.

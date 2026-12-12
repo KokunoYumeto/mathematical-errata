@@ -34,7 +34,7 @@ An arbitrary chart need not have a point at which the nonunits remain nonunits. 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-free-axes
+Used in the resolution argument · thm:c7-free-axes
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The sections of \(g^{-1}(I_0)\) and the ideal \(\mathcal I\) are on \(Y\), where
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-free-axes
+Used in the resolution argument · thm:c7-free-axes
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Use the strict inclusion of the torus in the toric surface \(\operatorname{Spec}
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-free-axes
+Used in the resolution argument · thm:c7-free-axes
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ The input includes no \(F^\prime\) and gives the ideal only on \(F\). In \S3.3.5
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-free-axes
+Used in the resolution argument · thm:c7-free-axes
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

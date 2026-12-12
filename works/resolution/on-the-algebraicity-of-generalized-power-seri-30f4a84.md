@@ -34,7 +34,7 @@ Take independent \(a,b,u\) over \(\mathbf F_p\), \(F=\mathbf F_p(a,b)\), \(A^p=a
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-ked-coefficients
+Used in the resolution argument · prop:c3-ked-coefficients
 
 **Attribution**
 
@@ -72,7 +72,7 @@ Over algebraically closed \(K\) of characteristic \(p>0\), put \(b=\sum_{j\ge1}t
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-pf-critical
+Used in the resolution argument · prop:c3-pf-critical
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -107,7 +107,7 @@ Take independent \(a,b,u\) over \(\mathbf F_p\), \(F=\mathbf F_p(a,b)\), \(A^p=a
 ~~~~
 
 **Scope**  
-Use in the proof: ex:c3-ked-fields
+Used in the resolution argument · ex:c3-ked-fields
 
 **Attribution**
 

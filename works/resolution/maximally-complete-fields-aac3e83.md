@@ -34,7 +34,7 @@ If \(g>0\), then \(w(sp^{-g})=-g\) because \(s\) is a unit, and the two terms ha
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-MAX
+Used in the resolution argument · PFF-MAX
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Let \(k\) be algebraically closed, \(R=\overline{k(t_1,t_2,\ldots)}\) with indep
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-BIG
+Used in the resolution argument · PFF-BIG
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
@@ -104,7 +104,7 @@ Wissenschaftliche Weltauffassung. Der Wiener Kreis (Verein Ernst Mach, Vienna, 1
 ~~~~
 
 **Scope**  
-Use in the proof: lem:hahn-values-residue
+Used in the resolution argument · lem:hahn-values-residue
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra.

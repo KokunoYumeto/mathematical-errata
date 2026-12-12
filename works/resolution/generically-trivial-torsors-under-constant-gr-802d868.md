@@ -34,7 +34,7 @@ Over the separable closure of \(\mathbf F_3(a)\), \(a\) transcendental, take the
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c7-rational-poles
+Used in the resolution argument · lem:c7-rational-poles
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

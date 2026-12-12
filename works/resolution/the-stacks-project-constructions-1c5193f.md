@@ -34,7 +34,7 @@ The power test belongs on homogeneous components. The standard-open convention c
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c7-lift-normal
+Used in the resolution argument · cor:c7-lift-normal
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Take \(S=k[u]\), \(\deg u=2\), \(d=2\), \(M=N=S(-1)\). No generation in degree o
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c7-lift-normal
+Used in the resolution argument · cor:c7-lift-normal
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

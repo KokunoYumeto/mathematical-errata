@@ -34,7 +34,7 @@ At \(x_i=0\) for all \(i\), additivity gives \(s=0\), so the strict inequality r
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-flat-rank
+Used in the resolution argument · prop:c6-flat-rank
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ At \(P=0\) every index maximizes. With zero coefficients omitted there are no el
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-flow-residue-series
+Used in the resolution argument · lem:c3-flow-residue-series
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ Take the \(t\)-adic place of \(K(t)\) trivial on \(K\) and \(Z=\{0\}\). It is Ab
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-ordinary-axes
+Used in the resolution argument · thm:c3-ordinary-axes
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

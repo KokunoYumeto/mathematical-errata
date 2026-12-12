@@ -34,7 +34,7 @@ The printed reference gives no lemma number. The assertion is correct. Enumerate
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-frobenius-basis
+Used in the resolution argument · thm:c7-frobenius-basis
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The same page gives the counterexample. For \(K=\mathbf F_p\) and \(g(X)=X^{p+1}
 ~~~~
 
 **Scope**  
-Use in the proof: cor:additive-echelon
+Used in the resolution argument · cor:additive-echelon
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ As for KU2, when \(K=\mathbf F_p\), all coefficients commute with \(\varphi\), g
 ~~~~
 
 **Scope**  
-Use in the proof: cor:additive-echelon
+Used in the resolution argument · cor:additive-echelon
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ As for KU1, take \(K=\mathbf F_{p^r}\). The nonzero formal polynomial \(X^{p^r}-
 ~~~~
 
 **Scope**  
-Use in the proof: cor:additive-echelon
+Used in the resolution argument · cor:additive-echelon
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

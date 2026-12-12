@@ -34,7 +34,7 @@ Only \(H\) is specified in the lemma. A zero of an unrelated \(F\) would give no
 ~~~~
 
 **Scope**  
-Use in the proof: thm:pff-fp3-frame-matrix-stability
+Used in the resolution argument · thm:pff-fp3-frame-matrix-stability
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

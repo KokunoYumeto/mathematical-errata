@@ -34,7 +34,7 @@ Let \(k\) be a field with the trivial absolute value and \(A=k[X]\). Both \(v_0(
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-mc-dict
+Used in the resolution argument · thm:c3-mc-dict
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

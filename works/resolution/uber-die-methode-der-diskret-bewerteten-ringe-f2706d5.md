@@ -34,7 +34,7 @@ Hilfssatz 3 compares dimensions using a lift of a separating evaluation matrix. 
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-IMMEDIATE
+Used in the resolution argument · PFF-IMMEDIATE
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The indices in this term sum to \(2\nu_0\), which need not equal \(\mu_0+\nu_0\)
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-IMMEDIATE
+Used in the resolution argument · PFF-IMMEDIATE
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -104,7 +104,7 @@ When \(m=n=1\), the product of two linear polynomials with nonzero leading coeff
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-IMMEDIATE
+Used in the resolution argument · PFF-IMMEDIATE
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Already degree at most one in two variables gives \(1,X,Y\), whereas the fourth 
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-IMMEDIATE
+Used in the resolution argument · PFF-IMMEDIATE
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

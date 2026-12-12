@@ -34,7 +34,7 @@ The definition \(B^p\subset B\) does not prescribe \(1\). Take \(K=\mathbf F_3\)
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-frobenius-basis
+Used in the resolution argument · thm:c7-frobenius-basis
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

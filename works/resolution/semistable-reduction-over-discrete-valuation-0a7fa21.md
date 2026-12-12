@@ -34,7 +34,7 @@ Let \(C\) be an algebraic closure of a discretely valued field of positive resid
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-gauss-prepare
+Used in the resolution argument · lem:c3-gauss-prepare
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Take \(C=\overline{\mathbf F_p(\pi)}\) with a prolongation of the \(\pi\)-adic n
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-gauss-prepare
+Used in the resolution argument · lem:c3-gauss-prepare
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Let \(l\) be algebraically closed of characteristic two, \(D=l((t))\), \(V\) the
 ~~~~
 
 **Scope**  
-Use in the proof: ex:c4-d14-horizontal
+Used in the resolution argument · ex:c4-d14-horizontal
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Take \(A=V[x]\), \(0\ne\pi\in\mathfrak m_V\), \(I=(\pi^2,x^2)\) and \(\mathcal K
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-d15-compose
+Used in the resolution argument · prop:c3-d15-compose
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

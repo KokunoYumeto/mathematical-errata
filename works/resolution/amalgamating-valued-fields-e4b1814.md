@@ -34,7 +34,7 @@ One has \(\mathfrak m A=\mathfrak m\subsetneq A\). The printed hypothesis never 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c2-pff-fibre-valued-extension
+Used in the resolution argument · thm:c2-pff-fibre-valued-extension
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The domain of \(f\) is \(A\). For \(\mathbf Z\hookrightarrow\mathbf Q\), the ind
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c2-pff-fibre-valued-amalgamation
+Used in the resolution argument · thm:c2-pff-fibre-valued-amalgamation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ The first equality gives nonnegative powers of \(x\). The negative powers come f
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c2-pff-fibre-valued-extension
+Used in the resolution argument · thm:c2-pff-fibre-valued-extension
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

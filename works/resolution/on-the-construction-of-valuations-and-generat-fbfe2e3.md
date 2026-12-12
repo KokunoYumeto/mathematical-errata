@@ -34,7 +34,7 @@ The image of \(x^{-1}\) must invert \(t\), a nonunit in the indicated target. Th
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-unfolded-obstruction
+Used in the resolution argument · prop:c6-unfolded-obstruction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Under \(x=t,\ z=s\), the leading term \(a_{\sigma(1)}t^{\sigma(1)}\) survives al
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-unfolded-obstruction
+Used in the resolution argument · prop:c6-unfolded-obstruction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ For example let \(A=k[x,y]_{(x,y)}\), \(A_1=k[x,t]_{(x,t)}\) with \(y=xt\), and 
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-unfolded-obstruction
+Used in the resolution argument · prop:c6-unfolded-obstruction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ For \(g=1\) the implication holds, since \(1\) equivalence divides every element
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-unfolded-obstruction
+Used in the resolution argument · prop:c6-unfolded-obstruction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ The indeterminate is \(x\) throughout that construction. A distinct \(z\) does n
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-unfolded-obstruction
+Used in the resolution argument · prop:c6-unfolded-obstruction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -209,7 +209,7 @@ With the usual precedence this is zero, whereas the slope \(1/p+1/p^5\) is posit
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-unfolded-obstruction
+Used in the resolution argument · prop:c6-unfolded-obstruction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -244,7 +244,7 @@ With \(g=x-c\in\Sigma(V_1)\) the expression \(x-g=c\) has value \(W(x)\), not la
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-unfolded-obstruction
+Used in the resolution argument · prop:c6-unfolded-obstruction
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ In LogResolutionTower/RegularizingBlowups.lean, lines 23--29, for each \(\epsilo
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-jet-bounded
+Used in the resolution argument · thm:c5-jet-bounded
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ PointLiftUniqueness/Defs.lean, lines 97--128, imposes both the root and seminorm
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c7-witt-descent
+Used in the resolution argument · cor:c7-witt-descent
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ If \(\operatorname{char} A=p^n\) with \(n\ge1\), the unital structure map \(A\to
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-hf-global
+Used in the resolution argument · thm:c5-hf-global
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Take \(p=2\), \(k=L(s)^{\rm perf}\) for an algebraically closed field \(L\) of c
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-mix-product-balls
+Used in the resolution argument · thm:c3-mix-product-balls
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

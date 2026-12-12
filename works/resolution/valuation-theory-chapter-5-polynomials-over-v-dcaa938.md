@@ -34,7 +34,7 @@ The indicated targets must provide a purely transcendental field with value grou
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-gauss-values
+Used in the resolution argument · thm:c7-gauss-values
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

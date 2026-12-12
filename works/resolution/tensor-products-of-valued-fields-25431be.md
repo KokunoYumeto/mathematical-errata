@@ -34,7 +34,7 @@ Take \(U=V=k=\mathbf Q_2\), \(x=(0,1)\), \(\gamma=(1/2,1)\). Both factors are al
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-FINITE-ORTHONORMAL-AMALGAMATION
+Used in the resolution argument · PFF-FINITE-ORTHONORMAL-AMALGAMATION
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
@@ -69,7 +69,7 @@ Take \(k=\overline{\mathbf F_p(t)}\) with an extended \(t\)-adic absolute value 
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-FINITE-ORTHONORMAL-AMALGAMATION
+Used in the resolution argument · PFF-FINITE-ORTHONORMAL-AMALGAMATION
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ The same sentence gives a pure term \(z^{\prime}_0\) and a lower term \(z^{\prim
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-FINITE-ORTHONORMAL-AMALGAMATION
+Used in the resolution argument · PFF-FINITE-ORTHONORMAL-AMALGAMATION
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ Choose \(0<r<1\) outside the countable set of rational powers of positive ration
 ~~~~
 
 **Scope**  
-Use in the proof: PFF-FINITE-ORTHONORMAL-AMALGAMATION
+Used in the resolution argument · PFF-FINITE-ORTHONORMAL-AMALGAMATION
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

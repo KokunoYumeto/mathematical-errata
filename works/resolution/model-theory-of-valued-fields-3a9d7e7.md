@@ -34,7 +34,7 @@ The valuation on \(K\) alone does not specify either object for \(L\). Even with
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-frobenius-basis
+Used in the resolution argument · thm:c7-frobenius-basis
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Take \(\Gamma=\mathbf Z\), \(a_\beta=0\), \(\gamma_\beta=1\), even for a single 
 ~~~~
 
 **Scope**  
-Use in the proof: lem:hahn-spherical
+Used in the resolution argument · lem:hahn-spherical
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -104,7 +104,7 @@ The sign and the stabilizer are missing even when \(L\) is the splitting field. 
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c5-ep-basis
+Used in the resolution argument · cor:c5-ep-basis
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
@@ -139,7 +139,7 @@ For \(A=K=\mathbf Q\) and \(L=\mathbf Q(\sqrt2)\), \(O=K\) satisfies the maximal
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-gauss-ambient
+Used in the resolution argument · lem:c3-gauss-ambient
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
@@ -174,7 +174,7 @@ Take \(p(X)=X-T\) and \(a=0\) over \(k(((\mathbf Z)))\). The corrected point \(b
 ~~~~
 
 **Scope**  
-Use in the proof: lem:hahn-spherical
+Used in the resolution argument · lem:hahn-spherical
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -209,7 +209,7 @@ The initial coefficient and the partial sum need the current index. The displaye
 ~~~~
 
 **Scope**  
-Use in the proof: lem:hahn-best-approximation
+Used in the resolution argument · lem:hahn-best-approximation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -244,7 +244,7 @@ The number of value cosets is \(e\), while \(n\) is unspecified. At a minimizing
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-frobenius-basis
+Used in the resolution argument · thm:c7-frobenius-basis
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -279,7 +279,7 @@ The domain of \(j\) is \(k_0\), so \(j(K)\) is undefined in general. The residue
 ~~~~
 
 **Scope**  
-Use in the proof: thm:offline-relative-residue-section
+Used in the resolution argument · thm:offline-relative-residue-section
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

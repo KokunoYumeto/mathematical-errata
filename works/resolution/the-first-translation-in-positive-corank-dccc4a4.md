@@ -13,7 +13,7 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode), reconstruction of the anonymous formal de
 Proposition on tight axes for every extending formal flow. Previous text of \\path{07\_charts.tex}, statement and second proof paragraph. Compare \\path{StableChartRefinement/PushedToricRefinement.lean}, lines 159--169.
 
 *Version*  
-RES\\\_HUMAN\\\_1\\\_C7, checkpoint 06, 12 December 2026, former text
+Resolution of singularities · earlier draft, 12 December 2026
 
 **Reading or claim**
 
@@ -34,7 +34,7 @@ Over \(k=\mathbf F_p\) take jointly Gauss \(X,H,T,D,W,a\), the first four of mul
 ~~~~
 
 **Scope**  
-Use in the proof: prop:outer-tight-ring
+Used in the resolution argument · prop:outer-tight-ring
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.

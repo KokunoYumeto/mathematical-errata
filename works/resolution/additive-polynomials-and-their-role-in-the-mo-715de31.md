@@ -34,7 +34,7 @@ For \(K=\mathbf F_q\), \(q=p^r\), the formal additive polynomial \(X^q-X\) is no
 ~~~~
 
 **Scope**  
-Use in the proof: cor:additive-echelon
+Used in the resolution argument · cor:additive-echelon
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ For the prime field \(K=\mathbf F_p\) every \(c\) satisfies \(c^p=c\), so \(\var
 ~~~~
 
 **Scope**  
-Use in the proof: cor:additive-echelon
+Used in the resolution argument · cor:additive-echelon
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

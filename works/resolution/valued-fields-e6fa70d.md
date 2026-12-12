@@ -34,7 +34,7 @@ The statement explicitly excludes zero from the exponents. Including \(n=0\) wou
 ~~~~
 
 **Scope**  
-Use in the proof: lem:hahn-algebraic-residue
+Used in the resolution argument · lem:hahn-algebraic-residue
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ In fact \(\Gamma_1\subseteq\Gamma\subseteq\Gamma_2\) and \(\overline K_1\subsete
 ~~~~
 
 **Scope**  
-Use in the proof: lem:hahn-algebraic-residue
+Used in the resolution argument · lem:hahn-algebraic-residue
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ For \(r=1,s=0\), explicitly included in the proof, this introduces an undefined 
 ~~~~
 
 **Scope**  
-Use in the proof: lem:hahn-residue-gauss
+Used in the resolution argument · lem:hahn-residue-gauss
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

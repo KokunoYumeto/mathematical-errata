@@ -34,7 +34,7 @@ At \(r=0\) every term of the centred series has weighted value zero. Even restri
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-ff-transport
+Used in the resolution argument · thm:c7-ff-transport
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ For a monic coordinate \(t\), the continuous function \(|t|_z\) is strictly belo
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-ff-transport
+Used in the resolution argument · thm:c7-ff-transport
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

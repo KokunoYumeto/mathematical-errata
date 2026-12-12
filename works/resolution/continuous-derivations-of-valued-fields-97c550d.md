@@ -34,7 +34,7 @@ Complete \(\mathbf F_p(u_i:i\in I)\) for the Gauss norm with all \(|u_i|=r\in(0,
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-pbase-constant
+Used in the resolution argument · prop:c3-pbase-constant
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ One obtains \(h(da)=aD(1)-D(a)=-D(a)\). For example \(D=t\partial_t\) on \(\math
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-pbase-constant
+Used in the resolution argument · prop:c3-pbase-constant
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

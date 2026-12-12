@@ -34,7 +34,7 @@ The universal elements \(a,b\) lie in \(W_S(A)\), whereas \(W_S(f)(p)\) and \(W_
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-disc-precision
+Used in the resolution argument · thm:c7-disc-precision
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

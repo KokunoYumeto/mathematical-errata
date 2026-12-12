@@ -34,7 +34,7 @@ Take the trivially normed perfect ring \(R=\mathbb F_p\times\mathbb F_p\), compl
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-witt-norm
+Used in the resolution argument · prop:c3-witt-norm
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The induction bounds every digit of this quotient in \(\alpha\) by \(\alpha(\bar
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-witt-norm
+Used in the resolution argument · prop:c3-witt-norm
 
 **Attribution**  
 Author’s errata, with no separate reporter named for this item Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ There is no item (b). The first of those steps proves multiplicativity by unique
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-disc-unique
+Used in the resolution argument · thm:c3-disc-unique
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ In the ring of KW3 take the single coefficients \(x_0=e+pf,\ y_0=f\). They are s
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-witt-norm
+Used in the resolution argument · prop:c3-witt-norm
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ The rescaling would use \(\lambda(\alpha^s)(\pi)=1/p\). In the completed perfect
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-witt-norm
+Used in the resolution argument · prop:c3-witt-norm
 
 **Attribution**  
 Lizao Ye, as credited by Kedlaya Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

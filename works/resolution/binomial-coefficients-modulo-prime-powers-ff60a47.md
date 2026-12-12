@@ -34,7 +34,7 @@ Take \(p=3,\ x=0,\ y=3\). The product of logarithms is zero, while \(\log_3(1-3)
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-digit
+Used in the resolution argument · prop:c6-digit
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -69,7 +69,7 @@ At \(u=0\) each \(\alpha_j(0)\) is zero by (21). The quotient used in the proof 
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-digit
+Used in the resolution argument · prop:c6-digit
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -104,7 +104,7 @@ For \(p=2\) a quotient in \(1+2\mathbb Z_2\) need not lie in \(1+4\mathbb Z_2\).
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-digit
+Used in the resolution argument · prop:c6-digit
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -139,7 +139,7 @@ For \(n=3,\ p=3,\ q=1,\ j=0\) the block of one digit is zero. Its least positive
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-digit
+Used in the resolution argument · prop:c6-digit
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -174,7 +174,7 @@ For \(p=3,\ q=1,\ n=r=1,\ m=2\) the binomial coefficient vanishes, but every res
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-digit
+Used in the resolution argument · prop:c6-digit
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -209,7 +209,7 @@ For \(p=2\), subtract \(m=(001)_2\) from \(n=(100)_2\). Only the units digit pas
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-digit
+Used in the resolution argument · prop:c6-digit
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -244,7 +244,7 @@ This repeats the outgoing carry at zero and introduces the undefined \(\varepsil
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-digit
+Used in the resolution argument · prop:c6-digit
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -279,7 +279,7 @@ All the quotients in (17) have floor zero. The other expression being proved is 
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-digit
+Used in the resolution argument · prop:c6-digit
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
@@ -314,7 +314,7 @@ For \(p=3,\ j=1,\ n=2,\ m=r=1\), the least absolute residues give \(-1-1-1=-3\).
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-digit
+Used in the resolution argument · prop:c6-digit
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.

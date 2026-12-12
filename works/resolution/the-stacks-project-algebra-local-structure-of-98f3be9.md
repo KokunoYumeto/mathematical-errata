@@ -34,7 +34,7 @@ Write \(H=\overline h_1\prod_{j\ge2}\overline h_j^{e_j}\) for the original monic
 ~~~~
 
 **Scope**  
-Use in the proof: lem:dv-multivariate-hensel
+Used in the resolution argument · lem:dv-multivariate-hensel
 
 **Attribution**  
 Reported or compared by Google Gemini 4 Neon at extra high effort. Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
@@ -69,7 +69,7 @@ The base change of \(R_0\to S_0\) along \(R_0\to R\) has target \(R\otimes_{R_0}
 ~~~~
 
 **Scope**  
-Use in the proof: lem:dv-multivariate-hensel
+Used in the resolution argument · lem:dv-multivariate-hensel
 
 **Attribution**  
 Reported or compared by Google Gemini 4 Neon at extra high effort. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.

@@ -34,7 +34,7 @@ With the trivial valuation on \(V=\mathbf F_p\), the ideal \(\mathfrak m=0\) is 
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-abhyankar
+Used in the resolution argument · cor:c6-abhyankar
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Use Example 4.4.1 with \(K=k(x,y)\) over a perfect field of characteristic \(p\)
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-abhyankar
+Used in the resolution argument · cor:c6-abhyankar
 
 **Attribution**  
 Datta and Smith, own erratum. Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Take \(K=k(x,y)\) with \(k\) perfect and the values of \(x,y\) equal to \(1,\sqr
 ~~~~
 
 **Scope**  
-Use in the proof: cor:c6-abhyankar
+Used in the resolution argument · cor:c6-abhyankar
 
 **Attribution**  
 Datta and Smith, own erratum. Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

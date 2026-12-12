@@ -34,7 +34,7 @@ Let \(F=\mathbf F_3(v,w)\), \(\psi=\langle1,v,w\rangle\) and \(a=vw\). One may t
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c7-norm-field
+Used in the resolution argument · prop:c7-norm-field
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

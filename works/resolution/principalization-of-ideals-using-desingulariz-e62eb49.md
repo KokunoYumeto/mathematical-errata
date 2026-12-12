@@ -34,7 +34,7 @@ In the stated hypersurface setting \(J\) is locally principal on a regular ambie
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-component-gluing
+Used in the resolution argument · thm:c3-component-gluing
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Take the disjoint union of two affine lines over a field, the empty divisor, and
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-component-gluing
+Used in the resolution argument · thm:c3-component-gluing
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

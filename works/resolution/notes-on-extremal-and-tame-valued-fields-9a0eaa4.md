@@ -34,7 +34,7 @@ In \(\mathbf F_2((t))\) take \(g_1=X^2+X\), \(c=1\), \(\alpha=-1\), \(a=t^{-3}\)
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-flat-range
+Used in the resolution argument · prop:c6-flat-range
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

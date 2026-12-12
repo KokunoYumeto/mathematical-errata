@@ -34,7 +34,7 @@ The displayed least common multiple in that prose has only one argument, the pro
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-generic-words
+Used in the resolution argument · lem:c3-generic-words
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

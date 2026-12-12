@@ -34,7 +34,7 @@ Including \(i=j\) forces \(F_i\notin T\), impossible even for the single face in
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-d10-all
+Used in the resolution argument · thm:c3-d10-all
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ At the first vertex \(a_0=e_1\) only \(x_0\) is nonzero. The printed sum gives z
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-height-multiples
+Used in the resolution argument · prop:c6-height-multiples
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ At \(a_0=e_1\), for \(i=1,j=2\), the pairing is \(-1\) and the sum is \(1\).
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-height-multiples
+Used in the resolution argument · prop:c6-height-multiples
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ If every ambient lattice point is marked, take \(c=1\) and the ordered segment \
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-height-multiples
+Used in the resolution argument · prop:c6-height-multiples
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ For the triangulation of the unit lattice segment by itself, \(N=V=1\). For any 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-d10-all
+Used in the resolution argument · thm:c3-d10-all
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

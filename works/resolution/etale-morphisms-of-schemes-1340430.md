@@ -34,7 +34,7 @@ The left side is zero. For the identity of \(k[t]_{(t)}\) the class of \(t\) on 
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-d15-std
+Used in the resolution argument · lem:c3-d15-std
 
 **Attribution**  
 Alex Scheffelin, comment 11700 on Tag 025N, 1 August 2026 Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

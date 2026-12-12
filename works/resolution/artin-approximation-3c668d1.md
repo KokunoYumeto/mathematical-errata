@@ -34,7 +34,7 @@ Proposition~4.1 requires henselianity. Take \(A=(\mathbb Q[x,y]/(y^2-x^2(1+x)))_
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c5-fol-slice
+Used in the resolution argument · thm:c5-fol-slice
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.

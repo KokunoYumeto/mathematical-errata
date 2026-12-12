@@ -34,7 +34,7 @@ Take the perfect hull \(K=\bigcup_{n\ge0}\mathbf F_p((t^{1/p^n}))\), henselian a
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-near-perfect
+Used in the resolution argument · lem:c3-near-perfect
 
 **Attribution**
 

@@ -34,7 +34,7 @@ The displayed set contains \(x\). Every product of \(x\) with such a series has 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:scf-pushed-transports-points
+Used in the resolution argument · thm:scf-pushed-transports-points
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

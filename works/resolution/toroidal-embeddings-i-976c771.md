@@ -34,7 +34,7 @@ Take \(M=\mathbb Z\) and \(S=\mathbb N\,2+\mathbb N\,3\). The difference \(3-2\)
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-star-fan
+Used in the resolution argument · lem:c3-star-fan
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The condition depends on the choice of \(I\). For \(\sigma\) defined by \(x\ge0,
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-star-fan
+Used in the resolution argument · lem:c3-star-fan
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Take \(\sigma=\mathbb R_{\ge0}\), \(N=\mathbb Z\), \(f(x)=x\), \(x_0=0\). Every 
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-star-fan
+Used in the resolution argument · lem:c3-star-fan
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ The data specify \(x_0\) and no other fixed point \(x\). If \(x\) were the argum
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-star-fan
+Used in the resolution argument · lem:c3-star-fan
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

@@ -34,7 +34,7 @@ The printed last field has no prime. On \(F\) the required restriction determine
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-intersection-pairs
+Used in the resolution argument · thm:c3-intersection-pairs
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

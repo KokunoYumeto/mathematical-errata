@@ -34,7 +34,7 @@ Let \(l=\mathbf F_p(x)\), with additive valuation \(v(x)=1\), and take \(h\in x^
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-wild-state
+Used in the resolution argument · thm:c3-wild-state
 
 **Attribution**  
 The anonymous 7 December revision already uses the translated test. Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra.

@@ -34,7 +34,7 @@ For \(R=k[t]\), \(I=(t-1)\), \(V=k[t]_{(t)}\), one has \(IV=V\), which is not pr
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-disc-order
+Used in the resolution argument · thm:c3-disc-order
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ Take \(R=k[t]\), \(x=0\). The unique minimal prime over zero is zero, with local
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-disc-order
+Used in the resolution argument · thm:c3-disc-order
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ The fraction field itself is a valuation overring, for example \(k(t)\) over \(k
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-disc-order
+Used in the resolution argument · thm:c3-disc-order
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -139,7 +139,7 @@ The example on the same page lists \(m_1=X^4,m_2=XY^2,m_3=Y^3\). Here \(s=3,d=2\
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-adic-mono
+Used in the resolution argument · thm:c3-adic-mono
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -174,7 +174,7 @@ In a field \(R=k\) take \(I=0\). Then \(\bar I=0\) but there is no discrete valu
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-d13-test
+Used in the resolution argument · prop:c3-d13-test
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -209,7 +209,7 @@ Take the natural valuation ring in the nested union \(\bigcup_{n\ge1}k((t^{1/n!}
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-d13-test
+Used in the resolution argument · prop:c3-d13-test
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -244,7 +244,7 @@ This bound only applies after projection to the relevant degrees. Take a field \
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-ordinary-veronese
+Used in the resolution argument · lem:c3-ordinary-veronese
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -279,7 +279,7 @@ Including \(i=j\) inverts zero, so the extension collapses even for the nonzero 
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c7-graded
+Used in the resolution argument · thm:c7-graded
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -314,7 +314,7 @@ The explicit relative phrase about total rings of fractions allows nonreduced ri
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-ordinary-veronese
+Used in the resolution argument · lem:c3-ordinary-veronese
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -349,7 +349,7 @@ Let \(R=F[x]\) for a field \(F\), \(I=(x)\), \(L=F(x)\) and \(T=R+tL[t]\). Then 
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-rees-recurrence
+Used in the resolution argument · prop:c6-rees-recurrence
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -384,7 +384,7 @@ The inclusion for unbarred \(T\) is correct. Take \(R=F[[u^2,u^3]]\) and \(I=(u^
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c6-rees-series
+Used in the resolution argument · prop:c6-rees-series
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -419,7 +419,7 @@ In a field \(R=k\) take \(I=0\). Then \(\bar I=0\) but there is no discrete valu
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-d13-test
+Used in the resolution argument · prop:c3-d13-test
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -454,7 +454,7 @@ In a field \(R=k\) take \(I=0\). Then \(\bar I=0\) but there is no discrete valu
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-d13-test
+Used in the resolution argument · prop:c3-d13-test
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -489,7 +489,7 @@ In a field \(R=k\) take \(I=0\). Then \(\bar I=0\) but there is no discrete valu
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-disc-order
+Used in the resolution argument · thm:c3-disc-order
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -524,7 +524,7 @@ Let \(R=k[x]\times k[y]\) and \(I=(x)\times0\). Testing at \(x\) on the first co
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-disc-order
+Used in the resolution argument · thm:c3-disc-order
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -559,7 +559,7 @@ Take \(R=k[t]\), \(I=(0,t)\). The first chart calls for \(t/0\) in \(k(t)\). Ass
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-disc-order
+Used in the resolution argument · thm:c3-disc-order
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -594,7 +594,7 @@ For \(I=(t)\) in \(k[t]\), the ring \(k[t]_{(t-1)}\) contains \(\overline{S_1}=k
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-disc-order
+Used in the resolution argument · thm:c3-disc-order
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -629,7 +629,7 @@ In \(R=k[x,y]\) take \(I=(x^2,xy,y^3)\). For \(a_1=x^2\), the first chart \(k[x,
 ~~~~
 
 **Scope**  
-Use in the proof: thm:c3-disc-order
+Used in the resolution argument · thm:c3-disc-order
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -664,7 +664,7 @@ Take \(R=k\times k[x]\), \(I=0\), \(r=(1,0)\). All tests on \(k[x]\) see zero an
 ~~~~
 
 **Scope**  
-Use in the proof: prop:c3-d13-test
+Used in the resolution argument · prop:c3-d13-test
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

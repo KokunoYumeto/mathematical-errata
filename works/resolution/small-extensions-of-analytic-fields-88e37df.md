@@ -34,7 +34,7 @@ As a real binomial factor this fails in equal characteristic \(p>0\). In the ind
 ~~~~
 
 **Scope**  
-Use in the proof: prop:research-endpoint-translation
+Used in the resolution argument · prop:research-endpoint-translation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -69,7 +69,7 @@ The simple field in the lemma is \(L=\widehat{k(x)}\), and its disc centred at \
 ~~~~
 
 **Scope**  
-Use in the proof: prop:research-endpoint-translation
+Used in the resolution argument · prop:research-endpoint-translation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
@@ -104,7 +104,7 @@ Take \(f=1\) in a proper simple immediate extension of the stated kind. There is
 ~~~~
 
 **Scope**  
-Use in the proof: prop:research-endpoint-translation
+Used in the resolution argument · prop:research-endpoint-translation
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

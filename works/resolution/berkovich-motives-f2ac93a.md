@@ -34,7 +34,7 @@ Give \(R=\mathbf F_p[\epsilon]/(\epsilon^2)\) the norm one on every nonzero elem
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-pair-norm
+Used in the resolution argument · lem:c3-pair-norm
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).

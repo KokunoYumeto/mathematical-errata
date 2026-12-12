@@ -34,7 +34,7 @@ With \(\mathrm F(g)=g^p\), the definition applies \(\mathrm F^{-1}\) to the \(\m
 ~~~~
 
 **Scope**  
-Use in the proof: lem:c3-flat-degree
+Used in the resolution argument · lem:c3-flat-degree
 
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
