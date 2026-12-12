@@ -2,9 +2,11 @@
 
 This is a catalogue of mathematical errata. It brings together corrections to our own papers and editions, observations about the literature we use, and errata already published by authors and editors.
 
-Most of these observations arose in the course of other work. In trying to apply a theorem, for instance, we might find that an argument needs an additional hypothesis. In translating a passage, we might notice that a sign in a formula differs from the one used a few lines later. Some entries also came from deliberate checks of a proof or comparisons between editions.
+Most of these observations came about incidentally. We might notice a missing hypothesis while applying a theorem, or a difference in sign between two formulas while translating a passage.
 
-We hope the catalogue will be useful to anyone working through the same passages. Each entry identifies the version and the passage in question and gives the reasoning or proposed correction where available. We distinguish questions about a particular proof from questions about the result itself.
+When we checked a text systematically, it was usually because we were preparing a LaTeX edition to make the work more widely available. Comparing the transcription with the printed page helped us distinguish our own slips from possible misprints in the original. On a few occasions, including our work on the Collatz conjecture, we also went back through arguments in the literature to make sure that the results we relied on applied under the hypotheses we needed.
+
+We hope these notes will help readers working through the same passages. An entry identifies the edition and passage in question and gives the reasoning or proposed correction where available. A question about one step in a proof may leave the result itself unchanged.
 
 We are grateful to the authors, editors and readers whose work we draw on. If we have misunderstood a passage or overlooked an earlier correction, we would welcome a [note with the relevant reference](https://github.com/KokunoYumeto/mathematical-errata/issues).
 
