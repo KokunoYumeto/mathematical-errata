@@ -1,0 +1,287 @@
+# Model Theory of Valued Fields
+
+David Marker
+
+[Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
+
+8 documented
+
+## RES-MK5
+
+**Documented** · misprint
+
+Algebraic Extensions, p.~30, introductory sentence and Lemma~3.16, with its proof on p.~31.
+
+*Version*  
+Fall 2018, full author PDF
+
+**Reading or claim**
+
+~~~~text
+The introduction takes \(K\subset L\) and a valuation on \(K\) restricting to \(K\). The lemma puts \(\Gamma_L\) in the divisible hull of \(\Gamma_K\) and \(k_L\) algebraic over \(k_K\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Take a valuation on \(L\) and restrict it to \(K\), with \(L/K\) algebraic as indicated by the heading. Two terms of least value in a polynomial relation give the assertion about the value group. Dividing coefficients by one of least valuation and reducing gives the residue assertion for integral elements. Lemma~3.16 with this reading and the finite-extension Theorem~3.18 stand.
+~~~~
+
+**Evidence**
+
+~~~~text
+The valuation on \(K\) alone does not specify either object for \(L\). Even with an extension of valuations, algebraicity of \(L/K\) is needed in this generality. For \(K=\mathbf F_p\) and \(L=K(t)\) take the \(t\)-adic valuation. The base value group is zero and the larger one is \(\mathbf Z\). The trivial valuation on the same pair instead gives the transcendental residue extension \(K(t)/K\).
+~~~~
+
+**Scope**  
+Use in the proof: thm:c7-frobenius-basis
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-57ce984312b429) · MK5
+
+## RES-MK6
+
+**Documented** · gap in a proof
+
+Definition~2.43 and Lemma~2.44, p.~25, final two proof lines. Compare Definition~2.38 and the last line of Exercise~2.39, p.~24.
+
+*Version*  
+Fall 2018 notes, PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+For nested open balls \(B_\beta=\{x:v(x-a_\beta)>\gamma_\beta\}\) in the Hahn field, choose \(f_\beta\) with \(\sup\operatorname{supp}(f_\beta)=\gamma_\beta\) and \(v(f_\beta-a_\beta)>\gamma_\beta\). The last line gives membership in a union. Exercise~2.39 indexes the series by \(\beta<\alpha\) but ends with \(v(f_\alpha-f)>\operatorname{supp}(f_\alpha)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Take the truncation of \(a_\beta\) through \(\gamma_\beta\), allowing zero and repetitions. Nested balls give compatible truncations. Their union has well-ordered support, since below each support exponent it agrees through that exponent with one member. The resulting \(f\) belongs to the intersection. In Exercise~2.39 compare \(v(f_\beta-f)\) with every exponent of \(\operatorname{supp}(f_\beta)\) for each \(\beta<\alpha\). Lemma~2.44 stands for arbitrary ordered abelian groups.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(\Gamma=\mathbf Z\), \(a_\beta=0\), \(\gamma_\beta=1\), even for a single ball. Any nonzero series satisfying the valuation inequality has least exponent greater than one. The empty support of zero has no supremum in \(\mathbf Z\). Membership in a union does not give the intersection in Definition~2.43. Also \(f_\alpha\) in the exercise has no specified value.
+~~~~
+
+**Scope**  
+Use in the proof: lem:hahn-spherical
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.
+
+[Source](../../SOURCES.md#src-57ce984312b429) · MK6
+
+## RES-MK2
+
+**Documented** · gap in a proof
+
+Lemma 3.22, p.~33, display after the Chinese remainder construction. See Definition 3.20, p.~32 and footnote 3, p.~33 for normal extensions.
+
+*Version*  
+Fall 2018, complete lecture notes
+
+**Reading or claim**
+
+~~~~text
+For local normal \(A\) with field \(K\) and \(B\) its integral closure in normal \(L/K\), the lemma asserts conjugacy of maximal ideals of \(B\). The proof restricts to characteristic zero and identifies \(\prod_{\sigma\in\operatorname{Gal}(L/K)}\sigma(b)\) with the product of the distinct roots of the degree \(d\) minimal polynomial of \(b\), then with its constant term \(a_0\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use the determinant norm \(\big((-1)^d a_0\big)^{[L:K(b)]}\) for finite normal \(L/K\), counting all roots with multiplicities. This belongs to \(A\) by integrality. Distinct roots are conjugates, so the prescribed reductions of \(b\) on the two orbits force this norm to be both zero and one modulo the maximal ideal of \(A\). For arbitrary normal extensions take compatible conjugacies by compactness over finite normal subextensions. Lemma 3.22 and Theorem 3.24 stand.
+~~~~
+
+**Evidence**
+
+~~~~text
+The sign and the stabilizer are missing even when \(L\) is the splitting field. For \(b=\sqrt[3]{2}\) over \(\mathbf Q\), \(X^3-2\) is Eisenstein and has one real root. Its splitting field has degree six by adjoining a primitive cube root of unity to the real cubic field. Each root occurs twice. The full product is \(4\), the root product is \(2\), and \(a_0=-2\). In characteristic \(p\), a purely inseparable extension of degree \(p\) has only the identity automorphism, whose product for \(b\notin K\) need not lie in \(K\).
+~~~~
+
+**Scope**  
+Use in the proof: cor:c5-ep-basis
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
+
+[Source](../../SOURCES.md#src-57ce984312b429) · MK2
+
+## RES-MK3
+
+**Documented** · misprint
+
+Lemma 3.23, statement on p.~33 and first paragraph of the continuation on p.~34.
+
+*Version*  
+Fall 2018, complete lecture notes
+
+**Reading or claim**
+
+~~~~text
+For a valuation ring \(A\) of \(K\), \(L/K\) algebraic and \(B\) the integral closure, the statement places \(O\) in \(K\) while asserting \(O=B_{\mathfrak n}\) for some maximal ideal of \(B\). In proving \(y,z\in B\), the text names \(x,y\) as the pair to test in all extending valuation rings.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Take \(O\) to be a valuation ring of \(L\) extending \(A\). Test \(y,z\) in every such \(V\). If \(x\in V\), then \(y\in V\) by its polynomial expression and \(z=-xy\in V\). Otherwise \(x^{-1}\in V\), so \(z\in V\) by its expression in nonpositive powers and \(y=-z/x\in V\). Since \(y\) is a unit of \(O\), \(x=-z/y\in B_{\mathfrak n}\), with zero handled separately. This gives the intended localization and supports Theorem 3.24.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(A=K=\mathbf Q\) and \(L=\mathbf Q(\sqrt2)\), \(O=K\) satisfies the maximal ideal inclusion, yet the sole localization is \(L\). In the proof, \(x\) lies in the one chosen ring \(O\) and need not lie in every extension. The branch \(x\notin V\) on p.~34 proves membership of \(z\) and \(y\) there.
+~~~~
+
+**Scope**  
+Use in the proof: lem:c3-gauss-ambient
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
+
+[Source](../../SOURCES.md#src-57ce984312b429) · MK3
+
+## RES-MK8
+
+**Documented** · gap in a proof
+
+Lemma~2.40, p.~24, proof paragraphs two to four, Newton correction, successor formula and limit inequality.
+
+*Version*  
+Fall 2018 notes, PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+For \(p(X)\in\mathcal O[X]\) with \(v(p(a))>0\) and \(v(p^\prime(a))=0\), the Newton step \(b=a-p(a)/p^\prime(a)\) is followed by \(v(p^\prime(b))=1\). The successor formula uses \(a+\alpha\) and the string \(\mathrm{over}\). At limits the proof uses indices \(\beta>\alpha\) in a family indexed below \(\alpha\), and claims \(v(a_\alpha-a_\beta)>\gamma_\beta\), where \(\gamma_\beta=v(a_{\beta+1}-a_\beta)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(a_{\beta+1}=a_\beta-p(a_\beta)/p^\prime(a_\beta)\). The derivative stays of value zero and the error has value at least \(2\gamma_\beta\). At a limit \(\alpha\) choose \(a_\alpha\) in all the nested balls \(v(x-a_{\beta+1})>\gamma_\beta\), \(\beta<\alpha\), by compatible truncations through \(\gamma_\beta\). Then \(v(p(a_\alpha))>\gamma_\beta\) for every such \(\beta\) by integrality, and the derivative remains a unit. Unless a root is found the strictly increasing values outnumber \(\Gamma\). Lemma~2.40 and Corollary~2.41 stand.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(p(X)=X-T\) and \(a=0\) over \(k(((\mathbf Z)))\). The corrected point \(b=T\) has derivative one and derivative valuation zero. In general the successor correction has valuation exactly \(\gamma_\beta\), so any later point agreeing with \(a_{\beta+1}\) to precision strictly greater than \(\gamma_\beta\) differs from \(a_\beta\) by valuation exactly \(\gamma_\beta\). The displayed strict limit inequality against \(a_\beta\) cannot hold.
+~~~~
+
+**Scope**  
+Use in the proof: lem:hahn-spherical
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-57ce984312b429) · MK8
+
+## RES-MK7
+
+**Documented** · misprint
+
+Lemma~2.46, p.~25, first and second proof paragraphs, initial residue and inductive step.
+
+*Version*  
+Fall 2018 notes, PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+The construction in an immediate extension of \(k(((\Gamma)))\) chooses \(a_0\) but prints \(a_\gamma\) for the initial residue and \(T_0^\gamma\) for its monomial. It writes \(f_\alpha=\sum_{\delta<\beta}a_\delta T^{\gamma_\delta}\), then \(\gamma_\alpha=v(x-f_\alpha)\), \(a_\alpha=\operatorname{res}((x-f_\alpha)/T^{\gamma_\alpha})\) and \(v(x-f_\alpha+a_\alpha T^{\gamma_\alpha})>\gamma_\alpha\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Start with \(f_0=0\), \(\gamma_0=v(x)\) and \(a_0=\operatorname{res}(x/T^{\gamma_0})\). For every ordinal \(\alpha\) sum over \(\delta<\alpha\). Subtract \(a_\alpha T^{\gamma_\alpha}\) from the remainder. This increases its valuation. At limits the increasing exponents give a Hahn series agreeing through every earlier cancelled exponent. For \(x\) outside the field all remainders are nonzero, contradicting the cardinal bound on strictly increasing sequences in \(\Gamma\). Lemma~2.46 and the use of maximality in Corollary~3.17(i) remain valid.
+~~~~
+
+**Evidence**
+
+~~~~text
+The initial coefficient and the partial sum need the current index. The displayed plus sign adds the leading term to itself. In residue characteristic different from two, division by \(T^{\gamma_\alpha}\) gives nonzero residue \(2a_\alpha\), hence equality of valuations. For example over \(\mathbf Q\) a remainder \(T^\gamma\) becomes \(2T^\gamma\), still of valuation \(\gamma\).
+~~~~
+
+**Scope**  
+Use in the proof: lem:hahn-best-approximation
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-57ce984312b429) · MK7
+
+## RES-MK4
+
+**Documented** · misprint
+
+Theorem~3.18, first proof line on p.~31 and first three displays on p.~32
+
+*Version*  
+Fall 2018, complete lecture notes
+
+**Reading or claim**
+
+~~~~text
+In the proof of \(ef\le [L:K]\) the list \(x_1,\ldots,x_e\) ends with the value \(v(x_n)\). On p.~32 the printed \(b_{ij}\) is \((a_{ij}/a_{\hat i,\hat j})x_{\hat i}\), with \(b_{ij}x_i/x_{\hat i}\) in the first sum and \(b_{ij}x_i\) in the second. The excluded index is printed as \(i\ne\hat j\), and the final residue sum uses \(c_{ij}\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+End at \(v(x_e)\). Divide the relation by \(a_{\hat i,\hat j}x_{\hat i}\), using \(d_{ij}=(a_{ij}/a_{\hat i,\hat j})(x_i/x_{\hat i})\) in both sums. All \(d_{ij}\) are integral by minimality and have strictly positive valuation for \(i\ne\hat i\) by distinct cosets. Hence \(\sum_j c_{\hat i,j}\overline y_j=0\) with \(c_{\hat i,j}=\overline{d_{\hat i,j}}\) in the base residue field and \(c_{\hat i,\hat j}=1\). This contradicts independence and proves the stated fundamental inequality.
+~~~~
+
+**Evidence**
+
+~~~~text
+The number of value cosets is \(e\), while \(n\) is unspecified. At a minimizing pair \((\hat i,\hat j)\) the printed coefficient in the first sum is \(x_{\hat i}\), which need not be a unit. In the second sum the off-row terms have one further factor \(x_{\hat i}\). A representative may be scaled by any base-field element without changing its coset. Thus these norm bounds and the residue comparison cannot follow with the inconsistent scaling.
+~~~~
+
+**Scope**  
+Use in the proof: thm:c7-frobenius-basis
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-57ce984312b429) · MK4
+
+## RES-MK1
+
+**Documented** · misprint
+
+\\S2.2, Theorem 2.26, p.~19, Claim 1 statement, its first two proof lines and last assignment, Claim 2 first proof line and last assignment.
+
+*Version*  
+Fall 2018 lecture notes
+
+**Reading or claim**
+
+~~~~text
+For a henselian \(K\) with residue field \(k\) of characteristic zero, the proof extends a residue section \(j:k_0\to K\) by a residue element \(x\in k\setminus k_0\). Claim 1 prints \(\widehat j:k_0(x)\to k\) and \(K_0=j(K)\). Claim 2 uses a lift \(y_0\in k\). Both proofs describe sending \(y\) to \(x\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(K_0=j(k_0)\), \(y_0\in\mathcal O_K\) and \(\widehat j:k_0(x)\to K\) sending \(x\mapsto y\). For transcendental \(x\) any lift is transcendental over \(K_0\) by reduction of a nonzero polynomial over the section. For algebraic \(x\) the residue minimal polynomial has a simple root at \(x\) in characteristic zero, so Hensel supplies the lift for the polynomial with lifted coefficients. Theorem 2.26 stands.
+~~~~
+
+**Evidence**
+
+~~~~text
+The domain of \(j\) is \(k_0\), so \(j(K)\) is undefined in general. The residue map has domain the valuation ring of \(K\), so its chosen lift must lie there. The extended section must compose with residue to give the identity on \(k_0(x)\), making \(x\) the input and its lift \(y\) the output.
+~~~~
+
+**Scope**  
+Use in the proof: thm:offline-relative-residue-section
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-57ce984312b429) · MK1
