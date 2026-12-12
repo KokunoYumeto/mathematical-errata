@@ -1,6 +1,6 @@
 # Open Logic Project · English text
 
-[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/logic.jsonl)
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/logic.jsonl)
 
 Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 

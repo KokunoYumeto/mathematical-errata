@@ -1,6 +1,6 @@
 # Schlicker · Topology, An Inquiry-Based Approach
 
-[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/schlicker.jsonl)
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/schlicker.jsonl)
 
 Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 

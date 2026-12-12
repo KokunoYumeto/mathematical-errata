@@ -1,6 +1,6 @@
 # Levin · Discrete Mathematics
 
-[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/levin.jsonl)
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/levin.jsonl)
 
 Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 

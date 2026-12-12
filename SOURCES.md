@@ -1,6 +1,6 @@
 # Sources
 
-[All collections](README.md)
+[Browse by field](README.md) · [Full archive](CATALOGUE.md)
 
 Each key identifies one comparison file by SHA-256. A link leads to the exact GitHub version where one is available. The file fingerprint distinguishes witnesses even where the upstream title is unchanged.
 
@@ -11,6 +11,14 @@ Analysis · printed readings from the operator algebra study
 OpenAI GPT-6 Astra (ChatGPT Pro mode). Unverified leads are marked individually.
 
 839946b7810ace1496395742b264bfa005db110b8903a9718654910c4a7c8295
+
+## src-f64fa0fb6a5390
+
+Arithmetic BF theory and the Cassels–Tate pairing · mathematical argument
+
+AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.
+
+f64fa0fb6a539099de15a9a044e3d82be6fe0f8b6bf73fc2a66b208e57b295be
 
 ## src-7672d402780207
 
@@ -115,6 +123,14 @@ EGA I · edition decisions on the French printing
 Alexander Grothendieck, with Jean Dieudonné. AI-produced notes on the printed French original.
 
 df5b50180672fd2282b5fd6b1603de04eea6046a0ab2a62def1a3ebaf27d3d3d
+
+## src-c860a29ebf34b3
+
+Embeddings into categories with fixed points in representations · mathematical argument
+
+AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.
+
+c860a29ebf34b360eeccb457e9f7ec6a060bc7fa6c5c787be1e40dcb84fc3831
 
 ## src-eb715ed46cff87
 
@@ -1028,6 +1044,150 @@ Stacks Project · Schemes
 
 32685e7c19764e633b1fb37cfe3825dbb98a60b50611cf8b220fcb527931b468
 
+## src-02e1336bf0c3b0
+
+Studies of mathematical statements and proofs · 02e1336b
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+02e1336bf0c3b0a3b80139f3dc5adbbfb8a816d908d73bd9e7377dcafedcce1e
+
+## src-04fc57a713322f
+
+Studies of mathematical statements and proofs · 04fc57a7
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+04fc57a713322f1ec87c8f5b29c0c9ab3f59bcf62e1785c98f1534a296706044
+
+## src-1a83ce709f0b74
+
+Studies of mathematical statements and proofs · 1a83ce70
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+1a83ce709f0b747e2f6afa8428b1825cec1f716b3cfc4226325a479d5ec49489
+
+## src-238cbb56e4c509
+
+Studies of mathematical statements and proofs · 238cbb56
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+238cbb56e4c5091bfdc0c3aa1bf41861435001cea2f03d19fbcaa1a4fbae4219
+
+## src-3552eff7bcc03a
+
+Studies of mathematical statements and proofs · 3552eff7
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+3552eff7bcc03a1dc5a8133187834861d894661253be4c5e0725cc75660b92ff
+
+## src-386a2c1222b148
+
+Studies of mathematical statements and proofs · 386a2c12
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+386a2c1222b148ebda252fee6484a1c26732d18953d2fd03bae3a89521376c24
+
+## src-50ad7c49ba92ed
+
+Studies of mathematical statements and proofs · 50ad7c49
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+50ad7c49ba92ed8b56b13eb7d3b8bf1c49c59ea54aa67e04ee385d7b88e47d97
+
+## src-5bfc736a23e70c
+
+Studies of mathematical statements and proofs · 5bfc736a
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+5bfc736a23e70c3599b5c1b119fcf2c90220f70a64ebe44a2fe109c4c7f42212
+
+## src-6c1b96351e9551
+
+Studies of mathematical statements and proofs · 6c1b9635
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+6c1b96351e95511db88097144f257f20dd48fe8ffd4c3e02f535ca0b589ef914
+
+## src-7302ec1a62be38
+
+Studies of mathematical statements and proofs · 7302ec1a
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+7302ec1a62be38fca1fa9df8f87212be3ea65f7a930574b329dda0860f3169a1
+
+## src-7e516d3fae7fb8
+
+Studies of mathematical statements and proofs · 7e516d3f
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+7e516d3fae7fb887336a9a9432c075829818db049bc76daa5d82e0fcc8aa735a
+
+## src-8f93903259a2bc
+
+Studies of mathematical statements and proofs · 8f939032
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+8f93903259a2bcc70c1b460e9ea1726ed58706dbdf126ba208369be813329e66
+
+## src-9fcbc05b06ff8c
+
+Studies of mathematical statements and proofs · 9fcbc05b
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+9fcbc05b06ff8c439cf5bdac5584762d2a3302114276142f092b2295abc528b9
+
+## src-aace7d95e4e0b4
+
+Studies of mathematical statements and proofs · aace7d95
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+aace7d95e4e0b4a196cc2e2b76f9bd64d7bd03fef1d331911eb1c25b48f6ae5f
+
+## src-ce84b9bd3f7844
+
+Studies of mathematical statements and proofs · ce84b9bd
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+ce84b9bd3f78446cf86d7ac9c1f6fe30a0a878794a549e27c6b11404c5788658
+
+## src-ed31742bb510a3
+
+Studies of mathematical statements and proofs · ed31742b
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+ed31742bb510a334438d24705c961f51fceb5b2289109978a0eb82e520b11f20
+
+## src-f2197c496b2fa2
+
+Studies of mathematical statements and proofs · f2197c49
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+f2197c496b2fa2b27584ee975290e7feb410055ac5db04866f34fa74344fb2f9
+
+## src-fb10561fabe559
+
+Studies of mathematical statements and proofs · fb10561f
+
+AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.
+
+fb10561fabe559d0d469688eb652b6169343050b62098d91906ec47f9c5937e8
+
 ## src-94e02f79955e55
 
 Sur quelques points d’algèbre homologique · review of the printed original
@@ -1035,6 +1195,14 @@ Sur quelques points d’algèbre homologique · review of the printed original
 Alexander Grothendieck. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.
 
 94e02f79955e558df521da6f65fed48cb2b64558b6be2ca1ea48c4aa15ea69b2
+
+## src-9f7e66adc435a4
+
+The Elekes-Szabó Problem and the Uniformity Conjecture · mathematical argument
+
+AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.
+
+9f7e66adc435a49c0901f64907cb50219b415495bf17737a5e02693006153d31
 
 ## src-00d5d07b2384a7
 

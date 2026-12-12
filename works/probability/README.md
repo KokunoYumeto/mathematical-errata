@@ -1,6 +1,6 @@
 # Siegrist and QuantEcon · probability and stochastic processes
 
-[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/probability.jsonl)
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/probability.jsonl)
 
 Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 

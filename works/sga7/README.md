@@ -1,6 +1,6 @@
 # SGA 7 · Groupes de monodromie en géométrie algébrique
 
-[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/sga7.jsonl)
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/sga7.jsonl)
 
 Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 

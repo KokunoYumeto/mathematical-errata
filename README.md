@@ -1,95 +1,66 @@
 # Mathematical errata
 
-This is a catalogue of mathematical errata. It includes corrections to our own work, observations about the literature we use, and corrections already published by authors and editors.
+This catalogue of mathematical errata brings together corrections to our own work, observations about the literature we use, and corrections published by authors and editors.
 
-The AI systems we work with read a great many papers and books. Most of the observations collected here came up in the course of that reading. For example, preparing our account of resolution of singularities meant following arguments across many papers. Sometimes, in trying to apply a result, we found that a step needed an additional hypothesis. Other observations came from comparing a LaTeX transcription with the printed page.
+Most of these observations arose as AI systems read mathematics for our research and transcription projects. We offer them for readers who want to know whether a result applies, where an argument needs another step, or which version to cite.
 
-We have collected these notes in the hope that they will be useful to others reading the same passages. Each entry identifies the edition and passage and gives the reasoning or proposed correction where available. A question about one step in a proof may leave the result itself unchanged.
+## Find your field
 
-We are grateful to the authors, editors and readers whose work we draw on. If we have misunderstood a passage or overlooked an earlier correction, we would welcome a [note with the relevant reference](https://github.com/KokunoYumeto/mathematical-errata/issues).
+Within each field we start with changes to what you can conclude or calculate. We give priority to cases where we found no other notice of that particular issue in the sources checked. That search cannot establish that a finding is new.
 
-[Browse by work](WORKS.md) · [Source records](SOURCES.md) · [Search all entries](#search) · [Data files](data/) · [Earlier reviews](registers/README.md) · [External comparisons](comparisons/README.md)
+[By kind of problem](fields/types.md) · [Earlier notices](fields/earlier.md) · [How we checked](fields/notices.md) · [Search](#search) · [Full archive](CATALOGUE.md)
 
-For example, the [note on Frobenius and valuation rings](works/resolution/frobenius-and-valuation-rings-a822c77.md#res-ds1) explains which implication remains valid and where the authors give the corrected statement. In [Pursuing Stacks](works/pursuing/pursuing-stacks-ii-test-categories-and-test-f-03450d0.md#ps-err-0060), Grothendieck himself points the reader to a later section that corrects the claim.
+### Results, hypotheses and constructions
 
-The 35 collections contain **23,138 entries**. Several entries can concern one passage. The totals include unresolved questions, editorial suggestions and proposals that were later rejected. The [supplementary registers](registers/README.md) include overlapping observations and are counted separately.
+| Field | If you are working on | What changes |
+| --- | --- | --- |
+| [Algebraic geometry and group actions](fields/geometry.md) | [Dualizing binary quadratic forms](fields/geometry.md#art-e13) | Keeping the value line fixed can change the dimension from nine to zero. |
+| [Arithmetic geometry and Galois representations](fields/arithmetic.md) | [Counting fields with local conditions](fields/arithmetic.md#art-04) | Over ℚ(ζ₃), one prescribed field and nine dual classes give different counts. |
+| [Category theory and homotopy theory](fields/categories.md) | [Embedding categories](fields/categories.md#art-38) | A walk bound for each source can fail to give the uniform bound needed for the embedding. |
+| [Combinatorics, graphs and discrete geometry](fields/discrete.md) | [Using a normal fan to test incidence](fields/discrete.md#note-feet) | Allowing the projection to hit an endpoint can make a vertex ray coincide with an edge normal. |
+| [Commutative algebra and modules](fields/algebra.md) | [Testing Matlis reflexivity](fields/algebra.md#art-e6ba22b22f5) | The proposed direct-summand tests fail in opposite directions. |
+| [Connections, foliations and monodromy](fields/connections.md) | [Finding rational first integrals](fields/connections.md#note-sat) | A rank-one saturation can occur even when every rational first integral is constant. |
+| [Derived algebra and crystalline cohomology](fields/derived.md) | [Bounding derived differential operators](fields/derived.md#note-dg) | Over the dual numbers, cohomology can be nonzero in every nonnegative degree. |
+| [Group cohomology and representation theory](fields/groups.md) | [Computing negligible cohomology](fields/groups.md#note-neg) | For the elementary abelian group of order nine the threshold in question is four instead of five. |
+| [Log geometry and resolution of singularities](fields/log.md) | [Composing log blow-ups](fields/log.md#res-nz1) | On infinitely many charts, a single integral support function need not exist. |
+| [Modular forms and analytic number theory](fields/modular.md) | [Lifting the Hasse invariant](fields/modular.md#note-hasse) | At 5, supersingular reduction alone cannot prescribe the required zero. |
+| [Operator theory and functional analysis](fields/operators.md) | [Taking limits of unbounded operators](fields/operators.md#oa-s05) | A strong resolvent limit of zero cannot be the resolvent of a densely defined operator on a nonzero space. |
+| [Real and complex analysis](fields/analysis.md) | [Estimating recurrence in a finite spectrum](fields/analysis.md#note-return) | The global late-time limsup is one. A finite time window can give a different answer. |
+| [Topology and geometry of manifolds](fields/topology.md) | [Extending monodromy](fields/topology.md#note-net) | The elliptic fibre of the Fermat (3,3)-net gives an obstruction to extension over a solid torus. |
+| [Valuations and nonarchimedean analysis](fields/valuation.md) | [Realizing approximation types](fields/valuation.md#art-e18) | A reducible polynomial can have a root in the base field that cannot realize the type. |
 
-**[Comparison by passage](comparisons/author.md)** · **[Google Formal Papers](comparisons/formal-papers.md)** · **[Stacks and Open Logic](comparisons/projects.md)**
+### Steps in proofs and calculations
 
-## Collections
+| Field | If you are working on | What changes |
+| --- | --- | --- |
+| [Partial differential equations and microlocal analysis](fields/pde.md) | [Extending scalar estimates to systems](fields/pde.md#an04-source-repair-h4-matrix-commutator) | A matrix commutator can retain a first-order term. |
+| [Probability and measure theory](fields/probability.md) | [Pulling back a conditional law](fields/probability.md#oa-kernel) | Even one exceptional base point can put the entire conditional mass outside the coded image. |
 
-| Collection | Reports and notices | Editorial | Unresolved | Rejected |
-| --- | ---: | ---: | ---: | ---: |
-| [Analysis · source readings and counterexamples](works/analysis/README.md) | 13 | 0 | 2 | 0 |
-| [Brenner · Algebraische Kurven and Bündel, Garben und Kohomologie](works/brenner/README.md) | 147 | 43 | 0 | 0 |
-| [Brin · Tea Time Numerical Analysis](works/brin/README.md) | 232 | 85 | 0 | 1 |
-| [Collatz and related dynamics · results and qualifications](works/collatz/README.md) | 144 | 0 | 12 | 0 |
-| [Crystalline cohomology and stratifications](works/stratifications/README.md) | 3 | 0 | 0 | 0 |
-| [Enriques · Le superficie algebriche](works/enriques/README.md) | 281 | 685 | 120 | 0 |
-| [Erdman · Functional Analysis and Operator Algebras](works/erdman/README.md) | 216 | 36 | 0 | 15 |
-| [Feldman, Rechnitzer and Yeager · CLP Calculus](works/calculus/README.md) | 781 | 2 | 122 | 0 |
-| [Fremlin · Measure Theory](works/fremlin/README.md) | 417 | 3 | 0 | 0 |
-| [French printings · Grothendieck, Illusie, Serre and Verdier](works/printing/README.md) | 835 | 0 | 269 | 2 |
-| [Galois · Œuvres mathématiques](works/galois/README.md) | 36 | 0 | 0 | 0 |
-| [Gelʹfand seminar · Russian records and companion readings](works/gelfand/README.md) | 1,493 | 293 | 630 | 0 |
-| [Grothendieck and Dieudonné · Éléments de géométrie algébrique](works/ega/README.md) | 221 | 0 | 0 | 0 |
-| [Grothendieck and Dieudonné · Éléments de géométrie algébrique I and II, printed readings](works/ega-i/README.md) | 18 | 0 | 34 | 0 |
-| [Grothendieck · Pursuing Stacks, First Episode](works/pursuing/README.md) | 665 | 0 | 1,076 | 0 |
-| [Illusie · Complexe cotangent et déformations](works/illusie/README.md) | 1 | 0 | 0 | 0 |
-| [Individual articles and lecture notes](works/papers/README.md) | 73 | 0 | 6 | 0 |
-| [Lebl · Analysis](works/lebl/README.md) | 110 | 148 | 0 | 3 |
-| [Lega · Introduction to Mathematical Modeling](works/lega/README.md) | 88 | 67 | 0 | 5 |
-| [Levin · Discrete Mathematics](works/levin/README.md) | 43 | 0 | 0 | 0 |
-| [Li · Methods of Algebra](works/li/README.md) | 125 | 15 | 0 | 2 |
-| [Nonliftable surfaces · manuscript corrections](works/surfaces/README.md) | 37 | 5 | 0 | 0 |
-| [Open Logic Project · English text](works/logic/README.md) | 1,297 | 0 | 0 | 0 |
-| [Operator algebras and related literature](works/operators/README.md) | 158 | 0 | 0 | 2 |
-| [Partial differential equations · source notes](works/pde/README.md) | 474 | 25 | 1 | 0 |
-| [Resolution of singularities and related literature](works/resolution/README.md) | 319 | 0 | 0 | 0 |
-| [Schlicker · Topology, An Inquiry-Based Approach](works/schlicker/README.md) | 234 | 36 | 2 | 0 |
-| [SGA 4–6 · comparisons with the printed volumes](works/french/README.md) | 3,944 | 0 | 403 | 52 |
-| [SGA 7 · Groupes de monodromie en géométrie algébrique](works/sga7/README.md) | 2,096 | 0 | 185 | 0 |
-| [Siegrist and QuantEcon · probability and stochastic processes](works/probability/README.md) | 368 | 56 | 0 | 0 |
-| [Stacks Project · findings by tag](works/stacks-studies/README.md) | 94 | 0 | 0 | 0 |
-| [Stacks Project · proposed source changes](works/stacks/README.md) | 1,520 | 784 | 0 | 0 |
-| [Séminaire de géométrie algébrique 5](works/sga5/README.md) | 79 | 11 | 24 | 3 |
-| [Séminaire de géométrie algébrique 6](works/sga6/README.md) | 39 | 4 | 35 | 0 |
-| [Éléments de géométrie algébrique · readings of the printed volumes](works/ega-readings/README.md) | 1,211 | 0 | 17 | 5 |
+### Other readings and published discussions
+
+| Field | If you are working on | What changes |
+| --- | --- | --- |
+| [Calculus, numerical analysis and modelling](fields/teaching.md) | [Teaching the pendulum phase portrait](fields/teaching.md#o005-corr-0007) | The two endpoint energies describe a fixed point and a separatrix. |
+| [Algebraic algorithms and finite fields](fields/computation.md) | [Building finite fields](fields/computation.md#art-21) | In a cubic extension of 𝔽₇ the prescribed resolvent can vanish before division. |
+| [Arithmetic dynamics and Collatz maps](fields/dynamics.md) | [Using a Dirichlet functional equation](fields/dynamics.md#col-clm-0003) | The first coefficient differs by x/2. |
+| [Logic and foundations](fields/logic.md) | [Relativizing Separation](fields/logic.md#olp-1805c0a86d9) | The ordinal 3 is transitive but lacks the required subset of 2. |
 
 ## Reading a record
 
-Start with the exact source version. The reading may be a quotation, a restatement of the claim, or a note comparing two readings. The correction and evidence fields preserve the original mathematical notation. A blank field means the underlying record did not supply a separate value. A gap in one proof can leave the result true.
+A counterexample may concern one implication or a single auxiliary claim. Each field note explains the consequence and links to the argument, the exact version and the passage. The [archive](CATALOGUE.md#reading-a-record) also includes typographical and editorial notes, historical corrections, open questions and rejected suggestions. Those stay outside the field guide.
 
-- **Documented** (537)  
-  The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
-- **Reported** (13,168)  
-  The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
-- **Proposed** (3,815)  
-  A proposed change to a specific text. It may concern exposition or typography.
-- **Historical** (292)  
-  An erratum already recorded in the source tradition, including authors’ own lists.
-- **Editorial** (2,298)  
-  Style, notation, interpretation or clarification. Kept apart from claims of mathematical error.
-- **Unresolved** (2,938)  
-  An ambiguity, uncertain reading or open question.
-- **Rejected** (90)  
-  The review discarded the allegation. Any proposed replacement is recorded for identification only.
+We are grateful to the authors, editors and readers whose work we draw on. If we have misunderstood a passage or missed an earlier notice, we would welcome a [reference or correction](https://github.com/KokunoYumeto/mathematical-errata/issues).
 
 ## Search
 
-With a local copy, use Python 3 to search the catalogue. The search ignores accents and matches all the words you enter. Use `--all` to include the supplementary registers or `--register` to search those alone. Add `--full` to see the argument and the source.
+With a local copy, [find.py](find.py) searches the field guide by default. Search for a term or use a field and a type together. An exact record ID also finds material in the archive.
 
 ~~~sh
-python find.py "missing hypothesis" --full
-python find.py 07P2
-python find.py "Granville" --collection resolution
-python find.py --status rejected
+python find.py --list
+python find.py --field algebra --type statement
+python find.py --field arithmetic --priority first
+python find.py "Matlis" --full
 python find.py --all "valuation rings"
-python find.py --register bisimulation
 ~~~
 
-The JSON Lines files have one record per line. Each entry has a stable ID, a human-readable page, a source key and a fingerprinted comparison file in [sources.json](sources.json). The comparison file is the record of the finding. The version field identifies the text being discussed.
-
-## Attribution and scope
-
-This index was assembled by OpenAI GPT-6.3 Astra at reasoning effort max from earlier AI-produced reviews, published errata and human contributions. Where earlier reporters are identified, the entries retain their credit. Authors of the cited works are not presumed to have endorsed the changes. A record is evidence about the stated edition and carries no implication about later editions. The cited works and quoted passages retain their own rights.
+See [search options and coverage](CATALOGUE.md#search), [sources](SOURCES.md), [external comparisons](comparisons/README.md) and the [reference index by work](WORKS.md).

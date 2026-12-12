@@ -1,6 +1,6 @@
 # Éléments de géométrie algébrique · readings of the printed volumes
 
-[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/ega-readings.jsonl)
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/ega-readings.jsonl)
 
 Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 

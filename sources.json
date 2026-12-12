@@ -5,10 +5,22 @@
     "title": "Wen-Wei Li · 代数学方法 · Methods of Algebra · Volume 1 · review of 4 December 2026",
     "url": ""
   },
+  "src-02e1336bf0c3b0": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "02e1336bf0c3b0a3b80139f3dc5adbbfb8a816d908d73bd9e7377dcafedcce1e",
+    "title": "Studies of mathematical statements and proofs · 02e1336b",
+    "url": ""
+  },
   "src-04f53cde2f1a3d": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",
     "sha256": "04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771",
     "title": "Gauss composition · observations on the literature",
+    "url": ""
+  },
+  "src-04fc57a713322f": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "04fc57a713322f1ec87c8f5b29c0c9ab3f59bcf62e1785c98f1534a296706044",
+    "title": "Studies of mathematical statements and proofs · 04fc57a7",
     "url": ""
   },
   "src-059dd9dd051e52": {
@@ -65,6 +77,12 @@
     "title": "Fondements de la géométrie algébrique · review of the printed original",
     "url": ""
   },
+  "src-1a83ce709f0b74": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "1a83ce709f0b747e2f6afa8428b1825cec1f716b3cfc4226325a479d5ec49489",
+    "title": "Studies of mathematical statements and proofs · 1a83ce70",
+    "url": ""
+  },
   "src-1b0d73791cf2f5": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "1b0d73791cf2f5563edcbeb264114afc584c455227d608bda8437431170474c1",
@@ -81,6 +99,12 @@
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.",
     "sha256": "1fcee0db6b9b3958a944fb0ef107d9d5e52d523507da8257f7d502f3ef7ebe99",
     "title": "Source and proof comparisons · partial differential equations · MA.5.05",
+    "url": ""
+  },
+  "src-238cbb56e4c509": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "238cbb56e4c5091bfdc0c3aa1bf41861435001cea2f03d19fbcaa1a4fbae4219",
+    "title": "Studies of mathematical statements and proofs · 238cbb56",
     "url": ""
   },
   "src-23a2f4afa6955e": {
@@ -161,6 +185,12 @@
     "title": "Matlis reflexive modules · observations on the literature",
     "url": ""
   },
+  "src-3552eff7bcc03a": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "3552eff7bcc03a1dc5a8133187834861d894661253be4c5e0725cc75660b92ff",
+    "title": "Studies of mathematical statements and proofs · 3552eff7",
+    "url": ""
+  },
   "src-35dc1e62898ec5": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "35dc1e62898ec5dcedef88d6d6538b0ba496b9c937482922dff85bea08481957",
@@ -172,6 +202,12 @@
     "sha256": "37a4abd2985474e694be26f389cca88e8117557fe0113221b6b4676995ba3d35",
     "title": "Stacks Project · correction proposals 53",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r53/source-map.jsonl"
+  },
+  "src-386a2c1222b148": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "386a2c1222b148ebda252fee6484a1c26732d18953d2fd03bae3a89521376c24",
+    "title": "Studies of mathematical statements and proofs · 386a2c12",
+    "url": ""
   },
   "src-39cd61d37155ae": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -257,6 +293,12 @@
     "title": "Gelʹfand seminar · readings, corrected edition and unresolved passages",
     "url": ""
   },
+  "src-50ad7c49ba92ed": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "50ad7c49ba92ed8b56b13eb7d3b8bf1c49c59ea54aa67e04ee385d7b88e47d97",
+    "title": "Studies of mathematical statements and proofs · 50ad7c49",
+    "url": ""
+  },
   "src-548f4ef136d322": {
     "attribution": "OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.",
     "sha256": "548f4ef136d3223c88de5556c50538d38c9b0e20865c97b31678bb065efd5df1",
@@ -286,6 +328,12 @@
     "sha256": "5bcb5bb05eda04ed69eee939fd23ec0678928248e31ae018670287c008733799",
     "title": "Stacks Project · correction proposals 29",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r29/source-map.jsonl"
+  },
+  "src-5bfc736a23e70c": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "5bfc736a23e70c3599b5c1b119fcf2c90220f70a64ebe44a2fe109c4c7f42212",
+    "title": "Studies of mathematical statements and proofs · 5bfc736a",
+    "url": ""
   },
   "src-5e06c9d20f41bc": {
     "attribution": "Jean-Pierre Serre. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
@@ -335,6 +383,12 @@
     "title": "SGA 7I · additional printed reading on page 316",
     "url": ""
   },
+  "src-6c1b96351e9551": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "6c1b96351e95511db88097144f257f20dd48fe8ffd4c3e02f535ca0b589ef914",
+    "title": "Studies of mathematical statements and proofs · 6c1b9635",
+    "url": ""
+  },
   "src-6cf46a64569961": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "6cf46a64569961d983805ad20672f66bc2245a71e46cc05e1908fbf5a25c65d6",
@@ -358,6 +412,12 @@
     "sha256": "7130ce5c55ac84158e268acf1778ea15c76290ae659d17c2c77494c0946511a3",
     "title": "Probability and stochastic processes · Indonesian edition",
     "url": "https://github.com/KokunoYumeto/measure-theoretic-probability-stochastic-processes-id/blob/c1e622ae0c5e459dde89e0278bbe02304144850f/backend/corrections.csv"
+  },
+  "src-7302ec1a62be38": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "7302ec1a62be38fca1fa9df8f87212be3ea65f7a930574b329dda0860f3169a1",
+    "title": "Studies of mathematical statements and proofs · 7302ec1a",
+    "url": ""
   },
   "src-732b029137e6a9": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -406,6 +466,12 @@
     "sha256": "7d878bb15eebb6bac417026613b719a5bcdbbdc9fe299654a9e7faa7df74198b",
     "title": "Stacks Project · correction proposals 28",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r28/source-map.jsonl"
+  },
+  "src-7e516d3fae7fb8": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "7e516d3fae7fb887336a9a9432c075829818db049bc76daa5d82e0fcc8aa735a",
+    "title": "Studies of mathematical statements and proofs · 7e516d3f",
+    "url": ""
   },
   "src-7f15f4fb721bd2": {
     "attribution": "AI-produced mathematical observations during work on operator algebras. See the cited text and passage in each entry.",
@@ -473,6 +539,12 @@
     "title": "Stacks Project · correction proposals 36",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r36/source-map.jsonl"
   },
+  "src-8f93903259a2bc": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "8f93903259a2bcc70c1b460e9ea1726ed58706dbdf126ba208369be813329e66",
+    "title": "Studies of mathematical statements and proofs · 8f939032",
+    "url": ""
+  },
   "src-8fdc1eeded6b09": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "8fdc1eeded6b093367155a8878390bc204d2a197405074a9762f70648642f1bb",
@@ -539,6 +611,18 @@
     "title": "Stacks Project · correction proposals 24",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r24/source-map.jsonl"
   },
+  "src-9f7e66adc435a4": {
+    "attribution": "AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.",
+    "sha256": "9f7e66adc435a49c0901f64907cb50219b415495bf17737a5e02693006153d31",
+    "title": "The Elekes-Szabó Problem and the Uniformity Conjecture · mathematical argument",
+    "url": ""
+  },
+  "src-9fcbc05b06ff8c": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "9fcbc05b06ff8c439cf5bdac5584762d2a3302114276142f092b2295abc528b9",
+    "title": "Studies of mathematical statements and proofs · 9fcbc05b",
+    "url": ""
+  },
   "src-a152fcbd39b6d8": {
     "attribution": "Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
     "sha256": "a152fcbd39b6d8888939193fd165d6c63d26d28399ea45c93c8697f275894470",
@@ -550,6 +634,12 @@
     "sha256": "aac2329bf2e8ae669425542a7fd948cd24bdfdd85f25320399966bbb5661efa2",
     "title": "Stacks Project · correction proposals 50",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r50/source-map.jsonl"
+  },
+  "src-aace7d95e4e0b4": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "aace7d95e4e0b4a196cc2e2b76f9bd64d7bd03fef1d331911eb1c25b48f6ae5f",
+    "title": "Studies of mathematical statements and proofs · aace7d95",
+    "url": ""
   },
   "src-b277fa4c328c5b": {
     "attribution": "",
@@ -659,6 +749,12 @@
     "title": "Stacks Project · correction proposals 30",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl"
   },
+  "src-c860a29ebf34b3": {
+    "attribution": "AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.",
+    "sha256": "c860a29ebf34b360eeccb457e9f7ec6a060bc7fa6c5c787be1e40dcb84fc3831",
+    "title": "Embeddings into categories with fixed points in representations · mathematical argument",
+    "url": ""
+  },
   "src-caed813f38f71d": {
     "attribution": "Alexander Grothendieck, with Jean Dieudonné. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
     "sha256": "caed813f38f71d67a72153e40d5fd19db01a20045a9884b81750a2b80336a7ef",
@@ -670,6 +766,12 @@
     "sha256": "cdf5d7d3d4ddf58f9388f7697ac971cc7189f015dcf637c74b50cff42f8fd86e",
     "title": "Stacks Project · correction proposals 45",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r45/source-map.jsonl"
+  },
+  "src-ce84b9bd3f7844": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "ce84b9bd3f78446cf86d7ac9c1f6fe30a0a878794a549e27c6b11404c5788658",
+    "title": "Studies of mathematical statements and proofs · ce84b9bd",
+    "url": ""
   },
   "src-d02ababaae3e61": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.",
@@ -761,6 +863,12 @@
     "title": "Stacks Project · correction proposals 7",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl"
   },
+  "src-ed31742bb510a3": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "ed31742bb510a334438d24705c961f51fceb5b2289109978a0eb82e520b11f20",
+    "title": "Studies of mathematical statements and proofs · ed31742b",
+    "url": ""
+  },
   "src-edf1151985bd1e": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "edf1151985bd1ecd17b088a156c49b6240b4b7c59226a091b7fa13abd7e1af03",
@@ -779,6 +887,12 @@
     "title": "Stacks Project · correction proposals 35",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r35/source-map.jsonl"
   },
+  "src-f2197c496b2fa2": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "f2197c496b2fa2b27584ee975290e7feb410055ac5db04866f34fa74344fb2f9",
+    "title": "Studies of mathematical statements and proofs · f2197c49",
+    "url": ""
+  },
   "src-f263fa90d8e903": {
     "attribution": "AI-translated edition and AI-produced annotations. Source-specific readings identify Dionne and Ivrii separately.",
     "sha256": "f263fa90d8e903c8084ef7abdb3146cc65c901086a2970e5ee5e10c63f1d46d1",
@@ -791,6 +905,12 @@
     "title": "Stacks Project · correction proposals 39",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl"
   },
+  "src-f64fa0fb6a5390": {
+    "attribution": "AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.",
+    "sha256": "f64fa0fb6a539099de15a9a044e3d82be6fe0f8b6bf73fc2a66b208e57b295be",
+    "title": "Arithmetic BF theory and the Cassels–Tate pairing · mathematical argument",
+    "url": ""
+  },
   "src-f730cffe36d96a": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "f730cffe36d96ab75222302b16c99fdf182a39cca2eeffb12bd4e91818d7082b",
@@ -802,6 +922,12 @@
     "sha256": "f8d99c9cd6a4fd275f9d3b4495a2b9e03898b6038b6cfb0c36b6333f1addda96",
     "title": "Stacks Project · correction proposals 12",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r12/source-map.jsonl"
+  },
+  "src-fb10561fabe559": {
+    "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
+    "sha256": "fb10561fabe559d0d469688eb652b6169343050b62098d91906ec47f9c5937e8",
+    "title": "Studies of mathematical statements and proofs · fb10561f",
+    "url": ""
   },
   "src-fcc664601eec95": {
     "attribution": "AI-produced mathematical observations during work on operator algebras. See the cited text and passage in each entry.",

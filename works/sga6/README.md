@@ -1,6 +1,6 @@
 # Séminaire de géométrie algébrique 6
 
-[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/sga6.jsonl)
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/sga6.jsonl)
 
 Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 

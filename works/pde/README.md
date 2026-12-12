@@ -1,6 +1,6 @@
 # Partial differential equations · source notes
 
-[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/pde.jsonl)
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/pde.jsonl)
 
 Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 

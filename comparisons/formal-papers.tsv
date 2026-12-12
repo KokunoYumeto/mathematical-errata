@@ -15,6 +15,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 1302.1381	1302.1381v3	Tensor products of valued fields	RES-BY1, RES-BY2, RES-BY3, RES-BY4	no ID match	https://arxiv.org/abs/1302.1381	
 1304.0194	1304.0194v2	The algebra and model theory of tame valued fields	RES-FKT6	no ID match	https://arxiv.org/abs/1304.0194	
 1310.0951	1310.0951v5	Fractional Laplacians on domains, a development of Hörmander’s theory of μ-transmission pseudodifferential operators	OA-S87, OA-S89, OA-S93	no ID match	https://arxiv.org/abs/1310.0951	
+1311.6086	1311.6086v1	On the fundamental group of a variety with quotient singularities	NOTE-BLOWUP	no ID match	https://arxiv.org/abs/1311.6086	
 1404.4715	1404.4715v3	Faithful tropicalisation and torus actions	RES-DP1	no ID match	https://arxiv.org/abs/1404.4715	
 1405.1687	1405.1687v3	Existence of unimodular triangulations - positive results	RES-HP1, RES-HP2, RES-HP3, RES-HP4, RES-HP5	no ID match	https://arxiv.org/abs/1405.1687	
 1405.4948	1405.4948	Reproducing formulas for generalized translation invariant systems on locally compact abelian groups	OA-S92	no ID match	https://arxiv.org/abs/1405.4948	
@@ -47,10 +48,12 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 1812.01836	1812.01836v1	"Correction and notes to the paper ""A classification of Artin-Schreier defect extensions and characterizations of defectless fields"""	RES-KUP2	no ID match	https://arxiv.org/abs/1812.01836	
 1901.09574	1901.09574v1	Gr{ö}bner bases over Tate algebras	RES-CVT1, RES-CVT2, RES-CVT3, RES-CVT4	no ID match	https://arxiv.org/abs/1901.09574	
 1902.07885	1902.07885, 1902.07885v2	VanDobbenDeBruyn nonliftable 1902 07885	P09-EXT-12, P09-EXT-13, P09-EXT-14, P09-EXT-15, P09-EXT-16, P09-EXT-17, P09-EXT-18, P09-ORIG-03	no ID match	https://arxiv.org/abs/1902.07885	
+1904.09272	1904.09272v1	The Monsky–Washnitzer topos	NOTE-ENLARGE	no ID match	https://arxiv.org/abs/1904.09272	
 1906.00718	1906.00718v2	Maps with finitely many critical points into high dimensional manifolds	ART-26	no ID match	https://arxiv.org/abs/1906.00718	
 1909.09733	1909.09733v3	Conservation of Singularities in Functional Equations Associated to Collatz-Type Dynamical Systems; or, Dreamcatchers for Hydra Maps	COL-CLM-0077, COL-CLM-0078, COL-CLM-0080, COL-CLM-0081, COL-CLM-0082, COL-CLM-0083, COL-CLM-0084, COL-CLM-0086, COL-CLM-0087, COL-CLM-0090, COL-CLM-0091	no ID match	https://arxiv.org/abs/1909.09733	
 1912.06965	1912.06965v2	Equivariant KK-theory for non-Hausdorff groupoids	OA-S155	no ID match	https://arxiv.org/abs/1912.06965	
 2001.00210	2001.00210v1	Isogenies of certain abelian varieties over finite fields with p-ranks zero	ART-29	no ID match	https://arxiv.org/abs/2001.00210	
+2002.02660	2002.02660v2	The Only Complex 4-Net Is the Hesse Configuration	NOTE-NET	no ID match	https://arxiv.org/abs/2002.02660	
 2003.06374	2003.06374v3	Local Uniformization of Abhyankar Valuations	RES-CU1	no ID match	https://arxiv.org/abs/2003.06374	
 2004.02383	2004.02383v1	Concise lectures on selected topics of von Neumann algebras	OA-S19, OA-S30	no ID match	https://arxiv.org/abs/2004.02383	
 2007.15936	2007.15936v3	The Collatz Conjecture & Non-Archimedean Spectral Theory: Part I -- Arithmetic Dynamical Systems and Non-Archimedean Value Distribution Theory	COL-CLM-0053, COL-CLM-0061, COL-CLM-0062, COL-CLM-0063, COL-CLM-0073, COL-CLM-0074, COL-CLM-0075, COL-CLM-0076	no ID match	https://arxiv.org/abs/2007.15936	
@@ -76,7 +79,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2307.00436	2307.00436v1	Infinite Series Whose Topology of Convergence Varies From Point to Point	COL-CLM-0149, COL-CLM-0151, COL-CLM-0152, COL-CLM-0155, COL-CLM-0156, COL-CLM-0157, COL-CLM-0158	no ID match	https://arxiv.org/abs/2307.00436	
 2404.08357	2404.08357v2	A topological approach to key polynomials	RES-NNP1, RES-NNP10, RES-NNP2, RES-NNP3, RES-NNP4, RES-NNP5, RES-NNP6, RES-NNP7, RES-NNP8, RES-NNP9	no ID match	https://arxiv.org/abs/2404.08357	
 2405.08678	2405.08678v2	Wiener’s Tauberian theorem in classical and quantum harmonic analysis	OA-S100, OA-S101	no ID match	https://arxiv.org/abs/2405.08678	
-2408.13910	2408.13910v5	Esnault and Kerz · 2408.13910v5	ART-F98	no ID match	https://arxiv.org/abs/2408.13910	
+2408.13910	2408.13910v5	Esnault and Kerz · 2408.13910v5	ART-F98, NOTE-CENTRE, NOTE-FLAGS	no ID match	https://arxiv.org/abs/2408.13910	
 2410.21612	2410.21612v2	Artin-Schreier-Witt lifts of purely inseparable extensions	ART-E14	no ID match	https://arxiv.org/abs/2410.21612	
 2411.01509	2411.01509v6	On existence questions for the functional equations $f^8+g^8+h^8=1$ and $f^6+g^6+h^6=1$	ART-05	no ID match	https://arxiv.org/abs/2411.01509	
 2412.02902	2412.02902v1	(p,q)-adic Analysis and the Collatz Conjecture	COL-CLM-0045, COL-CLM-0139, COL-CLM-0140, COL-CLM-0141, COL-CLM-0144, COL-CLM-0145, COL-CLM-0146, COL-CLM-0147, COL-CLM-0148, COL-CLM-0150, COL-CLM-0153, COL-CLM-0154, COL-CLM-0189, COL-CLM-0190, COL-CLM-0191	no ID match	https://arxiv.org/abs/2412.02902	
@@ -84,28 +87,44 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2505.00505	2505.00505v1	Generically trivial torsors under constant groups	RES-BCS1	no ID match	https://arxiv.org/abs/2505.00505	
 2506.10667	2506.10667v1	The Generalized Fermat Equation $x^2 + y^3 = z^{25}$	ART-09	no ID match	https://arxiv.org/abs/2506.10667	
 2506.11905	2506.11905v1	Pseudo-isotopy versus isotopy for homeomorphisms of 4-manifolds	ART-25	no ID match	https://arxiv.org/abs/2506.11905	
+2507.08568	2507.08568v2	Some applications of the Nygaard filtration and quasisyntomic descent in positive characteristic	NOTE-FPPF, NOTE-WITT	no ID match	https://arxiv.org/abs/2507.08568	
 2507.13358	2507.13358v1	Algebras of p-Adic Distributions Induced by Pointwise Products of F-Series	COL-CLM-0160, COL-CLM-0161, COL-CLM-0162, COL-CLM-0163, COL-CLM-0164, COL-CLM-0165, COL-CLM-0166, COL-CLM-0167, COL-CLM-0168, COL-CLM-0170, COL-CLM-0171, COL-CLM-0172, COL-CLM-0173, COL-CLM-0174, COL-CLM-0175, COL-CLM-0176, COL-CLM-0177, COL-CLM-0178, COL-CLM-0179, COL-CLM-0180, COL-CLM-0181	no ID match	https://arxiv.org/abs/2507.13358	
+2507.22056	2507.22056v1	$p$-integrability	NOTE-REGULAR	no ID match	https://arxiv.org/abs/2507.22056	
 2508.15971	2508.15971v5	On a relation between Deninger's foliated dynamical systems and Connes-Consani's adelic spaces	ART-31	no ID match	https://arxiv.org/abs/2508.15971	
 2510.00848	2510.00848v4	Closed exact categories of modules over generalized adic rings. Part 1 · The bounded case	ART-E16	no ID match	https://arxiv.org/abs/2510.00848	
-2510.00892	2510.00892v3	Fürnsinn and Pannier · 2510.00892v3	ART-F109, ART-F97	no ID match	https://arxiv.org/abs/2510.00892	
+2510.00892	2510.00892v3	Fürnsinn and Pannier · 2510.00892v3	ART-F109, ART-F97, NOTE-SCALAR	no ID match	https://arxiv.org/abs/2510.00892	
 2511.03987	2511.03987v2	An orthogonal perspective on Gauss composition	ART-R34	no ID match	https://arxiv.org/abs/2511.03987	
+2511.14731	2511.14731v1	Filtrations and cohomology II: the Gauss-Manin connection	NOTE-DR	no ID match	https://arxiv.org/abs/2511.14731	
 2511.22614	2511.22614v4	Differential graded algebras with divided powers and homotopy Lie algebras	ART-55625b1c06e	no ID match	https://arxiv.org/abs/2511.22614	
+2601.07933	2601.07933v1	p-Curvature and Non-Abelian Cohomology	NOTE-BRACKET, NOTE-CHERN, NOTE-GAUGE, NOTE-TAYLOR	no ID match	https://arxiv.org/abs/2601.07933	
 2601.14920	2601.14920v1	Diagonals and algebraicity modulo $p$: a sharper degree bound	RES-ABC1	no ID match	https://arxiv.org/abs/2601.14920	
 2601.17030	2601.17030v3	The Hydra Map and Numen Formalisms for Collatz-Type Problems	COL-CLM-0010, COL-CLM-0017, COL-CLM-0018, COL-CLM-0019, COL-CLM-0020, COL-CLM-0021, COL-CLM-0023, COL-CLM-0032, COL-CLM-0033, COL-CLM-0034, COL-CLM-0035, COL-CLM-0036, COL-CLM-0037, COL-CLM-0038, COL-CLM-0039, COL-CLM-0041, COL-CLM-0042, COL-CLM-0044, COL-CLM-0046, COL-CLM-0048, COL-CLM-0049, COL-CLM-0050, COL-CLM-0051, COL-CLM-0136, COL-CLM-0137, COL-CLM-0183, COL-CLM-0185, COL-CLM-0186, COL-CLM-0187, COL-CLM-0188	three issues in common across versions 3 and 4	https://arxiv.org/abs/2601.17030	https://github.com/google-deepmind/formal-papers-2026/blob/704d409a167f1834d9c4b31e8c03bba27373ed83/arxiv/2601.17030/README.md
+2602.11135	2602.11135v2	Divided powers on abelian varieties	NOTE-BASE, NOTE-CHOW, NOTE-FOURIER, NOTE-SECTION	no ID match	https://arxiv.org/abs/2602.11135	
 2602.16815	2602.16815v1	Classifying binary quadratic forms using Clifford invariants	ART-E13	no ID match	https://arxiv.org/abs/2602.16815	
 2602.19621	2602.19621v2	Arithmetic BF theory and the Cassels-Tate pairing	ART-04	no ID match	https://arxiv.org/abs/2602.19621	
 2604.05238	2604.05238v1	A Prime-Generated Formalization of Nagata’s Factoriality Theorem in Lean4	ART-E10	no ID match	https://arxiv.org/abs/2604.05238	
+2604.20054	2604.20054v1	Non-Abelian p-Curvature and a Non-Abelian Katz's Formula	NOTE-ACTION, NOTE-BAND	no ID match	https://arxiv.org/abs/2604.20054	
+2605.04646	2605.04646v2	The geometry of wreath and semi-direct products	NOTE-BOREL	no ID match	https://arxiv.org/abs/2605.04646	
+2606.10573	2606.10573v1	The convergent stack	NOTE-LEVEL	no ID match	https://arxiv.org/abs/2606.10573	
+2606.14020	2606.14020v1	On $U_p$-congruences for meromorphic modular forms with supersingularity	NOTE-HASSE, NOTE-SLOPE	no ID match	https://arxiv.org/abs/2606.14020	
+2606.16873	2606.16873v1	The Grothendieck-Katz Conjecture for privileged local systems	NOTE-ISO, NOTE-UNIT	no ID match	https://arxiv.org/abs/2606.16873	
 2607.09231	2607.09231v1	A stabilizer interpretation of the Grothendieck-Teichmüller group $\mathsf{GRT}_1(\mathbf k)$	ART-19	no ID match	https://arxiv.org/abs/2607.09231	
 2607.28117	2607.28117v1	Homotopy limits of complexes	ART-E15	no ID match	https://arxiv.org/abs/2607.28117	
 2608.24035	2608.24035v2	Sieve dimension and search depth for the Erdős-Straus conjecture, $n \equiv 1 \pmod{24}$	ART-24	no ID match	https://arxiv.org/abs/2608.24035	
+2609.00974	2609.00974v1	On Algebraic Integrability of Vector Fields with Rational Function Coefficients that Separate Variables	NOTE-NORM, NOTE-SAT	no ID match	https://arxiv.org/abs/2609.00974	
 2609.06297	2609.06297v1	On the Matlis Reflexive Modules	ART-1086b801eed, ART-6152af2070d, ART-75c5f92fece, ART-e6ba22b22f5	no ID match	https://arxiv.org/abs/2609.06297	
+2609.19053	2609.19053v1	Belyi's theorem: coverings, dessins, and fields of definition	NOTE-DESSIN	no ID match	https://arxiv.org/abs/2609.19053	
 2609.25409	2609.25409v1	Primary decompositions via exponent matrices	ART-E11	same passage	https://arxiv.org/abs/2609.25409	https://github.com/google-deepmind/formal-papers-2026/blob/704d409a167f1834d9c4b31e8c03bba27373ed83/arxiv/2609.25409/README.md
 2610.03968	2610.03968v1	Orientability of metric manifolds and metric spaces with curvature bounds	ART-E17	no ID match	https://arxiv.org/abs/2610.03968	
 2610.07929	2610.07929v2	Stability of plethysm coefficients and modified polynomial induction	ART-35	no ID match	https://arxiv.org/abs/2610.07929	
 2610.14257	2610.14257v1	Bounds for the residue of Dedekind zeta functions under GRH and applications	ART-10	no ID match	https://arxiv.org/abs/2610.14257	
+2610.23778	2610.23778v2	Dg models for derived differential operators	NOTE-DG	no ID match	https://arxiv.org/abs/2610.23778	
 2611.08717	2611.08717v1	Composite witness sieves, Kneser--Plancherel containers, and the exponent $5/7$ for the Erdős--Straus conjecture	ART-24	no ID match	https://arxiv.org/abs/2611.08717	
+2611.08942	2611.08942v1	Bounds on Negligible Thresholds in Group Cohomology	NOTE-DEG, NOTE-NEG, NOTE-REAL	no ID match	https://arxiv.org/abs/2611.08942	
+2611.13896	2611.13896v3	Face lattices of polytopes and bipolar polytopes	NOTE-FEET	no ID match	https://arxiv.org/abs/2611.13896	
 2611.19007	2611.19007v1	On p-adic modularity of abelian threefolds with imaginary multiplication and rational p-isogeny	ART-1d7e63c9942	no ID match	https://arxiv.org/abs/2611.19007	
 2611.36073	2611.36073v1	Principalization of ideals using desingularization	RES-CPS1, RES-CPS2	no ID match	https://arxiv.org/abs/2611.36073	
+2612.00332	2612.00332v1	Griffiths non-vanishing in families of triple products of curves	NOTE-IMAGE	no ID match	https://arxiv.org/abs/2612.00332	
 math/0006038	math/0006038v1	A note on the factorization theorem of toric birational maps after Morelli and its toroidal extension	RES-AM1, RES-AM2	no ID match	https://arxiv.org/abs/math/0006038	
 math/0304159	math/0304159v1	Abhyankar places admit local uniformization in any characteristic	RES-KK1	no ID match	https://arxiv.org/abs/math/0304159	
 math/0608206	math/0608206v1	Partial zeta functions	ART-27	no ID match	https://arxiv.org/abs/math/0608206	

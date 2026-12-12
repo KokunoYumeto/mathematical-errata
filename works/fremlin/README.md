@@ -1,6 +1,6 @@
 # Fremlin · Measure Theory
 
-[All collections](../../README.md) · [Source index](../../SOURCES.md) · [Data](../../data/fremlin.jsonl)
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/fremlin.jsonl)
 
 Choose a work or section to see the passage, the observation and the reasons for any proposed change.
 
