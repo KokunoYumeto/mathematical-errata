@@ -27,12 +27,6 @@ Z -> X
 X -> Y
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0009
-~~~~
-
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0009 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L8)
 
 ## MC-STK-ERR-0010
@@ -54,12 +48,6 @@ B_xbar
 
 ~~~~text
 B_ybar
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0010
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0010 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L9)
@@ -85,12 +73,6 @@ closed immersion
 finite morphism
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0011
-~~~~
-
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0011 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L10)
 
 ## MC-STK-ERR-0012
@@ -112,12 +94,6 @@ h_{u'}
 
 ~~~~text
 h_{U'}
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0012
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0012 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L11)
@@ -143,12 +119,6 @@ the sheaf f_! is
 the sheaf f_!G is
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0013
-~~~~
-
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0013 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L12)
 
 ## MC-STK-ERR-0014
@@ -172,12 +142,6 @@ Z(chi_p))
 Z(chi_p)
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0014
-~~~~
-
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0014 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L13)
 
 ## MC-STK-ERR-0015
@@ -199,12 +163,6 @@ Ab(U_p)
 
 ~~~~text
 Ab(U_{p,etale})
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0015
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0015 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L14)

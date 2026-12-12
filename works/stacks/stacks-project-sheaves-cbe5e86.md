@@ -2297,12 +2297,6 @@ for $i \in \mathbf{N}$, be
 Close the parenthetical indexing phrase with a comma, preserving the family of discrete spaces and the counterexample.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/REVIEW.md · MC-STK-ERR-1743
-~~~~
-
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1743 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L2)
 
 ## MC-STK-ERR-1744
@@ -2332,12 +2326,6 @@ we sometimes denote by
 Insert by before the notation s_x so the sentence correctly relates the germ symbol to its represented equivalence class.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/REVIEW.md · MC-STK-ERR-1744
-~~~~
-
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1744 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L3)
 
 ## MC-STK-ERR-1745
@@ -2365,12 +2353,6 @@ functions $f$, $g$ determines
 
 ~~~~text
 Use the singular verb determines with the head noun pair. The two functions represent the same germ exactly when they agree near x, as already defined.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/REVIEW.md · MC-STK-ERR-1745
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1745 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L4)
@@ -2441,12 +2423,6 @@ Let $X$ be a topological space.
 Capitalize the first word of the lemma statement.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/REVIEW.md · MC-STK-ERR-1747
-~~~~
-
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1747 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L6)
 
 ## MC-STK-ERR-1748
@@ -2474,12 +2450,6 @@ see also Example \ref{example-application-lemma-image-contained-in}.
 
 ~~~~text
 End the final proof sentence with a period after the Example reference.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/REVIEW.md · MC-STK-ERR-1748
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1748 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L7)
@@ -2511,12 +2481,6 @@ the projection map
 For the fixed inclusion V subset U the display is one projection map. Use the singular noun map with the existing singular verb maps.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/REVIEW.md · MC-STK-ERR-1749
-~~~~
-
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1749 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L8)
 
 ## MC-STK-ERR-1750
@@ -2546,12 +2510,6 @@ for the same reason that
 Remove the redundant as why construction and write for the same reason that.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/REVIEW.md · MC-STK-ERR-1750
-~~~~
-
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1750 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L9)
 
 ## MC-STK-ERR-1751
@@ -2579,12 +2537,6 @@ The main idea, however, is
 
 ~~~~text
 The parenthetical adverb however needs its opening comma as well as its existing closing comma.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/REVIEW.md · MC-STK-ERR-1751
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1751 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L10)
@@ -2652,12 +2604,6 @@ of modules to the reader.
 
 ~~~~text
 Item (4) already specifies the restricted module presheaf, its restricted scalar action and its name. Remove the immediately following claim that this definition is left to the reader.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/REVIEW.md · MC-STK-ERR-1753
 ~~~~
 
 [Source](../../SOURCES.md#src-e3ef042873e7ab) · MC-STK-ERR-1753 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl#L12)

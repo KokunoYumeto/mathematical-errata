@@ -33,12 +33,6 @@ produce back
 The subject contains two coordinated restrictions, so its verb is produce. The statement still discusses both the pushforward and extension by the empty set before giving the precise hypothesis below.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1765
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1765 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L12)
 
 ## MC-STK-ERR-1766
@@ -66,12 +60,6 @@ understand the relation
 
 ~~~~text
 The introduction refers to the specific relation treated by the following lemma, so the singular count noun relation takes the article the.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1766
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1766 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L13)
@@ -103,12 +91,6 @@ Denote by
 The imperative names the inverse equivalence a; Denote by a the inverse functor requires the preposition by, as at the earlier naming occurrence for g.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1767
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1767 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L14)
 
 ## MC-STK-ERR-1768
@@ -136,12 +118,6 @@ $u(X) = \{*\}$ is a singleton
 
 ~~~~text
 The first condition names u(X)={*} and then describes it as a singleton. Inserting is completes that predicate while retaining the exact equality and all later conditions.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1768
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1768 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L15)
@@ -173,12 +149,6 @@ denote by
 The naming construction denotes the composite point by q_j. Inserting by after denote supplies the required preposition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1769
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1769 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L16)
 
 ## MC-STK-ERR-1770
@@ -206,12 +176,6 @@ does, see
 
 ~~~~text
 The grammatical subject each of the functors is singular, so its verb is does. The representable functors and filtered-colimit finite-limit argument are unchanged.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1770
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1770 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L17)
@@ -243,12 +207,6 @@ the ordering on $J$ is induced
 The definition gives three simultaneous conditions, including the assertion that the ordering on J is induced from I. Inserting is completes that clause.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1771
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1771 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L18)
 
 ## MC-STK-ERR-1773
@@ -276,12 +234,6 @@ Denote by $\mathcal{S}$
 
 ~~~~text
 The naming imperative uses Denote by S the class of all pairs. Adding by repairs that construction without altering the ordered class or its elements.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1773
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1773 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L20)
@@ -313,12 +265,6 @@ be a surjective map
 The clause introduces one surjective map of sheaves and needs the article a. The specified arrow and subsequent pullback square are unchanged.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1774
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1774 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L21)
 
 ## MC-STK-ERR-1775
@@ -346,12 +292,6 @@ $i_*$, while
 
 ~~~~text
 The concessive phrase while not exact on sheaves of sets interrupts the subject i_* and the main predicate is exact. Its existing closing comma needs the opening comma after i_*.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1775
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1775 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L22)
@@ -422,12 +362,6 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 Write Delta=(id,id):F to F times F. The two endomorphisms lambda_r and lambda_r prime induce their product lambda_r times lambda_r prime:F times F to F times F, and addition maps that product object to F. Hence the intended identity is lambda_{r+r prime}=addition composed with (lambda_r times lambda_r prime) composed with Delta; at each object it sends x to lambda_r(x)+lambda_r prime(x). Parenthesizing the product states this exact composition unambiguously.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1777
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1777 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L24)
 
 ## MC-STK-ERR-1778
@@ -455,12 +389,6 @@ denote by
 
 ~~~~text
 The naming clause denotes the set of sieves by J(U). The insertion completes denote by J(U) the set while leaving its universal base-change condition unchanged.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1778
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1778 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L25)
@@ -492,12 +420,6 @@ Denote the common restriction by $\psi$.
 The naming clause denotes the common restriction by psi. Inserting by relates the named map to its symbol in the same way as the other naming repairs.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1780
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1780 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L27)
 
 ## MC-STK-ERR-1781
@@ -527,12 +449,6 @@ Assumptions and notation are as in
 The lemma adopts the category and both topologies from the preceding theorem. Assumptions and notation are as in states that inherited setup as a complete clause and uses the plural for the collected hypotheses.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1781
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1781 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L28)
 
 ## MC-STK-ERR-1782
@@ -560,12 +476,6 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 
 ~~~~text
 The second arrow describes the image of an object F under the stalk functor, so mapsto makes that assignment explicit. It matches the object-assignment arrow in the presheaf stalk display immediately above.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1782
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1782 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L29)

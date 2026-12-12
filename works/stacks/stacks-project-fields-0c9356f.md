@@ -272,12 +272,6 @@ product and, when $\beta \not = 0$, the quotient of $\alpha$ by $\beta$.
 The quotient belongs to the finite field k(alpha,beta) only when its denominator is nonzero. State that domain condition explicitly; each resulting generated subfield is finite over k and its generator is algebraic by the cited lemmas.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1864
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1864 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L6)
 
 ## MC-STK-ERR-1865
@@ -305,12 +299,6 @@ finitely generated subextension of $E/k$.
 
 ~~~~text
 The finite set S of polynomial coefficients lies in E and generates k(S) between k and E. The subextension is therefore of E/k.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1865
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1865 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L7)
@@ -416,12 +404,6 @@ Pinned source SHA-256 87e07f0373dc60cfc284e2f19078bc9bc7ab0b89c40eef83941f6c38c7
 The roots belong to the algebraically closed field K fixed in this paragraph; lowercase k is not introduced there.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1873
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1873 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L15)
 
 ## MC-STK-ERR-1874
@@ -449,12 +431,6 @@ leading coefficient
 
 ~~~~text
 For nonzero P the product of the displayed monic factors has leading coefficient 1, so the multiplier c is the leading coefficient. The constant coefficient is c times the product of all negative roots.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1874
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1874 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L16)
@@ -486,12 +462,6 @@ totally ordered subset. Then it is clear that
 
 ~~~~text
 The union of an empty chain is not a field containing F. Give that chain the existing element F as an upper bound, and apply the union construction to nonempty chains.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1882
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1882 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L24)
@@ -564,12 +534,6 @@ every nonzero polynomial $P \in K[x]$
 The finite complete root factorization with a leading coefficient requires a nonzero polynomial. Constants are included with no roots and the empty product equal to 1.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1884
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1884 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L26)
 
 ## MC-STK-ERR-1885
@@ -608,12 +572,6 @@ Thus $P$ and $P'$ are relatively prime, and we are in case (1).
 The original contradiction used a strict degree bound for a generator of (P,P prime) without excluding the zero derivative. Split off that actual second case and prove the contradiction when the derivative is nonzero.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1885
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1885 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L27)
 
 ## MC-STK-ERR-1886
@@ -647,12 +605,6 @@ the lemma shows that $Q$ is separable. This proves (1). Part (2)
 A nonconstant common factor over E contradicts the Bezout identity for the separable polynomial P over F. Explicitly transport that unchanged identity by F[x] -> E[x], then apply the dichotomy to Q over its actual coefficient field E.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1886
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1886 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L28)
 
 ## MC-STK-ERR-1887
@@ -684,12 +636,6 @@ is a prime $p > 0$.
 The definition allows only the identity purely inseparable extension in characteristic zero. Treat its elements first, then use the given p-power identities only in positive characteristic.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1887
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1887 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L29)
 
 ## MC-STK-ERR-1888
@@ -717,12 +663,6 @@ with $P$ a separable irreducible polynomial
 
 ~~~~text
 The cited irreducible-polynomial lemma gives a separable irreducible polynomial P; algebraic is a property of the field element, not the missing polynomial description.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1888
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1888 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L30)
@@ -804,12 +744,6 @@ Suppose $A \not = 0$. The structure of finite abelian groups shows that
 Treat the trivial group before choosing a first nontrivial invariant factor. For nontrivial A, exponent dividing n implies e_1 divides n; the hypothesis at d=e_1 gives e_1^r <= e_1, hence r=1 since e_1>1. Its order e_1 then divides n.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1891
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1891 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L33)
 
 ## MC-STK-ERR-1892
@@ -837,12 +771,6 @@ product and, when $\beta \not = 0$, the quotient of $\alpha$ by $\beta$.
 
 ~~~~text
 Restrict the quotient to a nonzero denominator. For q double prime at least both p-powers, alpha^q double prime and beta^q double prime lie in k; the latter is nonzero, so their quotient also lies in k.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1892
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1892 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L34)
@@ -874,12 +802,6 @@ Since $L/K$ is separable
 The extension, minimal polynomial and algebraic closure in the proof all have base K. Restore that same base in the separability assertion.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1894
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1894 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L36)
 
 ## MC-STK-ERR-1895
@@ -907,12 +829,6 @@ over $K^G$. However, the
 
 ~~~~text
 The orbit polynomial has coefficients in K^G, and K=K^G(alpha). Its degree bounds the degree of alpha over K^G, which is [K:K^G].
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1895
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1895 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L37)
@@ -944,12 +860,6 @@ $K^G(\alpha) = K$
 The primitive element in this paragraph generates K over K^G; L was the auxiliary finite subfield in the preceding reduction.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1896
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1896 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L38)
 
 ## MC-STK-ERR-1897
@@ -977,12 +887,6 @@ $U_S(g) = \{g' \in G \mid g'(s) = g(s)\text{ for all }s\in S\}$
 
 ~~~~text
 Bind s to every element of the finite set S. Equality of restrictions c(h)=c(g) on E then proves h belongs to the displayed neighbourhood since S is contained in E.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1897
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1897 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L39)
@@ -1061,12 +965,6 @@ the characteristic of $k$ is $p > 0$ and for every element
 Restore the identity-extension case explicitly included in definition-purely-inseparable at lines 1589-1592, which allows k prime=k in every characteristic.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1904
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1904 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L46)
 
 ## MC-STK-ERR-1859
@@ -1094,12 +992,6 @@ or finite and equal to
 
 ~~~~text
 Insert the missing conjunction between the two predicates finite and equal to the prime field.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1859
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1859 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L1)
@@ -1131,12 +1023,6 @@ morphisms $E \to E'$
 Remove the extra preposition before the displayed arrow describing the morphisms.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1860
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1860 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L2)
 
 ## MC-STK-ERR-1861
@@ -1164,12 +1050,6 @@ An important class consists of extensions where every element generates
 
 ~~~~text
 Give the singular subject class a singular verb while retaining exactly the extensions described by the relative clause.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1861
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1861 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L3)
@@ -1201,12 +1081,6 @@ $f \in \mathbf{C}(X) - \mathbf{C}$ be any
 Restore the missing verb in the let-construction introducing the nonconstant meromorphic function.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1862
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1862 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L4)
 
 ## MC-STK-ERR-1863
@@ -1234,12 +1108,6 @@ The complex numbers that are algebraic
 
 ~~~~text
 Make the grammatical subject the numbers that receive the name algebraic numbers, matching the existing plural verb.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1863
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1863 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L5)
@@ -1271,12 +1139,6 @@ Let $E/F$ be an algebraic extension
 Insert the missing verb introducing the algebraic field extension.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1866
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1866 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L8)
 
 ## MC-STK-ERR-1867
@@ -1306,12 +1168,6 @@ complex analysis; we shall
 Separate the two independent clauses with a semicolon.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1867
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1867 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L9)
 
 ## MC-STK-ERR-1869
@@ -1339,12 +1195,6 @@ nonzero polynomial such that $P(\alpha) = 0$.
 
 ~~~~text
 Choose the annihilating polynomial nonzero, as guaranteed by algebraicity, so that its distinct roots form a finite set and the generated intermediate field is finite.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1869
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1869 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L11)
@@ -1415,12 +1265,6 @@ every totally ordered subset of $I$ has an upper bound
 Correct the participial adjective and indefinite article in the Zorn argument.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1871
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1871 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L13)
 
 ## MC-STK-ERR-1872
@@ -1448,12 +1292,6 @@ Then $\alpha$ is algebraic
 
 ~~~~text
 Restore the consequence marker after choosing alpha outside the maximal intermediate field.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1872
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1872 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L14)
@@ -1485,12 +1323,6 @@ Pinned source SHA-256 87e07f0373dc60cfc284e2f19078bc9bc7ab0b89c40eef83941f6c38c7
 Capitalize the opening word of the second complete sentence in the enumeration.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1875
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1875 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L17)
 
 ## MC-STK-ERR-1876
@@ -1518,12 +1350,6 @@ the sets of roots of $P$ and $P(x^p)$
 
 ~~~~text
 Use the plural sets for the two root sets compared by the Frobenius bijection, preserving the plural verb have.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1876
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1876 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L18)
@@ -1555,12 +1381,6 @@ Here $F$ is a field
 Correct the finite verb in the declarative introduction of the situation.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1877
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1877 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L19)
 
 ## MC-STK-ERR-1878
@@ -1588,12 +1408,6 @@ Denote by $P_i$
 
 ~~~~text
 Add the missing preposition in the naming construction.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1878
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1878 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L20)
@@ -1664,12 +1478,6 @@ already proved above
 Restore the past participle in the reference to the part already established.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1880
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1880 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L22)
 
 ## MC-STK-ERR-1881
@@ -1699,12 +1507,6 @@ for some $i$, then
 Bind the omitted index of the vanishing coefficient.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1881
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1881 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L23)
 
 ## MC-STK-ERR-1890
@@ -1732,12 +1534,6 @@ normal closure of $E$ over $F$
 
 ~~~~text
 Insert the missing preposition naming the field whose normal closure is taken.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1890
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1890 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L32)
@@ -1772,12 +1568,6 @@ Namely, we claim that
 Separate the characteristic-zero identity case before invoking the finite purely inseparable tower lemma, whose hypothesis explicitly requires p>0.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1893
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1893 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L35)
 
 ## MC-STK-ERR-1898
@@ -1805,12 +1595,6 @@ any subextension
 
 ~~~~text
 Use the same compound noun as the definition and the proof below.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1898
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1898 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L40)
@@ -1988,12 +1772,6 @@ is algebraic over $k$. Denote by
 Insert the missing preposition in the introduction of the minimal polynomial.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1901
-~~~~
-
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1901 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L43)
 
 ## MC-STK-ERR-1902
@@ -2021,12 +1799,6 @@ characteristic $p$ of $k$ satisfies $p > 0$
 
 ~~~~text
 Give the greater-than relation its explicit left operand p.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1902
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1902 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L44)
@@ -2058,12 +1830,6 @@ Thus $K/K^G$ is normal as well, and hence Galois.
 
 ~~~~text
 The definition of Galois requires normality in addition to algebraicity and separability. The same orbit polynomial supplies it: each minimal polynomial divides a product of linear factors already in K[x].
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/REVIEW.md · MC-STK-ERR-1903
 ~~~~
 
 [Source](../../SOURCES.md#src-e085adc08f7d02) · MC-STK-ERR-1903 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r57/source-map.jsonl#L45)

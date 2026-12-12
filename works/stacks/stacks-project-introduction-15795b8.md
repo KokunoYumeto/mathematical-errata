@@ -33,10 +33,4 @@ We expect this material to be read online, as a key feature is the set of hyperl
 Use singular agreement with a key feature while preserving the following hyperlink description.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r53/REVIEW.md · MC-STK-ERR-1688
-~~~~
-
 [Source](../../SOURCES.md#src-37a4abd2985474) · MC-STK-ERR-1688 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r53/source-map.jsonl#L1)

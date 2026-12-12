@@ -33,12 +33,6 @@ there exists an
 Correct the independently noticed singular existential agreement.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2246
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2246 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L341)
 
 ## MC-STK-ERR-2247
@@ -70,12 +64,6 @@ the universal $A$-derivation into the module of differentials
 Declare the map and its target with their correct mathematical types.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2247
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2247 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L342)
 
 ## MC-STK-ERR-2248
@@ -103,12 +91,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Close the defining-equation sentence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2248
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2248 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L343)
@@ -140,12 +122,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Continue the displayed equality into its reformulation clause.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2249
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2249 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L344)
 
 ## MC-STK-ERR-2250
@@ -173,12 +149,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Continue the absolute-complex declaration into its where clause.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2250
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2250 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L345)
@@ -210,12 +180,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Close the diagram sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2251
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2251 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L346)
 
 ## MC-STK-ERR-2252
@@ -243,12 +207,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Close the displayed functorial-map sentence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2252
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2252 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L347)
@@ -280,12 +238,6 @@ Denote by $
 Supply by in the declaration of the projected derivative.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2253
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2253 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L348)
 
 ## MC-STK-ERR-2254
@@ -313,12 +265,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Close the lemma statement.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2254
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2254 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L349)
@@ -389,12 +335,6 @@ leftmost
 Correct the compound spelling.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2256
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2256 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L351)
 
 ## MC-STK-ERR-2257
@@ -422,12 +362,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Continue the display into the following which clause.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2257
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2257 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L352)
@@ -459,12 +393,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Close the filtered inclusion-chain sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2258
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2258 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L353)
 
 ## MC-STK-ERR-2259
@@ -494,12 +422,6 @@ D_{univ} \circ \alpha
 Correct the order of the universal factorization.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2259
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2259 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L354)
 
 ## MC-STK-ERR-2260
@@ -521,12 +443,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Remove the unfinished citation placeholder without fabricating a reference.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2260
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2260 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L355)
@@ -558,12 +474,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Close the full alternating-relation sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2261
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2261 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L356)
 
 ## MC-STK-ERR-2262
@@ -591,12 +501,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Close the principal-parts tower sentence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2262
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2262 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L357)
@@ -628,12 +532,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Close the displayed symbol-map definition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2263
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2263 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L358)
 
 ## MC-STK-ERR-2264
@@ -661,12 +559,6 @@ to a map
 
 ~~~~text
 Supply the preposition completing corresponds.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2264
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2264 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L359)
@@ -698,12 +590,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Continue the given-data list after the ring diagram.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2265
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2265 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L360)
 
 ## MC-STK-ERR-2266
@@ -733,12 +619,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Close the tower-diagram sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2266
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2266 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L361)
 
 ## MC-STK-ERR-2267
@@ -766,12 +646,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Separate the independent clauses joined by but.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2267
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2267 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L362)
@@ -805,12 +679,6 @@ corresponds to the map
 Restore the missing verb and singular operator in the diagonal identification.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2268
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2268 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L363)
 
 ## MC-STK-ERR-2269
@@ -838,12 +706,6 @@ Consider the map $T : M \to S \otimes_R M$, $m \mapsto 1 \otimes m$.
 
 ~~~~text
 Retain the specified tensor base and close the map declaration.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2269
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2269 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L364)
@@ -875,12 +737,6 @@ b' \circ \text{d} \circ b + b' \circ b \circ \text{d} = 0.
 Close the displayed double-commutator identity.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2270
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2270 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L365)
 
 ## MC-STK-ERR-2271
@@ -908,12 +764,6 @@ Let $k \geq 1$. Let $D :
 
 ~~~~text
 State the nonnegative lower-order boundary needed by the generator criterion.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2271
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2271 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L366)
@@ -945,12 +795,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Close the product-commutator sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2272
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2272 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L367)
 
 ## MC-STK-ERR-2273
@@ -978,12 +822,6 @@ L_{b'} \circ b + b' \circ L_b$,
 
 ~~~~text
 Separate the inference after the inline identity.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2273
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2273 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L368)
@@ -1015,12 +853,6 @@ E(m/g) = (1/g)(D(m) - E_g(m/g)).
 Close the defining localization formula.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2274
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2274 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L369)
 
 ## MC-STK-ERR-2275
@@ -1048,12 +880,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Continue the display into its which clause.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2275
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2275 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L370)
@@ -1124,12 +950,6 @@ E_b(m/g),
 Continue the first commutator display into its which clause.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2277
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2277 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L372)
 
 ## MC-STK-ERR-2278
@@ -1157,12 +977,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Continue the inverse-scalar commutator display into its which clause.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2278
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2278 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L373)
@@ -1196,12 +1010,6 @@ For $k \geq 1$, we argue as follows.
 Supply the actual order-zero case before invoking the lower-order generator criterion.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2279
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2279 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L374)
 
 ## MC-STK-ERR-2280
@@ -1229,12 +1037,6 @@ Denote by $R[S]$
 
 ~~~~text
 Supply the designation preposition.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2280
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2280 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L375)
@@ -1266,12 +1068,6 @@ range
 Use the plural verb with the listed variables.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2281
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2281 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L376)
 
 ## MC-STK-ERR-2282
@@ -1299,12 +1095,6 @@ We will denote by
 
 ~~~~text
 Supply the designation preposition.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2282
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2282 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L377)
@@ -1336,12 +1126,6 @@ P_\bullet \longrightarrow S.
 Close the augmentation sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2283
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2283 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L378)
 
 ## MC-STK-ERR-2284
@@ -1369,12 +1153,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Close the simplicial-module definition sentence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2284
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2284 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L379)
@@ -1445,12 +1223,6 @@ then we will
 Restore the omitted subject.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2286
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2286 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L381)
 
 ## MC-STK-ERR-2287
@@ -1478,12 +1250,6 @@ $\Omega_{P/R} \otimes_P S \to \Omega_{P'/R'} \otimes_{P'} S'$
 
 ~~~~text
 Specify the bases of the functorial differential modules.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2287
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2287 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L382)
@@ -1515,12 +1281,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Continue the introductory clause after its diagram.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2288
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2288 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L383)
 
 ## MC-STK-ERR-2289
@@ -1548,12 +1308,6 @@ $\varphi'$ be morphisms
 
 ~~~~text
 Restore the missing introductory verb.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2289
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2289 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L384)
@@ -1585,12 +1339,6 @@ where the vertical maps are induced by $\varphi$ and $\varphi'$, and $h$ must sa
 Attach the homotopy identities to the map h.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2290
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2290 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L385)
 
 ## MC-STK-ERR-2291
@@ -1618,12 +1366,6 @@ an $R$-derivation
 
 ~~~~text
 Use the article matching the pronounced ring letter.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2291
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2291 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L386)
@@ -1655,12 +1397,6 @@ maps by (2) and (3)
 Include the part that actually supplies the homotopies.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2292
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2292 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L387)
 
 ## MC-STK-ERR-2293
@@ -1688,12 +1424,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Continue the diagram sentence before its exact-row clause.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2293
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2293 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L388)
@@ -1725,12 +1455,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Close the square sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2294
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2294 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L389)
 
 ## MC-STK-ERR-2295
@@ -1760,12 +1484,6 @@ $S \subset A$ be
 Use the introductory verb be.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2295
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2295 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L390)
 
 ## MC-STK-ERR-2296
@@ -1793,12 +1511,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Close the last item before the new sentence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2296
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2296 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L391)
@@ -1885,12 +1597,6 @@ J/J^2$ is injective
 Restore the predicate verb.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2298
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2298 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L393)
 
 ## MC-STK-ERR-2299
@@ -1918,12 +1624,6 @@ B_g (g^{-2}\text{d}f + \text{d}x).
 
 ~~~~text
 Close the explicit splitting display.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2299
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2299 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L394)
@@ -1955,12 +1655,6 @@ is a quasi-isomorphism.
 Match both verb and complement to each.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2300
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2300 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L395)
 
 ## MC-STK-ERR-2301
@@ -1990,12 +1684,6 @@ $A_1 \to A_0$ and
 Remove the comma splitting the coordinated complexes.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2301
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2301 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L396)
 
 ## MC-STK-ERR-2302
@@ -2023,12 +1711,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Close the matrix-product sentence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2302
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2302 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L397)
@@ -2063,12 +1745,6 @@ are invertible and the lemma follows.
 Supply the reverse-product justification for invertibility of both factors.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2303
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2303 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L398)
 
 ## MC-STK-ERR-2304
@@ -2096,12 +1772,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Remove the comma splitting the two presentations.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2304
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2304 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L399)
@@ -2133,12 +1803,6 @@ as $S$-modules, where
 Separate the supplementary ideal definitions.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2305
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2305 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L400)
 
 ## MC-STK-ERR-2306
@@ -2166,12 +1830,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Remove the comma splitting the presentation pair.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2306
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2306 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L401)
@@ -2203,12 +1861,6 @@ as $S_g$-modules, where
 Separate the supplementary ideal definitions.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2307
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2307 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L402)
 
 ## MC-STK-ERR-2308
@@ -2236,12 +1888,6 @@ which comes equipped with a canonical homotopy equivalence on underlying simplic
 
 ~~~~text
 Specify the category in which the standard resolution is a homotopy equivalence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2308
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2308 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L403)
@@ -2273,12 +1919,6 @@ homotopy equivalent to zero (by
 State the actual conclusion of the cited surjection lemma.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2309
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2309 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L404)
 
 ## MC-STK-ERR-2310
@@ -2306,12 +1946,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Correct the ill-typed order of the upper-right matrix composition.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2310
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2310 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L405)
@@ -2343,12 +1977,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Apply the two-term stable-isomorphism lemma to the established homotopy equivalence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2311
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2311 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L406)
 
 ## MC-STK-ERR-2312
@@ -2376,12 +2004,6 @@ Hence we have the equivalences
 
 ~~~~text
 Supply the finite verb in the transition.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2312
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2312 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L407)
@@ -2413,12 +2035,6 @@ J/ \mathfrak m J \to  I / \mathfrak m I \to \mathfrak m /\mathfrak m^2.
 Close the displayed-map sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2313
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2313 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L408)
 
 ## MC-STK-ERR-2314
@@ -2446,12 +2062,6 @@ any one of the equivalent conditions (1) -- (5) of Lemma \ref{lemma-lci} holds.
 
 ~~~~text
 Make the singular one-condition quantification explicit.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2314
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2314 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L409)
@@ -2483,12 +2093,6 @@ Denote by
 Supply the designation preposition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2315
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2315 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L410)
 
 ## MC-STK-ERR-2316
@@ -2516,12 +2120,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Close the first local-ring diagram sentence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2316
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2316 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L411)
@@ -2553,12 +2151,6 @@ Denote by
 Supply the residue-field designation preposition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2317
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2317 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L412)
 
 ## MC-STK-ERR-2318
@@ -2586,12 +2178,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Close the second local-ring diagram sentence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2318
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2318 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L413)
@@ -2662,12 +2248,6 @@ g_1, \ldots, g_m
 Restore the separator in the original finite list.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2320
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2320 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L415)
 
 ## MC-STK-ERR-2321
@@ -2695,12 +2275,6 @@ A $k$-algebra map
 
 ~~~~text
 Remove the stray preposition before the displayed map.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2321
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2321 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L416)
@@ -2771,12 +2345,6 @@ There exists a finite type
 Use the singular verb for the chosen subalgebra.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2323
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2323 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L418)
 
 ## MC-STK-ERR-2324
@@ -2804,12 +2372,6 @@ and denote by
 
 ~~~~text
 Supply the designation preposition.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2324
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2324 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L419)
@@ -2880,12 +2442,6 @@ Denote by $N$
 Supply the conormal-module designation preposition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2326
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2326 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L421)
 
 ## MC-STK-ERR-2327
@@ -2913,12 +2469,6 @@ $g\not\in \mathfrak q$, we may
 
 ~~~~text
 Separate the localization condition from the main clause.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2327
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2327 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L422)
@@ -2950,12 +2500,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Close the sentence containing the exact sequence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2328
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2328 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L423)
 
 ## MC-STK-ERR-2329
@@ -2983,12 +2527,6 @@ there exist elements
 
 ~~~~text
 Use the plural verb for the chosen localization elements.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2329
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2329 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L424)
@@ -3020,12 +2558,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Separate the formula from its reference clause.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2330
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2330 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L425)
 
 ## MC-STK-ERR-2331
@@ -3053,12 +2585,6 @@ complex of $S/R$ is quasi-isomorphic to $\Omega_{S/R}$
 
 ~~~~text
 State the comparison of the complex with its degree-zero homology accurately.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2331
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2331 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L426)
@@ -3090,12 +2616,6 @@ Lemma \ref{lemma-lci},
 Separate the cited criterion from its consequence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2332
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2332 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L427)
 
 ## MC-STK-ERR-2333
@@ -3123,12 +2643,6 @@ R[x_1, \ldots, x_n]$, we say
 
 ~~~~text
 Separate the given polynomial data from the main clause.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2333
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2333 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L428)
@@ -3160,12 +2674,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Close the sentence containing the displayed complex.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2334
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2334 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L429)
 
 ## MC-STK-ERR-2335
@@ -3193,12 +2701,6 @@ Set
 
 ~~~~text
 Use a direct designation for the displayed base-changed algebra.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2335
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2335 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L430)
@@ -3230,12 +2732,6 @@ is a direct summand, so the surjection onto this image has a right inverse.
 Specify the actual target of the split surjection.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2336
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2336 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L431)
 
 ## MC-STK-ERR-2337
@@ -3263,12 +2759,6 @@ i \in I}
 
 ~~~~text
 Keep the predicate attached to the displayed polynomial.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2337
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2337 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L432)
@@ -3300,12 +2790,6 @@ a $g \in S$, $g \not \in \mathfrak q$, such that
 Retain the given prime when applying the local syntomic criterion.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2338
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2338 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L433)
 
 ## MC-STK-ERR-2339
@@ -3333,12 +2817,6 @@ Let $S' = R' \otimes_R S$ be the base change.
 
 ~~~~text
 Complete the designation of the original base change.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2339
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2339 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L434)
@@ -3370,12 +2848,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 Supply the missing verb.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2340
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2340 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L435)
 
 ## MC-STK-ERR-2341
@@ -3403,12 +2875,6 @@ there exist elements
 
 ~~~~text
 Use the plural verb for the localization elements.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2341
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2341 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L436)
@@ -3526,12 +2992,6 @@ map under
 Remove the redundant final preposition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2344
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2344 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L439)
 
 ## MC-STK-ERR-2345
@@ -3559,12 +3019,6 @@ Denote by
 
 ~~~~text
 Supply the kernel designation preposition.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2345
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2345 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L440)
@@ -3596,12 +3050,6 @@ Denote by
 Supply the repeated kernel designation preposition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2346
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2346 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L441)
 
 ## MC-STK-ERR-2347
@@ -3629,12 +3077,6 @@ Let
 
 ~~~~text
 Use Let for the two displayed kernel definitions.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2347
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2347 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L442)
@@ -3666,12 +3108,6 @@ Denote by
 Supply the finite-subring designation preposition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2348
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2348 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L443)
 
 ## MC-STK-ERR-2351
@@ -3699,12 +3135,6 @@ smooth, the sequence
 
 ~~~~text
 Remove the redundant then from the Given construction.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2351
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2351 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L446)
@@ -3736,12 +3166,6 @@ Let
 Use Let for the two kernel definitions.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2352
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2352 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L447)
 
 ## MC-STK-ERR-2353
@@ -3769,12 +3193,6 @@ a power series ring over
 
 ~~~~text
 Name the algebra as a power series ring.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2353
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2353 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L448)
@@ -3806,12 +3224,6 @@ Let
 Use Let for the specified power-series algebra and augmentation ideal.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2354
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2354 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L449)
 
 ## MC-STK-ERR-2355
@@ -3839,12 +3251,6 @@ Denote by
 
 ~~~~text
 Supply the designation preposition for the inverse.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2355
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2355 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L450)
@@ -3962,12 +3368,6 @@ By Lemmas
 Use the plural for the two coordinated lemma references.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2358
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2358 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L453)
 
 ## MC-STK-ERR-2360
@@ -3997,12 +3397,6 @@ $R \to S$ is of finite type.
 Supply the missing verb in the finite type hypothesis.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2360
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2360 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L455)
 
 ## MC-STK-ERR-2361
@@ -4030,12 +3424,6 @@ Let
 
 ~~~~text
 Use Let for the defined first-order thickening.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2361
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2361 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L456)
@@ -4104,12 +3492,6 @@ $\mathfrak m \subset S$ is a maximal ideal
 
 ~~~~text
 Supply the missing maximal-ideal predicate verb.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2363
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2363 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L458)
@@ -4184,12 +3566,6 @@ Denote by
 Supply the missing preposition in the kernel notation.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2366
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2366 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L461)
 
 ## MC-STK-ERR-2368
@@ -4217,12 +3593,6 @@ Denote by
 
 ~~~~text
 Supply the preposition in the contracted-prime definition.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2368
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2368 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L463)
@@ -4254,12 +3624,6 @@ and $S'
 Join the two required localization conditions without repeating such that.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2369
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2369 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L464)
 
 ## MC-STK-ERR-2370
@@ -4287,12 +3651,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Punctuate the displayed decomposition before its citation.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-2370
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2370 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L465)

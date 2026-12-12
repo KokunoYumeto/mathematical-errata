@@ -467,12 +467,6 @@ now proves the desired isomorphism in degree zero.
 Use the original-term truncation with n>=max(1,N), prove the exact tail bound, and retain the comparison to canonical truncation through the image sheaf J[n].
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2562
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2562 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L57)
 
 ## MC-STK-ERR-2563
@@ -560,12 +554,6 @@ $H^0(X, K) = \Hom_{D(\mathcal{O}_X)}(\mathcal{O}_X[0], K)$.
 Use the stated global cohomology group rather than a cohomology sheaf in the compactness comparison.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2565
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2565 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L60)
 
 ## MC-STK-ERR-2566
@@ -593,12 +581,6 @@ The adjoint exists if and only if for every object $E$ of
 
 ~~~~text
 Quantify over the actual input object in the adjoint criterion.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2566
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2566 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L61)
@@ -967,12 +949,6 @@ sums. For the converse we will use that there exists a generator
 
 ~~~~text
 Insert that in we will use that there exists a generator.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2564
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2564 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L59)

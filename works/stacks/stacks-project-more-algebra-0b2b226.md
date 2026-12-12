@@ -2903,12 +2903,6 @@ $z'_{n - k + j'} = (0, \ldots, 0, 1, 0, \ldots, 0) \in K'$. Then we see that
 Append the coordinate vectors after the original n-k kernel vectors.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/REVIEW.md · MC-STK-ERR-2467
-~~~~
-
 [Source](../../SOURCES.md#src-2efaa178885162) · MC-STK-ERR-2467 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/source-map.jsonl#L2)
 
 ## MC-STK-ERR-2468
@@ -2977,12 +2971,6 @@ Then the spectral sequence starting with its $E_1$ page is bounded,
 
 ~~~~text
 The specified tensor representative has only E1 bounded under the cohomological tail assumptions.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2502
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2502 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L32)
@@ -3126,12 +3114,6 @@ and convergence for this choice.
 
 ~~~~text
 Preserve the existential proposition's stronger statement by choosing finite filtered quotients and proving the exact derived comparisons.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2503
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2503 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L33)

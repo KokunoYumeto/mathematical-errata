@@ -27,10 +27,4 @@ t', t in I
 t', t in T
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0007
-~~~~
-
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0007 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L6)

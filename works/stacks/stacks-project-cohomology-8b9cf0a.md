@@ -165,10 +165,4 @@ $0 \to \mathcal{I}^{i + 2}/\mathcal{I}^{i + 3}
 Display the actual middle row with kernel I^(i+2)/I^(i+3), middle I^i/I^(i+3), quotient I^i/I^(i+2), and its pullback.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2567
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2567 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L62)

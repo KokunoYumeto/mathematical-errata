@@ -2051,12 +2051,6 @@ for all $i \geq 0$ and $q < t$, then
 Finite diagonals in the first proof step require a uniform lower bound for every column. The general lemma keeps its original hypotheses.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2494
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2494 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L24)
 
 ## MC-STK-ERR-2496
@@ -2084,12 +2078,6 @@ Thus, subtracting from $\xi$ an element in the image of
 
 ~~~~text
 Subtract the class obtained from the augmentation; replacing the original class by an image would not prove its surjectivity.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2496
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2496 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L26)
@@ -2121,12 +2109,6 @@ $y = (0, y_0, y_1, \ldots) \in T^{-1}$ with $d_{T^\bullet}(y) = x$ as desired.
 The constructed y_i belongs to A_(i+1)^i, so the component in A_0^-1 is explicitly zero.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2497
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2497 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L27)
 
 ## MC-STK-ERR-1598
@@ -2154,12 +2136,6 @@ instead of
 
 ~~~~text
 The preposition is the ordinary single word instead; no mathematical notation changes.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/REVIEW.md · MC-STK-ERR-1598
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1598 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L23)
@@ -2191,12 +2167,6 @@ endomorphisms
 The introductory word endormorphisms is misspelled. Replace it with endomorphisms; all morphisms and formulas remain unchanged.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2471
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2471 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L1)
 
 ## MC-STK-ERR-2472
@@ -2224,12 +2194,6 @@ map $H^i(f)
 
 ~~~~text
 Make the quantified subject singular.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2472
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2472 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L2)
@@ -2261,12 +2225,6 @@ are a second choice of splittings.
 The two maps form a compound subject.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2474
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2474 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L4)
 
 ## MC-STK-ERR-2476
@@ -2294,12 +2252,6 @@ a pair $(A, F)$ consisting
 
 ~~~~text
 Supply the indefinite article.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2476
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2476 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L6)
@@ -2331,12 +2283,6 @@ This is also equivalent
 Supply the missing copula.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2477
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2477 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L7)
 
 ## MC-STK-ERR-2478
@@ -2364,12 +2310,6 @@ Let $B$ be a vector space
 
 ~~~~text
 Complete the let construction.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2478
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2478 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L8)
@@ -2401,12 +2341,6 @@ The first equality holds as
 Supply the finite verb while keeping the existing causal phrasing.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2479
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2479 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L9)
 
 ## MC-STK-ERR-2480
@@ -2434,12 +2368,6 @@ The first equality holds because
 
 ~~~~text
 The second strict-composition proof likewise omits holds.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2480
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2480 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L10)
@@ -2471,12 +2399,6 @@ Then the commutative diagram
 Supply the article naming the displayed diagram.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2481
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2481 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L11)
 
 ## MC-STK-ERR-2482
@@ -2504,12 +2426,6 @@ Pinned source SHA-256 483caf01b4bd164dbc9103d76196e294e00efe17e706178ecf2dc2c1de
 
 ~~~~text
 Join the existing sentence without changing its mathematical content.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2482
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2482 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L12)
@@ -2541,12 +2457,6 @@ Let us denote by $d$ the differential
 Join the existing sentence without changing its mathematical content.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2483
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2483 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L13)
 
 ## MC-STK-ERR-2484
@@ -2574,12 +2484,6 @@ Pinned source SHA-256 483caf01b4bd164dbc9103d76196e294e00efe17e706178ecf2dc2c1de
 
 ~~~~text
 Join the existing sentence without changing its mathematical content.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2484
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2484 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L14)
@@ -2611,12 +2515,6 @@ Denote by $E_r^{even}
 Clarify the existing sentence without changing a map or its index.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2485
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2485 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L15)
 
 ## MC-STK-ERR-2487
@@ -2644,12 +2542,6 @@ for $p < \min(p_1(n), p_1(n + 1))$.
 
 ~~~~text
 Clarify the existing sentence without changing a map or its index.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2487
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2487 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L17)
@@ -2681,12 +2573,6 @@ Section \ref{section-double-complexes}. It is customary to denote by
 Clarify the existing sentence without changing a map or its index.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2489
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2489 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L19)
 
 ## MC-STK-ERR-2490
@@ -2714,12 +2600,6 @@ degree $q$. It is also customary to denote by
 
 ~~~~text
 Clarify the existing sentence without changing a map or its index.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2490
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2490 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L20)
@@ -2790,12 +2670,6 @@ We will denote these by $F_I$ and $F_{II}$.
 Clarify the existing sentence without changing a map or its index.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2492
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2492 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L22)
 
 ## MC-STK-ERR-2493
@@ -2823,12 +2697,6 @@ denote by $d_2$ the differentials
 
 ~~~~text
 Clarify the existing sentence without changing a map or its index.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2493
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2493 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L23)
@@ -2860,12 +2728,6 @@ Denote by $A(t)
 Supply the preposition introducing notation.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2495
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2495 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L25)
 
 ## MC-STK-ERR-2498
@@ -2893,12 +2755,6 @@ Denote by $i_P
 
 ~~~~text
 Introduce the representing map with by.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2498
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2498 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L28)
@@ -2930,12 +2786,6 @@ and denote by $X
 Introduce the section with by.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2499
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2499 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L29)
 
 ## MC-STK-ERR-2500
@@ -2963,12 +2813,6 @@ denote by $B'_i
 
 ~~~~text
 Introduce the inverse image with by.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2500
 ~~~~
 
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2500 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L30)

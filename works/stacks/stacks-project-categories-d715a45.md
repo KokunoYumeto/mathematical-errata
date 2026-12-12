@@ -224,12 +224,6 @@ with $H(x_0) \to y$ and $H(x_{2n}) \to y$ the given morphisms
 A path in the comma category must connect the two specified objects (x,H(x)->y) and (x',H(x')->y), not arbitrary morphisms with those underlying x-values. The dual cofinal definition explicitly fixes endpoints at 1741, and 1806 says this definition is its dual. Without the requirement, the functor from a terminal category to a one-object category of a nontrivial group would satisfy the printed weakened condition (choose n=0 and ignore the given arrows), while its relevant comma category is a disconnected discrete set of group elements.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1610
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1610 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L6)
 
 ## MC-STK-ERR-1613
@@ -314,12 +308,6 @@ M'(f')
 The newly defined functor M' has domain I'. Its morphism from x to y_j is f', corresponding to f in the old category I. Thus M'(f') equals M(f) after the first projection. The old argument of M on the right remains unchanged.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1615
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1615 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L11)
 
 ## MC-STK-ERR-1619
@@ -347,12 +335,6 @@ i_{2n} = i'
 
 ~~~~text
 The diagram has n two-arrow spans and vertices i_0 through i_{2n}. The endpoint element at 2405 is n_{i_{2n}}=m', and n is the induction parameter. Both producer reports identify the same inconsistent endpoint index.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1619
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1619 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L15)
@@ -384,12 +366,6 @@ subcategory of $\mathcal{I} \times \omega$
 F is a subcategory of I times omega, its cocone is constructed there, and the added terminal object has an omega-coordinate strictly larger than all F-coordinates. Consequently F+ remains in the product category. Only afterward does cofinality of the projection justify the reduction.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1624
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1624 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L20)
 
 ## MC-STK-ERR-1627
@@ -417,12 +393,6 @@ X_{m(n', n)}
 
 ~~~~text
 The preceding sentence defines m(n',n) only for n' at least n, dominating m(n') and m(n). That is precisely the index of the diagram's common source. Both reports refer to this same reversed pair.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1627
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1627 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L23)
@@ -454,12 +424,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 m(k,l) is selected only for k at least l. The triangular index set removes undefined terms. Its maximum contains every m(k,l) with l at most k at most n, hence dominates m(n) via m(n,n), is nondecreasing in n, and enforces each required compatibility square. The two reports are duplicates of one repair.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1628
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1628 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L24)
 
 ## MC-STK-ERR-1629
@@ -487,12 +451,6 @@ $(m_2, a_2)$
 
 ~~~~text
 The comparison quantifies a common refinement m' dominating the two representative index maps m_1 and m_2. The second pair must introduce m_2 instead of repeating m_1. Both reports identify the same token.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1629
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1629 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L25)
@@ -524,12 +482,6 @@ constituents of the colimit
 The first sentence and displayed Hom calculation concern maps from colim M_i. Its compatible source maps are from the diagram objects of that colimit, not from a limit object. Both reports locate this same noun mismatch.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1631
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1631 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L27)
 
 ## MC-STK-ERR-1632
@@ -557,12 +509,6 @@ u(v(u(X)))
 
 ~~~~text
 Applying u to the unit X to v(u(X)) gives codomain u(v(u(X))), which is the counit's source in the next arrow. Close the missing outer application parenthesis. Both producers report the same delimiter.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1632
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1632 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L28)
@@ -594,12 +540,6 @@ Y = \colim_{j \in J} Y_j
 The bound index is j in J and all subsequent target diagram objects are Y_j. The unrelated i indexes the source presentation X. Both reports identify the same subscript.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1637
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1637 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L33)
 
 ## MC-STK-ERR-1641
@@ -627,12 +567,6 @@ $q \circ p$
 
 ~~~~text
 The pair p represents X to Y and q represents Y to Z; the constructed pair r has numerator with source X and denominator with source Z, so represents q composed with p. The later equations at 4154 and 4180–4183 use this correct order.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1641
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1641 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L37)
@@ -664,12 +598,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 The object class belongs to the specified 2-category mathcal C, as do the hom-categories on the next line. The two reports concern the same dropped font command.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1648
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1648 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L44)
 
 ## MC-STK-ERR-1650
@@ -699,12 +627,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 The identity coherence morphism is indexed by objects of the domain category mathcal A, matching both preceding data. These French/CJK reports identify one font-command omission.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1650
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1650 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L46)
 
 ## MC-STK-ERR-1652
@@ -732,12 +654,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 
 ~~~~text
 The target quadruple's second and third entries are the structure 1-morphisms a',b', not the comparison 2-morphisms alpha',beta' carried by the incoming 1-morphism. All three physical reports identify exactly this same tuple.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1652
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1652 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L48)
@@ -939,12 +855,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 Beta was defined at 7609 with type b^{-1}b to id. The displayed arrow starts at d(x), whose first component is x, and ends at c(b(x)), whose first component is b^{-1}(b(x)). Its first component must therefore be beta_x^{-1}. The target comparison is alpha_x composed with F(beta_x), so the compatibility square reads alpha_x F(beta_x) F(beta_x^{-1})=alpha_x, exactly as required by the fibre-product morphism definition at 7508.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1672
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1672 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L68)
 
 ## MC-STK-ERR-1683
@@ -972,12 +882,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 
 ~~~~text
 After X=Z tensor 1 and Y=1 tensor W, the right side must be r_{Z tensor 1} tensor id_1 tensor id_W, the expansion of r_X tensor id_Y. The printed last id_Y adds an extra unit factor. Both subsequent expressions at 9046–9047 end in id_W and independently confirm the repair.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1683
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1683 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L79)
@@ -1009,12 +913,6 @@ F(j(\phi))
 Line 379 defines j(phi) to be the unique morphism whose F-image is phi'. The right vertical map is therefore F(j(phi)); explicitly grouping the evaluation removes the misleading composition sign between a functor and an already evaluated morphism.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1605
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1605 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L1)
 
 ## MC-STK-ERR-1606
@@ -1042,12 +940,6 @@ uniqueness of $\delta$.
 
 ~~~~text
 The same morphism is denoted by the Greek mathematical symbol in the next sentence and in both defining equations. Restore its consistent typesetting.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1606
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1606 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L2)
@@ -1139,12 +1031,6 @@ object of $\mathcal{C}/X$ on $W$
 The common morphism W to X equips W with an object structure in the slice category. It does not define an object of W.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1608
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1608 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L4)
 
 ## MC-STK-ERR-1609
@@ -1172,12 +1058,6 @@ there exists a sequence
 
 ~~~~text
 The subject is the single sequence of morphisms. By contrast, the neighboring clause at 1731 quantifies an object AND a morphism, a coordinated subject for which plural exist is defensible; leave that clause unchanged.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1609
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1609 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L5)
@@ -1209,12 +1089,6 @@ there exists a sequence
 The sequence subject is singular, as in the cofinal definition. This verb repair is independent of the missing endpoint condition. The neighboring object-and-morphism coordinated subject at 1782 remains unchanged.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1611
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1611 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L7)
 
 ## MC-STK-ERR-1612
@@ -1242,12 +1116,6 @@ be categories
 
 ~~~~text
 Two categories are introduced; the singular article before the plural noun is malformed.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1612
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1612 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L8)
@@ -1279,12 +1147,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 The comma separates the final displayed item in the finite object enumeration.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1614
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1614 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L10)
 
 ## MC-STK-ERR-1616
@@ -1312,12 +1174,6 @@ the successive equalizer of pairs of induced maps $M(x_1) \to M(y_j)$ hence
 
 ~~~~text
 The equalizers are constructed in C, where the hypothesis provides them. The index arrows x_1 to y_j induce the parallel arrows between M-images; these are the arrows being equalized.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1616
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1616 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L12)
@@ -1349,12 +1205,6 @@ fine-grained
 Restore the conventional spelling of the compound adjective.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1617
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1617 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L13)
 
 ## MC-STK-ERR-1618
@@ -1382,12 +1232,6 @@ condition in Lemma
 
 ~~~~text
 The named additional condition is in the cited lemma; its connecting preposition is missing.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1618
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1618 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L14)
@@ -1419,12 +1263,6 @@ together with the elements $n_{i_j}$ for $j \geq 3$. This chain has smaller leng
 The induction uses a shorter chain, not shorter elements. Name the subject explicitly and separate the sentence while preserving the displayed chain, all its elements and the conclusion.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1620
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1620 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L16)
 
 ## MC-STK-ERR-1621
@@ -1452,12 +1290,6 @@ $(I, \leq)$
 
 ~~~~text
 The fixed convention at 2579 uses (I,leq), and 2594 defines geq to be its reverse. A greatest element for leq is terminal for the associated category at 2599–2601 and computes colimits. Match that convention in the remark.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1621
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1621 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L17)
@@ -1567,12 +1399,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 Restore the established category-name typesetting used in the immediately following lemma.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1625
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1625 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L21)
 
 ## MC-STK-ERR-1626
@@ -1600,12 +1426,6 @@ and let
 
 ~~~~text
 The sentence coordinates two imperative definitions, Let M ... and let S ...; the extra infinitive marker is stray.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1626
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1626 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L22)
@@ -1637,12 +1457,6 @@ is the natural one
 The clause refers to the specific natural first arrow just displayed and is missing its determiner. The two producer reports are the same copyedit.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1630
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1630 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L26)
 
 ## MC-STK-ERR-1633
@@ -1670,12 +1484,6 @@ the induced map
 
 ~~~~text
 At fixed C,D the displayed Hom expression is one map, followed by the singular is the map. Make the subject singular.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1633
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1633 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L29)
@@ -1707,12 +1515,6 @@ where $\epsilon$
 The where clause continues the preceding displayed equation inside the same list item; it is not a standalone sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1634
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1634 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L30)
 
 ## MC-STK-ERR-1635
@@ -1740,12 +1542,6 @@ because this
 
 ~~~~text
 The comma separates because from its clause subject without an intervening parenthesis. Deleting it suffices; no need to rewrite the demonstrative.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1635
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1635 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L31)
@@ -1777,12 +1573,6 @@ big categories; please
 A semicolon separates the assertion from the independent imperative without altering either clause.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1636
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1636 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L32)
 
 ## MC-STK-ERR-1638
@@ -1810,12 +1600,6 @@ as filtered colimits of objects
 
 ~~~~text
 The sentence describes two separate presentations, for X and Y. The plural noun agrees with those two presentations.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1638
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1638 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L34)
@@ -1847,12 +1631,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 The exact definition of F(X) at 3810 and the compatible family at 3827–3832 use F'(X_i). Match that construction in the displayed induced morphism.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1639
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1639 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L35)
 
 ## MC-STK-ERR-1640
@@ -1880,12 +1658,6 @@ a filtered colimit in $\mathcal{C}$
 
 ~~~~text
 C is the category in which the displayed diagram's colimit is taken, not the diagram being colimited.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1640
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1640 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L36)
@@ -1917,12 +1689,6 @@ two-sided
 Hyphenate the compound adjective modifying calculus, consistently with the earlier fine-grained copyedit.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1642
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1642 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L38)
 
 ## MC-STK-ERR-1643
@@ -1950,12 +1716,6 @@ Composition of transformations of functors
 
 ~~~~text
 The displayed vertical composition has two natural transformations; the count noun should be plural.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1643
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1643 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L39)
@@ -1987,12 +1747,6 @@ of transformations of functors give rise
 Use the plural count noun transformations and plural agreement for the two coordinated composition operations which supply the bifunctor's object and morphism maps.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1644
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1644 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L40)
 
 ## MC-STK-ERR-1645
@@ -2022,12 +1776,6 @@ of $\mathcal{C}$ is
 Delete the comma separating a nonparenthetical subject from its predicate.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1645
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1645 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L41)
 
 ## MC-STK-ERR-1646
@@ -2055,12 +1803,6 @@ subcategories
 
 ~~~~text
 Use the standard closed compound for subcategories of the hom-categories.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1646
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1646 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L42)
@@ -2131,12 +1873,6 @@ out of the 2-category
 The singular count noun denotes the already fixed target and needs its article.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1649
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1649 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L45)
 
 ## MC-STK-ERR-1651
@@ -2164,12 +1900,6 @@ $2$-category of $2$-commutative diagrams
 
 ~~~~text
 The referenced construction is a 2-category and the immediately preceding final-object definition is bicategorical, requiring a unique invertible 2-morphism between each pair of 1-morphisms. Restore that qualifier instead of suggesting the ordinary category's stronger strict uniqueness property.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1651
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1651 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L47)
@@ -2201,12 +1931,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 Supply the nominal clause and finite verb in the omission notice.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1653
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1653 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L49)
 
 ## MC-STK-ERR-1656
@@ -2234,12 +1958,6 @@ full faithfulness
 
 ~~~~text
 The noun phrase is full faithfulness; fully modifies faithful, not faithfulness.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1656
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1656 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L52)
@@ -2310,12 +2028,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 The unlabelled command draws the same edge as the labelled diagonal functor. Remove only that redundant command; both reports concern the same diagram edge.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1658
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1658 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L54)
 
 ## MC-STK-ERR-1659
@@ -2343,12 +2055,6 @@ $2$-category-theoretic
 
 ~~~~text
 Hyphenate the compound attributive modifier, consistently with the other accepted compound copyedits.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1659
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1659 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L55)
@@ -2380,12 +2086,6 @@ that they hold
 The pronoun referring to the axioms is they; the printed article leaves the clause without its subject.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1660
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1660 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L56)
 
 ## MC-STK-ERR-1661
@@ -2413,12 +2113,6 @@ also sometimes say
 
 ~~~~text
 The intended frequency adverb agrees with the parallel 'We sometimes say' in the next item.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1661
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1661 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L57)
@@ -2450,12 +2144,6 @@ $2$-fibre product
 Restore the chapter's fibre spelling within a paragraph comparing two constructions of the same named notion.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1662
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1662 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L58)
 
 ## MC-STK-ERR-1663
@@ -2483,12 +2171,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 
 ~~~~text
 Terminate the lemma's sentence with a period at the end of its displayed identity.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1663
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1663 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L59)
@@ -2520,12 +2202,6 @@ $(\mathcal{S}, p)$ and $(\mathcal{S}', p')$.
 Add the missing period ending the definition's final prose sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1664
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1664 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L60)
 
 ## MC-STK-ERR-1667
@@ -2553,12 +2229,6 @@ into
 
 ~~~~text
 Use the single destination preposition for the pseudofunctor. Both producers report the same split word.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1667
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1667 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L63)
@@ -2590,12 +2260,6 @@ Pinned source SHA-256 62f7611af4c3feebd041db4728b42c7112004cfbb9fa5ecb643c6f5d90
 The label describes the lifted diagram/category as lying above the base diagram. It is deliberate reader-facing prose positioned by an invisible arrow; typeset it as text. The French proposal preserves this meaning while fixing the bare math letters.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1668
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1668 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L64)
 
 ## MC-STK-ERR-1669
@@ -2623,12 +2287,6 @@ from morphisms
 
 ~~~~text
 The following line already supplies 'to morphisms', so 'from morphisms' corrects both the singular noun and the mixed between/to construction in one local edit.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1669
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1669 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L65)
@@ -2660,12 +2318,6 @@ Finally suppose $G_U$
 The first for all has no bound variable and duplicates the complete for-all-U clause later in the sentence. Both producers identify the same stray words.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1670
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1670 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L66)
 
 ## MC-STK-ERR-1671
@@ -2693,12 +2345,6 @@ As a functor
 
 ~~~~text
 Supply the article before the singular count noun.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1671
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1671 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L67)
@@ -2769,12 +2415,6 @@ we sometimes confuse
 Use the frequency adverb for a recurring identification convention.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1674
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1674 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L70)
 
 ## MC-STK-ERR-1675
@@ -2804,12 +2444,6 @@ have already seen
 The perfect construction requires the participle seen.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1675
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1675 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L71)
 
 ## MC-STK-ERR-1676
@@ -2837,12 +2471,6 @@ x \in F(U)
 
 ~~~~text
 Here F is set-valued, so direct membership in F(U) is the explicit notation for its elements and agrees with the fibre's underlying set at 8053.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1676
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1676 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L72)
@@ -2913,12 +2541,6 @@ this would not
 Delete the stray auxiliary is before would. Both reports identify the same malformed clause.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1678
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1678 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L74)
 
 ## MC-STK-ERR-1679
@@ -2947,12 +2569,6 @@ $j' : \mathcal{S} \to \mathcal{C}/X'$, is
 
 ~~~~text
 The lemma asserts uniqueness of the pair (X,j). Name both components in the second such pair while preserving the explicit type of j'.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1679
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1679 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L75)
@@ -2984,12 +2600,6 @@ as above
 Delete the syntactically stray article. The two producer reports are duplicates.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1680
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1680 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L76)
 
 ## MC-STK-ERR-1681
@@ -3017,12 +2627,6 @@ pentagon diagram
 
 ~~~~text
 The referenced associativity coherence diagram connects the five bracketings of four objects around a pentagon, not the star called a pentagram.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1681
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1681 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L77)
@@ -3054,12 +2658,6 @@ isomorphism
 Restore the missing h in isomorphism. Both reports concern the same spelling error.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1682
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1682 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L78)
 
 ## MC-STK-ERR-1684
@@ -3087,12 +2685,6 @@ is a functor of monoidal
 
 ~~~~text
 Supply the article before the singular predicate noun, as both reports propose.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1684
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1684 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L80)
@@ -3124,12 +2716,6 @@ counit of the adjunction
 The preceding data specify an adjunction and its unit; use the matching name for the structure supplying the counit.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1685
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1685 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L81)
 
 ## MC-STK-ERR-1686
@@ -3159,12 +2745,6 @@ make $X$
 The coordinated subject eta-prime and epsilon-prime takes plural agreement.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1686
-~~~~
-
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1686 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L82)
 
 ## MC-STK-ERR-1687
@@ -3192,12 +2772,6 @@ last two tensor factors
 
 ~~~~text
 The commutativity constraint swaps X and hom(X,Y), the final two factors of the three-factor tensor product. Calling them two products names the wrong objects.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/REVIEW.md · MC-STK-ERR-1687
 ~~~~
 
 [Source](../../SOURCES.md#src-66cc628ee9bc31) · MC-STK-ERR-1687 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl#L83)

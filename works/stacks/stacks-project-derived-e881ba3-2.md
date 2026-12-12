@@ -37,12 +37,6 @@ $C$ and $A[1]$ commute with the connecting maps. Choose a distinguished
 Compute both off-diagonal blocks. Constant-to-pro-zero vanishes at every index; pro-zero-to-constant vanishes only on a further tail. Take that tail before applying TR3.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2560
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2560 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L55)
 
 ## MC-STK-ERR-0827
@@ -146,12 +140,6 @@ is isomorphic
 
 ~~~~text
 Delete the spurious article before isomorphic.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2506
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2506 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L1)
@@ -263,12 +251,6 @@ $(G(A), G(B), G(C), G(a), G(b), \delta)$ is
 Use the actual arrows G(a) and G(b) between the displayed image objects.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2509
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2509 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L4)
 
 ## MC-STK-ERR-2511
@@ -300,12 +282,6 @@ is that
 Restore application of TR4 and agreement of conclusion with is; the octahedral argument is unchanged.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2511
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2511 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L6)
 
 ## MC-STK-ERR-2512
@@ -335,12 +311,6 @@ are morphisms
 
 ~~~~text
 Remove the period interrupting the compound subject of are morphisms of triangles.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2512
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2512 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L7)
@@ -413,12 +383,6 @@ are stable under translations.
 End the completed sentence with its missing period.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2515
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2515 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L10)
 
 ## MC-STK-ERR-2517
@@ -457,12 +421,6 @@ $(b')^n \circ b^n = 0$ in every degree.
 State the original split-sequence factorization b=alpha*pi*b and its zero composite explicitly.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2517
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2517 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L12)
 
 ## MC-STK-ERR-2519
@@ -492,12 +450,6 @@ of the bottom split sequence in the diagram provide a splitting
 of the bottom split sequence in the diagram provide a splitting
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2519
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2519 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L14)
 
 ## MC-STK-ERR-2521
@@ -525,12 +477,6 @@ bounded (above, below) complexes is bounded (above, below).
 
 ~~~~text
 bounded (above, below) complexes is bounded (above, below).
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2521
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2521 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L16)
@@ -566,12 +512,6 @@ Pinned source SHA-256 efda4cb361dd40909d1991161eae716e58b6cf9e79380971502e1da123
 Display Hom(W,C) to the colimit, the direction actually constructed; its inverse exists afterward.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2524
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2524 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L19)
 
 ## MC-STK-ERR-2525
@@ -599,12 +539,6 @@ The proof of the corresponding statements for $LF$ is dual.
 
 ~~~~text
 Repair the grammatical agreement in the derived-functor argument.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2525
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2525 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L20)
@@ -677,12 +611,6 @@ Pinned source SHA-256 efda4cb361dd40909d1991161eae716e58b6cf9e79380971502e1da123
 
 ~~~~text
 Insert the article in is a quotient of while retaining the stated conclusion.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2530
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2530 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L25)
@@ -800,12 +728,6 @@ as follows. Take the free abelian group on the objects of $\mathcal{D}$
 Use objects of the category in the second occurrence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2542
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2542 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L37)
 
 ## MC-STK-ERR-2545
@@ -833,12 +755,6 @@ find a finite sequence of elementary transformations which
 
 ~~~~text
 Insert the missing article before finite sequence.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2545
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2545 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L40)
@@ -873,12 +789,6 @@ $\sigma_{\geq c}F(L^\bullet)$. Consider the
 State for every integer c; retain the general cutoff and its later specialization.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2547
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2547 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L42)
 
 ## MC-STK-ERR-2552
@@ -910,12 +820,6 @@ if $C$ is a compact object and $C \to X_n$ is a morphism, then
 Join the introductory With-assumptions phrase to its complete if/then sentence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2552
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2552 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L47)
 
 ## MC-STK-ERR-2554
@@ -945,12 +849,6 @@ in $\prod H(X_n)$. Hence there is a natural transformation
 Insert there is to complete the sentence asserting the natural transformation.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2554
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2554 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L49)
 
 ## MC-STK-ERR-2555
@@ -978,12 +876,6 @@ in $\prod H(X_n)$. Hence there is a natural transformation
 
 ~~~~text
 Insert there is to complete the sentence asserting the natural transformation.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2555
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2555 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L50)

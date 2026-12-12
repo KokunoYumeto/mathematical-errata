@@ -30,7 +30,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-The proof defines G'(U) for U in Ob(C), using plain C. The ambient category is mathcal C throughout the lemma and plain C is undefined; line 302 uses Ob(mathcal C) in the same chapter. Independent disposition: canon/control/private/R4_SITES_010_012_INDEPENDENT_REVIEW.md.
+The proof defines G'(U) for U in Ob(C), using plain C. The ambient category is mathcal C throughout the lemma and plain C is undefined; line 302 uses Ob(mathcal C) in the same chapter.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0148 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L86)
@@ -59,7 +59,7 @@ U_{\alpha(j)} \times_U U_{\alpha(j')}
 **Evidence**
 
 ~~~~text
-The induced morphism f_{jj'} has target U_{alpha(i)} x_U U_{alpha(i')}, although i and i' are not bound in this sentence. The map alpha has domain J; f_{jj'} is induced by f_j and f_{j'}, and the next two formulas use U_{alpha(j)} x_U U_{alpha(j')}. Independent disposition: canon/control/private/R4_SITES_010_012_INDEPENDENT_REVIEW.md.
+The induced morphism f_{jj'} has target U_{alpha(i)} x_U U_{alpha(i')}, although i and i' are not bound in this sentence. The map alpha has domain J; f_{jj'} is induced by f_j and f_{j'}, and the next two formulas use U_{alpha(j)} x_U U_{alpha(j')}.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0149 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L87)
@@ -88,7 +88,7 @@ $s_{j, i}$ and $s_{j, i'}$
 **Evidence**
 
 ~~~~text
-The proof defines sections s_{j,i} and s_{j,i'} but then invokes s_{i,j} and s_{i',j}. The latter index order was never defined and reverses the established covering-index/system-index convention. Independent disposition: canon/control/private/R4_SITES_029_033_INDEPENDENT_REVIEW.md.
+The proof defines sections s_{j,i} and s_{j,i'} but then invokes s_{i,j} and s_{i',j}. The latter index order was never defined and reverses the established covering-index/system-index convention.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0150 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L88)
@@ -117,7 +117,7 @@ $\{U_i \rightarrow U\}$
 **Evidence**
 
 ~~~~text
-The definition says 'for all coverings of {U_i -> U}'. The displayed family itself is the covering; the extra preposition makes the quantification ungrammatical. Independent disposition: canon/control/private/R4_SITES_029_033_INDEPENDENT_REVIEW.md.
+The definition says 'for all coverings of {U_i -> U}'. The displayed family itself is the covering; the extra preposition makes the quantification ungrammatical.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0151 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L89)
@@ -146,7 +146,7 @@ $s, s'$ are the images of the same element of
 **Evidence**
 
 ~~~~text
-The proof says s and s' map to the same element of H^0 of the refined covering. Here s,s' are elements of F^+(U), and the construction shows instead that they are images of the same H^0 element; no map F^+(U)->H^0 is defined. Independent disposition: canon/control/private/R4_SITES_029_033_INDEPENDENT_REVIEW.md.
+The proof says s and s' map to the same element of H^0 of the refined covering. Here s,s' are elements of F^+(U), and the construction shows instead that they are images of the same H^0 element; no map F^+(U)->H^0 is defined.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0152 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L90)
@@ -175,7 +175,7 @@ $\mathcal{F}(U) \to H^0
 **Evidence**
 
 ~~~~text
-The sheaf property is stated as bijectivity of a map F -> H^0(U,F). For a covering of U the domain is the set of sections F(U), not the presheaf F. Independent disposition: canon/control/private/R4_SITES_029_033_INDEPENDENT_REVIEW.md.
+The sheaf property is stated as bijectivity of a map F -> H^0(U,F). For a covering of U the domain is the set of sections F(U), not the presheaf F.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0153 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L91)
@@ -204,7 +204,7 @@ $\mathcal{F} \mapsto \mathcal{F}^+$
 **Evidence**
 
 ~~~~text
-The text calls F -> F^+ a functor commuting with finite limits. An arrow denotes one component/natural morphism, whereas the functor is the assignment F maps to F^+. Independent disposition: canon/control/private/R4_SITES_029_033_INDEPENDENT_REVIEW.md.
+The text calls F -> F^+ a functor commuting with finite limits. An arrow denotes one component/natural morphism, whereas the functor is the assignment F maps to F^+.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0154 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L92)
@@ -233,7 +233,7 @@ of $\mathcal{C}$
 **Evidence**
 
 ~~~~text
-The covering {U_{ijk} -> U_i x_U U_j} at line 2200 is said to be of site D. The lemma defines only site C; the cited lemma states the identical covering is of C at line 2168. Independent disposition: canon/control/private/R4_SITES_010_012_INDEPENDENT_REVIEW.md.
+The covering {U_{ijk} -> U_i x_U U_j} at line 2200 is said to be of site D. The lemma defines only site C; the cited lemma states the identical covering is of C at line 2168.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0155 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L93)
@@ -262,7 +262,7 @@ for $s_i$ and $s_j$
 **Evidence**
 
 ~~~~text
-The proof says the pullbacks of t_i and t_j agree because 'we have the agreement for t_i and t_j'. This is circular: agreement of the t-sections is the conclusion; the known agreement is for their images s_i and s_j, and bijectivity over U_{ijk} then lifts it uniquely. Independent disposition: canon/control/private/R4_SITES_013_INDEPENDENT_REVIEW.md.
+The proof says the pullbacks of t_i and t_j agree because 'we have the agreement for t_i and t_j'. This is circular: agreement of the t-sections is the conclusion; the known agreement is for their images s_i and s_j, and bijectivity over U_{ijk} then lifts it uniquely.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0156 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L94)
@@ -292,7 +292,7 @@ The functor
 **Evidence**
 
 ~~~~text
-The lemma begins with the sentence fragment 'In the situation of Lemma ... .'. The prepositional phrase is punctuated as a complete sentence and is disconnected from 'The functor ...'. Independent disposition: canon/control/private/R4_SITES_001_004_INDEPENDENT_REVIEW.md.
+The lemma begins with the sentence fragment 'In the situation of Lemma ... .'. The prepositional phrase is punctuated as a complete sentence and is disconnected from 'The functor ...'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0157 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L95)
@@ -322,7 +322,7 @@ For any presheaf
 **Evidence**
 
 ~~~~text
-The lemma repeats the sentence fragment 'In the situation of Lemma ... .'. As at lines 2580-2582 the prepositional phrase is not a complete sentence. Independent disposition: canon/control/private/R4_SITES_001_004_INDEPENDENT_REVIEW.md.
+The lemma repeats the sentence fragment 'In the situation of Lemma ... .'. As at lines 2580-2582 the prepositional phrase is not a complete sentence.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0158 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L96)
@@ -351,7 +351,7 @@ $\mathcal{D}$, and
 **Evidence**
 
 ~~~~text
-There is a space before the comma in '\\mathcal{D}$ , and'. The punctuation spacing is inconsistent with the rest of the source. Independent disposition: canon/control/private/R4_SITES_001_004_INDEPENDENT_REVIEW.md.
+There is a space before the comma in '\\mathcal{D}$ , and'. The punctuation spacing is inconsistent with the rest of the source.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0159 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L97)
@@ -380,7 +380,7 @@ $s_c$ of
 **Evidence**
 
 ~~~~text
-The sentence says that id_U 'lifts to a section of s_c of h_{U_{iota(c)}}^#'. The next sentence defines s_c as the section; 'of s_c' makes s_c an object possessing a section and is grammatically and mathematically inconsistent. Independent disposition: canon/control/private/R4_SITES_005_009_INDEPENDENT_REVIEW.md.
+The sentence says that id_U 'lifts to a section of s_c of h_{U_{iota(c)}}^#'. The next sentence defines s_c as the section; 'of s_c' makes s_c an object possessing a section and is grammatically and mathematically inconsistent.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0160 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L98)
@@ -409,7 +409,7 @@ coproducts
 **Evidence**
 
 ~~~~text
-The sentence begins 'Finite copoducts of sheaves'. The standard categorical noun is 'coproducts'. Independent disposition: canon/control/private/R4_SITES_005_009_INDEPENDENT_REVIEW.md.
+The sentence begins 'Finite copoducts of sheaves'. The standard categorical noun is 'coproducts'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0161 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L99)
@@ -442,7 +442,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-After introducing sections s and s' and assuming phi_{ii_a}(s)=phi_{i'i_a}(s'), the conclusion twice uses phi_{i'i''}(s). The second transition morphism has source F_{i'} and must act on s'; using s is ill-typed unless i=i', which is not assumed. Independent disposition: canon/control/private/R4_SITES_005_009_INDEPENDENT_REVIEW.md.
+After introducing sections s and s' and assuming phi_{ii_a}(s)=phi_{i'i_a}(s'), the conclusion twice uses phi_{i'i''}(s). The second transition morphism has source F_{i'} and must act on s'; using s is ill-typed unless i=i', which is not assumed.
 ~~~~
 
 **Scope**  
@@ -474,7 +474,7 @@ This is shown
 **Evidence**
 
 ~~~~text
-The proof says 'This is done shown in the next paragraph'. The doubled auxiliary is ungrammatical. Independent disposition: canon/control/private/R4_SITES_005_009_INDEPENDENT_REVIEW.md.
+The proof says 'This is done shown in the next paragraph'. The doubled auxiliary is ungrammatical.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0163 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L101)
@@ -503,7 +503,7 @@ cardinality of
 **Evidence**
 
 ~~~~text
-The proof says 'Since the cardinality if I x I'. The preposition is a typographical error. Independent disposition: canon/control/private/R4_SITES_005_009_INDEPENDENT_REVIEW.md.
+The proof says 'Since the cardinality if I x I'. The preposition is a typographical error.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0164 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L102)
@@ -532,7 +532,7 @@ pick $a : j \to i$
 **Evidence**
 
 ~~~~text
-The proof says 'we can pick a a : j -> i'. The indefinite article is duplicated. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+The proof says 'we can pick a a : j -> i'. The indefinite article is duplicated.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0165 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L103)
@@ -561,7 +561,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-The representative V_j is declared to lie in Ob(mathcal C). The notation V_j and the equation V=u_j(V_j), with u_j:mathcal C_j->mathcal C, require V_j to be an object of mathcal C_j. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+The representative V_j is declared to lie in Ob(mathcal C). The notation V_j and the equation V=u_j(V_j), with u_j:mathcal C_j->mathcal C, require V_j to be an object of mathcal C_j.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0166 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L104)
@@ -599,7 +599,7 @@ $b : k \to j$. A check
 **Evidence**
 
 ~~~~text
-The independence sentence refers to the choice of b:j->i although the representative was chosen with a:j->i; the next sentence again chooses b:j->i and then applies u_b to a morphism in C_j. In the displayed colimit b has type k->j, so u_b acts on C_j; an arrow b:j->i instead gives u_b:C_i->C_j and cannot act on alpha_j in C_j. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+The independence sentence refers to the choice of b:j->i although the representative was chosen with a:j->i; the next sentence again chooses b:j->i and then applies u_b to a morphism in C_j. In the displayed colimit b has type k->j, so u_b acts on C_j; an arrow b:j->i instead gives u_b:C_i->C_j and cannot act on alpha_j in C_j.
 ~~~~
 
 **Scope**  
@@ -635,7 +635,7 @@ f_{a \circ b}^{-1}
 **Evidence**
 
 ~~~~text
-Both colimit terms use f_{b o a}^{-1} for a:j->i and b:k->j. The composition b o a is ill-typed; the Situation fixes c=a o b, and the defining formula at line 3888 correctly uses f_{a o b}^{-1}. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+Both colimit terms use f_{b o a}^{-1} for a:j->i and b:k->j. The composition b o a is ill-typed; the Situation fixes c=a o b, and the defining formula at line 3888 correctly uses f_{a o b}^{-1}.
 ~~~~
 
 **Scope**  
@@ -671,7 +671,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-The identity-indexed map is written varphi_id twice after being defined as varphi_{text{id},text{id},V_i}. Plain id is typeset as a product of variables and does not match the established identity index text{id} in the same paragraph. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+The identity-indexed map is written varphi_id twice after being defined as varphi_{text{id},text{id},V_i}. Plain id is typeset as a product of variables and does not match the established identity index text{id} in the same paragraph.
 ~~~~
 
 **Scope**  
@@ -703,7 +703,7 @@ functors $f_a^{-1}$ commute
 **Evidence**
 
 ~~~~text
-The sentence has plural subject 'the functors f_a^{-1}' with singular verb 'commutes'. Standard subject-verb agreement requires 'commute'. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+The sentence has plural subject 'the functors f_a^{-1}' with singular verb 'commutes'. Standard subject-verb agreement requires 'commute'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0170 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L108)
@@ -732,7 +732,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-The formal colimit at line 3987 evaluates F_i on u_a(X_i). For a:j->i, u_a(X_i) lies in C_j, so F_i on C_i cannot be evaluated there; the lemma statement at line 3980 correctly uses F_j(u_a(X_i)). Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+The formal colimit at line 3987 evaluates F_i on u_a(X_i). For a:j->i, u_a(X_i) lies in C_j, so F_i on C_i cannot be evaluated there; the lemma statement at line 3980 correctly uses F_j(u_a(X_i)).
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0171 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L109)
@@ -761,7 +761,7 @@ $b : k \to j$
 **Evidence**
 
 ~~~~text
-The cocycle check takes a:j->i and b:k->i while declaring c=a o b. The composition a o b is defined only when b:k->j, as in the preceding colimit lemma and the governing Situation. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+The cocycle check takes a:j->i and b:k->i while declaring c=a o b. The composition a o b is defined only when b:k->j, as in the preceding colimit lemma and the governing Situation.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0172 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L110)
@@ -798,7 +798,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-Three colimits at lines 4028, 4035 and 4040 are indexed by i in I, but the only index category defined in the Situation is mathcal I and no I is introduced here. Earlier quantified indices use i in Ob(mathcal I); plain I is undefined in this construction. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+Three colimits at lines 4028, 4035 and 4040 are indexed by i in I, but the only index category defined in the Situation is mathcal I and no I is introduced here. Earlier quantified indices use i in Ob(mathcal I); plain I is undefined in this construction.
 ~~~~
 
 **Scope**  
@@ -834,7 +834,7 @@ f_i^{-1}f_{i, *}\mathcal{F}
 **Evidence**
 
 ~~~~text
-The proof twice writes colim f_i^{-1}F_i although no sheaves F_i are defined in this lemma. The lemma statement is F=colim f_i^{-1}f_{i,*}F and the next line evaluates f_{j,*}F; the dropped direct-image factor changes the object and leaves F_i undefined. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+The proof twice writes colim f_i^{-1}F_i although no sheaves F_i are defined in this lemma. The lemma statement is F=colim f_i^{-1}f_{i,*}F and the next line evaluates f_{j,*}F; the dropped direct-image factor changes the object and leaves F_i undefined.
 ~~~~
 
 **Scope**  
@@ -867,7 +867,7 @@ For any presheaf
 **Evidence**
 
 ~~~~text
-The lemma opens with the standalone fragment 'In the situation of Lemma ... .'. The prepositional phrase is not a complete sentence and is disconnected from the following quantifier. Independent disposition: canon/control/private/R4_SITES_014_024_INDEPENDENT_REVIEW.md.
+The lemma opens with the standalone fragment 'In the situation of Lemma ... .'. The prepositional phrase is not a complete sentence and is disconnected from the following quantifier.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0175 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L113)
@@ -896,7 +896,7 @@ a covering of $v(u(U))$ in $\mathcal{E}$
 **Evidence**
 
 ~~~~text
-The family {E_i -> v(u(U))} is called a covering of U in E. U is an object of C, while the displayed family has target v(u(U)), which is the object of E covered by the family. Independent disposition: canon/control/private/R4_SITES_025_028_INDEPENDENT_REVIEW.md.
+The family {E_i -> v(u(U))} is called a covering of U in E. U is an object of C, while the displayed family has target v(u(U)), which is the object of E covered by the family.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0176 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L114)
@@ -925,7 +925,7 @@ come
 **Evidence**
 
 ~~~~text
-The question reads 'shouldn't any covering of U cap Z it come'. The pronoun 'it' is an extraneous duplicate subject. Independent disposition: canon/control/private/R4_SITES_025_028_INDEPENDENT_REVIEW.md.
+The question reads 'shouldn't any covering of U cap Z it come'. The pronoun 'it' is an extraneous duplicate subject.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0177 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L115)
@@ -954,7 +954,7 @@ _{j \in J}
 **Evidence**
 
 ~~~~text
-The image covering {v(V_j) -> v(u(U))} is indexed by i in I. The source covering on the preceding line is indexed by j in J; i and I are unbound in this proof. Independent disposition: canon/control/private/R4_SITES_025_028_INDEPENDENT_REVIEW.md.
+The image covering {v(V_j) -> v(u(U))} is indexed by i in I. The source covering on the preceding line is indexed by j in J; i and I are unbound in this proof.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0178 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L116)
@@ -983,7 +983,7 @@ cocontinuous
 **Evidence**
 
 ~~~~text
-The adjective is spelled 'cocontinous'. The defined term throughout the chapter is 'cocontinuous'. Independent disposition: canon/control/private/R4_SITES_025_028_INDEPENDENT_REVIEW.md.
+The adjective is spelled 'cocontinous'. The defined term throughout the chapter is 'cocontinuous'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0179 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L117)
@@ -1012,7 +1012,7 @@ $j_{U!}^{PSh}\mathcal{G}$ is the presheaf
 **Evidence**
 
 ~~~~text
-The sentence reads 'where j_{U!}^{PSh} G the presheaf defined by the formula'. The copula is missing, leaving an ungrammatical and incomplete definition. Independent disposition: canon/control/private/R4_SITES_034_039_INDEPENDENT_REVIEW.md.
+The sentence reads 'where j_{U!}^{PSh} G the presheaf defined by the formula'. The copula is missing, leaving an ungrammatical and incomplete definition.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0180 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L118)
@@ -1041,7 +1041,7 @@ $j_{U!}^{PSh}\mathcal{F}_\varphi$
 **Evidence**
 
 ~~~~text
-The sentence reads 'The value of the presheaf ... is on X is'. The first 'is' is misplaced/duplicated. Independent disposition: canon/control/private/R4_SITES_034_039_INDEPENDENT_REVIEW.md.
+The sentence reads 'The value of the presheaf ... is on X is'. The first 'is' is misplaced/duplicated.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0181 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L119)
@@ -1070,7 +1070,7 @@ j_{V/U}^{-1}
 **Evidence**
 
 ~~~~text
-The relocalization functor is defined as j_{V/U}: C/V -> C/U, but the later inverse-image description writes j^{-1}=j_{U/V}^{-1}. The latter reverses the established source/target indices and names a different, undefined relocalization in this context. Independent disposition: canon/control/private/R4_SITES_034_039_INDEPENDENT_REVIEW.md.
+The relocalization functor is defined as j_{V/U}: C/V -> C/U, but the later inverse-image description writes j^{-1}=j_{U/V}^{-1}. The latter reverses the established source/target indices and names a different, undefined relocalization in this context.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0182 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L120)
@@ -1099,7 +1099,7 @@ which are respectively right and left adjoint
 **Evidence**
 
 ~~~~text
-The sentence says two functors 'which are right, left adjoint' to j_U^{-1}. The paired order needs an explicit distributive marker; as written it is ungrammatical. Independent disposition: canon/control/private/R4_SITES_034_039_INDEPENDENT_REVIEW.md.
+The sentence says two functors 'which are right, left adjoint' to j_U^{-1}. The paired order needs an explicit distributive marker; as written it is ungrammatical.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0183 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L121)
@@ -1128,7 +1128,7 @@ along $f : V \to U$ is given by
 **Evidence**
 
 ~~~~text
-The construction says 'where restriction along f ... given by'. The copula is missing from the definition. Independent disposition: canon/control/private/R4_SITES_043_047_INDEPENDENT_REVIEW.md.
+The construction says 'where restriction along f ... given by'. The copula is missing from the definition.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0184 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L122)
@@ -1157,7 +1157,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-The declaration 'Let (s_i,varphi_i)...' ends with a comma before a new sentence beginning 'This means'. The comma creates a sentence-boundary punctuation error. Independent disposition: canon/control/private/R4_SITES_043_047_INDEPENDENT_REVIEW.md.
+The declaration 'Let (s_i,varphi_i)...' ends with a comma before a new sentence beginning 'This means'. The comma creates a sentence-boundary punctuation error.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0185 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L123)
@@ -1198,7 +1198,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-The restrictions to V_i times_V V_j use pr_1 composed with varphi_i and pr_2 composed with varphi_j, and the compatibility equality repeats those orders. Here pr_1 has codomain V_i and varphi_i has domain V_i, so only varphi_i composed with pr_1 is typed; similarly for j. The displayed source compositions are undefined under the stated convention. Independent disposition: canon/control/private/R4_SITES_040_INDEPENDENT_REVIEW.md.
+The restrictions to V_i times_V V_j use pr_1 composed with varphi_i and pr_2 composed with varphi_j, and the compatibility equality repeats those orders. Here pr_1 has codomain V_i and varphi_i has domain V_i, so only varphi_i composed with pr_1 is typed; similarly for j. The displayed source compositions are undefined under the stated convention.
 ~~~~
 
 **Scope**  
@@ -1230,7 +1230,7 @@ the full faithfulness
 **Evidence**
 
 ~~~~text
-The proof uses the phrase 'equivalent to the fully faithfulness'. The standard noun phrase is 'full faithfulness'. Independent disposition: canon/control/private/R4_SITES_043_047_INDEPENDENT_REVIEW.md.
+The proof uses the phrase 'equivalent to the fully faithfulness'. The standard noun phrase is 'full faithfulness'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0187 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L125)
@@ -1259,7 +1259,7 @@ $U'/U \mapsto u(U')/V$
 **Evidence**
 
 ~~~~text
-The functor u':C/U -> D/V sends U'/U to V'/V, but V' is not defined. The commutative square requires the underlying object to be u(U'), and the proof at lines 6562-6575 constructs exactly u(U')/V. Independent disposition: canon/control/private/R4_SITES_043_047_INDEPENDENT_REVIEW.md.
+The functor u':C/U -> D/V sends U'/U to V'/V, but V' is not defined. The commutative square requires the underlying object to be u(U'), and the proof at lines 6562-6575 constructs exactly u(U')/V.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0188 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L126)
@@ -1288,7 +1288,7 @@ over $u(U')$
 **Evidence**
 
 ~~~~text
-The morphisms phi_i:u(U_i')->V_{alpha(i)} are called morphisms over U'. Both objects lie in D and their displayed structure maps target u(U'); U' lies in C and cannot be their base in D. Independent disposition: canon/control/private/R4_SITES_043_047_INDEPENDENT_REVIEW.md.
+The morphisms phi_i:u(U_i')->V_{alpha(i)} are called morphisms over U'. Both objects lie in D and their displayed structure maps target u(U'); U' lies in C and cannot be their base in D.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0189 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L127)
@@ -1317,7 +1317,7 @@ Expos\'e IV
 **Evidence**
 
 ~~~~text
-The citation attributes SGA 4 Proposition 4.9.4 to Expose III. The native French SGA 4 Expose IV facsimile places Proposition 4.9.4 in Expose IV (Topos), page 356. Independent disposition: canon/control/private/R4_SITES_057_064_INDEPENDENT_REVIEW.md.
+The citation attributes SGA 4 Proposition 4.9.4 to Expose III. The native French SGA 4 Expose IV facsimile places Proposition 4.9.4 in Expose IV (Topos), page 356.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0190 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L128)
@@ -1346,7 +1346,7 @@ $s_{(U, \text{id})} = s$
 **Evidence**
 
 ~~~~text
-The constructed limit element is said to satisfy s_{(U,psi)}=s. The category's final object and the prescribed distinguished component are explicitly (U,id) at lines 6821-6825; psi is not the distinguished arrow here. Independent disposition: canon/control/private/R4_SITES_057_064_INDEPENDENT_REVIEW.md.
+The constructed limit element is said to satisfy s_{(U,psi)}=s. The category's final object and the prescribed distinguished component are explicitly (U,id) at lines 6821-6825; psi is not the distinguished arrow here.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0191 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L129)
@@ -1375,7 +1375,7 @@ u(f_i \circ f_{ik})
 **Evidence**
 
 ~~~~text
-The final equality says u(c_{ik})=c composed with u(f_{ik}). Here f_{ik}:U''_{ik}->U''_i while c has domain u(U''); these maps are not composable. Since c_{ik}=c_i composed with f_{ik} and u(c_i)=c composed with u(f_i), the covering composite f_i composed with f_{ik} is required. Independent disposition: canon/control/private/R4_SITES_057_064_INDEPENDENT_REVIEW.md.
+The final equality says u(c_{ik})=c composed with u(f_{ik}). Here f_{ik}:U''_{ik}->U''_i while c has domain u(U''); these maps are not composable. Since c_{ik}=c_i composed with f_{ik} and u(c_i)=c composed with u(f_i), the covering composite f_i composed with f_{ik} is required.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0192 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L130)
@@ -1404,7 +1404,7 @@ may look a bit confusing
 **Evidence**
 
 ~~~~text
-The warning says statements 'may look be a bit confusing'. The verb 'be' is extraneous after 'look'. Independent disposition: canon/control/private/R4_SITES_065_072_INDEPENDENT_REVIEW.md.
+The warning says statements 'may look be a bit confusing'. The verb 'be' is extraneous after 'look'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0193 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L131)
@@ -1433,7 +1433,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-The displayed increasing sequence repeats C_2: C_1 subset C_2 subset C_2 subset ... The inductive definition immediately below defines C_{n+1}; the third term of the illustrative sequence is C_3. Independent disposition: canon/control/private/R4_SITES_057_064_INDEPENDENT_REVIEW.md.
+The displayed increasing sequence repeats C_2: C_1 subset C_2 subset C_2 subset ... The inductive definition immediately below defines C_{n+1}; the third term of the illustrative sequence is C_3.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0194 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L132)
@@ -1474,7 +1474,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-Four Hom subscripts use Sh(...) without the established control sequence. The sheaf-category notation throughout is the macro Sh, and the unescaped letters render as a product of variables rather than the category symbol. Independent disposition: canon/control/private/R4_SITES_065_072_INDEPENDENT_REVIEW.md.
+Four Hom subscripts use Sh(...) without the established control sequence. The sheaf-category notation throughout is the macro Sh, and the unescaped letters render as a product of variables rather than the category symbol.
 ~~~~
 
 **Scope**  
@@ -1506,7 +1506,7 @@ Lemma
 **Evidence**
 
 ~~~~text
-The prose says 'Lemmas' but cites a single lemma-topos-good-site reference. Only one lemma is invoked at this step. Independent disposition: canon/control/private/R4_SITES_065_072_INDEPENDENT_REVIEW.md.
+The prose says 'Lemmas' but cites a single lemma-topos-good-site reference. Only one lemma is invoked at this step.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0196 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L134)
@@ -1535,7 +1535,7 @@ is the one that associates to
 **Evidence**
 
 ~~~~text
-The sentence says the functor 'is the one associates to' an arrow a sheaf. The relative clause lacks 'that'. Independent disposition: canon/control/private/R4_SITES_065_072_INDEPENDENT_REVIEW.md.
+The sentence says the functor 'is the one associates to' an arrow a sheaf. The relative clause lacks 'that'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0197 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L135)
@@ -1567,7 +1567,7 @@ By
 **Evidence**
 
 ~~~~text
-After defining F=h_{u(V)}, the localization diagram suddenly uses C/U and j_U although U is not defined in the lemma. The intended localization object is u(V); the subsequent comparison also identifies j_F with the representable localization at that object. Independent disposition: canon/control/private/R4_SITES_057_064_INDEPENDENT_REVIEW.md.
+After defining F=h_{u(V)}, the localization diagram suddenly uses C/U and j_U although U is not defined in the lemma. The intended localization object is u(V); the subsequent comparison also identifies j_F with the representable localization at that object.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0198 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L136)
@@ -1596,7 +1596,7 @@ morphism of sites given to us
 **Evidence**
 
 ~~~~text
-The proof contrasts a singular choice of morphism of sites with 'the morphisms of sites given to us in the lemma'. The lemma supplies one morphism, and the next sentence compares two choices using 'both cases'. Independent disposition: canon/control/private/R4_SITES_073_075_INDEPENDENT_REVIEW.md.
+The proof contrasts a singular choice of morphism of sites with 'the morphisms of sites given to us in the lemma'. The lemma supplies one morphism, and the next sentence compares two choices using 'both cases'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0199 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L137)
@@ -1625,7 +1625,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-The localized morphism f' is typed with codomain Sh(D)/F. F is a sheaf on C, not D; the preceding square and lemma-localize-morphism-topoi give codomain Sh(D)/G. Independent disposition: canon/control/private/R4_SITES_057_064_INDEPENDENT_REVIEW.md.
+The localized morphism f' is typed with codomain Sh(D)/F. F is a sheaf on C, not D; the preceding square and lemma-localize-morphism-topoi give codomain Sh(D)/G.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0200 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L138)
@@ -1648,7 +1648,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-For an arbitrary morphism c:U->u(V), the source states h_U^#=f^{-1}h_V^#. In general f^{-1}h_V^#=h_{u(V)}^#, while h_U^# maps to it via c and need not equal it; the next line correctly defines that induced map. Independent disposition: canon/control/private/R4_SITES_057_064_INDEPENDENT_REVIEW.md.
+For an arbitrary morphism c:U->u(V), the source states h_U^#=f^{-1}h_V^#. In general f^{-1}h_V^#=h_{u(V)}^#, while h_U^# maps to it via c and need not equal it; the next line correctly defines that induced map.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0201 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L139)
@@ -1677,7 +1677,7 @@ determine the same element
 **Evidence**
 
 ~~~~text
-Two representatives of an element of (h_U)_p are said to determine the same object. The proof is comparing elements of the colimit, as stated at lines 7927 and 7935. Independent disposition: canon/control/private/R4_SITES_065_072_INDEPENDENT_REVIEW.md.
+Two representatives of an element of (h_U)_p are said to determine the same object. The proof is comparing elements of the colimit, as stated at lines 7927 and 7935.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0202 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L140)
@@ -1706,7 +1706,7 @@ chains of identifications like this
 **Evidence**
 
 ~~~~text
-The equivalence relation is said to require 'chains of identities like this'. The preceding relation is induced by morphisms and identifications, not by identity maps. Independent disposition: canon/control/private/R4_SITES_065_072_INDEPENDENT_REVIEW.md.
+The equivalence relation is said to require 'chains of identities like this'. The preceding relation is induced by morphisms and identifications, not by identity maps.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0203 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L141)
@@ -1736,7 +1736,7 @@ The functor
 **Evidence**
 
 ~~~~text
-The lemma statement ends 'For any functor ... Sets.' and starts a new fragment 'The functor...'. The introductory phrase must be joined to its predicate. Independent disposition: canon/control/private/R4_SITES_065_072_INDEPENDENT_REVIEW.md.
+The lemma statement ends 'For any functor ... Sets.' and starts a new fragment 'The functor...'. The introductory phrase must be joined to its predicate.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0204 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L142)
@@ -1765,7 +1765,7 @@ $p_*E = u^sE$ to be the sheaf
 **Evidence**
 
 ~~~~text
-The definition reads 'we define p_*E=u^sE the sheaf described'. The predicative construction lacks 'to be'. Independent disposition: canon/control/private/R4_SITES_065_072_INDEPENDENT_REVIEW.md.
+The definition reads 'we define p_*E=u^sE the sheaf described'. The predicative construction lacks 'to be'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0205 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L143)
@@ -1794,7 +1794,7 @@ above defines a morphism
 **Evidence**
 
 ~~~~text
-The singular subject 'the pair of functors' takes the plural verb 'define'. The grammatical subject is 'pair'. Independent disposition: canon/control/private/R4_SITES_073_075_INDEPENDENT_REVIEW.md.
+The singular subject 'the pair of functors' takes the plural verb 'define'. The grammatical subject is 'pair'.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0206 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L144)
@@ -1828,7 +1828,7 @@ surjections into surjections.
 **Evidence**
 
 ~~~~text
-The lemma claims p_* commutes with arbitrary coequalizers and says this follows from p_*E(U)=Map(u(U),E). For a fixed set S, Map(S,-) is a right adjoint and need not preserve coequalizers. With a coarsest-topology category having Hom(0,1) of size two, evaluation at 0 is a valid point and p_* at 1 is (-)^2; the coequalizer of the two maps {*}=>{0,1} becomes a singleton before squaring but has three classes after applying (-)^2. Independent disposition: canon/control/private/R4_SITES_073_075_INDEPENDENT_REVIEW.md.
+The lemma claims p_* commutes with arbitrary coequalizers and says this follows from p_*E(U)=Map(u(U),E). For a fixed set S, Map(S,-) is a right adjoint and need not preserve coequalizers. With a coarsest-topology category having Hom(0,1) of size two, evaluation at 0 is a valid point and p_* at 1 is (-)^2; the coequalizer of the two maps {*}=>{0,1} becomes a singleton before squaring but has three classes after applying (-)^2.
 ~~~~
 
 **Scope**  
@@ -1860,7 +1860,7 @@ Then the category
 **Evidence**
 
 ~~~~text
-The conclusion begins 'Then the the category'. The article is accidentally duplicated. Independent disposition: canon/control/private/R4_SITES_048_056_INDEPENDENT_REVIEW.md.
+The conclusion begins 'Then the the category'. The article is accidentally duplicated.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0208 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L146)
@@ -1889,7 +1889,7 @@ commutes with products and fibred products
 **Evidence**
 
 ~~~~text
-The functor is said to commute with 'product and fibred products'. The criterion is preservation of finite limits; in this setting the intended pair is the final object/product and fibre products, and the singular bare 'product' is incomplete English. Independent disposition: canon/control/private/R4_SITES_048_056_INDEPENDENT_REVIEW.md.
+The functor is said to commute with 'product and fibred products'. The criterion is preservation of finite limits; in this setting the intended pair is the final object/product and fibre products, and the singular bare 'product' is incomplete English.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0209 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L147)
@@ -1918,7 +1918,7 @@ Condition (3) holds
 **Evidence**
 
 ~~~~text
-After conditions (1) and (2) are checked, the exactness condition is again called Condition (2). Exactness of the stalk functor is condition (3) of Definition definition-point at lines 7901-7902. Independent disposition: canon/control/private/R4_SITES_048_056_INDEPENDENT_REVIEW.md.
+After conditions (1) and (2) are checked, the exactness condition is again called Condition (2). Exactness of the stalk functor is condition (3) of Definition definition-point at lines 7901-7902.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0210 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L148)
@@ -1947,7 +1947,7 @@ the topology is chaotic
 **Evidence**
 
 ~~~~text
-The example assumes the chaotic topology but the final sentence calls it discrete. Example example-indiscrete at lines 820-825 defines the same isomorphism-only coverings as the chaotic or indiscrete topology; discrete is the opposite extreme terminology used separately later. Independent disposition: canon/control/private/R4_SITES_048_056_INDEPENDENT_REVIEW.md.
+The example assumes the chaotic topology but the final sentence calls it discrete. Example example-indiscrete at lines 820-825 defines the same isomorphism-only coverings as the chaotic or indiscrete topology; discrete is the opposite extreme terminology used separately later.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0211 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L149)
@@ -1976,7 +1976,7 @@ The first equality holds since
 **Evidence**
 
 ~~~~text
-The explanation begins 'The first equality since f^{-1}=u_s'. The predicate is missing. Independent disposition: canon/control/private/R4_SITES_048_056_INDEPENDENT_REVIEW.md.
+The explanation begins 'The first equality since f^{-1}=u_s'. The predicate is missing.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0212 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L150)
@@ -2005,7 +2005,7 @@ i_*E(v(u(U))) =
 **Evidence**
 
 ~~~~text
-The display has i_*E(v(u(U)) with one missing closing parenthesis before the equality to Mor. The identical construction at line 8157 reads i_*E(u(U)) = Mor(u(U),E); here the argument is v(u(U)). Independent disposition: canon/control/private/R4_SITES_048_056_INDEPENDENT_REVIEW.md.
+The display has i_*E(v(u(U)) with one missing closing parenthesis before the equality to Mor. The identical construction at line 8157 reads i_*E(u(U)) = Mor(u(U),E); here the argument is v(u(U)).
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0213 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L151)
@@ -2028,7 +2028,7 @@ which is equal to
 **Evidence**
 
 ~~~~text
-The sentence reads 'this is the same as the formula for which is equal to (v composed u)^pE'. The object after 'formula for' is missing and 'which is equal to' has no antecedent; the displayed Hom formula is precisely the formula for (v composed u)^pE. Independent disposition: canon/control/private/R4_SITES_048_056_INDEPENDENT_REVIEW.md.
+The sentence reads 'this is the same as the formula for which is equal to (v composed u)^pE'. The object after 'formula for' is missing and 'which is equal to' has no antecedent; the displayed Hom formula is precisely the formula for (v composed u)^pE.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0214 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L152)
@@ -2057,7 +2057,7 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 **Evidence**
 
 ~~~~text
-The functor right-adjoint to g_*i_* is called the stalk functor F maps to F_q. Here g and i construct the new point p of C; q is the original point of D, so F on C has stalk F_p, not F_q. The following sentence also names p^{-1}. Independent disposition: canon/control/private/R4_SITES_048_056_INDEPENDENT_REVIEW.md.
+The functor right-adjoint to g_*i_* is called the stalk functor F maps to F_q. Here g and i construct the new point p of C; q is the original point of D, so F on C has stalk F_p, not F_q. The following sentence also names p^{-1}.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0215 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L153)
@@ -2086,7 +2086,7 @@ j_U^{-1}
 **Evidence**
 
 ~~~~text
-The proof uses q^{-1} composed with j^{-1}=p^{-1}. The localization morphism throughout the lemma is j_U; no unindexed j is defined here. Independent disposition: canon/control/private/R4_SITES_048_056_INDEPENDENT_REVIEW.md.
+The proof uses q^{-1} composed with j^{-1}=p^{-1}. The localization morphism throughout the lemma is j_U; no unindexed j is defined here.
 ~~~~
 
 [Source](../../SOURCES.md#src-059ef47079b1e7) · MC-STK-ERR-0216 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl#L154)
@@ -3288,12 +3288,6 @@ h_{U_{\alpha(c)}}^\#
 Write v:V_c to U_alpha(c) for the refinement map. Applying sheafification to the induced map of representable presheaves gives h_Vc-sharp to h_Ualpha(c)-sharp. Since F_iota(alpha(c)) is a sheaf, the section s_alpha(c) corresponds by Yoneda and the sheafification adjunction to a unique map from h_Ualpha(c)-sharp to that sheaf. Composing these two maps and the given map to h_U-sharp corresponds to the restriction of the image of s_alpha(c), which is id_U restricted to V_c. By the same adjunction/Yoneda bijection this is exactly the map h_Vc-sharp to h_U-sharp induced by V_c to U. The added marker makes the displayed chain this actual chain of sheaf morphisms.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1760
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1760 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L7)
 
 ## MC-STK-ERR-1762
@@ -3323,12 +3317,6 @@ Pinned source SHA-256 07ae4690c2d8eb6873837d3d14a37f07408bb14f9e0be6077ed570c220
 At X the presheaf extension of G is the disjoint union of G(X,a) over a:X to U. Applying that functor to G to the terminal presheaf sends (a,s) to (a,*), and its target is the disjoint union of singleton sets indexed by a, canonically h_U(X). This map is natural because restriction sends (a,s) to (a composed with b, G(b)(s)); on the target it sends a to a composed with b. Thus the named gamma factors through j_{U!}^{PSh}*, exactly as the following identification requires. Adding the PSh superscript supplies the actual intermediate object.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1762
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1762 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L9)
 
 ## MC-STK-ERR-1772
@@ -3356,12 +3344,6 @@ g_{j j_0}
 
 ~~~~text
 The supplied J-system has transition maps g_{j j_0}:V_j to V_{j_0}. With f prime:V_{j_0} to W, its pullback of W_k to V_j therefore uses f prime composed with g_{j j_0}. For j prime at least j, the transition g_{j prime j} induces the map between these pullbacks because g_{j j_0} composed with g_{j prime j}=g_{j prime j_0}; identities and compositions follow uniquely from the pullback property. This is the exact system used to take the subsequent colimits and construct the refinement.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1772
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1772 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L19)
@@ -3432,12 +3414,6 @@ verify that they are each other's inverses.
 Insert the missing possessive apostrophe and state that the two constructed maps are inverses. The map constructions and the adjunction statement remain unchanged.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1754
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1754 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L1)
 
 ## MC-STK-ERR-1755
@@ -3465,12 +3441,6 @@ presheaves and sheaves
 
 ~~~~text
 Remove the singular article before the coordinated plural nouns presheaves and sheaves. Preserve the existing comparison and its reference.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1755
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1755 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L2)
@@ -3502,12 +3472,6 @@ We first replace
 Delete the first by in replace by G-Sets by a full subcategory, leaving the intended category replacement and both set-theoretic references intact.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1756
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1756 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L3)
 
 ## MC-STK-ERR-1757
@@ -3535,12 +3499,6 @@ the categories of sheaves are equal.
 
 ~~~~text
 Use the plural categories as the subject of are equal, referring to the two sheaf categories in the preceding inclusions.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1757
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1757 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L4)
@@ -3572,12 +3530,6 @@ and refinement given
 Attach the refinement data to the chosen family with with the refinement given by, preserving alpha and every component f_j.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1758
-~~~~
-
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1758 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L5)
 
 ## MC-STK-ERR-1761
@@ -3605,12 +3557,6 @@ imply that
 
 ~~~~text
 The plural subject compatibilities takes imply, preserving the exact adjunction assertion and all of its indices.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1761
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1761 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L8)
@@ -3683,12 +3629,6 @@ on the site or on the object
 
 ~~~~text
 The coordinated objects of the hypotheses are the site and the object of localization. Moving the misplaced on yields on the site or on the object.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/REVIEW.md · MC-STK-ERR-1764
 ~~~~
 
 [Source](../../SOURCES.md#src-9ea26d3e1778e9) · MC-STK-ERR-1764 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r55/source-map.jsonl#L11)

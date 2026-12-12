@@ -33,10 +33,4 @@ and since $z_{j + 1} = x^{-1}(z_j - a_j) = \ldots = f_j(x, x^{-1}, z)$).
 Retain the factor x inverse on the original coefficient a_j.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/REVIEW.md · MC-STK-ERR-2466
-~~~~
-
 [Source](../../SOURCES.md#src-2efaa178885162) · MC-STK-ERR-2466 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/source-map.jsonl#L1)

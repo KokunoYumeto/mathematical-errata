@@ -598,10 +598,4 @@ The adjoint exists if and only if for every object $E$ of
 Quantify over the actual input object in the algebraic-space adjoint criterion.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2569
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2569 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L64)

@@ -33,12 +33,6 @@ Pinned source SHA-256 ca374cb00b1c71acf10e30faef293108d079258211d935fe0d4add1477
 Definition-stack requires Mor(x,y) to be a sheaf. Fullness gives equality of the Hom sets in the fibre categories with those in the ambient stack, using the same chosen cartesian lifts; the restriction maps are then the same uniquely factored arrows. Thus the required Mor presheaf, not only its Isom subpresheaf, inherits the sheaf condition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1788
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1788 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L6)
 
 ## MC-STK-ERR-1789
@@ -66,12 +60,6 @@ Pinned source SHA-256 ca374cb00b1c71acf10e30faef293108d079258211d935fe0d4add1477
 
 ~~~~text
 F maps S1 to S2, so its image objects belong to S2. At f:V->U the exact map sends phi to beta_V^{-1} F(phi) alpha_V, where alpha_V:f^*F(x)->F(f^*x) and beta_V:f^*F(y)->F(f^*y) are the unique comparison isomorphisms commuting with the cartesian projections. Its inverse sends psi to the unique phi with F(phi)=beta_V psi alpha_V^{-1}, by full faithfulness of F on the fibre. Both maps commute with restrictions by uniqueness of cartesian factorization. Thus this is an isomorphism of the displayed presheaves, with precisely the corrected target subscript.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1789
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1789 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L7)
@@ -103,12 +91,6 @@ Let $\mathcal{C}$ be a site.
 Restore the site hypothesis required by the defined 2-category of stacks in groupoids and both stack lemmas invoked in the proof. A topology is needed to give meaning to descent and to the stack condition.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1796
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1796 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L14)
 
 ## MC-STK-ERR-1798
@@ -136,12 +118,6 @@ under $G'$ in $\mathcal{S}_2$
 
 ~~~~text
 G prime is the projection from S2 times over S1 T1 to S2. It sends (id_x,gamma) to id_x, an arrow in (S2)_U. Restore that target category.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1798
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1798 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L16)
@@ -173,12 +149,6 @@ h^*y
 The presheaf is evaluated at h:V->U. Its pair consists of x in S_V and an arrow f:F(x)->h^*y in T_V; f is a fibre arrow and cannot serve as a base-change arrow to U. Under a map k:W->V over U, restrict x and f and use the cartesian comparison k^*h^*y -> (h k)^*y. This gives the same isomorphism class independently of cartesian choices. The corrected formula has the exact object type used throughout both descent arguments.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1800
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1800 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L18)
 
 ## MC-STK-ERR-1802
@@ -208,12 +178,6 @@ strongly cartesian morphisms
 Cartesianness is a property of arrows. For a strongly cartesian a:y->x over u and a locally represented b:z->x over u v, each local representative b_i factors uniquely as a c_i, with c_i over the prescribed v on that cover. On pairwise overlaps the c_i agree by uniqueness of cartesian factorization. They define a locally defined morphism c:z->y, and the same uniqueness on a common refinement proves that c is unique. Thus G^2 preserves the original strongly cartesian morphisms.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1802
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1802 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L20)
 
 ## MC-STK-ERR-1804
@@ -241,12 +205,6 @@ The $2$-category of stacks
 
 ~~~~text
 The preceding definition includes all natural transformations over C, not only invertible ones. To see the distinction exactly, take the one-object one-arrow site with its identity covering. For any small category A, A->C is a stack: it is fibred using identity pullbacks, every Hom presheaf is a sheaf, and descent for the sole identity covering is effective. Take A to be the terminal category and B to be the category with objects 0,1 and a single nonidentity arrow a:0->1. The two functors A->B selecting 0 and 1 preserve cartesian arrows, and a gives a noninvertible 2-morphism. Therefore the defined category of stacks is a 2-category and is not in general a (2,1)-category. Its 2-fibre-product construction and the given proof still apply in this 2-category.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1804
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1804 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L22)
@@ -321,12 +279,6 @@ morphisms in $F'(U)$
 The preceding item defines Hom sets between descent-data objects in F prime(U), by common refinements; the following item defines F prime(h). The composition just constructed is composition in F prime(U), not in the original category F(U).
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1806
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1806 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L24)
 
 ## MC-STK-ERR-1808
@@ -354,12 +306,6 @@ agreeing with $F(x_i)$
 
 ~~~~text
 F:S->X sends x_i to y_i=F(x_i), and y is obtained by effective descent of the y_i in X. Therefore its restrictions are isomorphic to F(x_i). G(x_i) lies instead in S prime and cannot be the displayed local object in X.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1808
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1808 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L26)
@@ -391,12 +337,6 @@ Pinned source SHA-256 ca374cb00b1c71acf10e30faef293108d079258211d935fe0d4add1477
 The base functors are p:X->C and q:Y->C, with q F=p. Since F(x_i)=y_i, p(x_i)=q(y_i). The local arrow F(psi_i) therefore defines the section of Isom_Y(F(x),y) over q(y_i), with the cartesian comparison between F(x)|q(y_i) and F(x|q(y_i)) and the covering identification of y_i with y|q(y_i). The expression q(x_i) is undefined because x_i belongs to X.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1814
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1814 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L32)
 
 ## MC-STK-ERR-1815
@@ -424,12 +364,6 @@ By our assumption that $\mathcal{Y}$ is a stack over $\mathcal{X}$
 
 ~~~~text
 The available hypothesis is q:Y->X a stack for the inherited topology on X. The preceding descent datum is over the covering {x|Ui->x} of X; applying this hypothesis supplies its descent object. Invoking Y/C would invoke the conclusion being proved.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1815
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1815 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L33)
@@ -579,12 +513,6 @@ $F(a_i) = \alpha_2|_{U_i} \circ G(b')|_{U_i} \circ
 The original tuple comparison maps are alpha_k:G(y prime_k)->F(x_k). Given b prime:y prime_1->y prime_2, the required arrow between F(x_1) and F(x_2) is alpha_2 G(b prime) alpha_1^{-1}. Gerbe condition (2)(b) gives local lifts a_i of this exact arrow. Multiplying the corrected equation on the right by alpha_1|Ui gives F(a_i) alpha_1|Ui=alpha_2|Ui G(b prime)|Ui, which is precisely the square defining the fibre-product morphism (b prime|Ui,a_i).
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1823
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1823 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L41)
 
 ## MC-STK-ERR-1827
@@ -614,12 +542,6 @@ Pinned source SHA-256 ca374cb00b1c71acf10e30faef293108d079258211d935fe0d4add1477
 The two components into u(U1) and u(U prime) must both start at V1. The first is phi1; the second is phi prime b. They have the same composite to u(U), since u(a) phi1=phi b and u(c) phi prime=phi. Therefore the pullback universal property supplies the indicated map phi prime_1:V1->u(U prime_1).
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1827
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1827 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L45)
 
 ## MC-STK-ERR-1828
@@ -647,12 +569,6 @@ p(\gamma_1) = c'
 
 ~~~~text
 The functor p:S->C sends gamma1:x prime_1->x1 to the projection c prime:U prime_1->U1. The map phi prime_1 instead lies in D and determines the structure map of the new triple.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1828
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1828 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L46)
@@ -723,12 +639,6 @@ Pinned source SHA-256 ca374cb00b1c71acf10e30faef293108d079258211d935fe0d4add1477
 The target is the original object X1 with structure map phi1, as defined at 2891. The arrow (c prime,id_V1,gamma1) satisfies u(c prime) phi prime_1=phi1 and belongs to R because gamma1 is cartesian.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1830
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1830 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L48)
 
 ## MC-STK-ERR-1832
@@ -756,12 +666,6 @@ Pinned source SHA-256 ca374cb00b1c71acf10e30faef293108d079258211d935fe0d4add1477
 
 ~~~~text
 The target structure map has codomain u(U prime) and is phi prime=u(c) phi. The source phi:V->u(U) is retained, so the same symbol no longer denotes two differently typed arrows.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1832
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1832 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L50)
@@ -793,12 +697,6 @@ Pinned source SHA-256 ca374cb00b1c71acf10e30faef293108d079258211d935fe0d4add1477
 Because b=b prime, u(a) phi1=phi b=phi b prime=u(a prime) phi1. The equalizer u(d):u(U2)->u(U1) therefore gives the unique phi2:V1->u(U2) with u(d) phi2=phi1, as required for the new source object.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1833
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1833 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L51)
 
 ## MC-STK-ERR-1834
@@ -826,12 +724,6 @@ p(\delta) = d
 
 ~~~~text
 The arrow delta:x2->x1 is a cartesian lift under p:S->C of d:U2->U1. Its p-image is d, while u(d) is the image of that base arrow in D. The lift gives p(x2)=U2 and p(alpha delta)=ad=a prime d=p(alpha prime delta).
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1834
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1834 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L52)
@@ -863,12 +755,6 @@ b_1 : V \to V_1
 p_p has codomain D; X lies over V, X1 over V1, and b:V1->V2. Thus p_p(f2)=b b1 has b1:V->V1. This is the base map required for the cartesian factorization X->X1.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1835
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1835 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L53)
 
 ## MC-STK-ERR-1836
@@ -898,12 +784,6 @@ p_p(f'_1) = b_1
 The arrow f prime_1 lies in the localized category u_p S, whose structural functor is p_p:u_p S->D, extending p_pp. Since r lies over id_V, passing between f1 and f prime_1 leaves its base arrow b1 unchanged.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1836
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1836 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L54)
 
 ## MC-STK-ERR-1837
@@ -931,12 +811,6 @@ r \circ r' \in R
 
 ~~~~text
 The arrows are r:X prime->X and r prime:X double-prime->X prime. Their composite with domain X double-prime is r r prime, the denominator in the refined roof at 3091.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1837
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1837 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L55)
@@ -1007,12 +881,6 @@ lifting $c'$
 The new arrow gamma prime:x double-prime->x prime is the cartesian lift of the equalizer inclusion c prime:U double-prime->U prime under p:S->C. The old gamma:x prime->x is already a morphism of S, so is not a base arrow that p can lift. With the corrected lift, the precomposed fibre arrows have equal p-images; cartesianness of alpha then gives their equality.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1840
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1840 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L58)
 
 ## MC-STK-ERR-1841
@@ -1043,12 +911,6 @@ $\gamma \circ \alpha' = \alpha \circ \gamma_1$.
 The cartesian property of gamma lifts the particular arrow alpha gamma1 over ac prime=ca prime. It supplies the unique alpha prime over a prime whose composite with gamma is alpha gamma1; its base alone does not specify it uniquely. This exact equation also proves the square required by RMS2.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1841
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1841 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L59)
 
 ## MC-STK-ERR-1843
@@ -1076,12 +938,6 @@ H(\alpha/a : x/U \to x'/U') = (a, G'(a, u(a), \alpha))
 
 ~~~~text
 The defined source-arrow notation is alpha/a. A target arrow in u^p T consists of its C-base a and its T-arrow beta. Here beta=G prime(a,u(a),alpha) has q-image u(a), because G is over D. Hence the complete ordered pair is exactly (a,G prime(a,u(a),alpha)); it maps the object H(x/U) to H(x prime/U prime) with the types declared at 3201. Composition is componentwise: the C-components compose to a prime a and the T-components compose by functoriality of G prime; identities likewise have both required components.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1843
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1843 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L61)
@@ -1115,12 +971,6 @@ $\mathcal{S}_{p(y)}$ to an object of $\mathcal{S}'$,
 The literal unqualified condition permits changing the base object. Take the two-object groupoid with objects A,B and one arrow between each pair, all singleton-isomorphism covers, S=C with p=id, and S prime the full subcategory on A. S is a stack with terminal fibres. Every object of S is isomorphic to A, so all three original conditions hold, but S prime has no object over B and cannot lift B->A. With the corrected condition, an ambient cartesian lift c:y->x over f:V->U can be composed with a vertical isomorphism e:y prime->y from an S prime object; c e is an S prime cartesian lift by fullness. The inclusion preserves cartesian arrows by comparison with these lifts. Moreover any total isomorphism z->t with t in S prime, over h:U->W, becomes vertical by composing with the inverse of a cartesian S prime lift t_U->t of h. Thus the original condition (3) gives the fibre isomorphism needed for descent. The complete proof, including the exact natural Mor comparison and all descent comparison maps, is in SUBSTACK_VERTICAL_DERIVATION_20260923.md, Sections 3-7.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1847
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1847 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L65)
 
 ## MC-STK-ERR-1849
@@ -1148,12 +998,6 @@ r : X' \to X
 
 ~~~~text
 A roof representing f:X->Y has numerator X prime->Y and denominator r:X prime->X; in the localization it is Q(numerator) Q(r)^{-1}. Restore the denominator target X.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1849
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1849 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L67)
@@ -1185,12 +1029,6 @@ Pinned source SHA-256 ca374cb00b1c71acf10e30faef293108d079258211d935fe0d4add1477
 The category u_p S is over D. The canonical functor c prime sends x over U to (U,id_u(U),x), whose D-base is u(U). Therefore its Hom set between c prime(x) and c prime(y) is taken in the fibre over u(U).
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1855
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1855 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L73)
 
 ## MC-STK-ERR-1856
@@ -1218,12 +1056,6 @@ $c \circ c' = \text{id}_U$
 
 ~~~~text
 Here c:U prime->U and c prime:U->U prime. The denominator square gives u(c) phi=id_u(U). Writing phi=u(c prime), faithfulness of u yields c c prime=id_U, whose domain and codomain are U. The cartesian property of gamma then lifts c prime against id_x to the specified gamma prime with gamma gamma prime=id_x.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1856
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1856 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L74)
@@ -1469,12 +1301,6 @@ Also denote by $x, y : \mathcal{C}/U \to \mathcal{S}$ the corresponding
 The naming clause introduces the same object symbols for their corresponding 1-morphisms. Add the missing preposition and move also to the beginning of the naming clause.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1783
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1783 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L1)
 
 ## MC-STK-ERR-1784
@@ -1504,12 +1330,6 @@ Make a choice of pullbacks
 Restore of in the instruction selecting pullback functors. The same wording occurs in the definition at source line 432.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1784
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1784 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L2)
 
 ## MC-STK-ERR-1785
@@ -1537,12 +1357,6 @@ be families
 
 ~~~~text
 Two displayed families are introduced by the plural noun families; remove its conflicting singular article.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1785
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1785 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L3)
@@ -1580,12 +1394,6 @@ between descent data are canonically isomorphic.
 Put morphism of families before the displayed data specifying that morphism, so the hypothesis has a grammatical noun phrase. Retain the equality of base maps and the original conclusion.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1786
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1786 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L4)
 
 ## MC-STK-ERR-1787
@@ -1613,12 +1421,6 @@ counterparts
 
 ~~~~text
 Use the single-word noun for the corresponding morphism presheaves.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1787
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1787 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L5)
@@ -1689,12 +1491,6 @@ be a second
 Restore the article introducing the second fibre-product object.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1791
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1791 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L9)
 
 ## MC-STK-ERR-1792
@@ -1722,12 +1518,6 @@ With these identifications
 
 ~~~~text
 Agree the demonstrative with the plural noun.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1792
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1792 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L10)
@@ -1759,12 +1549,6 @@ is a functor
 Restore the article for the singular functor.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1793
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1793 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L11)
 
 ## MC-STK-ERR-1794
@@ -1794,12 +1578,6 @@ an equivalent category
 Use the appropriate article before equivalent.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1794
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1794 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L12)
 
 ## MC-STK-ERR-1795
@@ -1827,12 +1605,6 @@ a fibre category
 
 ~~~~text
 Agree the noun with the singular fibre and article.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1795
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1795 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L13)
@@ -1868,12 +1640,6 @@ $(\mathcal{S}_1)_U$. In this case we get
 The local essential-image hypothesis supplies one object x over U and one fibre isomorphism f:F(x)->G(y). State this directly so the quadruple (U,x,y,f) is a well-defined object of the 2-fibre product. Since G(gamma)=id, its endomorphism (id_x,gamma) obeys G(gamma) f = f F(id_x).
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1797
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1797 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L15)
 
 ## MC-STK-ERR-1799
@@ -1901,12 +1667,6 @@ To do this
 
 ~~~~text
 Restore the verb in the purpose clause.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1799
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1799 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L17)
@@ -1938,12 +1698,6 @@ any object $y$ lying over $V$
 Remove the preposition with no complement.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1801
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1801 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L19)
 
 ## MC-STK-ERR-1803
@@ -1971,12 +1725,6 @@ descent datum relative to $\mathcal{U}$
 
 ~~~~text
 Restore the preposition relating the descent datum to its covering.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1803
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1803 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L21)
@@ -2008,12 +1756,6 @@ be the stack and $1$-morphism constructed
 Supply be in the sentence introducing the already constructed stack and morphism.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1807
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1807 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L25)
 
 ## MC-STK-ERR-1809
@@ -2041,12 +1783,6 @@ Pinned source SHA-256 ca374cb00b1c71acf10e30faef293108d079258211d935fe0d4add1477
 
 ~~~~text
 Close the second argument and then the Mor expression: the base sheaf is Mor(j(f(x)),j(f(x prime))). This matches the original base presheaf immediately above and the declared functor j:Y->Y prime.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1809
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1809 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L27)
@@ -2078,12 +1814,6 @@ is the inertia of the stackification
 Supply the article for the specified inertia fibred category.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1810
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1810 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L28)
 
 ## MC-STK-ERR-1811
@@ -2111,12 +1841,6 @@ be the stack in groupoids and $1$-morphism constructed
 
 ~~~~text
 Supply be in the sentence introducing the constructed stack in groupoids and its morphism.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1811
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1811 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L29)
@@ -2148,12 +1872,6 @@ fibred category. We say that $
 Introduce the following content clause with that.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1812
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1812 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L30)
 
 ## MC-STK-ERR-1813
@@ -2181,12 +1899,6 @@ are both strongly cartesian
 
 ~~~~text
 Remove the singular article before the plural predicate morphisms.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1813
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1813 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L31)
@@ -2218,12 +1930,6 @@ fibre product we may assume
 Restore the subject of may assume.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1816
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1816 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L34)
 
 ## MC-STK-ERR-1818
@@ -2253,12 +1959,6 @@ fibre product we may assume
 Restore the subject of may assume in this second proof.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1818
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1818 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L36)
 
 ## MC-STK-ERR-1819
@@ -2286,12 +1986,6 @@ Then both
 
 ~~~~text
 Restore the word both referring to the two displayed lifts.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1819
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1819 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L37)
@@ -2362,12 +2056,6 @@ only if $\beta$ is strongly cartesian
 Restore if in the stated if and only if equivalence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1824
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1824 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L42)
 
 ## MC-STK-ERR-1825
@@ -2397,12 +2085,6 @@ is a morphism of
 Restore the article introducing the fibre arrow alpha.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1825
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1825 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L43)
 
 ## MC-STK-ERR-1826
@@ -2430,12 +2112,6 @@ is given by a triple
 
 ~~~~text
 Supply the noun triple before its three displayed entries.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1826
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1826 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L44)
@@ -2469,12 +2145,6 @@ problem posed by RMS2.
 State that the two constructed arrows form the required commutative square; this also repairs the singular/plural disagreement.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1831
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1831 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L49)
 
 ## MC-STK-ERR-1839
@@ -2503,12 +2173,6 @@ Write $r = (c, \text{id}_V, \gamma) : (U', \phi' : V \to u(U'), x')
 
 ~~~~text
 Complete the declared arrow signature with its already fixed target X=(U,phi:V->u(U),x). This makes the ensuing equations a2 c and alpha2 gamma explicitly typed.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1839
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1839 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L57)
@@ -2540,12 +2204,6 @@ Categories, Lemma \ref{categories-lemma-fibred-groupoids};
 Separate the concluding hence clause from its cited justification.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1842
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1842 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L60)
 
 ## MC-STK-ERR-1844
@@ -2573,12 +2231,6 @@ Denote by $G'
 
 ~~~~text
 Restore the preposition introducing the notation for the composite functor.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1844
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1844 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L62)
@@ -2610,12 +2262,6 @@ We denote by
 Restore by in the naming clause for the projection functor.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1845
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1845 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L63)
 
 ## MC-STK-ERR-1846
@@ -2643,12 +2289,6 @@ H(\alpha/a)
 
 ~~~~text
 Use the source-arrow notation alpha/a established at 3191 and used in the corrected functor definition.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1846
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1846 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L64)
@@ -2680,12 +2320,6 @@ is strongly cartesian.
 Remove the article before the predicate adjective.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1848
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1848 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L66)
 
 ## MC-STK-ERR-1850
@@ -2713,12 +2347,6 @@ G'(a, b, \alpha)
 
 ~~~~text
 Restore the separator between the second and third entries of the existing triple.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1850
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1850 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L68)
@@ -2750,12 +2378,6 @@ H(\alpha/a)
 Use the defined source-morphism notation alpha/a in this second occurrence.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1851
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1851 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L69)
 
 ## MC-STK-ERR-1852
@@ -2783,12 +2405,6 @@ $\beta$ are strongly cartesian
 
 ~~~~text
 Agree the verb with the plural subject all arrows except possibly beta.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1852
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1852 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L70)
@@ -2859,12 +2475,6 @@ The same holds
 Supply a grammatical subject for the pullback assertion.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1854
-~~~~
-
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1854 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L72)
 
 ## MC-STK-ERR-1857
@@ -2892,12 +2502,6 @@ We denote by $j
 
 ~~~~text
 Restore by in the naming clause for the localization functor.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/REVIEW.md · MC-STK-ERR-1857
 ~~~~
 
 [Source](../../SOURCES.md#src-1b0d73791cf2f5) · MC-STK-ERR-1857 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r56/source-map.jsonl#L75)

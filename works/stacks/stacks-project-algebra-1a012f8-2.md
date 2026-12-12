@@ -3230,12 +3230,6 @@ $H^i(\alpha)$
 The induced identity is on the cohomology of the Hom cochain complex, named H^i(alpha) in the displayed construction; H_i(alpha) instead denotes homology of the original chain map.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/REVIEW.md · MC-STK-ERR-1595
-~~~~
-
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1595 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L20)
 
 ## MC-STK-ERR-1596
@@ -3347,12 +3341,6 @@ $\psi_{i + 1}$
 The proof assumes injectivity at i and shows the quotient with i+1 variables and equations is a field. Its surjective unital map is psi_(i+1), so that map is now injective.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/REVIEW.md · MC-STK-ERR-1601
-~~~~
-
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1601 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L26)
 
 ## MC-STK-ERR-1602
@@ -3380,12 +3368,6 @@ d_{G, i} \circ \alpha_i
 
 ~~~~text
 alpha_i has target G_i. The outgoing differential there is d_(G,i):G_i→G_(i-1); d_(G,i-1) is not composable with alpha_i.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/REVIEW.md · MC-STK-ERR-1602
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1602 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L27)
@@ -3417,12 +3399,6 @@ of $A$-modules. Then
 The paragraph fixes A and localization at S in A; bind the exactness proposition to that same ring.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1908
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1908 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L3)
 
 ## MC-STK-ERR-1909
@@ -3450,12 +3426,6 @@ an $S^{-1}A$-submodule
 
 ~~~~text
 The submodule N prime lies in the localization of an A-module and is closed under S inverse A scalars, which justify multiplication by 1/s.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1909
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1909 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L4)
@@ -3491,12 +3461,6 @@ We give an explicit construction of the isomorphism.
 The earlier universal-property lemma already proves the property declared unavailable here. Correct that stale assertion while retaining the explicit maps f and g. Their construction, denominator independence and both inverse identities now follow from the stated universal property with exact source and target modules.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1911
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1911 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L6)
 
 ## MC-STK-ERR-1917
@@ -3524,12 +3488,6 @@ Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbf
 
 ~~~~text
 Part (2) gives a finite generating set of M of some cardinality m, independent of the fixed number n of covering opens. Use m for the free-module rank and retain every covering index 1 through n.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1917
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1917 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L12)
@@ -3561,12 +3519,6 @@ $A\otimes_R\kappa(\mathfrak p)$, is just the image of $P(T)$ in
 The image f tensor 1 belongs to the fibre algebra, which is the domain and codomain of its multiplication map.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1920
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1920 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L15)
 
 ## MC-STK-ERR-1924
@@ -3594,12 +3546,6 @@ is a proper closed subset of $\Spec(R)$.
 
 ~~~~text
 The vanishing locus and density argument take place in the prime spectrum.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1924
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1924 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L19)
@@ -3631,12 +3577,6 @@ With notation as above, assume that
 Corrects the reversed source and target, fixes the introductory fragment, and proves the diagram for Jacobson R with a finitely presented map using the exact hypotheses of the topology lemma.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1933
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1933 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L28)
 
 ## MC-STK-ERR-1934
@@ -3666,12 +3606,6 @@ any prime ideal containing
 Primality is the exact hypothesis needed for the product inference.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1934
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1934 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L29)
 
 ## MC-STK-ERR-1940
@@ -3699,12 +3633,6 @@ Take a nonzero $s\in S$.
 
 ~~~~text
 Requires the nonzero element at both choices and proves the injection needed for the finite-dimensional argument, as well as the domain-quotient implication.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1940
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1940 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L35)
@@ -3738,12 +3666,6 @@ $\operatorname{char}(k)=0$, then $S$ is reduced,
 Makes the root-field test defined for the arbitrary base field in the statement, supplies characteristic zero explicitly, and proves all original field injections, finite coefficient capture, two-sided scalar comparisons and localization maps.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1952
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1952 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L47)
 
 ## MC-STK-ERR-1956
@@ -3773,12 +3695,6 @@ Let $x \in K^*$.
 Corrects the second summation to indices 1 through d and makes nonzero inversion explicit. Supplies the missing prime-localization contradiction, unit leading coefficient and complete original-to-monic polynomial comparison.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1956
-~~~~
-
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1956 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L51)
 
 ## MC-STK-ERR-1957
@@ -3806,12 +3722,6 @@ any nonzero localization of $A$.
 
 ~~~~text
 Corrects the genuine zero-localization boundary and proves the quotient, residue-field and localization assertions with the original maps. The source multiplicative-subset definition allows zero.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1957
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1957 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L52)
@@ -3880,12 +3790,6 @@ a proper homogeneous ideal
 
 ~~~~text
 The homogeneous-product criterion for primality requires a proper ideal. A highest-component argument proves the corrected criterion for the original grading and for the receiving integer grading.
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/REVIEW.md · MC-STK-ERR-1968
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1968 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L63)

@@ -33,10 +33,4 @@ $\tau_{\leq -2}K_3 = 0$
 Name K_3 as the actual receiving truncation. Both truncations vanish, so the theorem is not refuted.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/REVIEW.md · MC-STK-ERR-2561
-~~~~
-
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2561 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L56)

@@ -2381,12 +2381,6 @@ Homology, Lemma \ref{homology-lemma-long-exact-sequence-chain}.
 Specify the degree-lowering boundary and cite the chain sequence; the note proves the exact reindexing and opposite-category comparisons.
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/REVIEW.md · MC-STK-ERR-2505
-~~~~
-
 [Source](../../SOURCES.md#src-45b28bf6d71f59) · MC-STK-ERR-2505 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r60/source-map.jsonl#L35)
 
 ## MC-STK-ERR-1371

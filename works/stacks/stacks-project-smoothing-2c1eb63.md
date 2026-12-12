@@ -27,12 +27,6 @@ let A = ... , c, and a' in A
 let A = ... and c
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0001
-~~~~
-
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0001 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L1)
 
 ## MC-STK-ERR-0002
@@ -54,12 +48,6 @@ R[y_1, ..., y_c] lifting
 
 ~~~~text
 R[y_1, ..., y_m] lifting
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0002
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0002 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L2)
@@ -85,12 +73,6 @@ There exists finite type
 There exists a finite type
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0003
-~~~~
-
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0003 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L3)
 
 ## MC-STK-ERR-0005
@@ -114,12 +96,6 @@ Choose an enumerations
 Choose an enumeration
 ~~~~
 
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0005
-~~~~
-
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0005 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L4)
 
 ## MC-STK-ERR-0006
@@ -141,12 +117,6 @@ correspond a_i/1
 
 ~~~~text
 correspond to a_i/1
-~~~~
-
-**Scope**
-
-~~~~text
-Evidence in https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/proofs.md · MC-STK-ERR-0006
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0006 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L5)
