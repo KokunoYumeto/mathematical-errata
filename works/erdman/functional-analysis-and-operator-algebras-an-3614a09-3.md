@@ -111,7 +111,7 @@ Ch. 3, §3.7, PDF p. 50 (printed p. 36) · normlinspaces.tex:1607 (FAOA source Z
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -209,7 +209,7 @@ Ch. 4, §4.3, PDF p. 59 (printed p. 45) · Hilbert\_spaces.tex:403 (FAOA source 
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -339,7 +339,7 @@ Ch. 5, §5.3 · Hilbert\_space\_operators.tex:481 (FAOA source ZIP, version 4 Oc
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 

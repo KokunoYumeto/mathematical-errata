@@ -3151,7 +3151,7 @@ Ch. 1, §1.2, PDF p. 25 (printed p. 11) · linalg.tex:967-969 (FAOA source ZIP, 
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3249,7 +3249,7 @@ Ch. 10, §10.3, PDF p. 131 (printed p. 117) · distributions.tex:405--405 (FAOA 
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3315,7 +3315,7 @@ Ch. 12, §12.4, PDF p. 156 (printed p. 142) · no\_identity.tex:670--670 (FAOA s
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3349,7 +3349,7 @@ Ch. 12, §12.4, PDF p. 156 (printed p. 142) · no\_identity.tex:689--689 (FAOA s
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3383,7 +3383,7 @@ Ch. 12, §12.5, PDF p. 159 (printed p. 145) · no\_identity.tex:961--962 (FAOA s
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3417,7 +3417,7 @@ Ch. 15, §15.2, PDF p. 174 (printed p. 160) · fredholm\_theory.tex:101--106 (FA
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3451,7 +3451,7 @@ Ch. 15, §15.2, PDF p. 175 (printed p. 161) · fredholm\_theory.tex:150--157 (FA
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3517,7 +3517,7 @@ Ch. 16, §16.1, PDF p. 179 (printed p. 165) · extensions.tex:13--15 (FAOA sourc
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3583,7 +3583,7 @@ Ch. 17, §17.2, PDF p. 196 (printed p. 182) · K0\_functor.tex:397--401 (FAOA so
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3649,7 +3649,7 @@ Ch. 17, §17.6, PDF p. 202 (printed p. 188) · K0\_functor.tex:930--934 (FAOA so
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3683,7 +3683,7 @@ Ch. 17, §17.7, PDF p. 203 (printed p. 189) · K0\_functor.tex:1038--1042 (FAOA 
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3749,7 +3749,7 @@ Ch. 17, §17.8, PDF p. 206 (printed p. 192) · K0\_functor.tex:1271--1275 (FAOA 
 *Version*  
 4 October 2015
 
-> This report was rejected. Do not apply the proposed change.
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
