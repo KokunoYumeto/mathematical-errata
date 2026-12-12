@@ -1,10 +1,12 @@
 # Mathematical errata
 
-This is a catalogue of mathematical errata from our research, writing, teaching materials, transcriptions and translations. It includes corrections to our own work, questions about passages in the literature we use, and corrections that authors and editors have already published.
+This is a catalogue of mathematical errata. It brings together corrections to our own papers and editions, observations about the literature we use, and errata already published by authors and editors.
 
-We hope it helps readers who are working through a proof or comparing editions. An entry identifies the passage, explains the issue and gives a proposed reading or an argument where one is available. A question about one step of a proof may leave the theorem unchanged. A correction to a translation may concern only that translation.
+Most of these observations arose in the course of other work. In trying to apply a theorem, for instance, we might find that an argument needs an additional hypothesis. In translating a passage, we might notice that a sign in a formula differs from the one used a few lines later. Some entries also came from deliberate checks of a proof or comparisons between editions.
 
-We are grateful to the authors, editors and readers whose work these notes draw on. Where we know of an earlier correction, we credit it. If we have misunderstood a passage or missed a reference, we would welcome a [note with the edition and page](https://github.com/KokunoYumeto/mathematical-errata/issues).
+We hope the catalogue will be useful to anyone working through the same passages. Each entry identifies the version and the passage in question and gives the reasoning or proposed correction where available. We distinguish questions about a particular proof from questions about the result itself.
+
+We are grateful to the authors, editors and readers whose work we draw on. If we have misunderstood a passage or overlooked an earlier correction, we would welcome a [note with the relevant reference](https://github.com/KokunoYumeto/mathematical-errata/issues).
 
 [Browse by work](WORKS.md) · [Source records](SOURCES.md) · [Search all entries](#search) · [Data files](data/)
 
