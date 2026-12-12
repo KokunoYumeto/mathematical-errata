@@ -356,6 +356,9 @@ Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed
 
 [Source](../../SOURCES.md#src-57ce984312b429) · SW1
 
+**External comparison**  
+[Different issue](https://www.math.purdue.edu/~iswanso/book/errata.pdf#page=6) · At Proposition 5.2.5 the authors correct a ring symbol. The local report concerns finite generation in the initial degrees.
+
 ## RES-SW2
 
 **Documented** · gap in a proof
@@ -390,6 +393,9 @@ Used in the resolution argument · prop:c6-rees-series
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-57ce984312b429) · SW2
+
+**External comparison**  
+[Different issue](https://www.math.purdue.edu/~iswanso/book/errata.pdf#page=6) · The list adds the domain hypothesis to Proposition 5.3.4. The local counterexample already uses a domain and concerns a different proof step.
 
 ## RES-SW3
 
@@ -600,6 +606,9 @@ Used in the resolution argument · thm:c3-disc-order
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-57ce984312b429) · SW13
+
+**External comparison**  
+[Same passage](https://www.math.purdue.edu/~iswanso/book/errata.pdf#page=8) · Both accounts flag the case of valuation rings containing the first chart. The published list directs the reader to Lemma 10.2.1.
 
 ## RES-SW14
 

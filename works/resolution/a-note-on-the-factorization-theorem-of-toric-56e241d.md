@@ -41,6 +41,9 @@ Matsuki’s erratum, which credits Laurent Bonavero collectively for most miscel
 
 [Source](../../SOURCES.md#src-57ce984312b429) · AM1
 
+**External comparison**  
+[Author’s errata](https://arxiv.org/pdf/math/0006038v1#page=2) · Matsuki’s item 3 corrects the common-sign condition in Definition 5.3.
+
 ## RES-AM2
 
 **Documented** · gap in a proof
@@ -75,6 +78,9 @@ Used in the resolution argument · thm:c2-j04-preservation
 Kalle Karu as credited in Matsuki’s erratum Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-57ce984312b429) · AM2
+
+**External comparison**  
+[Author’s errata](https://arxiv.org/pdf/math/0006038v1#page=1) · Item 1 credits Kalle Karu with finding the failure of the strong factorization algorithm. The obstruction is specific to that construction.
 
 ## RES-AMR5
 
@@ -111,6 +117,9 @@ Recorded in the prior monograph Appendix B and the circuit calculation following
 
 [Source](../../SOURCES.md#src-57ce984312b429) · AMR5
 
+**External comparison**  
+[Different issue](https://arxiv.org/pdf/math/0006038v1) · The local example concerns a subcase in Proposition 5.9. The three items in Matsuki’s erratum address other passages.
+
 ## RES-AMR4
 
 **Documented** · false as stated
@@ -146,6 +155,9 @@ Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed
 
 [Source](../../SOURCES.md#src-57ce984312b429) · AMR4
 
+**External comparison**  
+[Different issue](https://arxiv.org/pdf/math/0006038v1) · The local example concerns a subcase in Proposition 5.9. The three items in Matsuki’s erratum address other passages.
+
 ## RES-AMR3
 
 **Documented** · false as stated
@@ -180,3 +192,6 @@ Used in the resolution argument · lem:c2-j04-profile-rigidity
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
 
 [Source](../../SOURCES.md#src-57ce984312b429) · AMR3
+
+**External comparison**  
+[Different issue](https://arxiv.org/pdf/math/0006038v1) · The local example concerns a subcase in Proposition 5.9. The three items in Matsuki’s erratum address other passages.

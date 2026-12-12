@@ -29,6 +29,8 @@ terminology in this chapter are awkward
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1046 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L28) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1047
 
 **Proposed** · source defect correction
@@ -51,6 +53,8 @@ This approximation uses that the local rings
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1047 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L104) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1048
 
@@ -75,6 +79,8 @@ separated and of finite type over $S$
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1048 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L156) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1049
 
 **Proposed** · source defect correction
@@ -97,6 +103,8 @@ thing to prove; instead
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1049 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L170) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1050
 
@@ -121,6 +129,8 @@ a $\Lambda$-algebra homomorphism
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1050 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L256) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1051
 
 **Proposed** · source defect correction
@@ -143,6 +153,8 @@ is equal to the given map
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1051 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L286) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1052
 
@@ -167,6 +179,8 @@ Let $k$ be a field
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1052 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L306) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1053
 
 **Proposed** · source defect correction
@@ -189,6 +203,8 @@ algebraic spaces.
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1053 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L394) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1054
 
@@ -219,6 +235,8 @@ $\mathit{Isom}(y'_1, y'_2)$
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1054 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L422) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1055
 
@@ -254,6 +272,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1055 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L572) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1056
 
 **Proposed** · source defect correction
@@ -284,6 +304,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1056 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L584) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1057
 
 **Proposed** · source defect correction
@@ -306,6 +328,8 @@ object of $\mathcal{X}$
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1057 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L690) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1058
 
@@ -330,6 +354,8 @@ Denote by $x_{l, 0}$ the restriction
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1058 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L691) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1059
 
 **Proposed** · source defect correction
@@ -352,6 +378,8 @@ Choosing a pullback functor
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1059 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L715) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1060
 
@@ -383,6 +411,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1060 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L887) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1061
 
 **Proposed** · source defect correction
@@ -406,6 +436,8 @@ $f_1, \ldots, f_n$; hence
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1061 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L16)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L932) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1062
 
 **Proposed** · source defect correction
@@ -428,6 +460,8 @@ Denote by $x_0, y_0, z_0$ the objects
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1062 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L17)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L944) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1063
 
@@ -463,6 +497,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1063 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L18)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L995) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1064
 
 **Proposed** · source defect correction
@@ -492,6 +528,8 @@ $F(\xi_n) \cong \eta_n$
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1064 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L19)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1056) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1065
 
@@ -523,6 +561,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1065 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1142) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1066
 
 **Proposed** · source defect correction
@@ -545,6 +585,8 @@ Denote by $x'$ the object
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1066 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L21)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1196) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1067
 
@@ -569,6 +611,8 @@ product of Noetherian complete local rings
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1067 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L22)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1206) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1068
 
 **Proposed** · source defect correction
@@ -591,6 +635,8 @@ Denote by $p_0, p_1
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1068 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L23)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1207) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1069
 
@@ -615,6 +661,8 @@ $\xi_n$
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1069 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L24)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1216) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1070
 
 **Proposed** · source defect correction
@@ -637,6 +685,8 @@ denote by $\mathfrak m'$ the kernel
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1070 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L25)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1315) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1071
 
@@ -661,6 +711,8 @@ $a'_i, b'_i, c'_{ij}, k'_{ij} \in B$
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1071 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L26)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1368) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1072
 
 **Proposed** · source defect correction
@@ -683,6 +735,8 @@ denote by $\mathfrak m_A$ the
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1072 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L27)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1379) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1073
 
@@ -713,6 +767,8 @@ Pinned source SHA-256 eba90a897b08eebff451e80925d13381b1a7f6ab883a34118733cd24cf
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1073 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L28)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1422) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1074
 
@@ -747,6 +803,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1074 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L29)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1495) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1075
 
 **Proposed** · source defect correction
@@ -770,6 +828,8 @@ $x_i|_T \cong x$
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1075 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L30)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1502) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1076
 
 **Proposed** · source defect correction
@@ -792,6 +852,8 @@ an affine scheme locally
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1076 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L31)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1551) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1077
 
@@ -818,6 +880,8 @@ the pullback
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1077 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L32)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1652) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1078
 
 **Proposed** · source defect correction
@@ -841,6 +905,8 @@ With notation as in Definition \ref{definition-versal}, let $R
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1078 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L33)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1687) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1079
 
@@ -867,6 +933,8 @@ $k = \kappa(u_0)$ and $l/k$ is finite.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1079 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L34)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1762) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1080
 
 **Proposed** · source defect correction
@@ -892,6 +960,8 @@ $u_{l, 0}$, and $x_{l, 0}$ the objects
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1080 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L35)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1833) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1081
 
 **Proposed** · source defect correction
@@ -914,6 +984,8 @@ Let $\mathcal{X} = \mathcal{S}_F$ be the category
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1081 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L36)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1953) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1082
 
@@ -938,6 +1010,8 @@ Pinned source SHA-256 eba90a897b08eebff451e80925d13381b1a7f6ab883a34118733cd24cf
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1082 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L37)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L1980) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1083
 
 **Proposed** · source defect correction
@@ -960,6 +1034,8 @@ This follows immediately from
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1083 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L38)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2107) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1084
 
@@ -984,6 +1060,8 @@ a $1$-morphism
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1084 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L39)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2117) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1085
 
 **Proposed** · source defect correction
@@ -1007,6 +1085,8 @@ This is a reformulation of Lemma
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1085 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L40)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2124) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1086
 
 **Proposed** · source defect correction
@@ -1029,6 +1109,8 @@ Pinned source SHA-256 eba90a897b08eebff451e80925d13381b1a7f6ab883a34118733cd24cf
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1086 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L41)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2151) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1087
 
@@ -1060,6 +1142,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1087 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L42)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2256) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1088
 
 **Proposed** · source defect correction
@@ -1082,6 +1166,8 @@ Denote by $\mathcal{X} = \mathcal{S}_F$ the category
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1088 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L43)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2288) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1089
 
@@ -1106,6 +1192,8 @@ and functors $\mathcal{C}_\Lambda
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1089 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L44)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2306) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1090
 
 **Proposed** · source defect correction
@@ -1128,6 +1216,8 @@ Denote by $x_0$ the composition
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1090 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L45)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2460) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1091
 
@@ -1153,6 +1243,8 @@ the pullback of $y$ by $v_0$.
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1091 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L46)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2559) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1092
 
@@ -1184,6 +1276,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1092 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L47)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2747) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1093
 
 **Proposed** · source defect correction
@@ -1206,6 +1300,8 @@ comes from the isomorphism
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1093 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L48)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2906) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1094
 
@@ -1230,6 +1326,8 @@ be finite type points
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1094 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L49)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L2964) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1095
 
 **Proposed** · source defect correction
@@ -1252,6 +1350,8 @@ a pair $(W, \beta)$
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1095 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L50)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3011) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1096
 
@@ -1276,6 +1376,8 @@ comes from the isomorphism
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1096 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L51)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3134) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1097
 
 **Proposed** · source defect correction
@@ -1298,6 +1400,8 @@ of a category
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1097 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L52)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3172) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1098
 
@@ -1322,6 +1426,8 @@ we denote by $A[M]$ the $A$-algebra
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1098 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L53)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3256) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1099
 
 **Proposed** · source defect correction
@@ -1344,6 +1450,8 @@ and let $M \to N$ be an $A$-linear map
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1099 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L54)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3418) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1100
 
@@ -1369,6 +1477,8 @@ the kernels
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1100 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L55)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3499) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1101
 
@@ -1400,6 +1510,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1101 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L56)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3517) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1102
 
 **Proposed** · source defect correction
@@ -1422,6 +1534,8 @@ we can pull back $\alpha$
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1102 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L57)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3640) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1103
 
@@ -1448,6 +1562,8 @@ map $M \to N$ there is an induced
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1103 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L58)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3682) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1104
 
 **Proposed** · source defect correction
@@ -1470,6 +1586,8 @@ $\mathcal{O}_x(I)$
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1104 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L59)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3707) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1105
 
@@ -1494,6 +1612,8 @@ We will develop this theory later.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1105 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L60)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3729) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1106
 
 **Proposed** · source defect correction
@@ -1517,6 +1637,8 @@ Set $M_n =
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1106 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L61)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3766) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1107
 
 **Proposed** · source defect correction
@@ -1539,6 +1661,8 @@ Pinned source SHA-256 eba90a897b08eebff451e80925d13381b1a7f6ab883a34118733cd24cf
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1107 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L62)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3770) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1108
 
@@ -1565,6 +1689,8 @@ elements
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1108 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L63)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3794) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1109
 
 **Proposed** · source defect correction
@@ -1587,6 +1713,8 @@ $o_x(A') \in \mathcal{O}_x(I)$
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1109 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L64)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3834) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1110
 
@@ -1611,6 +1739,8 @@ Denote by $I$ the kernel
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1110 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L65)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3862) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1111
 
 **Proposed** · source defect correction
@@ -1633,6 +1763,8 @@ Pinned source SHA-256 eba90a897b08eebff451e80925d13381b1a7f6ab883a34118733cd24cf
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1111 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L66)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3867) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1112
 
@@ -1657,6 +1789,8 @@ be a morphism of $D^{-}(A)$
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1112 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L67)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3947) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1113
 
 **Proposed** · source defect correction
@@ -1679,6 +1813,8 @@ Pinned source SHA-256 eba90a897b08eebff451e80925d13381b1a7f6ab883a34118733cd24cf
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1113 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L68)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L3966) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1114
 
@@ -1710,6 +1846,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1114 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L69)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4054) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1115
 
 **Proposed** · source defect correction
@@ -1732,6 +1870,8 @@ be the kernel of the surjective map
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1115 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L70)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4063) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1116
 
@@ -1767,6 +1907,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1116 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L71)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4087) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1117
 
 **Proposed** · source defect correction
@@ -1794,6 +1936,8 @@ is injective.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1117 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L72)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4107) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1118
 
 **Proposed** · source defect correction
@@ -1816,6 +1960,8 @@ a map $\xi_x : E_x \to
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1118 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L73)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4202) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1119
 
@@ -1840,6 +1986,8 @@ Pinned source SHA-256 eba90a897b08eebff451e80925d13381b1a7f6ab883a34118733cd24cf
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1119 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L74)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4247) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1120
 
 **Proposed** · source defect correction
@@ -1862,6 +2010,8 @@ Pinned source SHA-256 eba90a897b08eebff451e80925d13381b1a7f6ab883a34118733cd24cf
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1120 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L75)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4292) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1121
 
@@ -1886,6 +2036,8 @@ In Situation \ref{situation-dual}, assume furthermore that
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1121 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L76)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4400) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1122
 
 **Proposed** · source defect correction
@@ -1908,6 +2060,8 @@ Choose an $\alpha
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1122 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L77)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4425) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1123
 
@@ -1932,6 +2086,8 @@ denote by $x_C$ the
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1123 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L78)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4443) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1124
 
 **Proposed** · source defect correction
@@ -1954,6 +2110,8 @@ and denote by $\xi :
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1124 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L79)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4518) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1125
 
@@ -1978,6 +2136,8 @@ category $\Sch_\alpha/S$. Denote by
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1125 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L80)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4558) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1126
 
 **Proposed** · source defect correction
@@ -2001,6 +2161,8 @@ Denote by $a : F \to G$ the restriction
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1126 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L81)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4674) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1127
 
 **Proposed** · source defect correction
@@ -2023,6 +2185,8 @@ Set $V' = V$, viewed as
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1127 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L82)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4695) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1128
 
@@ -2049,6 +2213,8 @@ $X_W \to F'$ provides
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1128 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L83)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4728) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1129
 
 **Proposed** · source defect correction
@@ -2072,6 +2238,8 @@ over a Noetherian scheme
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1129 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L84)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4742) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1130
 
 **Proposed** · source defect correction
@@ -2094,6 +2262,8 @@ Set $V_i = V'_i$, viewed as
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1130 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L85)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4744) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1131
 
@@ -2120,6 +2290,8 @@ is limit preserving, we can choose
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1131 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L86)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4745) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1132
 
 **Proposed** · source defect correction
@@ -2142,6 +2314,8 @@ Set $X'_i = X_i$, viewed as
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1132 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L87)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4763) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1133
 
@@ -2166,6 +2340,8 @@ and the functor of points $h_{X'_i}$
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1133 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L88)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4765) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1134
 
 **Proposed** · source defect correction
@@ -2188,6 +2364,8 @@ $(\textit{Noetherian}/S)_\etale$
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1134 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L89)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4805) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1135
 
@@ -2212,6 +2390,8 @@ This is the axiom that every formal object
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1135 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L90)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4838) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1136
 
 **Proposed** · source defect correction
@@ -2234,6 +2414,8 @@ have the same underlying category
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1136 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L91)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L4877) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1137
 
@@ -2258,6 +2440,8 @@ and $\hat x'$
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1137 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L92)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5007) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1138
 
 **Proposed** · source defect correction
@@ -2280,6 +2464,8 @@ we are going to use
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1138 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L93)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5033) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1139
 
@@ -2304,6 +2490,8 @@ should induce a
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1139 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L94)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5052) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1140
 
 **Proposed** · source defect correction
@@ -2327,6 +2515,8 @@ Pinned source SHA-256 eba90a897b08eebff451e80925d13381b1a7f6ab883a34118733cd24cf
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1140 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L95)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5072) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1141
 
 **Proposed** · source defect correction
@@ -2349,6 +2539,8 @@ morphism $\varphi
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1141 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L96)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5086) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1142
 
@@ -2375,6 +2567,8 @@ the completion
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1142 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L97)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5134) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1143
 
 **Proposed** · source defect correction
@@ -2397,6 +2591,8 @@ which can serve as
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1143 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L98)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5181) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1144
 
@@ -2421,6 +2617,8 @@ Denote by $h_X(-) = \Mor_S(-, X)$ the functor
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1144 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L99)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5184) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1145
 
 **Proposed** · source defect correction
@@ -2443,6 +2641,8 @@ $\tilde x_{/Z} :
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1145 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L100)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5200) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1146
 
@@ -2467,6 +2667,8 @@ V'_{/Z}
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1146 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L101)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5203) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1147
 
 **Proposed** · source defect correction
@@ -2489,6 +2691,8 @@ pulls $T$ back to $Z$.
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1147 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L102)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5217) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1148
 
@@ -2513,6 +2717,8 @@ In Situation \ref{situation-contractions}, let $V$
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1148 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L103)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5236) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1149
 
@@ -2539,6 +2745,8 @@ form a triple
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1149 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L104)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5277) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1150
 
 **Proposed** · source defect correction
@@ -2563,6 +2771,8 @@ $J'' =
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1150 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L105)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5342) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1151
 
@@ -2594,6 +2804,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1151 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L106)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5431) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1152
 
 **Proposed** · source defect correction
@@ -2619,6 +2831,8 @@ denote $Z$
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1152 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L107)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5455) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1153
 
 **Proposed** · source defect correction
@@ -2641,6 +2855,8 @@ morphisms
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1153 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L108)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5482) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1154
 
@@ -2665,6 +2881,8 @@ an \'etale morphism
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1154 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L109)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5548) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1155
 
 **Proposed** · source defect correction
@@ -2688,6 +2906,8 @@ $\xi|_{\tilde V} = \tilde \xi_\lambda|_{\tilde V}$
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1155 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L110)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5551) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1156
 
 **Proposed** · source defect correction
@@ -2710,6 +2930,8 @@ with finite affine \'etale coverings
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1156 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L111)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5605) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1157
 
@@ -2751,6 +2973,8 @@ Single proposal with 4 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1157 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L112)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5627) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1158
 
 **Proposed** · source defect correction
@@ -2773,6 +2997,8 @@ $\tilde g :
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1158 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L113)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5630) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1159
 
@@ -2797,6 +3023,8 @@ Let $\tilde F$ denote the functor
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1159 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L114)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5638) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1160
 
 **Proposed** · source defect correction
@@ -2819,6 +3047,8 @@ Let $\tilde Z \subset \tilde V$ denote the inverse image
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1160 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L115)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5652) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1161
 
@@ -2850,6 +3080,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1161 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L116)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5677) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1162
 
 **Proposed** · source defect correction
@@ -2875,6 +3107,8 @@ denote the ideals
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1162 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L117)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5754) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1163
 
 **Proposed** · source defect correction
@@ -2897,6 +3131,8 @@ kernel and cokernel of $A \to C$ are supported
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1163 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L118)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5797) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1164
 
@@ -2924,6 +3160,8 @@ the respective $n$th infinitesimal neighbourhoods of $Z$ and $Z_\mu$.
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1164 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L119)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5806) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1165
 
 **Proposed** · source defect correction
@@ -2946,3 +3184,5 @@ are the completions with
 ~~~~
 
 [Source](../../SOURCES.md#src-732b029137e6a9) · MC-STK-ERR-1165 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl#L120)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/artin.tex#L5819) · The passage has the earlier wording.

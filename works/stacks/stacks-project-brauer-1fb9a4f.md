@@ -29,6 +29,8 @@ splitting field
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0016 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex) · No byte offsets available for comparison.
+
 ## MC-STK-ERR-0017
 
 **Proposed** · source correction
@@ -51,6 +53,8 @@ assume no element of K outside k is separable over k
 ~~~~
 
 [Source](../../SOURCES.md#src-edf1151985bd1e) · MC-STK-ERR-0017 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex) · No byte offsets available for comparison.
 
 ## MC-STK-ERR-0745
 
@@ -86,6 +90,8 @@ Independent canon replay: confirmed_typed_matrix_corner_error. Identify the comm
 
 [Source](../../SOURCES.md#src-35dc1e62898ec5) · MC-STK-ERR-0745 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r15/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L274) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0746
 
 **Proposed** · zero algebra inadvertently simple
@@ -117,6 +123,8 @@ Independent canon replay: confirmed_definition_domain_error. Require a simple al
 
 [Source](../../SOURCES.md#src-35dc1e62898ec5) · MC-STK-ERR-0746 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r15/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L63) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0747
 
 **Proposed** · zero module counterexample to double centralizer
@@ -145,6 +153,8 @@ Independent canon replay: confirmed_missing_nonzero_hypothesis. Restrict item (6
 ~~~~
 
 [Source](../../SOURCES.md#src-35dc1e62898ec5) · MC-STK-ERR-0747 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r15/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L295) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0748
 
@@ -179,6 +189,8 @@ Independent canon replay: confirmed_automorphism_scope_error. State the Skolem-N
 
 [Source](../../SOURCES.md#src-35dc1e62898ec5) · MC-STK-ERR-0748 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r15/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L512) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0749
 
 **Proposed** · literal equality in place of multiplication isomorphism
@@ -209,6 +221,8 @@ Independent canon replay: confirmed_equality_type_error. State the natural multi
 
 [Source](../../SOURCES.md#src-35dc1e62898ec5) · MC-STK-ERR-0749 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r15/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L570) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0750
 
 **Proposed** · ungrammatical causal construction
@@ -237,6 +251,8 @@ Independent canon replay: confirmed_grammar_error. Remove the extraneous preposi
 ~~~~
 
 [Source](../../SOURCES.md#src-35dc1e62898ec5) · MC-STK-ERR-0750 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r15/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L561) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0751
 
@@ -269,6 +285,8 @@ Independent canon replay: confirmed_punctuation_error. Remove the comma between 
 
 [Source](../../SOURCES.md#src-35dc1e62898ec5) · MC-STK-ERR-0751 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r15/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L727) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0752
 
 **Proposed** · missing indefinite article
@@ -297,6 +315,8 @@ Independent canon replay: confirmed_grammar_error. Add the article before the si
 ~~~~
 
 [Source](../../SOURCES.md#src-35dc1e62898ec5) · MC-STK-ERR-0752 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r15/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L771) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2469
 
@@ -340,6 +360,8 @@ Single proposal with 3 linked edits. Evidence in https://github.com/KokunoYumeto
 ~~~~
 
 [Source](../../SOURCES.md#src-2efaa178885162) · MC-STK-ERR-2469 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L123) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2470
 
@@ -396,3 +418,5 @@ Single proposal with 6 linked edits. Evidence in https://github.com/KokunoYumeto
 ~~~~
 
 [Source](../../SOURCES.md#src-2efaa178885162) · MC-STK-ERR-2470 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/brauer.tex#L158) · The location needs a fresh comparison.

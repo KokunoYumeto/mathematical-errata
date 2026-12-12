@@ -32,6 +32,9 @@ Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C014 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L1022)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L116-L118) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C015
 
 **Reported** · typography or wording
@@ -122,6 +125,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C017 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L1255)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L120-L123) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C018
 
 **Reported** · typo that changes the mathematics
@@ -154,6 +160,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C018 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L1493)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L128-L130) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C019
 
 **Historical** · typo that changes the mathematics
@@ -179,6 +188,9 @@ Li's errata: 命题 1.10.1 (i).
 Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C019 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L1599)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L132-L133) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C020
 
@@ -211,6 +223,9 @@ e, e' are objects of E; C is not in the definition.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C020 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L1747)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L135-L138) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-O001
 
@@ -308,6 +323,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C007 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L714)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L86-L89) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C008
 
 **Reported** · typography or wording
@@ -372,6 +390,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C009 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L760)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L95-L98) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C010
 
 **Historical** · substantive
@@ -397,6 +418,9 @@ Li's errata: 定义 1.6.6, 例 1.6.7 ("非空"). Residue: line 849 still ends "�
 Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C010 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L838)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L100-L101) · Both the category and its partially ordered example require nonemptiness. The local note also discusses the wording of the example.
 
 ## O014-C011
 
@@ -462,6 +486,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C012 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L864)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L103-L106) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C013
 
 **Reported** · typo that changes the mathematics
@@ -493,6 +520,9 @@ Line 873 gives maps lim beta|K -> lim beta|J for J in K, contravariant in J, so 
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C013 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter1.tex#L876)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L108-L110) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C027
 
@@ -551,6 +581,9 @@ Li's errata 例 2.9.7 fixes the undefined restriction by taking the image of M_2
 Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C029 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter2.tex#L1659)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L188-L188) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C028
 
@@ -616,6 +649,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C021 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter2.tex#L648)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L156-L158) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C022
 
 **Reported** · typo that changes the mathematics
@@ -647,6 +683,9 @@ Line 673 says r=0 iff a=b, excluded by a<b.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C022 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter2.tex#L670)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L160-L162) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C023
 
@@ -680,6 +719,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C023 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter2.tex#L710)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L164-L167) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C024
 
 **Reported** · typo that changes the mathematics
@@ -711,6 +753,9 @@ Condition (ii), line 791, has r: X -> X' with rf = id_{X'}.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C024 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter2.tex#L800)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L169-L172) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C025
 
@@ -776,6 +821,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C026 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter2.tex#L998)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L179-L182) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C030
 
 **Historical** · typography or wording
@@ -802,6 +850,9 @@ Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C030 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L10)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L190-L193) · Three separate local reports correspond to one introductory passage.
+
 ## O014-C032
 
 **Historical** · typo that changes the mathematics
@@ -827,6 +878,9 @@ Li's errata: 第三章引言.
 Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C032 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L10)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L190-L193) · Three separate local reports correspond to one introductory passage.
 
 ## O014-C043
 
@@ -891,6 +945,9 @@ M tensor R^{tensor n} has n entries after m; the inverse map on the next line co
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C044 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L1388)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L218-L220) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C045
 
@@ -988,6 +1045,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C047 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L1402)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L222-L225) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C048
 
 **Reported** · typography or wording
@@ -1052,6 +1112,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C049 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L1580)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L227-L229) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C050
 
 **Reported** · substantive
@@ -1083,6 +1146,9 @@ Section 3.6 starts "选定加性范畴 A"; the claim needs A Abelian.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C050 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L1605)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L231-L234) · The abelian-category hypothesis belongs to the assertion about the categories of complexes.
 
 ## O014-C051
 
@@ -1148,6 +1214,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C053 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L1703)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L236-L239) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C054
 
 **Reported** · typography or wording
@@ -1211,6 +1280,9 @@ The hypothesis gives only a quasi-isomorphism (line 1838); the argument uses onl
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C055 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L1851)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L241-L243) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C057
 
@@ -1276,6 +1348,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C033 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L204)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L195-L197) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C058
 
 **Reported** · typo that changes the mathematics
@@ -1308,6 +1383,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C058 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L2144)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L249-L251) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C059
 
 **Historical** · typo that changes the mathematics
@@ -1333,6 +1411,9 @@ Li's errata: 定理 3.11.10 证明最后一段.
 Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C059 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L2192)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L253-L255) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C060
 
@@ -1365,6 +1446,9 @@ Connecting maps are delta^n: F^n Z -> F^{n+1} X (line 2320).
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C060 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L2345-L2346)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L265-L267) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C062
 
@@ -1430,6 +1514,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C061 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L2538-L2539)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L278-L280) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C063
 
 **Reported** · typography or wording
@@ -1487,6 +1574,9 @@ Li's errata: 第三章引言.
 Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C031 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L27)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L190-L193) · Three separate local reports correspond to one introductory passage.
 
 ## O014-C064
 
@@ -1552,6 +1642,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C065 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L3137)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L298-L300) · The erratum covers two labels in the proof of Lemma 3.15.10.
+
 ## O014-C066
 
 **Historical** · typography or wording
@@ -1577,6 +1670,9 @@ Li's errata: 引理 3.15.10 证明倒数第三段.
 Lemma 3.15.10 · Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C066 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L3145)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L298-L300) · The erratum covers two labels in the proof of Lemma 3.15.10.
 
 ## O014-C067
 
@@ -1642,6 +1738,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C068 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L3395)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L302-L304) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C069
 
 **Reported** · typo that changes the mathematics
@@ -1673,6 +1772,9 @@ As printed H^n(I)=0 for n>0; F must be applied first.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C069 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L3418-L3419)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L311-L313) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C037
 
@@ -1738,6 +1840,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C036 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L645)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L204-L207) · Applying the operation twice changes the sign of the differential.
+
 ## O014-C038
 
 **Reported** · typography or wording
@@ -1801,6 +1906,9 @@ Consequence of O014-C036: the printed sign is sigma's own coefficient, not that 
 Review of 4 December 2026 · open · confidence medium
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C039 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L932)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L209-L211) · The amended sign and the adjacent explanation address the same example. The local reasoning discusses the choice of inverse.
 
 ## O014-C040
 
@@ -1898,6 +2006,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C042 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter3.tex#L971)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L213-L216) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O014-C072
 
 **Reported** · typography or wording
@@ -1962,6 +2073,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C071 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter4.tex#L27)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L315-L317) · The two local entries concern the objects of the category and the label of the localization map.
+
 ## O014-C070
 
 **Reported** · typo that changes the mathematics
@@ -1994,6 +2108,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C070 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/chapter4.tex#L36)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L315-L317) · The two local entries concern the objects of the category and the label of the localization map.
+
 ## O014-C003
 
 **Reported** · typo that changes the mathematics
@@ -2025,6 +2142,9 @@ The coproduct row of the table prints the product as the target of the coproject
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-548f4ef136d322) · O014-C003 · [Original passage or record](https://github.com/wenweili/AlJabr-2/blob/4927930ec9194a43125c1c64affefb9dc6f45a67/prelude.tex#L444)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-2/blob/fb0f90f22a98e619eee1e6c8254689dfed88f16a/Errata-Al-jabr-2.tex#L73-L75) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O014-C004
 

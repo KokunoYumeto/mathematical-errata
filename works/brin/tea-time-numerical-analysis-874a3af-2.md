@@ -634,6 +634,9 @@ Review of 4 December 2026 · already known to him · confidence medium
 
 [Source](../../SOURCES.md#src-6ad5b7ea73f9e8) · TTNA-ID-ADV-0024 · [Original passage or record](https://github.com/lqbrin/tea-time-numerical/blob/186882108a6da95c8dca5b81ce000fc3f8f3ca21/roots-bisection.lyx)
 
+**External comparison**  
+[Author’s errata](https://lqbrin.github.io/tea-time-numerical/errata.html) · Page 48. The pseudocode must return the actual iteration index in exercise 29.
+
 ## TTNA-ID-ADV-0025
 
 **Historical** · typography or wording
@@ -653,6 +656,9 @@ His errata page: 'P. 48 exercise 30a: The equation should be x-2^x+.95=0.' The e
 Review of 4 December 2026 · already known to him · confidence medium
 
 [Source](../../SOURCES.md#src-6ad5b7ea73f9e8) · TTNA-ID-ADV-0025 · [Original passage or record](https://github.com/lqbrin/tea-time-numerical/blob/186882108a6da95c8dca5b81ce000fc3f8f3ca21/roots-bisection.lyx)
+
+**External comparison**  
+[Author’s errata](https://lqbrin.github.io/tea-time-numerical/errata.html) · Page 48. The corrected equation for exercise 30(a) changes the constant term.
 
 ## TTNA-ID-ADV-0022
 

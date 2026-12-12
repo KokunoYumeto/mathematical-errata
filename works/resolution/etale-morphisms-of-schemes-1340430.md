@@ -40,3 +40,6 @@ Used in the resolution argument · lem:c3-d15-std
 Alex Scheffelin, comment 11700 on Tag 025N, 1 August 2026 Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-57ce984312b429) · ST2
+
+**External comparison**  
+[Public comment](https://stacks.math.columbia.edu/tag/025N#comment-11700) · Alex Scheffelin identified the missing square in the cotangent-space quotient in comment 11700 on Tag 025N.

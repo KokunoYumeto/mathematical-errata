@@ -60,6 +60,9 @@ Hypotheses · the state set is locally finite · Bare uniform discreteness from 
 
 [Source](../../SOURCES.md#src-e9ba4255f50c99) · CLM-0018 · [Original passage or record](https://github.com/KokunoYumeto/collatz-workbench/blob/f5ee6fa82a5c5b39d40e94e48e7632f49f3474c0/siegel_edition/maxwell_siegel_critical_expository_edition_source/apparatus/CLAIM_LEDGER.jsonl#L18)
 
+**External comparison**  
+[Google Formal Papers · same passage in v4](https://github.com/google-deepmind/formal-papers-2026/blob/704d409a167f1834d9c4b31e8c03bba27373ed83/arxiv/2601.17030/README.md#formalization-notes) · Note 4. Finiteness of bounded subsets gives the orbit dichotomy. The local note cites v3.
+
 ## COL-CLM-0034
 
 **Documented** · corrected formulation
@@ -401,6 +404,9 @@ Hypotheses · digit frequencies are defined branch log norms are finite · This 
 
 [Source](../../SOURCES.md#src-e9ba4255f50c99) · CLM-0048 · [Original passage or record](https://github.com/KokunoYumeto/collatz-workbench/blob/f5ee6fa82a5c5b39d40e94e48e7632f49f3474c0/siegel_edition/maxwell_siegel_critical_expository_edition_source/apparatus/CLAIM_LEDGER.jsonl#L48)
 
+**External comparison**  
+[Google Formal Papers · same passage in v4](https://github.com/google-deepmind/formal-papers-2026/blob/704d409a167f1834d9c4b31e8c03bba27373ed83/arxiv/2601.17030/README.md#formalization-notes) · Note 5(a). This is the corrected inequality corresponding to COL-CLM-0188. The local note cites v3.
+
 ## COL-CLM-0050
 
 **Documented** · corrected formulation
@@ -640,6 +646,9 @@ Hypotheses · p is at least 2
 
 [Source](../../SOURCES.md#src-e9ba4255f50c99) · CLM-0187 · [Original passage or record](https://github.com/KokunoYumeto/collatz-workbench/blob/f5ee6fa82a5c5b39d40e94e48e7632f49f3474c0/siegel_edition/maxwell_siegel_critical_expository_edition_source/apparatus/CLAIM_LEDGER.jsonl#L187)
 
+**External comparison**  
+[Google Formal Papers · same passage in v4](https://github.com/google-deepmind/formal-papers-2026/blob/704d409a167f1834d9c4b31e8c03bba27373ed83/arxiv/2601.17030/README.md#formalization-notes) · Note 11. Restrict the integrality requirement to the residue class on which the branch acts. The local note cites v3.
+
 ## COL-CLM-0188
 
 **Reported** · counterexample or contradiction
@@ -662,6 +671,9 @@ Contractive frequencies need a lower bound and expansive frequencies an upper bo
 ~~~~
 
 [Source](../../SOURCES.md#src-e9ba4255f50c99) · CLM-0188 · [Original passage or record](https://github.com/KokunoYumeto/collatz-workbench/blob/f5ee6fa82a5c5b39d40e94e48e7632f49f3474c0/siegel_edition/maxwell_siegel_critical_expository_edition_source/apparatus/CLAIM_LEDGER.jsonl#L188)
+
+**External comparison**  
+[Google Formal Papers · same passage in v4](https://github.com/google-deepmind/formal-papers-2026/blob/704d409a167f1834d9c4b31e8c03bba27373ed83/arxiv/2601.17030/README.md#formalization-notes) · Note 5(a). The two limiting frequencies in the convergence test must be exchanged. The local note cites v3.
 
 ## COL-CLM-0010
 

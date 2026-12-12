@@ -35,6 +35,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1295 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/cohomology.tex#L2582) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1296
 
 **Proposed** · source defect correction
@@ -63,6 +65,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 ~~~~
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1296 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/cohomology.tex#L2718) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1297
 
@@ -95,6 +99,8 @@ accepted_after_independent_exact_preimage_context_and_registry_deduplication
 
 [Source](../../SOURCES.md#src-8aec77764c4979) · MC-STK-ERR-1297 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/cohomology.tex#L12907) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1312
 
 **Proposed** · source defect correction
@@ -123,6 +129,8 @@ accepted_after_independent_exact_preimage_context_math_and_registry_deduplicatio
 ~~~~
 
 [Source](../../SOURCES.md#src-8f8c2428963bf2) · MC-STK-ERR-1312 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r36/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/cohomology.tex#L11924) · The passage has the earlier wording.
 
 ## MC-STK-ERR-2567
 
@@ -166,3 +174,5 @@ Display the actual middle row with kernel I^(i+2)/I^(i+3), middle I^i/I^(i+3), q
 ~~~~
 
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2567 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L62)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/cohomology.tex#L14424) · The passage has the earlier wording.

@@ -35,6 +35,8 @@ The singular noun phrase 'a Cartan-Eilenberg resolution' requires the finite ver
 
 [Source](../../SOURCES.md#src-26311cbfbdecaf) · MC-STK-ERR-1569 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r49/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derham.tex#L459) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1570
 
 **Proposed** · source defect
@@ -63,6 +65,8 @@ The article a cannot govern the plural noun sheaves across the line break. Remov
 ~~~~
 
 [Source](../../SOURCES.md#src-26311cbfbdecaf) · MC-STK-ERR-1570 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r49/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derham.tex#L540) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1571
 
@@ -104,6 +108,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-26311cbfbdecaf) · MC-STK-ERR-1571 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r49/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derham.tex#L592) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1572
 
 **Proposed** · source defect
@@ -133,6 +139,8 @@ Locally bounded is a predicative adjective phrase for the already specified comp
 
 [Source](../../SOURCES.md#src-26311cbfbdecaf) · MC-STK-ERR-1572 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r49/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derham.tex#L729) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1573
 
 **Proposed** · source defect
@@ -161,3 +169,5 @@ The sentence 'Thus the result by Lemma ... and ...' lacks a finite verb. Inserti
 ~~~~
 
 [Source](../../SOURCES.md#src-26311cbfbdecaf) · MC-STK-ERR-1573 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r49/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/derham.tex#L730) · The passage has the earlier wording.

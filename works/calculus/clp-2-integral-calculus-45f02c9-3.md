@@ -296,6 +296,9 @@ The Indonesian target retains 363,500 cubic metres as the calculated intermediat
 
 [Source](../../SOURCES.md#src-e9d2cafc1df364) · CLP2-SRC-0293
 
+**External comparison**  
+[Same passage](https://personal.math.ubc.ca/~CLP/02c-errata.html) · Problem book p. 46 · §1.11 Q-16(a). The two records flag the same rounding instruction. The public list deletes it.
+
 ## CLP2-SRC-0281
 
 **Proposed** · corrected\_in\_target\_not\_reported
@@ -382,6 +385,9 @@ The Indonesian target restores the factor pi in the short answer in both formats
 ~~~~
 
 [Source](../../SOURCES.md#src-e9d2cafc1df364) · CLP2-SRC-0302
+
+**External comparison**  
+[Author’s errata](https://personal.math.ubc.ca/~CLP/02c-errata.html) · Problem book p. 198 · §1.11 A-26. The short answer needs the missing factor of π.
 
 ## CLP2-SRC-0295
 
@@ -2760,6 +2766,9 @@ Replacing the repeated dw with dx restores the correct differential identity for
 ~~~~
 
 [Source](../../SOURCES.md#src-e9d2cafc1df364) · CLP2-SRC-0242
+
+**External comparison**  
+[Author’s errata](https://personal.math.ubc.ca/~CLP/02c-errata.html) · Problem book p. 364 · §1.8 S-27. The right differential in the substitution is dx.
 
 ## CLP2-SRC-0236
 

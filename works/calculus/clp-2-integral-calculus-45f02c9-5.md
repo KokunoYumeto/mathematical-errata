@@ -151,6 +151,9 @@ Time is measured from 1986, so t=514 corresponds to 1986+514=2500; 2200 would co
 
 [Source](../../SOURCES.md#src-e9d2cafc1df364) · CLP2-SRC-0451
 
+**External comparison**  
+[Author’s errata](https://personal.math.ubc.ca/~CLP/02c-errata.html) · Textbook p. 263 · Example 2.4.16. The third forecast refers to the year 2500.
+
 ## CLP2-SRC-0452
 
 **Proposed** · corrected\_in\_target\_not\_reported

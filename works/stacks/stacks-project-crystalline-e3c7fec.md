@@ -28,3 +28,5 @@ t', t in T
 ~~~~
 
 [Source](../../SOURCES.md#src-2c37cf2793840e) · MC-STK-ERR-0007 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/crystalline.tex) · No byte offsets available for comparison.

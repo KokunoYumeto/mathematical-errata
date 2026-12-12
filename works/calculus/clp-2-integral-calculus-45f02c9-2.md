@@ -992,6 +992,9 @@ This is an unambiguous prose duplication; the pedagogical and mathematical conte
 
 [Source](../../SOURCES.md#src-e9d2cafc1df364) · CLP2-SRC-0069
 
+**External comparison**  
+[Author’s errata](https://personal.math.ubc.ca/~CLP/02c-errata.html) · Textbook p. 75 · §1.5. Remove the duplicated auxiliary.
+
 ## CLP2-SRC-0084
 
 **Proposed** · corrected\_in\_target\_not\_reported
@@ -1136,6 +1139,9 @@ This is an unambiguous local preposition error; the construction and mathematics
 ~~~~
 
 [Source](../../SOURCES.md#src-e9d2cafc1df364) · CLP2-SRC-0089
+
+**External comparison**  
+[Author’s errata](https://personal.math.ubc.ca/~CLP/02c-errata.html) · Textbook p. 99 · Example 1.6.8. Correct the preposition in the direction to the reader.
 
 ## CLP2-SRC-0083
 
@@ -1397,6 +1403,9 @@ This is an unambiguous English grammatical omission; the quotient-substitution a
 ~~~~
 
 [Source](../../SOURCES.md#src-e9d2cafc1df364) · CLP2-SRC-0110
+
+**External comparison**  
+[Author’s errata](https://personal.math.ubc.ca/~CLP/02c-errata.html) · Textbook p. 123 · Example 1.8.19. Restore the relation between the numerator and the derivative of the denominator.
 
 ## CLP2-SRC-0112
 

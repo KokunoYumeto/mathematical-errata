@@ -42,6 +42,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0648 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30447) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0649
 
 **Proposed** · invalid n zero proof step
@@ -72,6 +74,8 @@ Independent replay result: confirmed_by_boundary_case. Handle n=0, then assume n
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0649 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L29)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30496) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0650
 
 **Proposed** · wrong verb preposition
@@ -100,6 +104,8 @@ Independent replay result: confirmed. multiply ... with -> multiply ... by
 ~~~~
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0650 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L30)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30498) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0651
 
@@ -130,6 +136,8 @@ Independent replay result: confirmed. Assume that phi(R) is integrally closed in
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0651 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L31)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30586) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0652
 
 **Proposed** · invalid assume be construction
@@ -158,6 +166,8 @@ Independent replay result: confirmed. Assume ... be -> Assume ... is
 ~~~~
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0652 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L32)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30723) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0653
 
@@ -189,6 +199,8 @@ Independent replay result: confirmed. Delete the first duplicated is.
 ~~~~
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0653 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L33)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30761) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0654
 
@@ -232,6 +244,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0654 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L34)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30767) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0655
 
 **Proposed** · ill typed algebra subject
@@ -261,6 +275,8 @@ Independent replay result: confirmed_typed. Let S be a finite type R-algebra.
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0655 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L35)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30787) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0656
 
 **Proposed** · wrong result kind
@@ -289,6 +305,8 @@ Independent replay result: confirmed. proposition -> theorem
 ~~~~
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0656 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L36)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30799) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0657
 
@@ -320,6 +338,8 @@ Independent replay result: confirmed_qualified. For example generators -> For ex
 ~~~~
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0657 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L37)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30798) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0658
 
@@ -353,6 +373,8 @@ Independent replay result: confirmed. Supply finite predicates to the surjectivi
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0658 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L38)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30866) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0659
 
 **Proposed** · missing nonfield hypothesis
@@ -384,6 +406,8 @@ Independent replay result: confirmed_by_counterexample. After the enumerated hyp
 ~~~~
 
 [Source](../../SOURCES.md#src-9e911476669d72) · MC-STK-ERR-0659 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r6/source-map.jsonl#L39)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L30977) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0660
 
@@ -417,6 +441,8 @@ Independent replay result: confirmed_typed. Define p as the inverse image of q i
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0660 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31178) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0661
 
 **Proposed** · malformed fraktur identifier
@@ -446,6 +472,8 @@ Independent replay result: confirmed. Replace the undefined overline q by the de
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0661 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31194) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0662
 
 **Proposed** · missing polynomial variable separator
@@ -474,6 +502,8 @@ Independent replay result: confirmed. Insert the missing comma after t_1 in the 
 ~~~~
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0662 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31210) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0663
 
@@ -506,6 +536,8 @@ Independent replay result: confirmed_typed. Define q' as S' intersect qS_p rathe
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0663 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31290) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0664
 
 **Proposed** · wrongly asserted injectivity
@@ -534,6 +566,8 @@ Independent replay result: confirmed_by_counterexample. Replace the asserted inc
 ~~~~
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0664 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31304) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0665
 
@@ -570,6 +604,8 @@ Independent replay result: confirmed_typed. Use a fresh N for the unrelated numb
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0665 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31375) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0666
 
@@ -611,6 +647,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0666 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31399) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0667
 
 **Proposed** · transposed generator indices
@@ -639,6 +677,8 @@ Independent replay result: confirmed_typed. Generate A by the already bound elem
 ~~~~
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0667 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31464) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0668
 
@@ -669,6 +709,8 @@ Independent replay result: confirmed_typed. Generate J by the already bound elem
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0668 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31488) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0669
 
 **Proposed** · wrong product idempotent
@@ -697,6 +739,8 @@ Independent replay result: confirmed_typed. Localize at the idempotent correspon
 ~~~~
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0669 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31666) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0670
 
@@ -738,6 +782,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0670 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31692) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0671
 
 **Proposed** · missing copula parallelism
@@ -774,6 +820,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0671 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31715) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0672
 
 **Proposed** · malformed parallel replacement clause
@@ -809,6 +857,8 @@ Independent replay result: confirmed. State both parallel replacements by replac
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0672 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L13)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L31651) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0673
 
@@ -849,6 +899,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0673 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L14)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L43666) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0674
 
 **Proposed** · subject verb agreement
@@ -877,6 +929,8 @@ Independent replay result: confirmed. filtered colimit commute -> filtered colim
 ~~~~
 
 [Source](../../SOURCES.md#src-ec6b1afc32dd8f) · MC-STK-ERR-0674 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r7/source-map.jsonl#L15)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L43848) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0675
 
@@ -917,6 +971,8 @@ Independent replay result: confirmed_proof_gap. Separate the trivial x in R case
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0675 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44054) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0676
 
 **Proposed** · malformed associated prime terminology
@@ -953,6 +1009,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0676 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44087) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0677
 
 **Proposed** · missing sentence terminator
@@ -981,6 +1039,8 @@ Independent replay result: confirmed_punctuation. Add the missing period after t
 ~~~~
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0677 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44094) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0678
 
@@ -1012,6 +1072,8 @@ Independent replay result: confirmed_circular_presentation. Join the broken sent
 ~~~~
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0678 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44303) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0679
 
@@ -1049,6 +1111,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0679 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44314) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0680
 
 **Proposed** · wrong differential codomain
@@ -1077,6 +1141,8 @@ Independent replay result: confirmed_wrong_codomain. Replace the codomain Omega_
 ~~~~
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0680 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44340) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0681
 
@@ -1118,6 +1184,8 @@ Independent replay result: confirmed_proof_scope_gap. Dispose of characteristic 
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0681 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44405) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0682
 
 **Proposed** · subject number error
@@ -1146,6 +1214,8 @@ Independent replay result: confirmed_grammar. Replace a vector spaces is free by
 ~~~~
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0682 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L8)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44421) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0683
 
@@ -1185,6 +1255,8 @@ Independent replay result: confirmed_missing_reference. Add the characterization
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0683 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L9)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44516) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0684
 
 **Proposed** · wrong technical term
@@ -1213,6 +1285,8 @@ Independent replay result: confirmed_technical_term. Replace minimum polynomial 
 ~~~~
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0684 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L10)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44563) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0685
 
@@ -1254,6 +1328,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-6cf46a64569961) · MC-STK-ERR-0685 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl#L11)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44565) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0686
 
 **Proposed** · inconsistent component order
@@ -1290,6 +1366,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0686 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44623) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0687
 
 **Proposed** · missing r algebra compatibility
@@ -1318,6 +1396,8 @@ Independent canon replay: confirmed_type_and_proof_gap. Require transition morph
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0687 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44612) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0688
 
@@ -1349,6 +1429,8 @@ Independent canon replay: confirmed_definition_gap. Define K(x) as the subfield 
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0688 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44641) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0689
 
@@ -1386,6 +1468,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0689 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44647) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0690
 
 **Proposed** · missing least element base case
@@ -1422,6 +1506,8 @@ Independent canon replay: confirmed_base_case_gap. Initialize the least-element 
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0690 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44649) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0691
 
@@ -1462,6 +1548,8 @@ Independent canon replay: confirmed_terminal_construction_gap. Choose the well-o
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0691 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44640) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0692
 
@@ -1505,6 +1593,8 @@ Independent canon replay: confirmed_proof_gap. Prove locality of the descended f
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0692 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44680) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0693
 
 **Proposed** · malformed logical coordination
@@ -1534,6 +1624,8 @@ Independent canon replay: confirmed_grammar_error. Remove the malformed and afte
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0693 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44686) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0694
 
 **Proposed** · wrong induction preposition
@@ -1562,6 +1654,8 @@ Independent canon replay: confirmed_grammar_error. Change induction of the degre
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0694 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44701) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0695
 
@@ -1601,6 +1695,8 @@ Independent canon replay: confirmed_induction_gap_and_grammar_error. Require a p
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0695 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44703) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0696
 
 **Proposed** · typographical error
@@ -1629,6 +1725,8 @@ Independent canon replay: confirmed_typographical_error. Correct choicse to choi
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0696 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L11)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44764) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0697
 
@@ -1661,6 +1759,8 @@ Independent canon replay: confirmed_grammar_error. Change has at most cardinalit
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0697 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L12)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44771) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0698
 
 **Proposed** · zero ring counterexample to quotient claim
@@ -1690,6 +1790,8 @@ Independent canon replay: confirmed_scope_error. Restrict the assertion to quoti
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0698 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L13)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44829) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0699
 
 **Proposed** · malformed given then construction
@@ -1718,6 +1820,8 @@ Independent canon replay: confirmed_grammar_error. Delete then from the malforme
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0699 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L14)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44830) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0700
 
@@ -1749,6 +1853,8 @@ Independent canon replay: confirmed_grammar_error. State explicitly that the uni
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0700 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L15)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44889) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0701
 
@@ -1783,6 +1889,8 @@ Independent canon replay: confirmed_type_error. Declare the overloaded notation 
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0701 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L16)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45001) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0702
 
@@ -1820,6 +1928,8 @@ Independent canon replay: confirmed_notation_and_proof_gap. Name the respective 
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0702 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L17)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45032) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0703
 
 **Proposed** · missing head noun
@@ -1848,6 +1958,8 @@ Independent canon replay: confirmed_grammar_error. Insert subring before R_0.
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0703 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L18)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45083) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0704
 
@@ -1886,6 +1998,8 @@ Independent canon replay: confirmed_proof_structure_error. Replace the premature
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0704 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45114) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0705
 
 **Proposed** · ambiguous footnote attachment
@@ -1921,6 +2035,8 @@ Independent canon replay: confirmed_editorial_ambiguity. Split the finite-genera
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0705 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L20)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L44815) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0706
 
 **Proposed** · malformed invariant subfield apposition
@@ -1951,6 +2067,8 @@ Independent canon replay: confirmed_grammar_error. Identify L^G as the invariant
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0706 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L21)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45327) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0707
 
@@ -1983,6 +2101,8 @@ Independent canon replay: confirmed_type_gap. State that the unique extension of
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0707 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L22)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45341) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0708
 
@@ -2019,6 +2139,8 @@ Independent canon replay: confirmed_proof_gap. State that the integral differenc
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0708 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L23)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45380) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0709
 
 **Proposed** · mis scoped purely inseparable extension
@@ -2052,6 +2174,8 @@ Independent canon replay: confirmed_scope_error. Quantify the finite purely inse
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0709 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L24)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45445) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0710
 
 **Proposed** · missing relative clause
@@ -2082,6 +2206,8 @@ Independent canon replay: confirmed_grammar_error. Introduce the integral closur
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0710 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L25)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45452) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0711
 
@@ -2116,6 +2242,8 @@ Independent canon replay: confirmed_logical_connective_error. Join the two Serre
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0711 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L26)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45476) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0712
 
 **Proposed** · malformed denote construction
@@ -2144,6 +2272,8 @@ Independent canon replay: confirmed_grammar_error. Repair the denote constructio
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0712 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L27)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45525) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0713
 
@@ -2186,6 +2316,8 @@ Independent canon replay: confirmed_proof_gap. Define the contractions and use a
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0713 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45543) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0714
 
 **Proposed** · omitted reduction after field enlargement
@@ -2222,6 +2354,8 @@ Independent canon replay: confirmed_proof_gap. Justify reduction from the enlarg
 ~~~~
 
 [Source](../../SOURCES.md#src-48575efb3f0308) · MC-STK-ERR-0714 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl#L29)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45578) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0715
 
@@ -2260,6 +2394,8 @@ Independent canon replay: confirmed_definition_domain_error. Restrict the locali
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0715 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45764) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0716
 
 **Proposed** · article agreement
@@ -2288,6 +2424,8 @@ Independent canon replay: confirmed_grammar_error. Correct the indefinite articl
 ~~~~
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0716 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L45893) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0717
 
@@ -2334,6 +2472,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0717 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46058) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0718
 
 **Proposed** · unjustified normality restriction
@@ -2362,6 +2502,8 @@ Independent canon replay: confirmed_logical_restriction_error. Remove normal fro
 ~~~~
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0718 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46126) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0719
 
@@ -2392,6 +2534,8 @@ Independent canon replay: confirmed_grammar_error. Insert the missing subject in
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0719 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46159) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0720
 
 **Proposed** · wrong polynomial indeterminate
@@ -2420,6 +2564,8 @@ Independent canon replay: confirmed_notation_error. Use R[X] for the polynomial 
 ~~~~
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0720 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L6)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46160) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0721
 
@@ -2454,6 +2600,8 @@ Independent canon replay: confirmed_quantifier_error. Restrict to maximal ideals
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0721 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L7)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46168) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0722
 
 **Proposed** · missing zero branch
@@ -2484,6 +2632,8 @@ Independent canon replay: confirmed_missing_case. Dispose of x=0 before invoking
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0722 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L8)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46186) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0723
 
 **Proposed** · missing plus sign
@@ -2512,6 +2662,8 @@ Independent canon replay: confirmed_formula_typo. Insert the missing plus sign a
 ~~~~
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0723 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L9)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46201) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0724
 
@@ -2546,6 +2698,8 @@ Independent canon replay: confirmed_proof_gap. Prove B is local and that its max
 
 [Source](../../SOURCES.md#src-bae906322be42a) · MC-STK-ERR-0724 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl#L10)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46296) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0725
 
 **Proposed** · zero module dimension case
@@ -2576,6 +2730,8 @@ Independent canon replay: confirmed_missing_case. Add the omitted zero-module ca
 ~~~~
 
 [Source](../../SOURCES.md#src-3bee46c9df156d) · MC-STK-ERR-0725 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r11/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46337) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0726
 
@@ -2613,6 +2769,8 @@ Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-3bee46c9df156d) · MC-STK-ERR-0726 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r11/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46480) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0727
 
 **Proposed** · missing subring subject and comma
@@ -2641,6 +2799,8 @@ Independent canon replay: confirmed_grammar_error. Identify R_0 as a subring and
 ~~~~
 
 [Source](../../SOURCES.md#src-3bee46c9df156d) · MC-STK-ERR-0727 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r11/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46552) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0728
 
@@ -2671,6 +2831,8 @@ Independent canon replay: confirmed_proof_exposition_error. State the lemma appl
 
 [Source](../../SOURCES.md#src-3bee46c9df156d) · MC-STK-ERR-0728 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r11/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46639) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0729
 
 **Proposed** · subject verb agreement
@@ -2699,6 +2861,8 @@ Independent canon replay: confirmed_grammar_error. Use singular agreement for th
 ~~~~
 
 [Source](../../SOURCES.md#src-f8d99c9cd6a4fd) · MC-STK-ERR-0729 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r12/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46656) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0730
 
@@ -2729,6 +2893,8 @@ Independent canon replay: confirmed_missing_word. Restore flat in the faithfully
 
 [Source](../../SOURCES.md#src-f8d99c9cd6a4fd) · MC-STK-ERR-0730 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r12/source-map.jsonl#L2)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46714) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0731
 
 **Proposed** · missing terminal punctuation
@@ -2757,6 +2923,8 @@ Independent canon replay: confirmed_punctuation_error. Add the missing full stop
 ~~~~
 
 [Source](../../SOURCES.md#src-f8d99c9cd6a4fd) · MC-STK-ERR-0731 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r12/source-map.jsonl#L3)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46830) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0732
 
@@ -2788,6 +2956,8 @@ Independent canon replay: confirmed_missing_definition. Define A' as the integra
 
 [Source](../../SOURCES.md#src-f8d99c9cd6a4fd) · MC-STK-ERR-0732 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r12/source-map.jsonl#L4)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46850) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0733
 
 **Proposed** · verb tense agreement
@@ -2816,6 +2986,8 @@ Independent canon replay: confirmed_grammar_error. Use present tense for the sim
 ~~~~
 
 [Source](../../SOURCES.md#src-f8d99c9cd6a4fd) · MC-STK-ERR-0733 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r12/source-map.jsonl#L5)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46860) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0734
 
@@ -2846,6 +3018,8 @@ Independent canon replay: confirmed_grammar_error. State separately that each lo
 
 [Source](../../SOURCES.md#src-f8d99c9cd6a4fd) · MC-STK-ERR-0734 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r12/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L46872) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0735
 
 **Proposed** · incorrect tensor base field
@@ -2874,6 +3048,8 @@ Independent canon replay: confirmed_mathematical_type_error. Tensor A and L over
 ~~~~
 
 [Source](../../SOURCES.md#src-7b902be604ee28) · MC-STK-ERR-0735 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r13/source-map.jsonl#L1)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47058) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0736
 
@@ -2910,6 +3086,8 @@ Independent canon replay: confirmed_grammar_error. Use the singular compound fra
 Single proposal with 2 linked edits.
 
 [Source](../../SOURCES.md#src-7b902be604ee28) · MC-STK-ERR-0736 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r13/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47027) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0737
 
@@ -2951,6 +3129,8 @@ Single proposal with 3 linked edits.
 
 [Source](../../SOURCES.md#src-7b902be604ee28) · MC-STK-ERR-0737 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r13/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47029) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0738
 
 **Proposed** · incorrect colimit field identity
@@ -2980,6 +3160,8 @@ Independent canon replay: confirmed_mathematical_identity_error. The finite exte
 
 [Source](../../SOURCES.md#src-969649f7b3acc4) · MC-STK-ERR-0738 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r14/source-map.jsonl#L1)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47230) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0739
 
 **Proposed** · determiner number agreement
@@ -3008,6 +3190,8 @@ Independent canon replay: confirmed_grammar_error. Remove the singular article b
 ~~~~
 
 [Source](../../SOURCES.md#src-969649f7b3acc4) · MC-STK-ERR-0739 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r14/source-map.jsonl#L2)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47360) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0740
 
@@ -3042,6 +3226,8 @@ Independent canon replay: confirmed_omitted_words_error. State the openness theo
 
 [Source](../../SOURCES.md#src-969649f7b3acc4) · MC-STK-ERR-0740 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r14/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47410) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0741
 
 **Proposed** · inconsistent index bound
@@ -3070,6 +3256,8 @@ Independent canon replay: confirmed_mathematical_index_error. Index the chosen s
 ~~~~
 
 [Source](../../SOURCES.md#src-969649f7b3acc4) · MC-STK-ERR-0741 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r14/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47426) · The passage has the earlier wording.
 
 ## MC-STK-ERR-0742
 
@@ -3100,6 +3288,8 @@ Independent canon replay: confirmed_grammar_error. Use the idiom replaced by Z.
 
 [Source](../../SOURCES.md#src-969649f7b3acc4) · MC-STK-ERR-0742 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r14/source-map.jsonl#L5)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47504) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0743
 
 **Proposed** · incorrect prime label
@@ -3129,6 +3319,8 @@ Independent canon replay: confirmed_mathematical_notation_error. Quasi-finitenes
 
 [Source](../../SOURCES.md#src-969649f7b3acc4) · MC-STK-ERR-0743 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r14/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47868) · The passage has the earlier wording.
+
 ## MC-STK-ERR-0744
 
 **Proposed** · incorrect quotient parenthesization
@@ -3157,6 +3349,8 @@ Independent canon replay: confirmed_mathematical_parenthesization_error. Place t
 ~~~~
 
 [Source](../../SOURCES.md#src-969649f7b3acc4) · MC-STK-ERR-0744 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r14/source-map.jsonl#L7)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L47871) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1594
 
@@ -3203,6 +3397,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1594 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L19)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L17594) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1595
 
 **Proposed** · mathematical source correction
@@ -3231,6 +3427,8 @@ The induced identity is on the cohomology of the Hom cochain complex, named H^i(
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1595 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L17601) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1596
 
@@ -3275,6 +3473,8 @@ Single proposal with 3 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1596 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L21)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L17622) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1597
 
 **Proposed** · mathematical source correction
@@ -3314,6 +3514,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1597 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L22)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex) · The location needs a fresh comparison.
+
 ## MC-STK-ERR-1601
 
 **Proposed** · mathematical source correction
@@ -3342,6 +3544,8 @@ The proof assumes injectivity at i and shows the quotient with i+1 variables and
 ~~~~
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1601 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L26)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L27711) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1602
 
@@ -3372,6 +3576,8 @@ alpha_i has target G_i. The outgoing differential there is d_(G,i):G_i→G_(i-1)
 
 [Source](../../SOURCES.md#src-85f764b0e202da) · MC-STK-ERR-1602 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl#L27)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L17473) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1908
 
 **Proposed** · source correction
@@ -3401,6 +3607,8 @@ The paragraph fixes A and localization at S in A; bind the exactness proposition
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1908 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L3)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L1341) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1909
 
 **Proposed** · source correction
@@ -3429,6 +3637,8 @@ The submodule N prime lies in the localization of an A-module and is closed unde
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1909 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L4)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L1431) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1911
 
@@ -3463,6 +3673,8 @@ The earlier universal-property lemma already proves the property declared unavai
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1911 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L6)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L1308) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1917
 
 **Proposed** · source correction
@@ -3491,6 +3703,8 @@ Part (2) gives a finite generating set of M of some cardinality m, independent o
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1917 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L12)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L4186) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1920
 
@@ -3521,6 +3735,8 @@ The image f tensor 1 belongs to the fibre algebra, which is the domain and codom
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1920 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L15)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L5581) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1924
 
 **Proposed** · source correction
@@ -3549,6 +3765,8 @@ The vanishing locus and density argument take place in the prime spectrum.
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1924 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L19)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L5905) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1933
 
@@ -3579,6 +3797,8 @@ Corrects the reversed source and target, fixes the introductory fragment, and pr
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1933 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L28)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L7198) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1934
 
 **Proposed** · source correction
@@ -3608,6 +3828,8 @@ Primality is the exact hypothesis needed for the product inference.
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1934 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L29)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L7257) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1940
 
 **Proposed** · source correction
@@ -3636,6 +3858,8 @@ Requires the nonzero element at both choices and proves the injection needed for
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1940 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L35)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L7807) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1952
 
@@ -3668,6 +3892,8 @@ Makes the root-field test defined for the arbitrary base field in the statement,
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1952 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L47)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L10438) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1956
 
 **Proposed** · source correction
@@ -3697,6 +3923,8 @@ Corrects the second summation to indices 1 through d and makes nonzero inversion
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1956 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L51)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L11811) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1957
 
 **Proposed** · source correction
@@ -3725,6 +3953,8 @@ Corrects the genuine zero-localization boundary and proves the quotient, residue
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1957 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L52)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L11901) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1964
 
@@ -3765,6 +3995,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1964 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L59)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L13087) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1968
 
 **Proposed** · source correction
@@ -3793,6 +4025,8 @@ The homogeneous-product criterion for primality requires a proper ideal. A highe
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1968 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L63)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L13384) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1970
 
@@ -3832,6 +4066,8 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1970 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L65)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L13669) · The passage has the earlier wording.
 
 ## MC-STK-ERR-1973
 
@@ -3892,6 +4128,8 @@ Single proposal with 5 linked edits. Evidence in https://github.com/KokunoYumeto
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1973 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L68)
 
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L13752) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1983
 
 **Proposed** · source correction
@@ -3930,3 +4168,5 @@ Single proposal with 2 linked edits. Evidence in https://github.com/KokunoYumeto
 ~~~~
 
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1983 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L78)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L14373) · The passage has the earlier wording.

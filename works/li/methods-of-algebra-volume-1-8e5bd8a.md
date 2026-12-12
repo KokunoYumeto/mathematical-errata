@@ -38,6 +38,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U004-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter1.tex#L206)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L84-L87) · An ordinal class needs to be nonempty to have a least element.
+
 ## O013-LI-U006-COR-001
 
 **Reported** · typography or wording
@@ -134,6 +137,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U017-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter2.tex#L1525)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L124-L126) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U017-COR-006
 
 **Reported** · typo that changes the mathematics
@@ -165,6 +171,9 @@ The limit that preservation supplies is that of F beta.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U017-COR-006 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter2.tex#L1547)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L128-L131) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U017-COR-002
 
@@ -198,6 +207,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U017-COR-002 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter2.tex#L1554)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L133-L136) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U017-COR-003
 
 **Reported** · typo that changes the mathematics
@@ -229,6 +241,9 @@ I is the index category.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U017-COR-003 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter2.tex#L1585)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L138-L141) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U017-COR-004
 
@@ -262,6 +277,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U017-COR-004 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter2.tex#L1588-L1589)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L143-L146) · One diagram notice covers two separate local reports.
+
 ## O013-LI-U017-COR-005
 
 **Reported** · typo that changes the mathematics
@@ -293,6 +311,9 @@ Projections from a limit of sets need not be surjective; the arrow style asserts
 Review of 4 December 2026 · open · confidence medium
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U017-COR-005 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter2.tex#L1589-L1590)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L143-L146) · One diagram notice covers two separate local reports.
 
 ## O013-LI-U018-COR-001
 
@@ -390,6 +411,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U013-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter2.tex#L753)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L109-L112) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U013-COR-002
 
 **Reported** · typo that changes the mathematics
@@ -421,6 +445,9 @@ K(G,n) represents cohomology H^n(-;G).
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U013-COR-002 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter2.tex#L762)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L114-L117) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U014-COR-001
 
@@ -614,6 +641,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U020-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter3.tex#L299)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L151-L154) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U021-COR-002
 
 **Reported** · typography or wording
@@ -742,6 +772,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U022-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter3.tex#L588)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L156-L158) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U022-COR-002
 
 **Historical** · typo that changes the mathematics
@@ -767,6 +800,9 @@ Li's errata: 定理 3.4.9 证明 (added and fixed in the source after our pin).
 Review of 4 December 2026 · already in his errata · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U022-COR-002 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter3.tex#L665)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L160-L162) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U024-COR-001
 
@@ -800,6 +836,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U024-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter3.tex#L877)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L164-L166) · Li takes the alternative of restricting morphisms to isomorphisms.
+
 ## O013-LI-U025-COR-001
 
 **Reported** · typo that changes the mathematics
@@ -832,6 +871,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U025-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter4.tex#L115)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L168-L171) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U032-COR-001
 
 **Reported** · typo that changes the mathematics
@@ -863,6 +905,9 @@ m relations, n generators.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U032-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter4.tex#L1335)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L187-L189) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U032-COR-002
 
@@ -928,6 +973,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U033-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter4.tex#L1580)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L191-L194) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U033-COR-002
 
 **Reported** · typography or wording
@@ -992,6 +1040,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U034-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter4.tex#L1720)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L196-L199) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U035-COR-001
 
 **Reported** · typo that changes the mathematics
@@ -1023,6 +1074,9 @@ i indexes H_1..H_n in the union.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U035-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter4.tex#L1858)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L201-L203) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U026-COR-001
 
@@ -1152,6 +1206,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U027-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter4.tex#L384)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L173-L176) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U027-COR-002
 
 **Reported** · typography or wording
@@ -1215,6 +1272,9 @@ f: X -> Y is declared on line 529; M_1, M_2 are undefined.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U028-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter4.tex#L533)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L178-L180) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U030-COR-001
 
@@ -1280,6 +1340,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U042-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L1053)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L239-L242) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U042-COR-002
 
 **Reported** · typo that changes the mathematics
@@ -1311,6 +1374,9 @@ u is left dangling. This line was changed by his own v1 errata entry (定理 5.7
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U042-COR-002 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L1074)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L244-L246) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U042-COR-003
 
@@ -1440,6 +1506,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U042-COR-007 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L1165)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L248-L251) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U043-COR-001
 
 **Reported** · typo that changes the mathematics
@@ -1471,6 +1540,9 @@ Line 1195 allows arbitrary positive parts with r <= n; the printed bound would m
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U043-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L1199)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L253-L255) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U043-COR-002
 
@@ -1504,6 +1576,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U043-COR-002 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L1222)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L257-L259) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U036-COR-001
 
 **Reported** · typo that changes the mathematics
@@ -1535,6 +1610,9 @@ No I in this proposition.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U036-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L143)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L205-L208) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U036-COR-002
 
@@ -1600,6 +1678,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U037-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L219)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L215-L218) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U038-COR-002
 
 **Reported** · typo that changes the mathematics
@@ -1631,6 +1712,9 @@ The example is about Z.
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U038-COR-002 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L416)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L220-L223) · The marked passage and the direction of the correction agree with Li’s list.
 
 ## O013-LI-U039-COR-001
 
@@ -1728,6 +1812,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U040-COR-001 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L643)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L225-L228) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U041-COR-001
 
 **Reported** · typography or wording
@@ -1792,6 +1879,9 @@ Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U041-COR-002 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L892)
 
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L230-L233) · The marked passage and the direction of the correction agree with Li’s list.
+
 ## O013-LI-U041-COR-003
 
 **Reported** · substantive
@@ -1823,6 +1913,9 @@ True for n=1, false for n >= 2: X^{-1} sum_j Y^j lies in the localization and ha
 Review of 4 December 2026 · open · confidence high
 
 [Source](../../SOURCES.md#src-00d5d07b2384a7) · O013-LI-U041-COR-003 · [Original passage or record](https://github.com/wenweili/AlJabr-1/blob/1e2d0bf4e5b71194b85958ca6b16a6f396ad25be/chapter5.tex#L915)
+
+**External comparison**  
+[Author’s errata](https://github.com/wenweili/AlJabr-1/blob/86909a63752ff242ed61ae71f2d3170d4cadeff0/Errata-Al-jabr-1.tex#L235-L237) · The bound is on each exponent from below. Finitely many negative occurrences would impose a different condition.
 
 ## O013-LI-U041-COR-004
 

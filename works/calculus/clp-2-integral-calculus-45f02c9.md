@@ -3370,6 +3370,9 @@ The derivative of the constant function u=1 is zero, not one. With the correct d
 
 [Source](../../SOURCES.md#src-e9d2cafc1df364) · CLP2-SRC-0115
 
+**External comparison**  
+[Author’s errata](https://personal.math.ubc.ca/~CLP/02c-errata.html) · Problem book p. 337 · §1.7 S-5. A constant has zero differential.
+
 ## CLP2-SRC-0123
 
 **Proposed** · corrected\_in\_target\_not\_reported

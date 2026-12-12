@@ -76,6 +76,9 @@ Author’s errata, with no separate reporter named for this item Review attribut
 
 [Source](../../SOURCES.md#src-57ce984312b429) · KW1
 
+**External comparison**  
+[Author’s errata](https://kskedlaya.org/papers/witt-errata.pdf#page=2) · Kedlaya gives componentwise convergence in Lemma 5.5. Compared with the archived 5 December 2015 copy. The live endpoint returned HTTP 406.
+
 ## RES-KW5
 
 **Documented** · misprint
@@ -146,6 +149,9 @@ Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed
 
 [Source](../../SOURCES.md#src-57ce984312b429) · KW4
 
+**External comparison**  
+[Further qualification](https://kskedlaya.org/papers/witt-errata.pdf#page=1) · The local calculation concerns the passage from one monomial to the general case in the proposed repair. Compared with the archived 5 December 2015 copy. The live endpoint returned HTTP 406.
+
 ## RES-KW2
 
 **Documented** · gap in a proof
@@ -180,3 +186,6 @@ Used in the resolution argument · prop:c3-witt-norm
 Lizao Ye, as credited by Kedlaya Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-57ce984312b429) · KW2
+
+**External comparison**  
+[Author’s errata](https://kskedlaya.org/papers/witt-errata.pdf#page=1) · The proof of Theorem 5.11 uses an unjustified rescaling. Kedlaya credits Lizao Ye. Compared with the archived 5 December 2015 copy. The live endpoint returned HTTP 406.
