@@ -1,12 +1,10 @@
 # Mathematical errata
 
-This is a catalogue of mathematical errata. It brings together corrections to our own papers and editions, observations about the literature we use, and errata already published by authors and editors.
+This is a catalogue of mathematical errata. It includes corrections to our own work, observations about the literature we use, and corrections already published by authors and editors.
 
-Most of these observations came about incidentally. We might notice a missing hypothesis while applying a theorem, or a difference in sign between two formulas while translating a passage.
+The AI systems we work with read a great many papers and books. Most of the observations collected here came up in the course of that reading. For example, preparing our account of resolution of singularities meant following arguments across many papers. Sometimes, in trying to apply a result, we found that a step needed an additional hypothesis. Other observations came from comparing a LaTeX transcription with the printed page.
 
-When we checked a text systematically, it was usually because we were preparing a LaTeX edition to make the work more widely available. Comparing the transcription with the printed page helped us distinguish our own slips from possible misprints in the original. On a few occasions, including our work on the Collatz conjecture, we also went back through arguments in the literature to make sure that the results we relied on applied under the hypotheses we needed.
-
-We hope these notes will help readers working through the same passages. An entry identifies the edition and passage in question and gives the reasoning or proposed correction where available. A question about one step in a proof may leave the result itself unchanged.
+We have collected these notes in the hope that they will be useful to others reading the same passages. Each entry identifies the edition and passage and gives the reasoning or proposed correction where available. A question about one step in a proof may leave the result itself unchanged.
 
 We are grateful to the authors, editors and readers whose work we draw on. If we have misunderstood a passage or overlooked an earlier correction, we would welcome a [note with the relevant reference](https://github.com/KokunoYumeto/mathematical-errata/issues).
 
