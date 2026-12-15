@@ -17,6 +17,12 @@
     "title": "Studies of mathematical statements and proofs · 02e1336b",
     "url": ""
   },
+  "src-04cf9e11f5e794": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "04cf9e11f5e79409648a381eb7581e58d944e8a0faf4695758f01d2668db5f55",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
+  },
   "src-04f53cde2f1a3d": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",
     "sha256": "04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771",
@@ -351,12 +357,6 @@
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "50ad7c49ba92ed8b56b13eb7d3b8bf1c49c59ea54aa67e04ee385d7b88e47d97",
     "title": "Studies of mathematical statements and proofs · 50ad7c49",
-    "url": ""
-  },
-  "src-541305553f18f6": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "541305553f18f6cebf9b9294299041b8919e51590fbe01e84a2d3e65cd844b84",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
     "url": ""
   },
   "src-548f4ef136d322": {
