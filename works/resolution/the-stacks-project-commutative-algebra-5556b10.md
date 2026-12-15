@@ -4,7 +4,42 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 documented
+9 documented
+
+## RES-STGX1
+
+**Documented** · misprint
+
+Example~10.70.4, description of the generators of \\(I^e\\) (Tag \\texttt{0G8Q}).
+
+*Version*  
+HTML read 12 December 2026
+
+**Reading or claim**
+
+~~~~text
+The final factor in \(t^E\) is printed \(x_n^{e_n}\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read \(t_n^{e_n}\). This does not change the monomials or the exchange relations intended there.
+~~~~
+
+**Evidence**
+
+~~~~text
+The variables in \(P\) are \(t_1,\ldots,t_n\). The letter \(x_n\) is absent.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-chain-dilflat
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STGX1
 
 ## RES-STG5
 
@@ -39,7 +74,7 @@ Used in the resolution argument · thm:c7-smooth-nodes
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG5
 
 ## RES-STG4
 
@@ -74,7 +109,42 @@ Used in the resolution argument · lem:c7-window-cover
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG4
+
+## RES-STGX2
+
+**Documented** · misprint
+
+Lemma~10.70.6, Tag 0G8S, last sentence of the proof.
+
+*Version*  
+HTML read 12 December 2026
+
+**Reading or claim**
+
+~~~~text
+Lemma~10.70.3 is applied to \(P\to A\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read \(P\to R\). After tensoring the polynomial presentation, Lemma~10.70.3 removes exactly the \(a_1\)-power torsion and gives the claimed surjection and kernel.
+~~~~
+
+**Evidence**
+
+~~~~text
+The structural map of this proof sends \(t_i\) to \(a_i\in R\). The letter \(A\) has no referent.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-chain-dilflat
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STGX2
 
 ## RES-STG2
 
@@ -109,7 +179,7 @@ Used in the resolution argument · thm:subst-cut-not-isolated
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG2
 
 ## RES-STG1
 
@@ -144,7 +214,7 @@ Used in the resolution argument · thm:subst-cut-not-isolated
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG1
 
 ## RES-STG6
 
@@ -179,7 +249,7 @@ Used in the resolution argument · thm:c7-smooth-nodes
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG6
 
 ## RES-STG15
 
@@ -214,7 +284,7 @@ Used in the resolution argument · thm:c7-diagonal
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG15
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG15
 
 ## RES-STG16
 
@@ -249,4 +319,4 @@ Used in the resolution argument · cor:c7-diagonal-local
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG16
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG16

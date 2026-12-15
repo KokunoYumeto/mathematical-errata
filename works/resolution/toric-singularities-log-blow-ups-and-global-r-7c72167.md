@@ -39,7 +39,7 @@ Used in the resolution argument · thm:c3-star-resolution
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ5
 
 ## RES-NZ1
 
@@ -74,7 +74,7 @@ Used in the resolution argument · thm:c3-star-compose
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ1
 
 ## RES-NZ13
 
@@ -109,7 +109,7 @@ Used in the resolution argument · thm:c3-star-resolution
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ13
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ13
 
 ## RES-NZ12
 
@@ -144,7 +144,7 @@ Used in the resolution argument · thm:c3-star-resolution
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ12
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ12
 
 ## RES-NZ4
 
@@ -179,7 +179,7 @@ Used in the resolution argument · thm:c3-star-resolution
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ4
 
 ## RES-NZ15
 
@@ -214,7 +214,7 @@ Used in the resolution argument · thm:c7-zariski
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ15
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ15
 
 ## RES-NZ11
 
@@ -249,7 +249,7 @@ Used in the resolution argument · thm:c7-zariski
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ11
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ11
 
 ## RES-NZ8
 
@@ -284,7 +284,7 @@ Used in the resolution argument · thm:c3-star-compose
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ8
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ8
 
 ## RES-NZ10
 
@@ -319,7 +319,7 @@ Used in the resolution argument · thm:c3-star-resolution
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ10
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ10
 
 ## RES-NZ14
 
@@ -354,7 +354,7 @@ Used in the resolution argument · thm:c7-zariski
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ14
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ14
 
 ## RES-NZ9
 
@@ -389,7 +389,7 @@ Used in the resolution argument · thm:c7-zariski
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ9
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ9
 
 ## RES-NZ2
 
@@ -424,7 +424,7 @@ Used in the resolution argument · thm:c7-zariski
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ2
 
 ## RES-NZ3
 
@@ -459,7 +459,7 @@ Used in the resolution argument · thm:c3-star-resolution
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ3
 
 ## RES-NZ7
 
@@ -494,7 +494,7 @@ Used in the resolution argument · thm:c3-star-resolution
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ7
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ7
 
 ## RES-NZ6
 
@@ -529,4 +529,4 @@ Used in the resolution argument · thm:c3-star-resolution
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NZ6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NZ6

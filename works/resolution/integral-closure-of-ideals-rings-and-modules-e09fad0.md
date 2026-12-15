@@ -4,7 +4,7 @@ Irena Swanson and Craig Huneke
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-19 documented
+22 documented
 
 ## RES-SW10
 
@@ -39,7 +39,7 @@ Used in the resolution argument · thm:c3-disc-order
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW10
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW10
 
 ## RES-SW11
 
@@ -74,7 +74,7 @@ Used in the resolution argument · thm:c3-disc-order
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW11
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW11
 
 ## RES-SW8
 
@@ -109,7 +109,7 @@ Used in the resolution argument · thm:c3-disc-order
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW8
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW8
 
 ## RES-SH1
 
@@ -144,7 +144,7 @@ Used in the resolution argument · thm:c3-adic-mono
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SH1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SH1
 
 ## RES-SW6
 
@@ -179,7 +179,7 @@ Used in the resolution argument · prop:c3-d13-test
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW6
 
 ## RES-SW7
 
@@ -214,7 +214,7 @@ Used in the resolution argument · prop:c3-d13-test
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW7
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW7
 
 ## RES-SW17
 
@@ -249,7 +249,7 @@ Used in the resolution argument · lem:c3-ordinary-veronese
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW17
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW17
 
 ## RES-SW15
 
@@ -284,7 +284,7 @@ Used in the resolution argument · thm:c7-graded
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW15
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW15
 
 ## RES-SW18
 
@@ -319,7 +319,7 @@ Used in the resolution argument · lem:c3-ordinary-veronese
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW18
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW18
 
 ## RES-SW1
 
@@ -354,7 +354,7 @@ Used in the resolution argument · prop:c6-rees-recurrence
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW1
 
 **External comparison**  
 [Different issue](https://www.math.purdue.edu/~iswanso/book/errata.pdf#page=6) · At Proposition 5.2.5 the authors correct a ring symbol. The local report concerns finite generation in the initial degrees.
@@ -392,10 +392,80 @@ Used in the resolution argument · prop:c6-rees-series
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW2
 
 **External comparison**  
 [Different issue](https://www.math.purdue.edu/~iswanso/book/errata.pdf#page=6) · The list adds the domain hypothesis to Proposition 5.3.4. The local counterexample already uses a domain and concerns a different proof step.
+
+## RES-FO24
+
+**Documented** · misprint
+
+Proposition~6.6.4(5), p.~131.
+
+*Version*  
+Author-hosted online text, PDF dated 5 July 2024
+
+**Reading or claim**
+
+~~~~text
+The dimension is the supremum of the numbers of distinct convex subgroups.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Count strict inclusions, equivalently use \(n+1\) distinct subgroups in the test for dimension at least \(n\).
+~~~~
+
+**Evidence**
+
+~~~~text
+For a DVR there are exactly two such subgroups, \(0\) and \(\mathbb Z\), and dimension one.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d10-dominate
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FO24
+
+## RES-FO26
+
+**Documented** · misprint
+
+Proposition~6.6.4(6), proof on p.~132.
+
+*Version*  
+Author-hosted online text, PDF dated 5 July 2024
+
+**Reading or claim**
+
+~~~~text
+For \(s\notin P_G\) the proof chooses \(g\in G\) with \(v(s)<g\), then refers to \(v(y)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(v(s)\le g\) and repeat for \(v(r)\).
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(G=0\) and \(s=1\) strict inequality fails. The numerator in the proof is \(r\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d10-dominate
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FO26
 
 ## RES-SW3
 
@@ -430,7 +500,7 @@ Used in the resolution argument · prop:c3-d13-test
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW3
 
 ## RES-SW5
 
@@ -465,7 +535,7 @@ Used in the resolution argument · prop:c3-d13-test
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW5
 
 ## RES-SW9
 
@@ -500,7 +570,7 @@ Used in the resolution argument · thm:c3-disc-order
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW9
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW9
 
 ## RES-SW16
 
@@ -535,7 +605,7 @@ Used in the resolution argument · thm:c3-disc-order
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW16
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW16
 
 ## RES-SW12
 
@@ -570,7 +640,7 @@ Used in the resolution argument · thm:c3-disc-order
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW12
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW12
 
 ## RES-SW13
 
@@ -605,7 +675,7 @@ Used in the resolution argument · thm:c3-disc-order
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW13
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW13
 
 **External comparison**  
 [Same passage](https://www.math.purdue.edu/~iswanso/book/errata.pdf#page=8) · Both accounts flag the case of valuation rings containing the first chart. The published list directs the reader to Lemma 10.2.1.
@@ -643,7 +713,42 @@ Used in the resolution argument · thm:c3-disc-order
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW14
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW14
+
+## RES-FO31
+
+**Documented** · misprint
+
+Theorem~6.6.7(2), p.~135, first paragraph. Compare errata p.~7, entry for original p.~127.
+
+*Version*  
+Author-hosted online text, PDF dated 5 July 2024
+
+**Reading or claim**
+
+~~~~text
+The proof initially aims for \(\mathbb Z^n\) before reducing the residue transcendence degree, with \(n=\dim R\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Keep the exponent \(r=\operatorname{rat.rk}v\) until after the reduction.
+~~~~
+
+**Evidence**
+
+~~~~text
+The plane order valuation has group \(\mathbb Z\), dimension two and residue transcendence degree one. The corrected theorem statement on p.~133 already uses rational rank.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d10-dominate
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FO31
 
 ## RES-SW4
 
@@ -678,4 +783,4 @@ Used in the resolution argument · prop:c3-d13-test
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SW4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SW4

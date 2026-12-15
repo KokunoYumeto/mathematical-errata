@@ -4,7 +4,42 @@ Franz-Viktor Kuhlmann
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+5 documented
+
+## RES-FKT34
+
+**Documented** · misprint
+
+Introduction, p.~5, Hensel's Lemma revisited, second paragraph. Compare the definition on p.~15 and Theorem~22, p.~19.
+
+*Version*  
+arXiv:1003.5677v1, 29 March 2010 and author copy, 15 April 2009
+
+**Reading or claim**
+
+~~~~text
+For a spherically complete valued field, \(f\in\mathcal O[X]\), \(b\in\mathcal O\) and \(s=f^{\prime}(b)\ne0\), the inequality \(vf(b)\ge2vs\) is said to imply \(0\in f(b)+s^2\mathcal M\) and give a zero \(a\) with \(v(a-b)>vs\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(vf(b)>2vs\), equivalent to the desired membership by \(\mathcal M=\{x:vx>0\}\). Theorem~22 and its multivariate counterpart use the strict inequality.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(\mathbf F_p((t))\) with \(vt=1\), \(b=0\), \(f=tX+t^2\). This complete discretely valued field is spherically complete, since any nest of balls has a smallest ball or a countable cofinal sequence with radii tending to zero. Here \(vf(0)=2vs=2\) and \(t^2\notin t^2\mathcal M\). The only zero is \(-t\), of value one.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-jac-newton
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT34
 
 ## RES-FKT31
 
@@ -39,7 +74,7 @@ Used in the resolution argument · cor:c3-disc-det
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT31
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT31
 
 ## RES-FKT32
 
@@ -74,7 +109,7 @@ Used in the resolution argument · cor:c3-disc-det
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT32
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT32
 
 ## RES-FKT33
 
@@ -109,4 +144,39 @@ Used in the resolution argument · cor:c3-disc-det
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT33
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT33
+
+## RES-FKT35
+
+**Documented** · misprint
+
+p.~15, immediately after the definitions of the valuation ring, valuation ideal and residue field, second ball identity.
+
+*Version*  
+arXiv:1003.5677v1, 29 March 2010 and author copy, 15 April 2009
+
+**Reading or claim**
+
+~~~~text
+The set \(\{y\in K:vy>vc\}\) is written as \(c\mathcal O\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For \(c\ne0\) write \(c\mathcal M=\{y\in K:vy>vc\}\) by division by \(c\). The preceding weak inequality describes \(c\mathcal O\). This agrees with the balls in Theorems~21 and~22.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(c=1\), the left side of the printed identity contains one and the strict ball does not.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-jac-newton
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT35

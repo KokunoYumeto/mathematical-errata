@@ -39,7 +39,7 @@ Used in the resolution argument · prop:c6-flat-range
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AK4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AK4
 
 ## RES-AK1
 
@@ -74,7 +74,7 @@ Used in the resolution argument · prop:c6-flat-range
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AK1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AK1
 
 ## RES-AK2
 
@@ -109,4 +109,4 @@ Used in the resolution argument · prop:c6-flat-range
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AK2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AK2

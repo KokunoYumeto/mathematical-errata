@@ -4,7 +4,7 @@ David Marker
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 documented
+14 documented
 
 ## RES-MK5
 
@@ -39,7 +39,42 @@ Used in the resolution argument · thm:c7-frobenius-basis
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MK5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK5
+
+## RES-MK9
+
+**Documented** · misprint
+
+Definition~1.21(i), p.~8.
+
+*Version*  
+Fall 2018, full author PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+The first condition is \(|x|=0\) if and only if \(|x|=0\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Require \(|x|=0\) if and only if \(x=0\). The absolute values used in the localization calculation satisfy this condition.
+~~~~
+
+**Evidence**
+
+~~~~text
+The constant function with value one on a field satisfies this tautology, multiplicativity and the triangle inequality. It assigns one to zero, so the open ball of radius \(1/2\) about zero misses zero.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d16-level
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK9
 
 ## RES-MK6
 
@@ -74,7 +109,77 @@ Used in the resolution argument · lem:hahn-spherical
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MK6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK6
+
+## RES-MK15
+
+**Documented** · misprint
+
+Exercise~1.16, p.~7, first two sentences.
+
+*Version*  
+Fall 2018, full author PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+The valuation is printed \(v:K^\times\Gamma\). After choosing \(x\) with \(v(x)=\gamma\), the exercise sets \(\phi(\gamma)=w(g)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Write \(v:K^\times\to\Gamma\) and set \(\phi(\gamma)=w(x)\). Two choices differ by a unit, and \(v(y)\ge v(x)\) means \(y/x\) belongs to the valuation ring. This gives the asserted order isomorphism.
+~~~~
+
+**Evidence**
+
+~~~~text
+The argument \(g\) is unspecified. The canonical valuation \(w\) takes elements of \(K^\times\), whereas \(\gamma\) belongs to the value group.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d16-level
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK15
+
+## RES-MK10
+
+**Documented** · misprint
+
+Exercise~1.23(a), p.~8, with the preceding convention \\(\|x\|=\\alpha^{v(x)}\\), \\(0&lt;\\alpha&lt;1\\).
+
+*Version*  
+Fall 2018, full author PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+The maximal ideal of the ring defined by \(|x|\le1\) is given by \(v(x)<1\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read \(|x|<1\), equivalently \(v(x)>0\) with \(v(0)=+\infty\). A nonzero element of norm one and its inverse are both in the valuation ring. This gives the asserted maximal ideal.
+~~~~
+
+**Evidence**
+
+~~~~text
+The question only gives the absolute value. In the additive convention of the same page \(v(1)=0<1\), so the displayed set would contain a unit.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d16-level
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK10
 
 ## RES-MK2
 
@@ -109,7 +214,7 @@ Used in the resolution argument · cor:c5-ep-basis
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MK2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK2
 
 ## RES-MK3
 
@@ -144,7 +249,7 @@ Used in the resolution argument · lem:c3-gauss-ambient
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MK3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK3
 
 ## RES-MK8
 
@@ -179,7 +284,7 @@ Used in the resolution argument · lem:hahn-spherical
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MK8
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK8
 
 ## RES-MK7
 
@@ -214,7 +319,77 @@ Used in the resolution argument · lem:hahn-best-approximation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MK7
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK7
+
+## RES-MK16
+
+**Documented** · misprint
+
+Lemma~3.21, end of proof, pp.~32--33.
+
+*Version*  
+Fall 2018, full author PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+The sum of two distinct maximal ideals is justified by saying that otherwise the sum is an ideal. Then \(b_1=\prod_{j\ne1}d_j\) is placed in \(\mathfrak m_i\) for \(i\ne j\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+A proper sum would properly contain \(\mathfrak m_1\) by distinctness and maximality of the two ideals. Read \(i\ne1\) since \(d_i\) is then among the factors. The Chinese remainder conclusion follows by summing the chosen multiples.
+~~~~
+
+**Evidence**
+
+~~~~text
+The sum is always an ideal. In the product \(j\) is a bound index and \(i=1\) must be excluded since \(b_1\) is one modulo \(\mathfrak m_1\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d16-level
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK16
+
+## RES-MK12
+
+**Documented** · misprint
+
+Lemma~3.22, p.~33, opening of the proof before the orbits \\(X\_i\\). Compare the distinct norm issue in MK2.
+
+*Version*  
+Fall 2018, full author PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+The ideals are \(\mathfrak m_0,\mathfrak m_1\) but the excluded equality uses \(\sigma(\mathfrak m_1)=\mathfrak m_2\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Exclude \(\sigma(\mathfrak m_0)=\mathfrak m_1\). If the two orbits met, composing one automorphism with the inverse of the other would contradict this exclusion. The corrected norm argument of MK2 then applies.
+~~~~
+
+**Evidence**
+
+~~~~text
+No third ideal is specified. The next step requires disjointness of the two orbits indexed by \(0,1\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d16-level
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK12
 
 ## RES-MK4
 
@@ -249,7 +424,42 @@ Used in the resolution argument · thm:c7-frobenius-basis
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MK4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK4
+
+## RES-MK14
+
+**Documented** · misprint
+
+\\S1.1, Example~4 following Definition~1.1, p.~3.
+
+*Version*  
+Fall 2018, full author PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+The first nonzero exponent \(m\) of a power series over \(F\) defines \(v:F[[T]]\to F\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(v:F[[T]]\setminus\{0\}\to\mathbf Z\) and \(v(0)=+\infty\). Products add leading exponents in a domain, and sums cannot decrease the smaller exponent.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(F=\mathbf F_p\), its additive group cannot be ordered compatibly and the integers \(0,p\) have equal images there. The orders of \(1,T^p\) differ.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d16-level
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK14
 
 ## RES-MK1
 
@@ -284,4 +494,4 @@ Used in the resolution argument · thm:offline-relative-residue-section
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MK1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK1

@@ -10,10 +10,10 @@ Anonymous resolution author
 
 **Documented** · misprint
 
-Proof of Theorem 14.7, p.~126, line 3554. Compare lines 3573--3581 and Example 14.12, p.~133, line 3724
+Proof of Theorem~14.7 on p.~126, opening comparison of ratios. Compare the estimate later in the proof and Example~14.12, p.~133.
 
 *Version*  
-Supplied LaTeX transcription, Part 2c, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -24,7 +24,7 @@ The opening says that a window step divides the ratio of the unit-ball supremum 
 **Correction or proposal**
 
 ~~~~text
-Bound the next ratio by the larger of one and \(\tau\) times the previous ratio. The displayed recurrence on line 3579 already has this direction. The proof and conclusion of Theorem 14.7 stand.
+Bound the next ratio by the larger of one and \(\tau\) times the previous ratio. The displayed recurrence in the proof of Theorem~14.7 already has this direction. The proof and conclusion of Theorem 14.7 stand.
 ~~~~
 
 **Evidence**
@@ -39,16 +39,16 @@ Used in the resolution argument · thm:c3-order-drop
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXM4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXM4
 
 ## RES-EX1
 
 **Documented** · missing hypothesis
 
-\\S10.1, Lemma 10.1(b), pp.~79--80, lines 2232--2236, 2248
+\\S10.1, Lemma 10.1(b), pp.~79--80.
 
 *Version*  
-Supplied LaTeX transcription, Part 2c, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -74,16 +74,16 @@ Used in the resolution argument · prop:c7-seeing
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX1
 
 ## RES-EXM3
 
 **Documented** · misprint
 
-\\S13.5, proof of Theorem 13.11, p.~119, line 3327. Compare \\S10, p.~78, line 2220 and \\S11.5, p.~94, line 2704
+\\S13.5, proof of Theorem 13.11, p.~119. Compare \\S10, p.~78 and \\S11.5, p.~94.
 
 *Version*  
-Supplied LaTeX transcription, Part 2c, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -109,16 +109,16 @@ Used in the resolution argument · thm:c3-fill
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXM3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXM3
 
 ## RES-EXM5
 
 **Documented** · false as stated
 
-\\S16 opening, p.~136, line 3813, and \\S16.5, p.~140, lines 3991 and 4003--4013. Compare Definition~16.1 and the preceding extension convention, pp.~136--137, lines 3820--3829.
+\\S16 opening, p.~136, and \\S16.5, p.~140. Compare Definition~16.1 and the preceding extension convention, pp.~136--137.
 
 *Version*  
-Supplied LaTeX transcription, Part 2c, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -129,7 +129,7 @@ The last application of \(P_m(\Lambda)\) to the tail is described as leaving \(W
 **Correction or proposal**
 
 ~~~~text
-Preserve the crossings on a common open after a log blowup as in Definition~16.1. Theorem~F, p.~141, lines 4021--4027, needs precisely this weaker extension and is unaffected.
+Preserve the crossings on a common open after a log blowup as in Definition~16.1. Theorem~F, p.~141, needs precisely this weaker extension and is unaffected.
 ~~~~
 
 **Evidence**
@@ -144,21 +144,21 @@ Used in the resolution argument · lem:c3-enlarged-ratio
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXM5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXM5
 
 ## RES-EXM1
 
 **Documented** · missing hypothesis
 
-\\S4, Proposition 4.4, p.~13, lines 397 and 401, and Proposition 4.6, p.~15, lines 444 and 448. Compare pp.~11--12, lines 344--354, and \\S8, p.~41, line 1223
+\\S4, Proposition 4.4, p.~13, and Proposition 4.6, p.~15. Compare pp.~11--12, and \\S8, p.~41.
 
 *Version*  
-Supplied LaTeX transcription, Part 2c, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
 ~~~~text
-Every distinguished chart lift agrees modulo its equation with some Teichm\"uller lift. For each test function and precision a monic polynomial splits on evaluation at every such lift, and the roots and Teichm\"uller partners approximate one another in both directions. The standing conditions of line 344 alone are insufficient.
+Every distinguished chart lift agrees modulo its equation with some Teichm\"uller lift. For each test function and precision a monic polynomial splits on evaluation at every such lift, and the roots and Teichm\"uller partners approximate one another in both directions. The standing conditions on p.~11 alone are insufficient.
 ~~~~
 
 **Correction or proposal**
@@ -179,16 +179,16 @@ Used in the resolution argument · lem:c3-mc-roots
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXM1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXM1
 
 ## RES-EXM2
 
 **Documented** · missing hypothesis
 
-\\S8, p.~41, line 1223. Compare Definition 3.3, p.~10, line 311, the untilt-point convention and Proposition 4.2, p.~12, lines 366--369, and Definition 8.1, pp.~41--42
+\\S8, p.~41. Compare Definition 3.3, p.~10, the untilt-point convention and Proposition 4.2, p.~12, and Definition 8.1, pp.~41--42.
 
 *Version*  
-Supplied LaTeX transcription, Part 2c, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -205,7 +205,7 @@ Require every base parameter to have norm less than one, as in Proposition 4.2. 
 **Evidence**
 
 ~~~~text
-Over \(\Lambda=\mathbf Z_p[[t]]\) take the rank-zero frame \(\operatorname{Spec}(\Lambda[v]/(v^9-p))\), with \(\pi=(p)\). The ring is a power series ring in \(t\) over the discrete valuation ring \(\mathbf Z_p[v]/(v^9-p)\) by Eisenstein and finiteness. Thus the frame is faithful and regular with strict normal crossings boundary. It is its own torus window in Definition 8.1, with section \(1\), \(T=(v)\), \(r_0=9\). At the closed point the local dimension is two with perfect residue field. At the generic boundary point it is one, with residue field \(\mathbf F_p((t))\) of \(p\)-degree one. Both meet the bound \(4\cdot2+1=9\). The valuation of the prime \((v)\) is a boundary seminorm with \(0<|p|<1\), \(|t|=1\). By line 366 no untilt point of this frame can induce that seminorm.
+Over \(\Lambda=\mathbf Z_p[[t]]\) take the rank-zero frame \(\operatorname{Spec}(\Lambda[v]/(v^9-p))\), with \(\pi=(p)\). The ring is a power series ring in \(t\) over the discrete valuation ring \(\mathbf Z_p[v]/(v^9-p)\) by Eisenstein and finiteness. Thus the frame is faithful and regular with strict normal crossings boundary. It is its own torus window in Definition 8.1, with section \(1\), \(T=(v)\), \(r_0=9\). At the closed point the local dimension is two with perfect residue field. At the generic boundary point it is one, with residue field \(\mathbf F_p((t))\) of \(p\)-degree one. Both meet the bound \(4\cdot2+1=9\). The valuation of the prime \((v)\) is a boundary seminorm with \(0<|p|<1\), \(|t|=1\). By Proposition~4.2 on p.~12 no untilt point of this frame can induce that seminorm.
 ~~~~
 
 **Scope**  
@@ -214,16 +214,16 @@ Used in the resolution argument · lem:c3-mc-representative
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXM2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXM2
 
 ## RES-EX2
 
 **Documented** · false as stated
 
-\\S9.1, p.~63, line 1798, first two stability assertions citing Part 1a Definition 4.10
+\\S9.1, p.~63, first two stability assertions citing Part 1a Definition 4.10.
 
 *Version*  
-Supplied LaTeX transcription, Part 2c, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -234,7 +234,7 @@ Stability requires admissibility and each presentation taking \(L_R\) into \(L_R
 **Correction or proposal**
 
 ~~~~text
-Replace the target in both assertions by coefficients in \(\overline{L_R}\). The printed test is strict stability. See Part 1a Definition 4.10, p.~22 and Theorem 4.17(3), pp.~24--25, Part 2b Corollary 9.2(p3), p.~57 and Part 2c Lemma 9.2, p.~66, line 1899. Proposition 8.12 and minimality of the strictly stable hull stand.
+Replace the target in both assertions by coefficients in \(\overline{L_R}\). The printed test is strict stability. See Part 1a Definition 4.10, p.~22 and Theorem 4.17(3), pp.~24--25, Part 2b Corollary 9.2(p3), p.~57 and Part 2c Lemma 9.2, p.~66. Proposition 8.12 and minimality of the strictly stable hull stand.
 ~~~~
 
 **Evidence**
@@ -249,27 +249,27 @@ Used in the resolution argument · prop:c7-two-tests
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX2
 
 ## RES-EX17
 
-**Documented** · misprint
+**Documented** · notation
 
-\\S9.2, p.~64, line 1823, superseded transcription recorded in correction 017
+\\S9.2, p.~64, the shift of the boundary monomial, where the subscript specifies the logarithmic indices.
 
 *Version*  
-Supplied LaTeX transcription, Part 2c, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
 ~~~~text
-The old transcription read the boundary product as a product of logarithms.
+The word logarithmic could be misread as prescribing a product of logarithms. The product in the paper is indexed by the logarithmic coordinates.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-The log designation restricts the index set \(J\). The substitution \(x_i\mapsto x_i(1+tY_i)\) gives \(b\prod_{i\in J}(1+tY_i)^{\alpha_i}\) as in the corrected transcription. The norm argument stands.
+The log designation restricts the index set \(J\). The substitution \(x_i\mapsto x_i(1+tY_i)\) gives \(b\prod_{i\in J}(1+tY_i)^{\alpha_i}\) with constant term one, as in the paper. The norm argument stands.
 ~~~~
 
 **Evidence**
@@ -284,16 +284,16 @@ Used in the resolution argument · lem:c3-mc-sup
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX17
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX17
 
 ## RES-EX21
 
 **Documented** · missing hypothesis
 
-p.~73, line~2078, before Proposition~9.12
+p.~73, before Proposition~9.12.
 
 *Version*  
-Supplied LaTeX transcription, Part 2c, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -319,4 +319,4 @@ Used in the resolution argument · thm:c3-mc-links
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX21
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX21

@@ -10,10 +10,10 @@ Anonymous resolution author
 
 **Documented** · missing hypothesis
 
-\\S3.1, p.~8, line 289 and \\S3.3, pp.~10--11, lines 351--358
+\\S3.1, p.~8 and \\S3.3, pp.~10--11.
 
 *Version*  
-Supplied LaTeX transcription, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -39,16 +39,16 @@ Used in the resolution argument · prop:c5-fol-chart-model
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX14
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX14
 
 ## RES-EXF3
 
 **Documented** · gap in a proof
 
-\\S3.3, proof of Theorem~3.1, p.~11, line 370
+\\S3.3, proof of Theorem~3.1, p.~11.
 
 *Version*  
-Supplied LaTeX transcription, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -74,16 +74,16 @@ Used in the resolution argument · thm:c5-fol-place
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXF3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXF3
 
 ## RES-FOL1
 
 **Documented** · gap in a proof
 
-\\S4.2, pp.~13--14, endpoint in the definition of a level and the lift after the coprime factorization on p.~14; transcription lines~440--446.
+\\S4.2, pp.~13--14, endpoint in the definition of a level and the lift after the coprime factorization on p.~14.
 
 *Version*  
-Original exposition, 8 December 2026. \\url{https://www.math.ias.edu/~bhatt/resolutions/res-foliations-2026-12-08.pdf}.
+8 December 2026
 
 **Reading or claim**
 
@@ -109,16 +109,16 @@ Used in the resolution argument · thm:c5-fol-split
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FOL1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FOL1
 
 ## RES-EXF1
 
 **Documented** · missing hypothesis
 
-\\S7.4, proof of Theorem~7.4, p.~32, lines 871 and 877
+\\S7.4, proof of Theorem~7.4, p.~32.
 
 *Version*  
-Supplied LaTeX transcription, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -144,16 +144,16 @@ Used in the resolution argument · thm:c5-dense-curve
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXF1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXF1
 
 ## RES-EXF2
 
 **Documented** · gap in a proof
 
-\\S7.4, proof of Theorem~7.4, pp.~32--33, lines 883, 895, 897
+\\S7.4, proof of Theorem~7.4, pp.~32--33.
 
 *Version*  
-Supplied LaTeX transcription, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -179,4 +179,4 @@ Used in the resolution argument · lem:c5-fol-real
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXF2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXF2

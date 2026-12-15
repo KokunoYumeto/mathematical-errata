@@ -27,4 +27,4 @@ The following observations concern arXiv:1707.09712v2 only. The published versio
 (3) p. 2 L103, p. 3 L134-138, and Sec. 5 L655-659 claim unconditionally that j_p*(tau_{Q_d}) generates the Hilbert class field and the class product is its minimal polynomial; fails whenever p|d with nonprincipal ramified prime p_p, e.g. p=2, -d=-20 where w_2(tau_{[2,2,3]}) = [[1,0],[2,1]]*tau_{[6,2,1]} in Gamma_0(2) forces j_2*(tau_{[2,2,3]})=j_2*(tau_{[6,2,1]})=-1152 in Q (companion norm -1128) and class product (X+1152)^2 (also p=7, -d=-35 giving -21 in Q); repair: add p nmid d or note the Enge-Sutherland index-2 subfield / square product when p|d and [p_p]!=1.
 ~~~~
 
-[Source](../../SOURCES.md#src-2fca5dc20e4167) · ERR-36 · [Original passage or record](https://arxiv.org/abs/1707.09712v2)
+[Source](../../SOURCES.md#src-541305553f18f6) · ERR-36 · [Original passage or record](https://arxiv.org/abs/1707.09712v2)

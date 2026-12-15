@@ -42,4 +42,4 @@ Used in the resolution argument · lem:c3-d06-finite
 Alexander Ostrowski (1934), p. 283 n. 7. Peter Roquette also discusses this correction in History of Valuation Theory, Part I, \S2.2.2, pp. 11–12, n. 17. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.
 ~~~~
 
-[Source](../../SOURCES.md#src-57ce984312b429) · OST17
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · OST17

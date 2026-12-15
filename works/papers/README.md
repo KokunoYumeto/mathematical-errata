@@ -35,10 +35,12 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Gross-Zagier Type CM Value Formulas on $X\_{0}^{\*}(p)$](gross-zagier-type-cm-value-formulas-on-x-0-p-bca9f8c.md) | D. Ye | [1](gross-zagier-type-cm-value-formulas-on-x-0-p-bca9f8c.md) |
 | [Hexagon 2611.01016](hexagon-2611-01016-0a6ae78.md) | M. Hua | [1](hexagon-2611-01016-0a6ae78.md) |
 | [Homotopy limits of complexes](homotopy-limits-of-complexes-0638408.md) | Leovigildo Alonso Tarrío, Raúl Alvite Pazó and Ana Jeremías López | [1](homotopy-limits-of-complexes-0638408.md) |
+| [Integral Closure of Ideals, Rings, and Modules](integral-closure-of-ideals-rings-and-modules-6aaf6cd.md) | I. Swanson, C. Huneke | [1](integral-closure-of-ideals-rings-and-modules-6aaf6cd.md) |
 | [Irreducibility and Deterministic r-th Root Finding over Finite Fields](irreducibility-and-deterministic-r-th-root-fi-36b7d51.md) | V. Bhargava, G. Ivanyos, R. Mittal, N. Saxena | [1](irreducibility-and-deterministic-r-th-root-fi-36b7d51.md) |
 | [Isogenies of certain abelian varieties over finite fields with p-ranks zero](isogenies-of-certain-abelian-varieties-over-f-71908a4.md) | S. Thakur | [1](isogenies-of-certain-abelian-varieties-over-f-71908a4.md) |
 | [Localizations of integer-valued polynomials and of their Picard group](localizations-of-integer-valued-polynomials-a-c314ef0.md) | D. Spirito | [1](localizations-of-integer-valued-polynomials-a-c314ef0.md) |
 | [Maps with finitely many critical points into high dimensional manifolds](maps-with-finitely-many-critical-points-into-0eb30b5.md) | L. Funar | [1](maps-with-finitely-many-critical-points-into-0eb30b5.md) |
+| [Maximally complete fields](maximally-complete-fields-7edbd20.md) | B. Poonen | [1](maximally-complete-fields-7edbd20.md) |
 | [McMullen · Bergman norm](mcmullen-bergman-norm-70d43c9.md) | McMullen | [1](mcmullen-bergman-norm-70d43c9.md) |
 | [Model Theory of Valued Fields](model-theory-of-valued-fields-73480f5.md) | D. Marker | [1](model-theory-of-valued-fields-73480f5.md) |
 | [Modules over Dedekind rings and valuation rings](modules-over-dedekind-rings-and-valuation-rin-4d79ea0.md) | Irving Kaplansky | [1](modules-over-dedekind-rings-and-valuation-rin-4d79ea0.md) |

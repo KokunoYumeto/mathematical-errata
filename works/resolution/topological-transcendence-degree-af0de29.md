@@ -4,7 +4,7 @@ Michael Temkin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+7 documented
 
 ## RES-TM3
 
@@ -39,7 +39,7 @@ Used in the resolution argument · prop:research-endpoint-translation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · TM3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TM3
 
 ## RES-TM7
 
@@ -74,7 +74,112 @@ Used in the resolution argument · prop:research-endpoint-translation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · TM7
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TM7
+
+## RES-SL12
+
+**Documented** · misprint
+
+Lemma~4.1.8(ii), p.~9, middle of the proof.
+
+*Version*  
+arXiv:1610.09162v2, 30 March 2018
+
+**Reading or claim**
+
+~~~~text
+The object tested for membership in the closed span of \(\widehat d_{F/K}(T)\) is \(x\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Test \(\widehat d_{F/K}(x)\). Its image in \(\widehat\Omega_{L/K}\) lies outside the closed \(L\)-span of the other differentials under indexed independence.
+~~~~
+
+**Evidence**
+
+~~~~text
+The element \(x\) belongs to \(F\), whereas the span lies in \(\widehat\Omega_{F/K}\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c3-d06-thin
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SL12
+
+## RES-SL11
+
+**Documented** · misprint
+
+Lemma~4.1.8(iii), p.~9, numerical consequence and continuation of the proof on p.~10.
+
+*Version*  
+arXiv:1610.09162v2, 30 March 2018
+
+**Reading or claim**
+
+~~~~text
+The cardinal inequality compares \(\operatorname{Top.tr.deg}(K/k)\) with \(\operatorname{Top.dim}_K(\widehat\Omega_{L/K})\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(\operatorname{Top.tr.deg}(L/K)\ge\operatorname{Top.dim}_L(\widehat\Omega_{L/K})\). This follows from (iii) by taking a generating set of smallest cardinality.
+~~~~
+
+**Evidence**
+
+~~~~text
+There is no specified \(k\) in this lemma. The generating family is in \(L\) over \(K\), and spans densely over \(L\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c3-d06-thin
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SL11
+
+## RES-SL13
+
+**Documented** · misprint
+
+Remark~2.1.7, p.~5, first line.
+
+*Version*  
+arXiv:1610.09162v2, 30 March 2018
+
+**Reading or claim**
+
+~~~~text
+The introductory question uses \emph{wether}.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read \emph{whether}.
+~~~~
+
+**Evidence**
+
+~~~~text
+The conjunction introduces an indirect question.
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c3-d06-thin
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SL13
 
 ## RES-TM1
 
@@ -109,7 +214,7 @@ Used in the resolution argument · prop:research-endpoint-translation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · TM1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TM1
 
 ## RES-TM2
 
@@ -144,4 +249,4 @@ Used in the resolution argument · prop:research-endpoint-translation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · TM2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TM2

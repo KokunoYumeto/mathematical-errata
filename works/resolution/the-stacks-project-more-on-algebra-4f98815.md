@@ -39,7 +39,7 @@ Used in the resolution argument · prop:c6-unfolded-obstruction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG14
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG14
 
 ## RES-STG13
 
@@ -74,4 +74,4 @@ Used in the resolution argument · prop:c6-unfolded-obstruction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG13
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG13

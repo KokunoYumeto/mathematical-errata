@@ -24,7 +24,7 @@ For the integral algebra filtration by pole order, \(\dim_K A_r/r^n\) tends to t
 **Correction or proposal**
 
 ~~~~text
-The limit is \(m/n!\). Use the integral basis over the fraction field for a shifted lower bound and the trace calculation in the chapter for the upper bound. Bosch, Güntzer and Remmert, Non-Archimedean Analysis, Section 5.3.3, Lemma 4, pp. 216–218, already give the factorial. The stability comparison cancels this common factor.
+The limit is \(m/n!\). Use the integral basis over the fraction field for a shifted lower bound and the trace calculation in the chapter for the upper bound. Bosch, Güntzer and Remmert, Non-Archimedean Analysis, Section 5.3.3, Lemma 4, pp. 216--218, already give the factorial. The stability comparison cancels this common factor.
 ~~~~
 
 **Evidence**
@@ -39,7 +39,7 @@ Used in the resolution argument · PFF-IMMEDIATE
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · LG1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · LG1
 
 ## RES-LG2
 
@@ -74,4 +74,4 @@ Used in the resolution argument · PFF-IMMEDIATE
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · LG2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · LG2

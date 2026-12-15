@@ -4,7 +4,7 @@ Daniel Hoffmann and Piotr Kowalski
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+6 documented
 
 ## RES-HK2
 
@@ -39,7 +39,77 @@ Used in the resolution argument · thm:c3-formal-curve
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HK2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HK2
+
+## RES-HKJ1
+
+**Documented** · misprint
+
+Page~4 just before Lemma~2.6.
+
+*Version*  
+arXiv:1212.5788v3, 30 April 2014, doi:10.1016/j.jpaa.2014.05.024
+
+**Reading or claim**
+
+~~~~text
+The parenthetical explanation of the direction of morphisms ends in an unresolved section reference.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Delete that pointer and specify the complete coordinate Hopf algebras \(k[[X]]\), with continuous morphisms. Pullback substitutes the series for the coordinate.
+~~~~
+
+**Evidence**
+
+~~~~text
+The section pointer in the preprint has two question marks in place of its number. The substitution of variables in the lemma determines the direction of the morphism.
+~~~~
+
+**Scope**  
+Used in the resolution argument · thm:c806-theta-metric
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HKJ1
+
+## RES-HKJ2
+
+**Documented** · misprint
+
+Page~5, first paragraph following the display defining the truncated substitution, compared with Definitions~2.1 and~2.8.
+
+*Version*  
+arXiv:1212.5788v3, 30 April 2014, doi:10.1016/j.jpaa.2014.05.024
+
+**Reading or claim**
+
+~~~~text
+The second equivalence calls the finite input an HS-derivation over \(k\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read an \(m\)-truncated HS-derivation over \(k\). The product identities are exactly the coefficients below \(p^m\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The maps are indexed by \(0\le n<p^m\) only. Definition~2.1 uses every nonnegative index and Definition~2.8 is the finite version.
+~~~~
+
+**Scope**  
+Used in the resolution argument · thm:c806-theta-metric
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HKJ2
 
 ## RES-HK1
 
@@ -74,7 +144,7 @@ Used in the resolution argument · lem:c3-formal-kernel
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HK1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HK1
 
 ## RES-HK4
 
@@ -109,7 +179,7 @@ Used in the resolution argument · thm:c3-formal-curve
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HK4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HK4
 
 ## RES-HK3
 
@@ -144,4 +214,4 @@ Used in the resolution argument · lem:outer-toric-coefficients
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HK3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HK3

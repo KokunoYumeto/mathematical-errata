@@ -39,7 +39,7 @@ Used in the resolution argument · lem:c3-action-approximation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · BAH1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · BAH1
 
 ## RES-BAH4
 
@@ -74,7 +74,7 @@ Used in the resolution argument · lem:c3-action-approximation
 **Attribution**  
 Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · BAH4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · BAH4
 
 ## RES-BAH2
 
@@ -109,7 +109,7 @@ Used in the resolution argument · lem:c3-action-approximation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · BAH2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · BAH2
 
 ## RES-BAH3
 
@@ -144,4 +144,4 @@ Used in the resolution argument · lem:c3-action-approximation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort, Anthropic Claude Opus 5.5 at effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · BAH3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · BAH3

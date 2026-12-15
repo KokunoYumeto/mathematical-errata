@@ -39,4 +39,4 @@ Used in the resolution argument · PFF-SIMPLE-RADICIAL-FIBRATION
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · ST1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · ST1

@@ -10,7 +10,7 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode), reconstruction of the anonymous formal de
 
 **Documented** · missing hypothesis
 
-Proposition on tight axes for every extending formal flow. Previous text of \\path{07\_charts.tex}, statement and second proof paragraph. Compare \\path{StableChartRefinement/PushedToricRefinement.lean}, lines 159--169.
+Proposition~\\ref{prop:outer-tight-ring} on tight axes for every extending formal flow. Compare the fixed variables in the formal definition, \\path{StableChartRefinement/PushedToricRefinement.lean}, lines 159--169 of the \\href{https://www.math.ias.edu/~bhatt/resolutions/index.html}{Lean development}.
 
 *Version*  
 Resolution of singularities · earlier draft, 12 December 2026
@@ -18,7 +18,7 @@ Resolution of singularities · earlier draft, 12 December 2026
 **Reading or claim**
 
 ~~~~text
-The former statement required the new stable family to agree on the old sharp field. It required each tested formal extension to fix \(v\), but omitted this requirement on the family itself. It concluded integrality of the scaled coefficients and the unit alternative below cap.
+Can one require only that the new stable family agree on the old sharp field and that every tested formal extension fix \(v\)? Without requiring the family itself to fix \(v\), integrality of the scaled coefficients and the unit alternative below the cap do not follow.
 ~~~~
 
 **Correction or proposal**
@@ -39,4 +39,4 @@ Used in the resolution argument · prop:outer-tight-ring
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FR1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FR1

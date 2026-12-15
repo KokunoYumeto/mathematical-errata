@@ -39,7 +39,7 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA9
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA9
 
 ## RES-CA11
 
@@ -74,7 +74,7 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA11
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA11
 
 ## RES-CA10
 
@@ -109,7 +109,7 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA10
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA10
 
 ## RES-CA13
 
@@ -144,7 +144,7 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA13
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA13
 
 ## RES-CA6
 
@@ -179,7 +179,7 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA6
 
 ## RES-CA4
 
@@ -214,7 +214,7 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA4
 
 ## RES-CA12
 
@@ -249,7 +249,7 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA12
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA12
 
 ## RES-CA3
 
@@ -284,7 +284,7 @@ Used in the resolution argument · cor:c6-frobenius
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA3
 
 ## RES-CA1
 
@@ -319,7 +319,7 @@ Used in the resolution argument · cor:c6-frobenius
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA1
 
 ## RES-CA5
 
@@ -354,7 +354,7 @@ Used in the resolution argument · cor:c6-frobenius
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA5
 
 ## RES-CA2
 
@@ -389,7 +389,7 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA2
 
 ## RES-CA8
 
@@ -424,7 +424,7 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA8
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA8
 
 ## RES-CA7
 
@@ -459,4 +459,4 @@ Used in the resolution argument · cor:c6-local-discrepancy
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CA7
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CA7

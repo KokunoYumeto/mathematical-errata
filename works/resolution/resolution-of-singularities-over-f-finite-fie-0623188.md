@@ -4,16 +4,16 @@ Anonymous resolution author
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 documented
+9 documented
 
 ## RES-EX6
 
 **Documented** · gap in a proof
 
-Definition 8.1(5), p.~44 and Theorem 1.6, Step 5, p.~51, lines 1370, 1541, 1545, 1547
+Definition 8.1(5), p.~44 and Theorem 1.6, Step 5, p.~51.
 
 *Version*  
-Supplied LaTeX transcription, Part 2b, 7 December 2026 revision
+7 December 2026
 
 **Reading or claim**
 
@@ -39,16 +39,16 @@ Used in the resolution argument · thm:c5-hf-field
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX6
 
 ## RES-FFB1
 
 **Documented** · missing hypothesis
 
-Lemma~14.15, p.~96, final passage from boundary-adic to maximal-ideal-adic convergence. See Definition~14.1(c),(d), p.~84, and transcription lines~2786--2790.
+Lemma~14.15, p.~96, final passage from boundary-adic to maximal-ideal-adic convergence. See Definition~14.1(c),(d), p.~84.
 
 *Version*  
-Original exposition, 7 December 2026. \\url{https://www.math.ias.edu/~bhatt/resolutions/res-F-finite-2026-12-07.pdf}.
+7 December 2026
 
 **Reading or claim**
 
@@ -74,16 +74,51 @@ Used in the resolution argument · thm:c5-hf-field
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FFB1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FFB1
+
+## RES-EXA1
+
+**Documented** · scope of the assertion
+
+\\S1.5, p.~5, and Example~2.12(E1), p.~13. Distinguish the ambient affine line from its prescribed divisor.
+
+*Version*  
+7 December 2026
+
+**Reading or claim**
+
+~~~~text
+On the affine line over \(k=\mathbf F_p(s)\), the closed point \(P=V(x^p-s)\) has inseparable residue field. It would be incorrect to infer that no \'etale map to a monoid algebra over \(k\) exists near it.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The restriction concerns the prescribed divisor or relative residue coordinates. For the empty boundary use the absolute parameter \(s-x^p\) and the residual \(p\)-basis \(\bar x\), as in Example~2.12(E1). The other example on p.~13 gives a regular curve that fails to be smooth over \(k\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The identity of \(\operatorname{Spec}k[x]=\operatorname{Spec}k[\mathbf N]\) is an \'etale map on the whole line. The line is smooth over \(k\) at \(P\). The residue scheme \(\operatorname{Spec}k(s^{1/p})\) is inseparable over \(k\) and is not smooth. An \'etale map identifying \(P\) with the pullback of a smooth coordinate divisor would make \(P\) smooth over \(k\) by base change and composition.
+~~~~
+
+**Scope**  
+Used in the resolution argument · thm:c3-pff
+
+**Attribution**  
+The anonymous 7 December revision already makes the distinction. Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra.
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXA1
 
 ## RES-EX28
 
 **Documented** · misprint
 
-\\S14.2, Definition~14.5, pp.~86--87, lines 2543--2552. Compare \\S14.4, Proposition~14.14, (q3)--(q5), p.~95, lines 2755--2757.
+\\S14.2, Definition~14.5, pp.~86--87. Compare \\S14.4, Proposition~14.14, (q3)--(q5), p.~95.
 
 *Version*  
-Supplied LaTeX transcription, Part 2b, 7 December 2026
+7 December 2026
 
 **Reading or claim**
 
@@ -109,16 +144,16 @@ Used in the resolution argument · prop:ffa-exchange
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX28
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX28
 
 ## RES-EX19
 
 **Documented** · gap in a proof
 
-\\S14.4, Proposition 14.14, p.~96, lines 2775--2777, suggestion before (A)
+\\S14.4, Proposition 14.14, p.~96, suggestion before (A).
 
 *Version*  
-Supplied LaTeX transcription, Part 2b, 7 December 2026 revision
+7 December 2026
 
 **Reading or claim**
 
@@ -144,16 +179,16 @@ Used in the resolution argument · thm:prop14-14-A
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX19
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX19
 
 ## RES-EX18
 
 **Documented** · gap in a proof
 
-\\S14.4, Proposition 14.14, pp.~94--95, lines 2746, 2753, 2759, 2763
+\\S14.4, Proposition 14.14, pp.~94--95.
 
 *Version*  
-Supplied LaTeX transcription, Part 2b, 7 December 2026 revision
+7 December 2026
 
 **Reading or claim**
 
@@ -179,16 +214,16 @@ Used in the resolution argument · lem:max-ideal-div-z
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX18
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX18
 
 ## RES-EX20
 
 **Documented** · false as stated
 
-\\S14.4, Theorem 14.8(iii), p.~89, line 2633
+\\S14.4, Theorem 14.8(iii), p.~89.
 
 *Version*  
-Supplied LaTeX transcription, Part 2b, 7 December 2026 revision
+7 December 2026
 
 **Reading or claim**
 
@@ -214,16 +249,16 @@ Used in the resolution argument · prop:c2-rouche
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX20
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX20
 
 ## RES-EX15
 
 **Documented** · missing hypothesis
 
-\\S2.1, Lemma 2.2(b), pp.~8--9, lines 225--241
+\\S2.1, Lemma 2.2(b), pp.~8--9.
 
 *Version*  
-Supplied LaTeX transcription, Part 2b, 7 December 2026 revision
+7 December 2026
 
 **Reading or claim**
 
@@ -249,16 +284,16 @@ Used in the resolution argument · thm:c2-full-chart-steps
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX15
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX15
 
 ## RES-EXB1
 
 **Documented** · false as stated
 
-\\S7.3, paragraph following Definition 7.4, p.~38, line 1227. Compare lines 1210--1225 and Part 1a, Definition 12.4(1), p.~98, line 3063
+\\S7.3, paragraph following Definition~7.4, p.~38. Compare the definitions immediately above it and Part~1a, Definition~12.4(1), p.~98.
 
 *Version*  
-Supplied LaTeX transcription, Part 2b, 7 December 2026
+7 December 2026
 
 **Reading or claim**
 
@@ -284,4 +319,4 @@ Used in the resolution argument · lem:c3-ordinary-contraction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXB1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXB1

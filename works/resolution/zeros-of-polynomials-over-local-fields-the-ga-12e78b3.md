@@ -42,4 +42,4 @@ Used in the resolution argument · lem:c3-near-perfect
 Sudesh K. Khanduja, \emph{A note on a result of J. Ax}, J. Algebra 140 (1991), 360--361, as credited by Kuhlmann on p.~12. The displayed version follows Kuhlmann. Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 ~~~~
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AX1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AX1

@@ -10,10 +10,10 @@ Anonymous resolution author
 
 **Documented** · false as stated
 
-\\S1.5(c), p.~5 and \\S6.5 after Proposition 6.14, p.~25, lines 173, 834 then 184, 850
+\\S1.5(c), p.~5 and \\S6.5 after Proposition 6.14, p.~25.
 
 *Version*  
-Supplied LaTeX transcription, 6 and 7 December 2026
+7 December 2026
 
 **Reading or claim**
 
@@ -39,16 +39,16 @@ Used in the resolution argument · thm:c5-hf-global
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX3
 
 ## RES-EX11
 
 **Documented** · missing hypothesis
 
-\\S4.2, proof of Proposition 4.5, p.~15, line 525, descent of the family
+\\S4.2, proof of Proposition 4.5, p.~15, descent of the family.
 
 *Version*  
-Supplied LaTeX transcription, 7 December 2026
+7 December 2026
 
 **Reading or claim**
 
@@ -74,16 +74,16 @@ Used in the resolution argument · thm:c5-hf-global
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX11
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX11
 
 ## RES-EX10
 
 **Documented** · false as stated
 
-\\S6.1, Remark 6.4, p.~20, line 681
+\\S6.1, Remark 6.4, p.~20.
 
 *Version*  
-Supplied LaTeX transcription, 7 December 2026
+7 December 2026
 
 **Reading or claim**
 
@@ -109,4 +109,4 @@ Used in the resolution argument · thm:c5-hf-global
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX10
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX10

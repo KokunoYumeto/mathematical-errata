@@ -21,4 +21,4 @@ arXiv:2411.01509v6 (revised 6 Jan 2026; 44 pp.)
 Explicit Montel/Liouville refutation of normality inference after eq. (122) + shrinking-domain counterexample to Lemma 16 (Theorem 8 conclusion not refuted).
 ~~~~
 
-[Source](../../SOURCES.md#src-2fca5dc20e4167) · ERR-05 · [Original passage or record](https://arxiv.org/abs/2411.01509v6)
+[Source](../../SOURCES.md#src-541305553f18f6) · ERR-05 · [Original passage or record](https://arxiv.org/abs/2411.01509v6)

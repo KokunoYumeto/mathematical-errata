@@ -10,10 +10,10 @@ The Stacks Project Authors
 
 **Documented** · misprint
 
-Lemma~31.33.6, Tag \\texttt{0BFL}, last proof paragraph. Tag \\texttt{01OF}, HTML line 277. In \\texttt{divisors.tex} lines 8569--8572 compare the label on line 8358 and the correct external references on lines 8420 and 8502.
+Lemma~31.33.6 (Tag \\texttt{0BFL}), final paragraph of the proof. Compare Algebra, \\S10.70 on blowup algebras (Tag \\texttt{052P}).
 
 *Version*  
-HTML checked 12 December 2026 and corresponding source text
+The Stacks Project, 12 December 2026.
 
 **Reading or claim**
 
@@ -30,7 +30,7 @@ Use the paragraph after Algebra, Definition~10.70.1 and write \(\operatorname{Sp
 **Evidence**
 
 ~~~~text
-The printed link to Tag \texttt{01OG} gives the scheme definition by relative projective spectrum. The reference in the source omits the prefix \texttt{algebra-}. The fraction rule is the paragraph after Algebra, Definition~10.70.1, Tag \texttt{052P}, HTML line 183. Equality of representatives gives \(a^k(a^m f-a^n g)=0\). Substitution and cancellation of the nonzerodivisor \(a\) in the local ring yield \(\psi(f)=\psi(g)\). Only \(x^\prime\) is introduced. Both slips are already present in the source.
+The printed link to \href{https://stacks.math.columbia.edu/tag/01OG}{Tag \texttt{01OG}} gives the scheme definition by relative projective spectrum. The reference in the source omits the prefix \texttt{algebra-}. The fraction rule is the paragraph after Algebra, Definition~10.70.1 in \href{https://stacks.math.columbia.edu/tag/052P}{Tag \texttt{052P}}. Equality of representatives gives \(a^k(a^m f-a^n g)=0\). Substitution and cancellation of the nonzerodivisor \(a\) in the local ring yield \(\psi(f)=\psi(g)\). Only \(x^\prime\) is introduced. Both slips are already present in the source.
 ~~~~
 
 **Scope**  
@@ -39,4 +39,4 @@ Used in the resolution argument · lem:c3-mc-product-model
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STG10
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STG10

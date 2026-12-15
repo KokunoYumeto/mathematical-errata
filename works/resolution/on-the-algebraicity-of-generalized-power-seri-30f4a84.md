@@ -42,7 +42,7 @@ Used in the resolution argument · prop:c3-ked-coefficients
 The two-root example is F.-V. Kuhlmann, arXiv:1812.01836v1, Example 2.2, pp.~4--5, crediting Fran\c{c}oise Delon on p.~2. Its application here is by Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 ~~~~
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KD3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KD3
 
 ## RES-KD1
 
@@ -77,7 +77,7 @@ Used in the resolution argument · prop:c3-pf-critical
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KD1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KD1
 
 ## RES-KD2
 
@@ -115,4 +115,4 @@ Used in the resolution argument · ex:c3-ked-fields
 The two-root example is F.-V. Kuhlmann, arXiv:1812.01836v1, Example 2.2, pp.~4--5, crediting Fran\c{c}oise Delon on p.~2. Its application here is by Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 ~~~~
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KD2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KD2

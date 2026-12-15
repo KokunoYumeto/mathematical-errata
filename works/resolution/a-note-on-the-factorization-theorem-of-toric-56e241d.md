@@ -39,7 +39,7 @@ Used in the resolution argument · thm:c2-j04-codefinite
 **Attribution**  
 Matsuki’s erratum, which credits Laurent Bonavero collectively for most miscellaneous corrections Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AM1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AM1
 
 **External comparison**  
 [Author’s errata](https://arxiv.org/pdf/math/0006038v1#page=2) · Matsuki’s item 3 corrects the common-sign condition in Definition 5.3.
@@ -68,7 +68,7 @@ This defeats the algorithm of Section 7. It does not disprove existence by a dif
 **Evidence**
 
 ~~~~text
-In Karu’s example subdivide the cone on \(v_1,v_2,v_3\) successively at \(v_1+v_2,v_2+v_3,v_1+v_2+v_3\). The four maximal cones point up. After the two top subdivisions the positive ray projects to \(a+b+c\), where the negatives project to \(a=v_1+v_2,\ b=v_2+v_3,\ c=v_3\). Subdivide the faces on \(a,b\) and \(a,c\). Keeping the ray on \(a\) at each step gives the projected circuit \(a+b+c,\ a,\ a+b,\ a+c\). The sum of the first two equals the sum of the last two. Since \(a,b,c\) are independent this is its unique relation up to scale. It has two positive rays.
+In Karu's example subdivide the cone on \(v_1,v_2,v_3\) successively at \(v_1+v_2,v_2+v_3,v_1+v_2+v_3\). The four maximal cones point up. After the two top subdivisions the positive ray projects to \(a+b+c\), where the negatives project to \(a=v_1+v_2,\ b=v_2+v_3,\ c=v_3\). Subdivide the faces on \(a,b\) and \(a,c\). Keeping the ray on \(a\) at each step gives the projected circuit \(a+b+c,\ a,\ a+b,\ a+c\). The sum of the first two equals the sum of the last two. Since \(a,b,c\) are independent this is its unique relation up to scale. It has two positive rays.
 ~~~~
 
 **Scope**  
@@ -77,7 +77,7 @@ Used in the resolution argument · thm:c2-j04-preservation
 **Attribution**  
 Kalle Karu as credited in Matsuki’s erratum Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AM2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AM2
 
 **External comparison**  
 [Author’s errata](https://arxiv.org/pdf/math/0006038v1#page=1) · Item 1 credits Kalle Karu with finding the failure of the strong factorization algorithm. The obstruction is specific to that construction.
@@ -115,7 +115,7 @@ Used in the resolution argument · lem:c2-j04-profile-rigidity
 **Attribution**  
 Recorded in the prior monograph Appendix B and the circuit calculation following the profile rigidity lemma. The prior Appendix records Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort. Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AMR5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AMR5
 
 **External comparison**  
 [Different issue](https://arxiv.org/pdf/math/0006038v1) · The local example concerns a subcase in Proposition 5.9. The three items in Matsuki’s erratum address other passages.
@@ -153,7 +153,7 @@ Used in the resolution argument · lem:c2-j04-profile-rigidity
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AMR4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AMR4
 
 **External comparison**  
 [Different issue](https://arxiv.org/pdf/math/0006038v1) · The local example concerns a subcase in Proposition 5.9. The three items in Matsuki’s erratum address other passages.
@@ -191,7 +191,7 @@ Used in the resolution argument · lem:c2-j04-profile-rigidity
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AMR3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AMR3
 
 **External comparison**  
 [Different issue](https://arxiv.org/pdf/math/0006038v1) · The local example concerns a subcase in Proposition 5.9. The three items in Matsuki’s erratum address other passages.

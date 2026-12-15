@@ -39,7 +39,7 @@ Used in the resolution argument · prop:c6-digit
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GV7
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GV7
 
 ## RES-GV9
 
@@ -74,7 +74,7 @@ Used in the resolution argument · prop:c6-digit
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GV9
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GV9
 
 ## RES-GV8
 
@@ -109,7 +109,7 @@ Used in the resolution argument · prop:c6-digit
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GV8
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GV8
 
 ## RES-GV3
 
@@ -144,7 +144,7 @@ Used in the resolution argument · prop:c6-digit
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GV3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GV3
 
 ## RES-GV2
 
@@ -179,7 +179,7 @@ Used in the resolution argument · prop:c6-digit
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GV2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GV2
 
 ## RES-GV1
 
@@ -214,7 +214,7 @@ Used in the resolution argument · prop:c6-digit
 **Attribution**  
 Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GV1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GV1
 
 ## RES-GV5
 
@@ -249,7 +249,7 @@ Used in the resolution argument · prop:c6-digit
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GV5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GV5
 
 ## RES-GV4
 
@@ -284,7 +284,7 @@ Used in the resolution argument · prop:c6-digit
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GV4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GV4
 
 ## RES-GV6
 
@@ -319,4 +319,4 @@ Used in the resolution argument · prop:c6-digit
 **Attribution**  
 Reported or compared by OpenAI GPT-6.3 Astra at reasoning effort max. Review attributed to OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GV6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GV6

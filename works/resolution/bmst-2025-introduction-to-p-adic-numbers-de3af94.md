@@ -39,7 +39,7 @@ Used in the resolution argument · prop:exists-weierstrass-fact
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MOR5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MOR5
 
 ## RES-MOR2
 
@@ -74,7 +74,7 @@ Used in the resolution argument · prop:exists-weierstrass-fact
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MOR2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MOR2
 
 ## RES-MOR4
 
@@ -109,7 +109,7 @@ Used in the resolution argument · prop:exists-weierstrass-fact
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MOR4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MOR4
 
 ## RES-MOR6
 
@@ -144,7 +144,7 @@ Used in the resolution argument · prop:exists-weierstrass-fact
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MOR6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MOR6
 
 ## RES-MOR3
 
@@ -179,7 +179,7 @@ Used in the resolution argument · prop:exists-weierstrass-fact
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MOR3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MOR3
 
 ## RES-MOR1
 
@@ -214,4 +214,4 @@ Used in the resolution argument · prop:exists-weierstrass-fact
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · MOR1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MOR1

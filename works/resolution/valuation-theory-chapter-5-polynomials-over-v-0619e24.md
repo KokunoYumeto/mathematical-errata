@@ -39,7 +39,7 @@ Used in the resolution argument · lem:hahn-residue-gauss
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT9
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT9
 
 ## RES-FKT10
 
@@ -74,7 +74,7 @@ Used in the resolution argument · thm:c7-gauss-values
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT10
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT10
 
 ## RES-FKT17
 
@@ -109,7 +109,7 @@ Used in the resolution argument · lem:ffa-hasse
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT17
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT17
 
 ## RES-FKT18
 
@@ -144,7 +144,7 @@ Used in the resolution argument · lem:ffa-hasse
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT18
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT18
 
 ## RES-FKT19
 
@@ -179,4 +179,4 @@ Used in the resolution argument · lem:ffa-hasse
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT19
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT19

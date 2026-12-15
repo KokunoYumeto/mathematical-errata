@@ -21,4 +21,4 @@ arXiv:2610.14257v1 (Oct 2026; 15 pp.)
 Verified 4 concrete errors + 7,042-interval rational certificate on brand-new Oct 2026 preprint (residue constants preserved after repair).
 ~~~~
 
-[Source](../../SOURCES.md#src-2fca5dc20e4167) · ERR-10 · [Original passage or record](https://arxiv.org/abs/2610.14257v1)
+[Source](../../SOURCES.md#src-541305553f18f6) · ERR-10 · [Original passage or record](https://arxiv.org/abs/2610.14257v1)

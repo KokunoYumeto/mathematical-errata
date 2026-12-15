@@ -39,7 +39,7 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP10
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP10
 
 ## RES-NNP8
 
@@ -74,7 +74,7 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP8
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP8
 
 ## RES-NNP9
 
@@ -109,7 +109,7 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP9
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP9
 
 ## RES-NNP2
 
@@ -144,7 +144,7 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP2
 
 ## RES-NNP1
 
@@ -179,7 +179,7 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP1
 
 ## RES-NNP4
 
@@ -214,7 +214,7 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP4
 
 ## RES-NNP6
 
@@ -249,7 +249,7 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP6
 
 ## RES-NNP7
 
@@ -284,7 +284,7 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP7
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP7
 
 ## RES-NNP5
 
@@ -319,7 +319,7 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP5
 
 ## RES-NNP3
 
@@ -354,4 +354,4 @@ Used in the resolution argument · lem:c7-disc-degree
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · NNP3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · NNP3

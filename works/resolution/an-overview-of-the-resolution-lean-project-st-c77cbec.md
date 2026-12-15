@@ -4,16 +4,121 @@ Anonymous resolution author
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+10 documented
+
+## RES-OBK1
+
+**Documented** · false as stated
+
+\\S10.3, p.~83. Compare the definition on p.~74.
+
+*Version*  
+7 December 2026
+
+**Reading or claim**
+
+~~~~text
+The coefficient-transfer step asserts that every member of a stable ideal has all its flow coefficients in that same ideal.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+First pass to the integral closure, which is strictly stable and has the same normalized blowup. Then transfer coefficients and check sections on every chart transition. This is the order in Part~1a, Definition~4.10 and Theorem~4.17(1), and in the use of the formal presentation theorem in TorusReduction, lines 220--253 and 290--299.
+~~~~
+
+**Evidence**
+
+~~~~text
+Over \(\mathbf F_3\) take \(X=\mathbf A^3_{x,y,t}\), \(T=t\), \(\mathrm{GL}_2\) acting on the column \((x,y)\), the first extra torus scaling \(t\), the other acting trivially, and no translations. Use one chart with \(h=1\). The admissible ideal \(I=(x^2,y^2,t^2)\) is torus invariant and its integral closure \((x,y,t)^2\) is preserved by the flows. Each mixed product has square in \(I^2\), and lowest degree gives the reverse inclusion. Its normalized blowup is the blowup of the origin with simple crossings boundary. The shear \(x\mapsto x+yX\) gives coefficient \(2xy\notin I\) at the origin.
+~~~~
+
+**Scope**  
+Used in the resolution argument · thm:c3-block-equivariant
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · OBK1
+
+## RES-EXJ1
+
+**Documented** · missing hypothesis
+
+\\S10.3, p.~84, Newton uniqueness sentence.
+
+*Version*  
+7 December 2026
+
+**Reading or claim**
+
+~~~~text
+The summary says that arcs lift uniquely to the fitting chart. It omits the prescribed chart, extension test and coordinate conditions from the cited assertion.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For the admissible family and exponents, fix the equations and solving columns. Require extension over the corresponding ambient chart. The unique object is a fibre arc extending to the fitting chart together with the corrections in the chosen columns, preserving parameter, residues and the remaining coordinates. See Theorem~\ref{thm:c3-chain-tube}(iv).
+~~~~
+
+**Evidence**
+
+~~~~text
+On \(x=y\) the ambient arc \((t^M,0)\) has a correction of size at most \(|t|^M\) to each of \((0,0)\) and \((t^M,t^M)\). Both determinants are units and the fitting chart is the line itself. Solving in \(x\) or in \(y\) gives the two different corrections.
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c3-jet-invariant
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXJ1
+
+## RES-OBK2
+
+**Documented** · missing hypothesis
+
+\\S10.3, p.~84, determination by Hahn arcs in the cited declarations.
+
+*Version*  
+7 December 2026
+
+**Reading or claim**
+
+~~~~text
+The summary leaves out the hypotheses needed if the arcs are the parameter-centred arcs of the cited results.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For the cited parameter-centred test assume finite type over a field, a nonzerodivisor \(T\), and a power of \(T\) in both ideals. For containment only the target needs this power. The unrestricted bounded arc reading is valid in finite type. The two formal declarations in ArcConditions, lines 9--21, have explicit hypotheses.
+~~~~
+
+**Evidence**
+
+~~~~text
+The cited arcs satisfy \(0<|y(T)|<1\). On \(k[t]\) take \(T=t\). The distinct integrally closed ideals \((t-1)\) and \((1)\) both have norm one on every such arc. If all bounded maps are allowed, evaluation at \(t=1\) distinguishes them. Also \(T=(t,0)\) in \(k[t]\times k\) cannot distinguish the unit ideal from \(k[t]\times0\) on parameter-centred arcs, even though both contain \(T\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-chain-equal
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · OBK2
 
 ## RES-EX22
 
 **Documented** · missing hypothesis
 
-\\S10.4, p.~84, Embedded setups and regularizing blowups, lines 2230 and 2246 respectively. Compare the introductory qualification on p.~1.
+\\S10.4, p.~84, Embedded setups and regularizing blowups. Compare the introductory qualification on p.~1.
 
 *Version*  
-Supplied LaTeX transcription, 6 December 2026, revised 7 December 2026. Same passages in both versions.
+7 December 2026
 
 **Reading or claim**
 
@@ -39,16 +144,16 @@ Used in the resolution argument · thm:c5-jet-bounded
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX22
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX22
 
 ## RES-EX23
 
 **Documented** · missing hypothesis
 
-\\S10.4, p.~85, Lift existence, lines 2237 and 2253 respectively. Compare Definition~6.3.2 and the subsequent separate largeness condition in \\S6.3.1.
+\\S10.4, p.~85, Lift existence. Compare Definition~6.3.2 and the subsequent separate largeness condition in \\S6.3.1.
 
 *Version*  
-Supplied LaTeX transcription, 6 December 2026, revised 7 December 2026. Same passages in both versions.
+7 December 2026
 
 **Reading or claim**
 
@@ -74,16 +179,16 @@ Used in the resolution argument · cor:c7-witt-descent
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX23
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX23
 
 ## RES-EXM7
 
 **Documented** · false as stated
 
-\\S6.1, p.~48, opening sentence following Theorem~A, lines 1276 and 1290 respectively, compared with the hypotheses in lines 1271 and 1285.
+\\S6.1, p.~48, compare the hypotheses of Theorem~A with the sentence immediately following it.
 
 *Version*  
-Supplied LaTeX transcription, 6 December 2026, revised 7 December 2026. Same passages in both versions.
+7 December 2026
 
 **Reading or claim**
 
@@ -109,16 +214,16 @@ Used in the resolution argument · thm:c5-hf-global
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXM7
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXM7
 
 ## RES-EXM6
 
 **Documented** · missing hypothesis
 
-\\S6.3.2, p.~53, first sentence, lines 1391 and 1405 respectively. Compare Definition~6.3.2 on p.~52, lines 1375 and 1389, and the separate size provision after that definition.
+\\S6.3.2, p.~53, first sentence. Compare Definition~6.3.2 on p.~52, and the separate size provision after that definition.
 
 *Version*  
-Supplied LaTeX transcription, 6 December 2026, revised 7 December 2026. Same passages in both versions.
+7 December 2026
 
 **Reading or claim**
 
@@ -144,4 +249,109 @@ Used in the resolution argument · thm:c3-mix-product-balls
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXM6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXM6
+
+## RES-OVJ1
+
+**Documented** · gap in a proof
+
+\\S7.2.2, p.~57.
+
+*Version*  
+7 December 2026
+
+**Reading or claim**
+
+~~~~text
+The equalities of rational ranks and residue transcendence degrees in the terminal test are explained as an immediate transcendental extension \(l(T)/l\), with nested discs having no common point in \(l\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Retain exactly the rank equalities over \(l\). After adjoining its algebraic closure \(D\), divisibility and algebraic closedness of residues force \(D(T)/D\) immediate. Match leading value and residue to improve every approximation. The resulting nested balls over \(D\) have no common point in \(D\) and may have limiting radius zero.
+~~~~
+
+**Evidence**
+
+~~~~text
+Let \(C=\overline{\mathbb F_p(t)}\), valued over \(t\), take a Gauss variable \(y\) of new rational rank over \(\widehat C\) and a transcendental \(u\in\widehat C\) over \(C\) with \(0<|u|<|y|<1\). Take \(l=C(y^2)\), \(T=y+u\), \(K=l(T)\). The transcendence degrees are one and two, and the henselizations agree in the test. Both have relative rational rank one and residue transcendence degree zero, yet the value index is two and zero is a best approximation. Unit Gauss instead gives a residue extension of degree two.
+~~~~
+
+**Scope**  
+Used in the resolution argument · thm:c3-d06-terminal
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · OVJ1
+
+## RES-OVJ3
+
+**Documented** · missing hypothesis
+
+\\S7.4.2(2), pp.~60--61.
+
+*Version*  
+7 December 2026
+
+**Reading or claim**
+
+~~~~text
+The closed tilted subfield is described by integral elements satisfying approximation at every level.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Specify the integral part of the subfield by that characterization. Recover the full field by inverting the sequence above \(p\), as in the article. See also \path{GoodSubfields/TiltingDatum.lean}, lines 21--35, in the \href{https://www.math.ias.edu/~bhatt/resolutions/index.html}{Lean development}.
+~~~~
+
+**Evidence**
+
+~~~~text
+A compatible sequence above \(p\) belongs by taking its roots in the algebraically closed ground. Its inverse has norm \(1/|p|>1\), so the given set cannot itself be the field.
+~~~~
+
+**Scope**  
+Used in the resolution argument · thm:c3-d08-hausdorff
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · OVJ3
+
+## RES-OVJ4
+
+**Documented** · scope of the assertion
+
+\\S7.4.3, last sentence, p.~61.
+
+*Version*  
+7 December 2026
+
+**Reading or claim**
+
+~~~~text
+The package is compared in substance to formal smoothness for valuation rings. This is informal language, with no explicit assertion of the ordinary lifting property.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Keep the analogy and the three stated conclusions. For actual algebraic formal smoothness in finite transcendence degree \(n\) require \([\widetilde K:\widetilde K^p]=p^n\).
+~~~~
+
+**Evidence**
+
+~~~~text
+For the literal algebraic strengthening take \(C=\overline{\mathbb Q}\) with a \(p\)-adic norm and \(K=C(z)\) with the Gauss norm of \(z\) outside \(p^{\mathbb Q}\). The residue is unchanged while \(\Omega^1_{K/C}\) has dimension one. The integral differential module reduces to zero and has rank one, so cannot be projective over the local ring.
+~~~~
+
+**Scope**  
+Used in the resolution argument · thm:c3-d09-package
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · OVJ4

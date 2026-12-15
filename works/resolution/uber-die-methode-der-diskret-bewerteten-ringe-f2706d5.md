@@ -39,7 +39,7 @@ Used in the resolution argument · PFF-IMMEDIATE
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GRR3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GRR3
 
 ## RES-GRR4
 
@@ -74,7 +74,7 @@ Used in the resolution argument · PFF-IMMEDIATE
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GRR4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GRR4
 
 ## RES-GRR1
 
@@ -109,7 +109,7 @@ Used in the resolution argument · PFF-IMMEDIATE
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GRR1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GRR1
 
 ## RES-GRR2
 
@@ -144,4 +144,4 @@ Used in the resolution argument · PFF-IMMEDIATE
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · GRR2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GRR2

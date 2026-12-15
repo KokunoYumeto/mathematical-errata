@@ -39,7 +39,7 @@ Used in the resolution argument · thm:c7-frobenius-basis
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT5
 
 ## RES-KUB1
 
@@ -74,7 +74,7 @@ Used in the resolution argument · cor:additive-echelon
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KUB1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KUB1
 
 ## RES-KUB4
 
@@ -109,7 +109,7 @@ Used in the resolution argument · cor:additive-echelon
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KUB4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KUB4
 
 ## RES-KUB3
 
@@ -144,4 +144,4 @@ Used in the resolution argument · cor:additive-echelon
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KUB3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KUB3

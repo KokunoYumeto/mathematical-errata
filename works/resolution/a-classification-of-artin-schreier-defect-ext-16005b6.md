@@ -39,7 +39,7 @@ Used in the resolution argument · lem:c2-normalized-frobenius-distance
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT24
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT24
 
 ## RES-FKT20
 
@@ -74,7 +74,7 @@ Used in the resolution argument · lem:c2-normalized-frobenius-distance
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT20
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT20
 
 ## RES-FKT21
 
@@ -109,7 +109,7 @@ Used in the resolution argument · lem:c2-normalized-frobenius-distance
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT21
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT21
 
 ## RES-FKT22
 
@@ -144,7 +144,7 @@ Used in the resolution argument · lem:c2-normalized-frobenius-distance
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT22
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT22
 
 ## RES-FKT12
 
@@ -179,7 +179,7 @@ Used in the resolution argument · lem:c2-exchange-scale
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT12
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT12
 
 ## RES-KUP2
 
@@ -217,7 +217,7 @@ Used in the resolution argument · prop:c6-d03-core
 The author identifies the error in his correction, pp.~1--2, and credits the example in implicit form to Fran\c{c}oise Delon. Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 ~~~~
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KUP2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KUP2
 
 ## RES-FKT23
 
@@ -252,4 +252,4 @@ Used in the resolution argument · lem:c2-normalized-frobenius-distance
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT23
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT23

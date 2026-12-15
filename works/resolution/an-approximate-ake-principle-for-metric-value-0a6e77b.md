@@ -39,7 +39,7 @@ Used in the resolution argument · PFF-MAX
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HL2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HL2
 
 ## RES-HL1
 
@@ -74,4 +74,4 @@ Used in the resolution argument · PFF-MAX
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HL1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HL1

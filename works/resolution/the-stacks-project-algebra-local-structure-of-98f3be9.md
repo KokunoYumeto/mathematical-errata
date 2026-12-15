@@ -37,9 +37,9 @@ Write \(H=\overline h_1\prod_{j\ge2}\overline h_j^{e_j}\) for the original monic
 Used in the resolution argument · lem:dv-multivariate-hensel
 
 **Attribution**  
-Reported or compared by Google Gemini 4 Neon at extra high effort. Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort. Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STU1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STU1
 
 ## RES-STU2
 
@@ -65,13 +65,13 @@ Write \(S\simeq R\otimes_{R_0}S_0\). The prime of \(S\) then contracts to the pr
 **Evidence**
 
 ~~~~text
-The base change of \(R_0\to S_0\) along \(R_0\to R\) has target \(R\otimes_{R_0}S_0\). For example take \(R_0=R=\mathbf Z\) and \(S_0=S=\mathbf Z\times\mathbf Z\), a finite étale algebra which is not the base ring.
+The base change of \(R_0\to S_0\) along \(R_0\to R\) has target \(R\otimes_{R_0}S_0\). For example take \(R_0=R=\mathbf Z\) and \(S_0=S=\mathbf Z\times\mathbf Z\), a finite étale algebra which is not the base ring. Over \(\mathbf Q\) the split algebra \(\mathbf Q\times\mathbf Q\) illustrates the error: it descends to \(\mathbf Z\times\mathbf Z\), and its base change has a nontrivial idempotent.
 ~~~~
 
 **Scope**  
 Used in the resolution argument · lem:dv-multivariate-hensel
 
 **Attribution**  
-Reported or compared by Google Gemini 4 Neon at extra high effort. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort. Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · STU2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · STU2

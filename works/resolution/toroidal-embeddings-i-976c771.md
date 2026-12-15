@@ -39,7 +39,7 @@ Used in the resolution argument · lem:c3-star-fan
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SD2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SD2
 
 ## RES-SD3
 
@@ -74,7 +74,7 @@ Used in the resolution argument · lem:c3-star-fan
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SD3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SD3
 
 ## RES-SD1
 
@@ -109,7 +109,7 @@ Used in the resolution argument · lem:c3-star-fan
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SD1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SD1
 
 ## RES-SD4
 
@@ -144,4 +144,4 @@ Used in the resolution argument · lem:c3-star-fan
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · SD4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SD4

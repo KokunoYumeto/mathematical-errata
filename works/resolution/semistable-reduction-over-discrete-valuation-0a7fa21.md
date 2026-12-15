@@ -4,16 +4,16 @@ Anonymous resolution author
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+5 documented
 
 ## RES-EXSS3
 
 **Documented** · missing hypothesis
 
-Appendix~A.2(v), p.~64, separating-basis and small-fibre-ball theorem, line~1827. Compare \\S6.2, p.~21, lines~609--617.
+Appendix~A.2(v), p.~64, separating-basis and small-fibre-ball theorem. Compare \\S6.2, p.~21.
 
 *Version*  
-Part~3, 8 December 2026, supplied LaTeX transcription at 6ee8583e
+8 December 2026
 
 **Reading or claim**
 
@@ -39,16 +39,16 @@ Used in the resolution argument · lem:c3-gauss-prepare
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXSS3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXSS3
 
 ## RES-EXSS4
 
 **Documented** · missing hypothesis
 
-Appendix~A.2(v), p.~64, small-fibre invariance theorem, line~1828. Compare \\S6.2, pp.~20--21, lines~593--595 and~615.
+Appendix~A.2(v), p.~64, small-fibre invariance theorem. Compare \\S6.2, pp.~20--21.
 
 *Version*  
-Part~3, 8 December 2026, supplied LaTeX transcription at 6ee8583e
+8 December 2026
 
 **Reading or claim**
 
@@ -74,16 +74,16 @@ Used in the resolution argument · lem:c3-gauss-prepare
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXSS4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXSS4
 
 ## RES-EXSS2
 
 **Documented** · missing hypothesis
 
-Appendix~A.3(iv), p.~66, line~1861. Compare \\S12.4, pp.~58--59.
+Appendix~A.3(iv), p.~66. Compare \\S12.4, pp.~58--59.
 
 *Version*  
-Part~3, 8 December 2026, supplied LaTeX transcription at 6ee8583e
+8 December 2026
 
 **Reading or claim**
 
@@ -100,7 +100,7 @@ Require the centre to be vertical on the form, as in \texttt{IsIdealForm}, or re
 **Evidence**
 
 ~~~~text
-Let \(l\) be algebraically closed of characteristic two, \(D=l((t))\), \(V\) the valuation ring in \(\overline D\). Blow up \((x^2,u^2-t)\) on \(l[[t]][x,u]\). The charts \(x^2z=u^2-t\) and \((u^2-t)b=x^2\) and their special fibres are domains by the primitive linear equation in the ratio. The charts are normal by Serre’s criterion. They are hypersurfaces, regular off the vanishing denominator, and the remaining height-one prime \((x,u^2-t)\) on each is generated locally by \(x\) since the ratio is a unit there. Choose \(a^2=t\). The first normalized chart upstairs is \(V[x,w]\) with \(w=(u-a)/x,\ w^2=z\), by finiteness, birationality and normality. At \((\mathfrak m_V,x,w)\) the contraction to \(D(x,u)\) is the discrete chart localized at \((t,x,u,z)\). Indeed faithful flatness first contracts to \(l[[a]][x,w]_{(a,x,w)}\), all of whose squares lie in the discrete localization, so use normality. Extending the contraction back, reducing modulo \(\mathfrak m_V\) and then setting \(x=0\) gives only elements in \(l(w^2)\), missing \(w\).
+Let \(l\) be algebraically closed of characteristic two, \(D=l((t))\), \(V\) the valuation ring in \(\overline D\). Blow up \((x^2,u^2-t)\) on \(l[[t]][x,u]\). The charts \(x^2z=u^2-t\) and \((u^2-t)b=x^2\) and their special fibres are domains by the primitive linear equation in the ratio. The charts are normal by Serre's criterion. They are hypersurfaces, regular off the vanishing denominator, and the remaining height-one prime \((x,u^2-t)\) on each is generated locally by \(x\) since the ratio is a unit there. Choose \(a^2=t\). The first normalized chart upstairs is \(V[x,w]\) with \(w=(u-a)/x,\ w^2=z\), by finiteness, birationality and normality. At \((\mathfrak m_V,x,w)\) the contraction to \(D(x,u)\) is the discrete chart localized at \((t,x,u,z)\). Indeed faithful flatness first contracts to \(l[[a]][x,w]_{(a,x,w)}\), all of whose squares lie in the discrete localization, so use normality. Extending the contraction back, reducing modulo \(\mathfrak m_V\) and then setting \(x=0\) gives only elements in \(l(w^2)\), missing \(w\).
 ~~~~
 
 **Scope**  
@@ -109,16 +109,16 @@ Used in the resolution argument · ex:c4-d14-horizontal
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXSS2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXSS2
 
 ## RES-EXSS1
 
 **Documented** · missing hypothesis
 
-\\S10.1, p.~48, last paragraph, line~1370, compared with (10.1), lines~1362--1364.
+\\S10.1, p.~48, last paragraph, compared with (10.1).
 
 *Version*  
-Part~3, 8 December 2026, supplied LaTeX transcription at 6ee8583e
+8 December 2026
 
 **Reading or claim**
 
@@ -144,4 +144,39 @@ Used in the resolution argument · prop:c3-d15-compose
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXSS1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXSS1
+
+## RES-WLT7
+
+**Documented** · gap in a proof
+
+p.~33, end of first paragraph of the finite-family step, read with (7.3) on p.~32 and Lemma~7.3.
+
+*Version*  
+8 December 2026
+
+**Reading or claim**
+
+~~~~text
+The member output is said to have log coordinates everywhere.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Assert goodness at all tested lifts and agreement on their indicated smaller sector. These are exactly the hypotheses of the next pointwise induction. The everywhere assertion for the reference wall does hold by the empty sector.
+~~~~
+
+**Evidence**
+
+~~~~text
+On the member sector the pointwise lemma requires that the transported reference bound the target and comparison ideals. The overlap argument supplies this for lifts of tested points by (7.3). The condition has no content outside the member set, for instance when the latter is empty.
+~~~~
+
+**Scope**  
+Used in the resolution argument · thm:c3-d10-family
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · WLT7

@@ -8,23 +8,23 @@ Anonymous resolution author
 
 ## RES-EX8
 
-**Documented** · misprint
+**Documented** · notation
 
-\\S3.5, p.~17, line 527, final coefficient identity
+\\S3.5, p.~17, final coefficient identity.
 
 *Version*  
-Supplied LaTeX transcription, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
 ~~~~text
-The coefficient of \(\tau^{k_*}\) is \(\operatorname{ev}(\mathcal D(P_0))^{k_*}\operatorname{ev}(S_0)\).
+Replacing the derivation \(D\) by the Taylor operator \(\mathcal D\) would give the following incorrect assertion. The coefficient of \(\tau^{k_*}\) is \(\operatorname{ev}(\mathcal D(P_0))^{k_*}\operatorname{ev}(S_0)\).
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Use \(\operatorname{ev}(D(P_0))^{k_*}\operatorname{ev}(S_0)\), extracting the linear coefficient before powering. The bound stands. This is a transcription error only. The original PDF has the ordinary derivative according to the cited PDF checks.
+Use \(\operatorname{ev}(D(P_0))^{k_*}\operatorname{ev}(S_0)\), extracting the linear coefficient before powering. The bound stands. The paper uses the ordinary derivative \(D\) in the coefficient formula.
 ~~~~
 
 **Evidence**
@@ -39,27 +39,27 @@ Used in the resolution argument · prop:c4-lc-common
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX8
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX8
 
 ## RES-EX9
 
-**Documented** · misprint
+**Documented** · notation
 
-\\S3.8, p.~20, line 635, earlier transcription as recorded in the large-characteristic comparison
+\\S3.8, p.~20, formula for \\(B\_n(r)\\). Compare the definition of \\(B^\*\\) in \\S3.1, p.~6.
 
 *Version*  
-Supplied LaTeX transcription, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
 ~~~~text
-The earlier copy had \(B_n(r)=2n(2003)^r/\kappa_{n-1}\).
+Reading the parameter \(r\) as an exponent would give \(B_n(r)=2n(2003)^r/\kappa_{n-1}\), which does not satisfy the defining relation.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Use \(2n(2003)r/\kappa_{n-1}\) as in the corrected transcription. The original PDF also places \(r\) on the baseline according to the cited checks. The numerical argument stands.
+Use \(B_n(r)=2n(2003)r/\kappa_{n-1}\). The parameter \(r\) multiplies the constant \(2003\) in the paper. The numerical argument stands.
 ~~~~
 
 **Evidence**
@@ -74,21 +74,21 @@ Used in the resolution argument · prop:c4-lc-common
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EX9
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EX9
 
 ## RES-EXL3
 
-**Documented** · misprint
+**Documented** · notation
 
-\\S5.4.1, p.~28, line 880, selected point formula
+\\S5.4.1, p.~28, selected point formula. Compare the definition of the local ring in \\S5.1, p.~24.
 
 *Version*  
-Supplied LaTeX transcription, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
 ~~~~text
-The LaTeX transcription reads \(I_b(\mathcal O)\). The original PDF correctly prints \(I_b(O)\).
+The expression \(I_b(O)\) uses the local ring of the selected point. A reading as \(I_b(\mathcal O)\) would suggest a sheaf instead.
 ~~~~
 
 **Correction or proposal**
@@ -100,7 +100,7 @@ Read \(I_b(A_q)\) at the selected homogeneous prime \(q\) of the stage algebra \
 **Evidence**
 
 ~~~~text
-The local ring is \(O\) as in \S5.1, p.~24. The 8 December PDF, p.~28, uses an italic letter at this point. Only the transcription uses a calligraphic letter.
+The paper defines \(O\) as a local ring in \S5.1, p.~24. In \S5.4.1, p.~28, the selected homogeneous prime \(q\) therefore determines the argument of \(I_b\) by localization.
 ~~~~
 
 **Scope**  
@@ -109,16 +109,16 @@ Used in the resolution argument · prop:c4-lc-selected
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.3 Astra at reasoning effort max.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXL3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXL3
 
 ## RES-EXL1
 
 **Documented** · missing hypothesis
 
-\\S7.3, p.~36, lines 1067--1069. Compare p.~37, line 1114
+\\S7.3, p.~36. Compare p.~37.
 
 *Version*  
-Supplied LaTeX transcription, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -144,16 +144,16 @@ Used in the resolution argument · prop:c4-lc-zero
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXL1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXL1
 
 ## RES-EXL2
 
 **Documented** · missing hypothesis
 
-\\S7.5, pp.~38--39, lines 1150--1164, especially the lifts in the definition of \\(\\Omega^\*\\). Compare \\S7.6, p.~41, line 1192
+\\S7.5, pp.~38--39, especially the lifts in the definition of \\(\\Omega^\*\\). Compare \\S7.6, p.~41.
 
 *Version*  
-Supplied LaTeX transcription, 8 December 2026
+8 December 2026
 
 **Reading or claim**
 
@@ -179,4 +179,4 @@ Used in the resolution argument · thm:c5-opt-all
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EXL2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EXL2

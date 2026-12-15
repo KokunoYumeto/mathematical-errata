@@ -39,7 +39,7 @@ Used in the resolution argument · cor:c6-abhyankar
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · DS3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · DS3
 
 **External comparison**  
 [Further qualification](https://arxiv.org/pdf/1507.06009v3#page=30) · The local objection concerns Lemma 2.2(b) of the erratum itself when the maximal ideal is zero. It is separate from the corrections to the original paper.
@@ -77,7 +77,7 @@ Used in the resolution argument · cor:c6-abhyankar
 **Attribution**  
 Datta and Smith, own erratum. Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · DS1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · DS1
 
 **External comparison**  
 [Author’s errata](https://arxiv.org/pdf/1507.06009v3#page=29) · Datta and Smith retain one implication for valuation rings and restrict the converse.
@@ -115,7 +115,7 @@ Used in the resolution argument · cor:c6-abhyankar
 **Attribution**  
 Datta and Smith, own erratum. Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · DS2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · DS2
 
 **External comparison**  
 [Author’s errata](https://arxiv.org/pdf/1507.06009v3#page=29) · Theorem 0.1 replaces the original characterization. Abhyankar equality alone does not give ring finiteness.

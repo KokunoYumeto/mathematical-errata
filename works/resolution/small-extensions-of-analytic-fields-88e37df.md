@@ -39,7 +39,7 @@ Used in the resolution argument · prop:research-endpoint-translation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · TM4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TM4
 
 ## RES-TM5
 
@@ -74,7 +74,7 @@ Used in the resolution argument · prop:research-endpoint-translation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · TM5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TM5
 
 ## RES-TM6
 
@@ -109,4 +109,4 @@ Used in the resolution argument · prop:research-endpoint-translation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · TM6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TM6

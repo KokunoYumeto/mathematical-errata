@@ -4,7 +4,7 @@ Christian Haase, Andreas Paffenholz, Lindsay C. Piechnik and Francisco Santos
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-5 documented
+6 documented
 
 ## RES-HP3
 
@@ -39,7 +39,7 @@ Used in the resolution argument · thm:c3-d10-all
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HP3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HP3
 
 ## RES-HP1
 
@@ -74,7 +74,7 @@ Used in the resolution argument · prop:c6-height-multiples
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HP1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HP1
 
 ## RES-HP2
 
@@ -109,7 +109,7 @@ Used in the resolution argument · prop:c6-height-multiples
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HP2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HP2
 
 ## RES-HP5
 
@@ -144,7 +144,7 @@ Used in the resolution argument · prop:c6-height-multiples
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HP5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HP5
 
 ## RES-HP4
 
@@ -179,4 +179,39 @@ Used in the resolution argument · thm:c3-d10-all
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · HP4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · HP4
+
+## RES-FO23
+
+**Documented** · misprint
+
+Theorem~4.19, p.~77, statement and first line of proof.
+
+*Version*  
+arXiv:1405.1687v3, 11 December 2017
+
+**Reading or claim**
+
+~~~~text
+The list of maximal-volume simplices takes the verb \emph{is}, followed in the proof by \emph{apply apply}.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \emph{are} and one occurrence of \emph{apply}.
+~~~~
+
+**Evidence**
+
+~~~~text
+The subject is plural and a single infinitive suffices. The mathematical scope issues are recorded in HP3 and HP4.
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c3-d10-closure
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FO23

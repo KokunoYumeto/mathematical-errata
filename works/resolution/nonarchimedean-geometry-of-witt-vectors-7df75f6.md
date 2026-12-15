@@ -4,7 +4,112 @@ Kiran S. Kedlaya
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-5 documented
+10 documented
+
+## RES-KWT1
+
+**Documented** · misprint
+
+Corollary 5.8, p. 25, final line of proof.
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+The approximation for each \(i\in\{0,\ldots,j\}\) uses \(x_j,y_j\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Choose \(x_i\) with \(\lambda(\alpha)(y_i-x_i)<\epsilon\), approximating closely enough to preserve the strict digit inequality when \(y_i\ne0\), and taking zero at zero.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(j>0\) this gives no condition on lower coefficients. The sum in the statement uses each \(x_i\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c3-witt-norm
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT1
+
+## RES-KWT5
+
+**Documented** · misprint
+
+Definition 6.2, p. 28, immediately after the convex hull display.
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+The slope cutoff discards slopes less than \((\log p)^{-1}\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read \(-(\log p)^{-1}\) in the cutoff.
+~~~~
+
+**Evidence**
+
+~~~~text
+This discards the very interval \([-(\log p)^{-1},0)\) used in the next sentence. For \(\alpha(a)=p^{-1}\), the segment of \([a]+p\) has slope \(-1/\log p\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-witt-normal
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT5
+
+## RES-KWT11
+
+**Documented** · misprint
+
+Lemma 4.1, proof p. 20, first display, line with the maximum over \\(j\\).
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+The subscript on the Witt polynomial inside the maximum is \(i\), although \(j\) is the summation index on the preceding line.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read \(\bar z_j\) in \(\alpha(\bar z_j^{p^i})^{p^{-i-j}}\).
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(\bar x=1,\bar y=0,i=1\), the polynomial \(\bar z_1\) gives zero while the actual norm of \(p[1]\) is \(p^{-1}\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c3-witt-norm
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT11
 
 ## RES-KW3
 
@@ -39,7 +144,42 @@ Used in the resolution argument · prop:c3-witt-norm
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KW3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KW3
+
+## RES-KWT2
+
+**Documented** · misprint
+
+Lemma 5.13, p. 27, proof, paragraph treating the strict inequality.
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+The quantity \(H(\alpha,u,1)(p-[u^\prime])\) is identified with \(t/p\) for \(t\) near one.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Replace the last argument \(1\) on that line by \(t\). The preceding strict estimate leaves \(p-[u]\) dominant for \(t\) close enough to one.
+~~~~
+
+**Evidence**
+
+~~~~text
+The left hand side is independent of \(t\). For \(u=u^\prime=0\) it is \(1/p\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c3-witt-norm
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT2
 
 ## RES-KW1
 
@@ -74,10 +214,45 @@ Used in the resolution argument · prop:c3-witt-norm
 **Attribution**  
 Author’s errata, with no separate reporter named for this item Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KW1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KW1
 
 **External comparison**  
 [Author’s errata](https://kskedlaya.org/papers/witt-errata.pdf#page=2) · Kedlaya gives componentwise convergence in Lemma 5.5. Compared with the archived 5 December 2015 copy. The live endpoint returned HTTP 406.
+
+## RES-KWT9
+
+**Documented** · misprint
+
+Lemma 6.6(a), p. 29, proof, sentence defining the valuation ring of the completed residue field.
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+The element \(u\) is called the image of \([\bar T]\) in \(\mathfrak o_0\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Take \(u\) to be the image of \(\bar T\), or explicitly reduce the Witt vector first. The Teichm\"{u}ller lift \([u]\) is then taken in \(W(\mathfrak o_0)\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The map defining \(\mathcal H(\alpha_0)\) is on the characteristic \(p\) polynomial perfection. The bracketed lift belongs to the Witt ring.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-witt-normal
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT9
 
 ## RES-KW5
 
@@ -112,7 +287,7 @@ Used in the resolution argument · thm:c3-disc-unique
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KW5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KW5
 
 ## RES-KW4
 
@@ -147,7 +322,7 @@ Used in the resolution argument · prop:c3-witt-norm
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KW4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KW4
 
 **External comparison**  
 [Further qualification](https://kskedlaya.org/papers/witt-errata.pdf#page=1) · The local calculation concerns the passage from one monomial to the general case in the proposed repair. Compared with the archived 5 December 2015 copy. The live endpoint returned HTTP 406.
@@ -185,7 +360,7 @@ Used in the resolution argument · prop:c3-witt-norm
 **Attribution**  
 Lizao Ye, as credited by Kedlaya Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KW2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KW2
 
 **External comparison**  
 [Author’s errata](https://kskedlaya.org/papers/witt-errata.pdf#page=1) · The proof of Theorem 5.11 uses an unjustified rescaling. Kedlaya credits Lizao Ye. Compared with the archived 5 December 2015 copy. The live endpoint returned HTTP 406.

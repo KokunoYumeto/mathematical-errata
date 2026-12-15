@@ -39,7 +39,7 @@ Used in the resolution argument · thm:c2-pff-fibre-valued-extension
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · JN1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · JN1
 
 ## RES-JN2
 
@@ -74,7 +74,7 @@ Used in the resolution argument · thm:c2-pff-fibre-valued-amalgamation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · JN2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · JN2
 
 ## RES-JN3
 
@@ -109,4 +109,4 @@ Used in the resolution argument · thm:c2-pff-fibre-valued-extension
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · JN3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · JN3

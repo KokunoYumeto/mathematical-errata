@@ -39,7 +39,7 @@ Used in the resolution argument · lem:hahn-algebraic-residue
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EP3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EP3
 
 ## RES-EP1
 
@@ -74,7 +74,7 @@ Used in the resolution argument · lem:hahn-algebraic-residue
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EP1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EP1
 
 ## RES-EP2
 
@@ -109,4 +109,4 @@ Used in the resolution argument · lem:hahn-residue-gauss
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · EP2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · EP2

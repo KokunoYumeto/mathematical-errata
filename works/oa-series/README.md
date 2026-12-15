@@ -1,0 +1,190 @@
+# Operator algebras and analysis · source findings of the 2026 operator algebras series
+
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/oa-series.jsonl)
+
+Choose a work or section to see the passage, the observation and the reasons for any proposed change.
+
+| Work or section | Author | Entries |
+| --- | --- | ---: |
+| [A Course in Abstract Harmonic Analysis, second edition](a-course-in-abstract-harmonic-analysis-second-901e3ae.md) | Gerald B. Folland | [6](a-course-in-abstract-harmonic-analysis-second-901e3ae.md) |
+| [A Course on Borel Sets](a-course-on-borel-sets-585bcdc.md) | S. M. Srivastava | [19](a-course-on-borel-sets-585bcdc.md) |
+| [A Mathematical Introduction to Causality](a-mathematical-introduction-to-causality-3d87fca.md) | Patrick Forré and Joris M. Mooij | [9](a-mathematical-introduction-to-causality-3d87fca.md) |
+| [A Proof of L²-Boundedness for Magnetic Pseudodifferential Super Operators via Matrix Representations With Respect to Parseval Frames](a-proof-of-l2-boundedness-for-magnetic-pseudo-b9b7d86.md) | Gihyun Lee and Max Lein | [2](a-proof-of-l2-boundedness-for-magnetic-pseudo-b9b7d86.md) |
+| [A survey on lifting in measure theory](a-survey-on-lifting-in-measure-theory-2297f15.md) | Siegfried Graf | [1](a-survey-on-lifting-in-measure-theory-2297f15.md) |
+| [Abstrakte Integrale und fastperiodische Funktionen](abstrakte-integrale-und-fastperiodische-funkt-9fea0de.md) | Franz Wecken | [1](abstrakte-integrale-und-fastperiodische-funkt-9fea0de.md) |
+| [Algebraic Tensor Products Revisited: Axiomatic Approach](algebraic-tensor-products-revisited-axiomatic-e5533e7.md) | Carlos S. Kubrusly | [3](algebraic-tensor-products-revisited-axiomatic-e5533e7.md) |
+| [Algebraische Repräsentanten der Funktionen „bis auf eine Menge vom Maße Null“](algebraische-reprasentanten-der-funktionen-bi-5cbe69f.md) | John von Neumann | [2](algebraische-reprasentanten-der-funktionen-bi-5cbe69f.md) |
+| [An Introduction to Measure Theory](an-introduction-to-measure-theory-dd5271c.md) | Terence Tao | [4](an-introduction-to-measure-theory-dd5271c.md) |
+| [An elementary proof of the lifting theorem](an-elementary-proof-of-the-lifting-theorem-459c0e6.md) | Tim Eden Traynor | [4](an-elementary-proof-of-the-lifting-theorem-459c0e6.md) |
+| [An introduction to II1 factors](an-introduction-to-ii1-factors-fd521a8.md) | Claire Anantharaman; Sorin Popa | [2](an-introduction-to-ii1-factors-fd521a8.md) |
+| [An uncountable Moore--Schmidt theorem](an-uncountable-moore-schmidt-theorem-2f0d407.md) | Asgar Jamneshan and Terence Tao | [1](an-uncountable-moore-schmidt-theorem-2f0d407.md) |
+| [Analysis Tools with Applications](analysis-tools-with-applications-78a6f29.md) | Bruce K. Driver | [4](analysis-tools-with-applications-78a6f29.md) |
+| [Applications of Vector Measures with Tensor Products of Banach Spaces](applications-of-vector-measures-with-tensor-p-561ee3d.md) | Philip Ludwig Scheberan | [8](applications-of-vector-measures-with-tensor-p-561ee3d.md) |
+| [B(H) does not have the approximation property](b-h-does-not-have-the-approximation-property-699fc24.md) | Andrzej Szankowski | [1](b-h-does-not-have-the-approximation-property-699fc24.md) |
+| [Bernstein sets with algebraic properties](bernstein-sets-with-algebraic-properties-a10b1f8.md) | Marcin Kysiak | [4](bernstein-sets-with-algebraic-properties-a10b1f8.md) |
+| [Bernstein subsets of R](bernstein-subsets-of-r-fb14be7.md) | Jean Goubault-Larrecq | [1](bernstein-subsets-of-r-fb14be7.md) |
+| [Bilinear operator multipliers into the trace class](bilinear-operator-multipliers-into-the-trace-8c57cdd.md) | Christian Le Merdy, Ivan G. Todorov and Lyudmila Turowska | [1](bilinear-operator-multipliers-into-the-trace-8c57cdd.md) |
+| [Borel classes of uniformizations of sets with large sections, Fundamenta Mathematicae 207 (2010), 145–160](borel-classes-of-uniformizations-of-sets-with-df528e6.md) | Petr Holický | [6](borel-classes-of-uniformizations-of-sets-with-df528e6.md) |
+| [Borel combinatorics of locally finite graphs, Surveys in Combinatorics 2021](borel-combinatorics-of-locally-finite-graphs-5e098c8.md) | Oleg Pikhurko | [1](borel-combinatorics-of-locally-finite-graphs-5e098c8.md) |
+| [Borel fields and measured fields of Polish spaces, Banach spaces, von Neumann algebras and C\*-algebras](borel-fields-and-measured-fields-of-polish-sp-2ff31fd.md) | Stefaan Vaes and Lise Wouters | [2](borel-fields-and-measured-fields-of-polish-sp-2ff31fd.md) |
+| [Borel selectors for separated quotients](borel-selectors-for-separated-quotients-386e7a9.md) | Douglas E. Miller | [1](borel-selectors-for-separated-quotients-386e7a9.md) |
+| [Building Effective Models for Correlated Electron Systems](building-effective-models-for-correlated-elec-9909dab.md) | Qian Zhang | [2](building-effective-models-for-correlated-elec-9909dab.md) |
+| [Charge Deficiency, Charge Transport and Comparison of Dimensions](charge-deficiency-charge-transport-and-compar-6bc1889.md) | Joseph E. Avron, Ruedi Seiler and Barry Simon | [3](charge-deficiency-charge-transport-and-compar-6bc1889.md) |
+| [Classical Descriptive Set Theory](classical-descriptive-set-theory-b74040b.md) | Alexander S. Kechris | [10](classical-descriptive-set-theory-b74040b.md) |
+| [Commutative semantics for probabilistic programming](commutative-semantics-for-probabilistic-progr-6499270.md) | Sam Staton | [6](commutative-semantics-for-probabilistic-progr-6499270.md) |
+| [Complements and Improvements Regarding Distributivity of the Product for \\(\\sigma\\)-Algebras with Respect to the Intersection](complements-and-improvements-regarding-distri-9f43eaa.md) | K. P. S. Bhaskara Rao and Alexander Steinicke | [2](complements-and-improvements-regarding-distri-9f43eaa.md) |
+| [Concise lectures on selected topics of von Neumann algebras](concise-lectures-on-selected-topics-of-von-ne-9db3d11.md) | Fumio Hiai | [1](concise-lectures-on-selected-topics-of-von-ne-9db3d11.md) |
+| [Conjugacy and cocycle conjugacy of automorphisms of O2 are not Borel](conjugacy-and-cocycle-conjugacy-of-automorphi-322cb0c.md) | Eusebio Gardella and Martino Lupini | [2](conjugacy-and-cocycle-conjugacy-of-automorphi-322cb0c.md) |
+| [Contre-exemple à la propriété d’approximation uniforme dans les espaces de Banach \[d’après Enflo et Davie\]](contre-exemple-a-la-propriete-dapproximation-ec4730b.md) | Didier Dacunha-Castelle | [2](contre-exemple-a-la-propriete-dapproximation-ec4730b.md) |
+| [Countable Borel equivalence relations](countable-borel-equivalence-relations-a4d4f72.md) | Konstantin Slutsky | [1](countable-borel-equivalence-relations-a4d4f72.md) |
+| [Crossed Products of C\*-Algebras](crossed-products-of-c-algebras-7bd61c8.md) | Dana P. Williams | [1](crossed-products-of-c-algebras-7bd61c8.md) |
+| [Crossed Products of C\*-Algebras, preliminary version31January2006](crossed-products-of-c-algebras-preliminary-ve-0c06be3.md) | Dana P. Williams | [3](crossed-products-of-c-algebras-preliminary-ve-0c06be3.md) |
+| [Crossed Products of \\(C^\*\\)-Algebras, preliminary version 3.1](crossed-products-of-c-algebras-preliminary-ve-15fc97d.md) | Dana P. Williams | [4](crossed-products-of-c-algebras-preliminary-ve-15fc97d.md) |
+| [Crossed products and the Mackey–Rieffel–Green machine](crossed-products-and-the-mackeyrieffelgreen-m-627b0ad.md) | Siegfried Echterhoff | [2](crossed-products-and-the-mackeyrieffelgreen-m-627b0ad.md) |
+| [Decoherence in Infinite Quantum Systems](decoherence-in-infinite-quantum-systems-a7a36d2.md) | Mario Hellmich | [2](decoherence-in-infinite-quantum-systems-a7a36d2.md) |
+| [Descriptive Set Theory](descriptive-set-theory-ff68b47.md) | David Marker | [19](descriptive-set-theory-ff68b47.md) |
+| [Descriptive set theory, Paris course notes](descriptive-set-theory-paris-course-notes-f2f0685.md) | François Le Maître | [28](descriptive-set-theory-paris-course-notes-f2f0685.md) |
+| [Dualizability and index of subfactors](dualizability-and-index-of-subfactors-86f58ef.md) | Arthur Bartels, Christopher L. Douglas and André Henriques | [2](dualizability-and-index-of-subfactors-86f58ef.md) |
+| [Entanglement of Formation of an Arbitrary State of Two Rebits](entanglement-of-formation-of-an-arbitrary-sta-c04d06d.md) | Carlton M. Caves, Christopher A. Fuchs and Pranaw Rungta | [1](entanglement-of-formation-of-an-arbitrary-sta-c04d06d.md) |
+| [Equivariant measurable liftings](equivariant-measurable-liftings-7b2812f.md) | Nicolas Monod | [8](equivariant-measurable-liftings-7b2812f.md) |
+| [Ergodic decompositions of Dirichlet forms under order isomorphisms](ergodic-decompositions-of-dirichlet-forms-und-7114c9e.md) | Lorenzo Dello Schiavo and Melchior Wirth | [1](ergodic-decompositions-of-dirichlet-forms-und-7114c9e.md) |
+| [Ergodic equivalence relations, cohomology, and von Neumann algebras. I](ergodic-equivalence-relations-cohomology-and-69f5e70.md) | Jacob Feldman and Calvin C. Moore | [1](ergodic-equivalence-relations-cohomology-and-69f5e70.md) |
+| [Eventual Positivity, 29th Internet Seminar, notes through Chapter 6](eventual-positivity-29th-internet-seminar-not-68f455c.md) | Sahiba Arora, Jochen Glück and Jonathan Mui | [1](eventual-positivity-29th-internet-seminar-not-68f455c.md) |
+| [Foundations of Modern Probability, second edition](foundations-of-modern-probability-second-edit-878cbdf.md) | Olav Kallenberg | [6](foundations-of-modern-probability-second-edit-878cbdf.md) |
+| [From Measure to Probability](from-measure-to-probability-21685f6.md) | Feng Cheng | [1](from-measure-to-probability-21685f6.md) |
+| [Functional Analysis 1: Advanced Spectral Theory and Functional Calculus](functional-analysis-1-advanced-spectral-theor-3861392.md) | Jochen Glück | [11](functional-analysis-1-advanced-spectral-theor-3861392.md) |
+| [Functional Analysis and Operator Theory](functional-analysis-and-operator-theory-a55f675.md) | Melchior Wirth | [2](functional-analysis-and-operator-theory-a55f675.md) |
+| [Generalisations of the limit functional](generalisations-of-the-limit-functional-a97ec07.md) | Terence Tao | [1](generalisations-of-the-limit-functional-a97ec07.md) |
+| [Grothendieck1955\_1966 (the run cites the work by this key; the record gives no title)](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) | Not stated separately in the record | [1](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) |
+| [Grothendieck’s theorem, past and present, expanded version](grothendiecks-theorem-past-and-present-expand-6dd6492.md) | Gilles Pisier | [2](grothendiecks-theorem-past-and-present-expand-6dd6492.md) |
+| [Hahn–Banach Theorem](hahnbanach-theorem-1c47bc8.md) | Stefano Bianchini | [1](hahnbanach-theorem-1c47bc8.md) |
+| [Higher moments of Banach space valued random variables](higher-moments-of-banach-space-valued-random-0fc0ef4.md) | Svante Janson and Sten Kaijser | [1](higher-moments-of-banach-space-valued-random-0fc0ef4.md) |
+| [Infinite-Dimensional Linear Systems, Optimal Control and Algebraic Riccati Equations](infinite-dimensional-linear-systems-optimal-c-ea2f59c.md) | Kalle Mikkola | [7](infinite-dimensional-linear-systems-optimal-c-ea2f59c.md) |
+| [Infinite-Dimensional Representations of 2-Groups](infinite-dimensional-representations-of-2-gro-877d59d.md) | John C. Baez, Aristide Baratin, Laurent Freidel and Derek K. Wise | [3](infinite-dimensional-representations-of-2-gro-877d59d.md) |
+| [Injection of unilateral shifts into contractions with non-vanishing unitary asymptotes](injection-of-unilateral-shifts-into-contracti-befc5eb.md) | László Kérchy | [3](injection-of-unilateral-shifts-into-contracti-befc5eb.md) |
+| [Integration Structures](integration-structures-7b1b814.md) | Igor Kluvánek | [1](integration-structures-7b1b814.md) |
+| [Integration in Banach spaces, Lecture 1 of Stochastic Evolution Equations](integration-in-banach-spaces-lecture-1-of-sto-a9be018.md) | Jan van Neerven | [2](integration-in-banach-spaces-lecture-1-of-sto-a9be018.md) |
+| [Introduction to Descriptive Set Theory](introduction-to-descriptive-set-theory-eefb703.md) | Anush Tserunyan | [1](introduction-to-descriptive-set-theory-eefb703.md) |
+| [Introduction to Functional Analysis](introduction-to-functional-analysis-3b7343d.md) | Michael Müger | [2](introduction-to-functional-analysis-3b7343d.md) |
+| [Introduction to Mathematical Reasoning](introduction-to-mathematical-reasoning-5143ad7.md) | Chris Woodward | [4](introduction-to-mathematical-reasoning-5143ad7.md) |
+| [Introduction to Tensor Products of Banach Spaces](introduction-to-tensor-products-of-banach-spa-a14f28d.md) | Raymond A. Ryan | [6](introduction-to-tensor-products-of-banach-spa-a14f28d.md) |
+| [Kempf2023TensorProductMultilevel (the run cites the work by this key; the record gives no title)](kempf2023tensorproductmultilevel-the-run-cite-4de5551.md) | Not stated separately in the record | [1](kempf2023tensorproductmultilevel-the-run-cite-4de5551.md) |
+| [Krieger’s finite generator theorem for actions of countable groups I](kriegers-finite-generator-theorem-for-actions-e0bdaec.md) | Brandon Seward | [1](kriegers-finite-generator-theorem-for-actions-e0bdaec.md) |
+| [Lecture notes for Math 205A](lecture-notes-for-math-205a-9de4a44.md) | Lenya Ryzhik | [4](lecture-notes-for-math-205a-9de4a44.md) |
+| [Lecture notes for Math55a: Honors Abstract Algebra, Fall2016](lecture-notes-for-math55a-honors-abstract-alg-d72a1cd.md) | Noam D. Elkies | [2](lecture-notes-for-math55a-honors-abstract-alg-d72a1cd.md) |
+| [Lectures on Analysis](lectures-on-analysis-c7e5898.md) | John Roe | [1](lectures-on-analysis-c7e5898.md) |
+| [Lectures on Functional Calculus](lectures-on-functional-calculus-f3cfc38.md) | Markus Haase | [1](lectures-on-functional-calculus-f3cfc38.md) |
+| [Lectures on the Poisson Process](lectures-on-the-poisson-process-80dab53.md) | Günter Last and Mathew Penrose | [2](lectures-on-the-poisson-process-80dab53.md) |
+| [Les ponts entre la cohomologie et la stabilité des équations fonctionnelles](les-ponts-entre-la-cohomologie-et-la-stabilit-45fd007.md) | Denis Poulin | [2](les-ponts-entre-la-cohomologie-et-la-stabilit-45fd007.md) |
+| [Local vector measures](local-vector-measures-52ab766.md) | Camillo Brena and Nicola Gigli | [4](local-vector-measures-52ab766.md) |
+| [Markov kernels in Mathlib’s probability library](markov-kernels-in-mathlibs-probability-librar-669f3a7.md) | Rémy Degenne | [3](markov-kernels-in-mathlibs-probability-librar-669f3a7.md) |
+| [Math 261y, von Neumann Algebras, Lecture 15](math-261y-von-neumann-algebras-lecture-15-e845e90.md) | Jacob Lurie | [4](math-261y-von-neumann-algebras-lecture-15-e845e90.md) |
+| [Mathematical Methods in Quantum Mechanics](mathematical-methods-in-quantum-mechanics-c65ae83.md) | Gerald Teschl | [5](mathematical-methods-in-quantum-mechanics-c65ae83.md) |
+| [Measurable Categories](measurable-categories-7614723.md) | D. N. Yetter | [5](measurable-categories-7614723.md) |
+| [Measurable Functions that Are Almost Surely Constant on Atoms](measurable-functions-that-are-almost-surely-c-708c04b.md) | Matt Rosenzweig | [1](measurable-functions-that-are-almost-surely-c-708c04b.md) |
+| [Measurable functions and almost continuous functions](measurable-functions-and-almost-continuous-fu-88bbc7a.md) | D. H. Fremlin | [1](measurable-functions-and-almost-continuous-fu-88bbc7a.md) |
+| [Measure Theory with Ergodic Horizons, Lecture 3](measure-theory-with-ergodic-horizons-lecture-a5c2f62.md) | Anush Tserunyan | [3](measure-theory-with-ergodic-horizons-lecture-a5c2f62.md) |
+| [Measure Theory, Vol. 3, Chapter 33, Maharam’s theorem](measure-theory-vol-3-chapter-33-maharams-theo-58fc546.md) | D. H. Fremlin | [1](measure-theory-vol-3-chapter-33-maharams-theo-58fc546.md) |
+| [Measure Theory, Volume 2, Chapter 24: Function spaces](measure-theory-volume-2-chapter-24-function-s-2978bb2.md) | D. H. Fremlin | [2](measure-theory-volume-2-chapter-24-function-s-2978bb2.md) |
+| [Measure Theory, Volume 2, Chapter21: Taxonomy of measure spaces](measure-theory-volume-2-chapter21-taxonomy-of-5af6f1a.md) | D. H. Fremlin | [1](measure-theory-volume-2-chapter21-taxonomy-of-5af6f1a.md) |
+| [Measure Theory, Volume 2: Broad Foundations](measure-theory-volume-2-broad-foundations-67ad6a2.md) | D. H. Fremlin | [5](measure-theory-volume-2-broad-foundations-67ad6a2.md) |
+| [Measure Theory, Volume 3, Measure Algebras, Chapter 34](measure-theory-volume-3-measure-algebras-chap-5afea5e.md) | D. H. Fremlin | [5](measure-theory-volume-3-measure-algebras-chap-5afea5e.md) |
+| [Measure Theory, Volume 3: Measure Algebras](measure-theory-volume-3-measure-algebras-89cbcdd.md) | D. H. Fremlin | [6](measure-theory-volume-3-measure-algebras-89cbcdd.md) |
+| [Measure Theory, Volume 4, Chapter 43: Topologies and measures II](measure-theory-volume-4-chapter-43-topologies-fe9bf70.md) | D. H. Fremlin | [3](measure-theory-volume-4-chapter-43-topologies-fe9bf70.md) |
+| [Measure Theory, Volume 4, Chapter 44, Topological groups](measure-theory-volume-4-chapter-44-topologica-8988fdb.md) | D. H. Fremlin | [1](measure-theory-volume-4-chapter-44-topologica-8988fdb.md) |
+| [Measure Theory, Volume 4: Topological Measure Spaces](measure-theory-volume-4-topological-measure-s-a0e43f3.md) | D. H. Fremlin | [1](measure-theory-volume-4-topological-measure-s-a0e43f3.md) |
+| [Measure Theory, Volume II](measure-theory-volume-ii-e6e0d70.md) | Vladimir I. Bogachev | [6](measure-theory-volume-ii-e6e0d70.md) |
+| [Measure Theory, Volume4, Appendix4A](measure-theory-volume4-appendix4a-0f25232.md) | D. H. Fremlin | [2](measure-theory-volume4-appendix4a-0f25232.md) |
+| [Measure Theory, Volume4, Chapter42: Descriptive set theory](measure-theory-volume4-chapter42-descriptive-b7fb80f.md) | D. H. Fremlin | [3](measure-theory-volume4-chapter42-descriptive-b7fb80f.md) |
+| [Measure Theory, vol. 3, Chapter 31, Boolean algebras](measure-theory-vol-3-chapter-31-boolean-algeb-4a3e402.md) | D. H. Fremlin | [3](measure-theory-vol-3-chapter-31-boolean-algeb-4a3e402.md) |
+| [Measure Theory, vol. 3, Chapter 32, Measure algebras](measure-theory-vol-3-chapter-32-measure-algeb-971b8eb.md) | D. H. Fremlin | [1](measure-theory-vol-3-chapter-32-measure-algeb-971b8eb.md) |
+| [Measure and Integration](measure-and-integration-67975f2.md) | Dietmar A. Salamon | [1](measure-and-integration-67975f2.md) |
+| [Measure, Integration &amp; Real Analysis](measure-integration-real-analysis-57358c0.md) | Sheldon Axler | [1](measure-integration-real-analysis-57358c0.md) |
+| [Measures on Cantor Space](measures-on-cantor-space-86d91e5.md) | Ethan Akin | [6](measures-on-cantor-space-86d91e5.md) |
+| [Michael’s selection theorem and applications to the Maréchal topology](michaels-selection-theorem-and-applications-t-055f1e1.md) | Pierre Fima, François Le Maître, Kunal Mukherjee and Issan Patri | [3](michaels-selection-theorem-and-applications-t-055f1e1.md) |
+| [Model theory for metric structures](model-theory-for-metric-structures-bceb3ff.md) | Itaï Ben Yaacov; Alexander Berenstein; C. Ward Henson; Alexander Usvyatsov | [2](model-theory-for-metric-structures-bceb3ff.md) |
+| [Naive Set Theory](naive-set-theory-458ab94.md) | Paul R. Halmos | [1](naive-set-theory-458ab94.md) |
+| [Nonsmooth Differential Geometry](nonsmooth-differential-geometry-449d169.md) | Nicola Gigli, notes written by Enrico Pasqualetto | [1](nonsmooth-differential-geometry-449d169.md) |
+| [Notes for Math 512, Set Theory of the Reals](notes-for-math-512-set-theory-of-the-reals-1bb1772.md) | Sherwood Hachtman | [13](notes-for-math-512-set-theory-of-the-reals-1bb1772.md) |
+| [Notes on Descriptive Set Theory and Applications to Banach spaces](notes-on-descriptive-set-theory-and-applicati-a181da5.md) | Th. Schlumprecht | [4](notes-on-descriptive-set-theory-and-applicati-a181da5.md) |
+| [Notes on Discrete Mathematics](notes-on-discrete-mathematics-dc198cf.md) | James Aspnes | [2](notes-on-discrete-mathematics-dc198cf.md) |
+| [Notes on von Neumann algebras](notes-on-von-neumann-algebras-e1c9708.md) | Jesse Peterson | [1](notes-on-von-neumann-algebras-e1c9708.md) |
+| [Nuclear Operators on Hilbert Space are Trace Class](nuclear-operators-on-hilbert-space-are-trace-9b15b6d.md) | Serge Phanzu | [4](nuclear-operators-on-hilbert-space-are-trace-9b15b6d.md) |
+| [On S-Finite Measures and Kernels](on-s-finite-measures-and-kernels-93c9b56.md) | Matthijs Vákár and Luke Ong | [1](on-s-finite-measures-and-kernels-93c9b56.md) |
+| [On Topological Structure of the First Non-abelian Cohomology of Topological Groups](on-topological-structure-of-the-first-non-abe-d3688e3.md) | Hossein Sahleh and Hossein Esmaili Koshkoshi | [4](on-topological-structure-of-the-first-non-abe-d3688e3.md) |
+| [On a class of probability spaces](on-a-class-of-probability-spaces-91ecfe9.md) | David Blackwell | [2](on-a-class-of-probability-spaces-91ecfe9.md) |
+| [On a theorem of von Neumann](on-a-theorem-of-von-neumann-3d3a8be.md) | Dorothy Maharam | [2](on-a-theorem-of-von-neumann-3d3a8be.md) |
+| [On integration in vector spaces](on-integration-in-vector-spaces-decf7cb.md) | B. J. Pettis | [4](on-integration-in-vector-spaces-decf7cb.md) |
+| [On reduction theory and Brown measure for closed unbounded operators](on-reduction-theory-and-brown-measure-for-clo-937528c.md) | K. Dykema, J. Noles, F. Sukochev and D. Zanin | [4](on-reduction-theory-and-brown-measure-for-clo-937528c.md) |
+| [On the Modular Theory of von Neumann Algebras](on-the-modular-theory-of-von-neumann-algebras-f87da00.md) | Edward Boey | [3](on-the-modular-theory-of-von-neumann-algebras-f87da00.md) |
+| [On the existence of strong liftings in second countable topological spaces](on-the-existence-of-strong-liftings-in-second-73f2a80.md) | Siegfried Graf | [2](on-the-existence-of-strong-liftings-in-second-73f2a80.md) |
+| [On the lifting property](on-the-lifting-property-49d9ade.md) | William F. Donoghue, Jr. | [2](on-the-lifting-property-49d9ade.md) |
+| [On the lifting property (IV). Disintegration of measures](on-the-lifting-property-iv-disintegration-of-1114388.md) | A. Ionescu Tulcea and C. Ionescu Tulcea | [2](on-the-lifting-property-iv-disintegration-of-1114388.md) |
+| [Operator Algebras](operator-algebras-c942d5e.md) | Karl-Hermann Neeb | [5](operator-algebras-c942d5e.md) |
+| [Operator Algebras and Their Applications to Physics](operator-algebras-and-their-applications-to-p-ceb017c.md) | Stephen Dias Barreto | [2](operator-algebras-and-their-applications-to-p-ceb017c.md) |
+| [Operator Algebras: Theory of C\*-Algebras and von Neumann Algebras, revised author version](operator-algebras-theory-of-c-algebras-and-vo-1f1d2c2.md) | Bruce Blackadar | [6](operator-algebras-theory-of-c-algebras-and-vo-1f1d2c2.md) |
+| [Operator Theoretic Aspects of Ergodic Theory](operator-theoretic-aspects-of-ergodic-theory-b5736a3.md) | Tanja Eisner, Bálint Farkas, Markus Haase and Rainer Nagel | [1](operator-theoretic-aspects-of-ergodic-theory-b5736a3.md) |
+| [Operators which are the difference of two projections](operators-which-are-the-difference-of-two-pro-982bad2.md) | Esteban Andruchow | [1](operators-which-are-the-difference-of-two-pro-982bad2.md) |
+| [Ordinary Differential Equations and Dynamical Systems](ordinary-differential-equations-and-dynamical-96f1c37.md) | Gerald Teschl | [1](ordinary-differential-equations-and-dynamical-96f1c37.md) |
+| [Pisier2013UNCUT (the run cites the work by this key; the record gives no title)](pisier2013uncut-the-run-cites-the-work-by-thi-ef94e4e.md) | Not stated separately in the record | [1](pisier2013uncut-the-run-cites-the-work-by-thi-ef94e4e.md) |
+| [Polishness of the Wijsman topology revisited](polishness-of-the-wijsman-topology-revisited-3225b74.md) | László Zsilinszky | [2](polishness-of-the-wijsman-topology-revisited-3225b74.md) |
+| [Products of Radon spaces](products-of-radon-spaces-f80d83e.md) | M. L. Wage | [1](products-of-radon-spaces-f80d83e.md) |
+| [Proof-Theoretic Strength of the Stable Marriage Theorem and Other Problems](proof-theoretic-strength-of-the-stable-marria-ba6772f.md) | Douglas Cenzer and Jeffrey B. Remmel | [1](proof-theoretic-strength-of-the-stable-marria-ba6772f.md) |
+| [Properties of Representations of Operators acting between Spaces of Vector-Valued Functions](properties-of-representations-of-operators-ac-5a607f6.md) | Delio Mugnolo and Robin Nittka | [3](properties-of-representations-of-operators-ac-5a607f6.md) |
+| [Properties of radonifying operators](properties-of-radonifying-operators-56fec4a.md) | J. Jonges | [1](properties-of-radonifying-operators-56fec4a.md) |
+| [Radon-Nikodýmification of arbitrary measure spaces](radon-nikodymification-of-arbitrary-measure-s-7088210.md) | P. Bouafia and T. De Pauw | [3](radon-nikodymification-of-arbitrary-measure-s-7088210.md) |
+| [Real Analysis, Fall 2017, Part 6](real-analysis-fall-2017-part-6-632bd23.md) | S. R. S. Varadhan | [3](real-analysis-fall-2017-part-6-632bd23.md) |
+| [Real Analysis, Incomplete Preliminary Edition, 23 October 2026](real-analysis-incomplete-preliminary-edition-9a9337b.md) | Bruce Blackadar | [16](real-analysis-incomplete-preliminary-edition-9a9337b.md) |
+| [Real Analysis: Modern Techniques and Their Applications, second edition](real-analysis-modern-techniques-and-their-app-fefe180.md) | Gerald B. Folland | [4](real-analysis-modern-techniques-and-their-app-fefe180.md) |
+| [Relation between the regularity and sigma-finiteness of Radon measures](relation-between-the-regularity-and-sigma-fin-ba2b60f.md) | R. J. Gardner and W. F. Pfeffer | [1](relation-between-the-regularity-and-sigma-fin-ba2b60f.md) |
+| [Reverse Mathematics: Calibrating Logical Strength in Mathematics](reverse-mathematics-calibrating-logical-stren-4994c63.md) | Noah A. Hughes | [2](reverse-mathematics-calibrating-logical-stren-4994c63.md) |
+| [Rough Path Analysis](rough-path-analysis-30e0209.md) | Bruce K. Driver | [5](rough-path-analysis-30e0209.md) |
+| [Résumé des résultats essentiels dans la théorie des produits tensoriels topologiques et des espaces nucléaires](resume-des-resultats-essentiels-dans-la-theor-9851efd.md) | Alexandre Grothendieck | [1](resume-des-resultats-essentiels-dans-la-theor-9851efd.md) |
+| [STA 711, Conditional Expectation, 10 Conditioning](sta-711-conditional-expectation-10-conditioni-6e439e3.md) | Robert L. Wolpert | [1](sta-711-conditional-expectation-10-conditioni-6e439e3.md) |
+| [Schwartz operators](schwartz-operators-5abd000.md) | Michael Keyl, Jukka Kiukas and Reinhard F. Werner | [6](schwartz-operators-5abd000.md) |
+| [Semi-classical analysis](semi-classical-analysis-2d002a7.md) | Victor Guillemin and Shlomo Sternberg | [4](semi-classical-analysis-2d002a7.md) |
+| [Separable balls around the maximally mixed multipartite quantum states](separable-balls-around-the-maximally-mixed-mu-e53f413.md) | Leonid Gurvits and Howard Barnum | [1](separable-balls-around-the-maximally-mixed-mu-e53f413.md) |
+| [Set theoretic real analysis](set-theoretic-real-analysis-f10e2a2.md) | Krzysztof Ciesielski | [2](set-theoretic-real-analysis-f10e2a2.md) |
+| [Set theory following Jech](set-theory-following-jech-d860d22.md) | J. D. Monk | [10](set-theory-following-jech-d860d22.md) |
+| [Shahmurov2010 (the run cites the work by this key; the record gives no title)](shahmurov2010-the-run-cites-the-work-by-this-1bbac75.md) | Not stated separately in the record | [1](shahmurov2010-the-run-cites-the-work-by-this-1bbac75.md) |
+| [Smythe2017Operators (the run cites the work by this key; the record gives no title)](smythe2017operators-the-run-cites-the-work-by-69a0541.md) | Not stated separately in the record | [1](smythe2017operators-the-run-cites-the-work-by-69a0541.md) |
+| [Some Notes on Standard Borel and Related Spaces](some-notes-on-standard-borel-and-related-spac-8abc122.md) | Chris Preston | [4](some-notes-on-standard-borel-and-related-spac-8abc122.md) |
+| [Spaces of operator-valued functions measurable with respect to the strong operator topology](spaces-of-operator-valued-functions-measurabl-90bef24.md) | Oscar Blasco and Jan van Neerven | [3](spaces-of-operator-valued-functions-measurabl-90bef24.md) |
+| [Spectral theory for a class of non-normal operators](spectral-theory-for-a-class-of-non-normal-ope-eff413b.md) | Harry Gonshor | [2](spectral-theory-for-a-class-of-non-normal-ope-eff413b.md) |
+| [Standard Subspaces and Modular Theory. General theory and applications to QFT](standard-subspaces-and-modular-theory-general-ab1b8fd.md) | Ricardo Correa da Silva, Gandalf Lechner and Roberto Longo | [3](standard-subspaces-and-modular-theory-general-ab1b8fd.md) |
+| [Stationary and invariant densities and disintegration kernels](stationary-and-invariant-densities-and-disint-3f0c8eb.md) | Olav Kallenberg | [2](stationary-and-invariant-densities-and-disint-3f0c8eb.md) |
+| [Structure of Measurable Sets](structure-of-measurable-sets-daf72bc.md) | Jim Belk | [1](structure-of-measurable-sets-daf72bc.md) |
+| [Subsets of the Real Line](subsets-of-the-real-line-89c3b6b.md) | Jacek Cichoń, Aleksander Kharazishvili and Bogdan Węglorz | [1](subsets-of-the-real-line-89c3b6b.md) |
+| [Subspaces of L²(Rⁿ) Invariant under Crystallographic Shifts](subspaces-of-l2-rn-invariant-under-crystallog-fe24fbe.md) | Tom Potter | [2](subspaces-of-l2-rn-invariant-under-crystallog-fe24fbe.md) |
+| [Sur la théorie non commutative de l’intégration](sur-la-theorie-non-commutative-de-lintegratio-a5cc0ef.md) | Alain Connes | [1](sur-la-theorie-non-commutative-de-lintegratio-a5cc0ef.md) |
+| [Sur l’intégration des fonctions discontinues](sur-lintegration-des-fonctions-discontinues-0447124.md) | Henri Lebesgue | [5](sur-lintegration-des-fonctions-discontinues-0447124.md) |
+| [Sur une généralisation des intégrales de M. J. Radon](sur-une-generalisation-des-integrales-de-m-j-d36c110.md) | Otton Nikodym | [4](sur-une-generalisation-des-integrales-de-m-j-d36c110.md) |
+| [Tensors in computations](tensors-in-computations-19083ab.md) | Lek-Heng Lim | [1](tensors-in-computations-19083ab.md) |
+| [The Borel space of von Neumann algebras on a separable Hilbert space](the-borel-space-of-von-neumann-algebras-on-a-ae6d93c.md) | Edward G. Effros | [4](the-borel-space-of-von-neumann-algebras-on-a-ae6d93c.md) |
+| [The Brunn–Minkowski inequality for the Gaussian measure](the-brunnminkowski-inequality-for-the-gaussia-addbcfa.md) | Kai-Wen Yang | [1](the-brunnminkowski-inequality-for-the-gaussia-addbcfa.md) |
+| [The Clebsch-Gordan coefficients for a family of natural modules of the Modular Double of the quantum group Uq(sl(2,R))](the-clebsch-gordan-coefficients-for-a-family-6453ac7.md) | Jan Nico Mol | [1](the-clebsch-gordan-coefficients-for-a-family-6453ac7.md) |
+| [The Grothendieck inequality for bilinear forms on C\*-algebras](the-grothendieck-inequality-for-bilinear-form-bafef04.md) | Uffe Haagerup | [1](the-grothendieck-inequality-for-bilinear-form-bafef04.md) |
+| [The Higher Infinite, second edition](the-higher-infinite-second-edition-24de0ba.md) | Akihiro Kanamori | [1](the-higher-infinite-second-edition-24de0ba.md) |
+| [The Index of a Pair of Projections](the-index-of-a-pair-of-projections-3f62bca.md) | Joseph E. Avron, Ruedi Seiler and Barry Simon | [4](the-index-of-a-pair-of-projections-3f62bca.md) |
+| [The Lebesgue Density Theorem, course notes](the-lebesgue-density-theorem-course-notes-b3dd014.md) | Davide Ravotti | [1](the-lebesgue-density-theorem-course-notes-b3dd014.md) |
+| [The Theory of Bernoulli Shifts](the-theory-of-bernoulli-shifts-c0de46d.md) | Paul C. Shields | [1](the-theory-of-bernoulli-shifts-c0de46d.md) |
+| [The metric-valued Lebesgue differentiation theorem in measure spaces and its applications](the-metric-valued-lebesgue-differentiation-th-01cc647.md) | Danka Lučić and Enrico Pasqualetto | [6](the-metric-valued-lebesgue-differentiation-th-01cc647.md) |
+| [The optimal differentiation basis and liftings of L-infinity](the-optimal-differentiation-basis-and-lifting-a8ec940.md) | Jürgen Bliedtner and Peter A. Loeb | [4](the-optimal-differentiation-basis-and-lifting-a8ec940.md) |
+| [The theory of integration in a space of an infinite number of dimensions](the-theory-of-integration-in-a-space-of-an-in-06b0c37.md) | Børge Jessen | [1](the-theory-of-integration-in-a-space-of-an-in-06b0c37.md) |
+| [The theory of representations for Boolean algebras](the-theory-of-representations-for-boolean-alg-3772820.md) | Marshall H. Stone | [4](the-theory-of-representations-for-boolean-alg-3772820.md) |
+| [Theory of Operator Algebras I](theory-of-operator-algebras-i-7195682.md) | Masamichi Takesaki | [21](theory-of-operator-algebras-i-7195682.md) |
+| [Theory of Operator Algebras II](theory-of-operator-algebras-ii-64a450f.md) | Masamichi Takesaki | [7](theory-of-operator-algebras-ii-64a450f.md) |
+| [Theory of Operator Algebras III](theory-of-operator-algebras-iii-f81a905.md) | Masamichi Takesaki | [4](theory-of-operator-algebras-iii-f81a905.md) |
+| [TolandWilliams1998preprint (the run cites the work by this key; the record gives no title)](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) | Not stated separately in the record | [1](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) |
+| [Topics in the theory of Pettis integration](topics-in-the-theory-of-pettis-integration-8a70c16.md) | Kazimierz Musiał | [4](topics-in-the-theory-of-pettis-integration-8a70c16.md) |
+| [Topological properties of the unitary group](topological-properties-of-the-unitary-group-0069168.md) | Jesús Espinoza and Bernardo Uribe | [3](topological-properties-of-the-unitary-group-0069168.md) |
+| [Topology, second edition](topology-second-edition-76282a0.md) | James R. Munkres | [1](topology-second-edition-76282a0.md) |
+| [Trace-Class and Nuclear Operators](trace-class-and-nuclear-operators-fd99c29.md) | Carlos S. Kubrusly | [4](trace-class-and-nuclear-operators-fd99c29.md) |
+| [Unbounded Induced Representations of \*-Algebras](unbounded-induced-representations-of-algebras-93e7237.md) | Yurii Savchuk and Konrad Schmüdgen | [2](unbounded-induced-representations-of-algebras-93e7237.md) |
+| [Unbounded Self-adjoint Operators on Hilbert Space](unbounded-self-adjoint-operators-on-hilbert-s-c6c6c20.md) | Konrad Schmüdgen | [3](unbounded-self-adjoint-operators-on-hilbert-s-c6c6c20.md) |
+| [Uniform crossnorms](uniform-crossnorms-03f9ead.md) | Barry Simon | [1](uniform-crossnorms-03f9ead.md) |
+| [Unitary representations of groups, duals, and characters](unitary-representations-of-groups-duals-and-c-79447ad.md) | Bachir Bekka and Pierre de la Harpe | [1](unitary-representations-of-groups-duals-and-c-79447ad.md) |
+| [Vector Measures](vector-measures-20e9600.md) | Joseph Diestel; J. J. Uhl, Jr. | [4](vector-measures-20e9600.md) |
+| [Von Neumann Algebras, UC San Diego lecture notes](von-neumann-algebras-uc-san-diego-lecture-not-4e90cb8.md) | Adrian Ioana | [1](von-neumann-algebras-uc-san-diego-lecture-not-4e90cb8.md) |
+| [W\*-algebras and noncommutative integration](w-algebras-and-noncommutative-integration-6e57889.md) | Ryszard Paweł Kostecki | [1](w-algebras-and-noncommutative-integration-6e57889.md) |
+| [ℓ²-Invariants under Coarse Equivalence and Benjamini-Schramm Convergence](l2-invariants-under-coarse-equivalence-and-be-c660bc9.md) | Michael Schrödl-Baumann | [1](l2-invariants-under-coarse-equivalence-and-be-c660bc9.md) |

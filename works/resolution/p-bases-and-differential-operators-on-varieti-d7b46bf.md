@@ -39,7 +39,7 @@ Used in the resolution argument · prop:c7-absolute-saturation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AB1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AB1
 
 ## RES-AB2
 
@@ -74,7 +74,7 @@ Used in the resolution argument · prop:c7-absolute-saturation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AB2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AB2
 
 ## RES-AB3
 
@@ -109,4 +109,4 @@ Used in the resolution argument · prop:c7-absolute-saturation
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · AB3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · AB3

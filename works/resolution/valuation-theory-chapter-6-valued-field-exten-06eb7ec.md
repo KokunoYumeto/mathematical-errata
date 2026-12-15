@@ -39,7 +39,7 @@ Used in the resolution argument · thm:c7-gauss-values
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT14
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT14
 
 ## RES-FKT16
 
@@ -74,7 +74,7 @@ Used in the resolution argument · thm:c7-gauss-values
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT16
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT16
 
 ## RES-FKT15
 
@@ -109,7 +109,7 @@ Used in the resolution argument · thm:c7-gauss-values
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT15
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT15
 
 ## RES-FKT13
 
@@ -144,7 +144,7 @@ Used in the resolution argument · thm:c7-gauss-values
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT13
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT13
 
 ## RES-FKT30
 
@@ -179,4 +179,4 @@ Used in the resolution argument · thm:c7-gauss-values
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT30
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT30

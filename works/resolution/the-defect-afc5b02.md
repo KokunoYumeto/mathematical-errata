@@ -39,7 +39,7 @@ Used in the resolution argument · cor:c3-attained-over-extension
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT3
 
 ## RES-FKT2
 
@@ -74,7 +74,7 @@ Used in the resolution argument · lem:c3-immediate-basis
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT2
 
 ## RES-FKT1
 
@@ -109,4 +109,4 @@ Used in the resolution argument · lem:c3-immediate-basis
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · FKT1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · FKT1

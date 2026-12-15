@@ -39,4 +39,4 @@ Used in the resolution argument · eq:pd-final-gauss
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · KHE1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KHE1

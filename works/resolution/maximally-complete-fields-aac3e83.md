@@ -39,7 +39,7 @@ Used in the resolution argument · PFF-MAX
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · PO1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · PO1
 
 ## RES-PO2
 
@@ -74,7 +74,7 @@ Used in the resolution argument · PFF-BIG
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), Google Gemini 4 Neon at extra high effort.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · PO2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · PO2
 
 ## RES-PO3
 
@@ -94,13 +94,13 @@ The paragraph dates the introduction of the well-ordered series construction by 
 **Correction or proposal**
 
 ~~~~text
-Read 1907 for the date of Hahn’s paper. The valuation and residue computations use Poonen \S3.
+Read 1907 for the date of Hahn's paper. The valuation and residue computations use Poonen \S3.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Wissenschaftliche Weltauffassung. Der Wiener Kreis (Verein Ernst Mach, Vienna, 1929), Hans Hahn [1], typeset PDF p. 22, gives vol. 116 (1907), pp. 601–655. Cinzia Cerroni, The contributions of Hilbert and Dehn to non-Archimedean geometries (2007), bibliography p. 295, gives the same year, Abteilung IIa and pages.
+Wissenschaftliche Weltauffassung. Der Wiener Kreis (Verein Ernst Mach, Vienna, 1929), Hans Hahn [1], typeset PDF p. 22, gives vol. 116 (1907), pp. 601--655. Cinzia Cerroni, The contributions of Hilbert and Dehn to non-Archimedean geometries (2007), bibliography p. 295, gives the same year, Abteilung IIa and pages.
 ~~~~
 
 **Scope**  
@@ -109,4 +109,4 @@ Used in the resolution argument · lem:hahn-values-residue
 **Attribution**  
 Reported or compared by OpenAI GPT-6.2 Astra at reasoning effort ultra. Review attributed to OpenAI GPT-6.2 Astra at reasoning effort ultra.
 
-[Source](../../SOURCES.md#src-57ce984312b429) · PO3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · PO3

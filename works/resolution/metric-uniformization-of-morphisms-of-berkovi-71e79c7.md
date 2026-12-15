@@ -39,7 +39,7 @@ Used in the resolution argument · thm:c7-ff-transport
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · TM10
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TM10
 
 ## RES-TM9
 
@@ -74,4 +74,4 @@ Used in the resolution argument · thm:c7-ff-transport
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · TM9
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TM9

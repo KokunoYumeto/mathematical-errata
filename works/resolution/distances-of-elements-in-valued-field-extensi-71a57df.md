@@ -39,7 +39,7 @@ Used in the resolution argument · lem:c2-normalized-frobenius-distance
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · BL1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · BL1
 
 ## RES-BL3
 
@@ -74,7 +74,7 @@ Used in the resolution argument · lem:c2-normalized-frobenius-distance
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · BL3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · BL3
 
 ## RES-BL2
 
@@ -109,4 +109,4 @@ Used in the resolution argument · lem:c2-normalized-frobenius-distance
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · BL2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · BL2

@@ -39,7 +39,7 @@ Used in the resolution argument · prop:c6-unfolded-obstruction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CMT1
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CMT1
 
 ## RES-CMT2
 
@@ -74,7 +74,7 @@ Used in the resolution argument · prop:c6-unfolded-obstruction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CMT2
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CMT2
 
 ## RES-CMT6
 
@@ -109,7 +109,7 @@ Used in the resolution argument · prop:c6-unfolded-obstruction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CMT6
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CMT6
 
 ## RES-CMT7
 
@@ -144,7 +144,7 @@ Used in the resolution argument · prop:c6-unfolded-obstruction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CMT7
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CMT7
 
 ## RES-CMT3
 
@@ -179,7 +179,7 @@ Used in the resolution argument · prop:c6-unfolded-obstruction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CMT3
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CMT3
 
 ## RES-CMT4
 
@@ -214,7 +214,7 @@ Used in the resolution argument · prop:c6-unfolded-obstruction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CMT4
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CMT4
 
 ## RES-CMT5
 
@@ -249,4 +249,4 @@ Used in the resolution argument · prop:c6-unfolded-obstruction
 **Attribution**  
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
-[Source](../../SOURCES.md#src-57ce984312b429) · CMT5
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · CMT5

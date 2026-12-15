@@ -1,132 +1,277 @@
 identifier	as_cited	work	ids	result	paper_url	google_url
+0706.4184	0706.4184v1	Finston and Maubach, arXiv:0706.4184v1	AIR-f047-rigidity	no ID match	https://arxiv.org/abs/0706.4184	
+0708.2669	0708.2669v3	Nicolaescu 0708.2669v3	AIR-f256-index	no ID match	https://arxiv.org/abs/0708.2669	
 0708.4039	0708.4039v3	Combinatorial fiber bundles and fragmentation of a fiberwise PL-homeomorphism	ART-30	no ID match	https://arxiv.org/abs/0708.4039	
+0710.5718	0710.5718v1	Elias Baro, Normal triangulations in o-minimal structures	T5-BV-SF-0049	no ID match	https://arxiv.org/abs/0710.5718	
 0711.4167	0711.4167v1	Uniqueness cases in odd type groups of finite Morley rank	RES-BBN1	no ID match	https://arxiv.org/abs/0711.4167	
+0712.3135	0712.3135v2	Lehner, Neuhauser and Woess, arXiv:0712.3135v2	AIR-f197-basis, AIR-f197-compression	no ID match	https://arxiv.org/abs/0712.3135	
 0804.1554	0804.1554v3	Inseparable local uniformization	RES-TM8	no ID match	https://arxiv.org/abs/0804.1554	
+0805.4732	0805.4732v2	Fritzsche, Katsnelson and Kirstein 0805.4732v2	AIR-f283-dims	no ID match	https://arxiv.org/abs/0805.4732	
+0806.2428	0806.2428v4	Unbounded Induced Representations of *-Algebras	OA7-C6-2038-01, OA7-C6-2038-02	no ID match	https://arxiv.org/abs/0806.2428	
+0808.3281	0808.3281v2	Gurevich and Hadani, arXiv:0808.3281v2	AIR-f197-autoWord, AIR-f197-stone	no ID match	https://arxiv.org/abs/0808.3281	
+0809.0415	0809.0415v2	Gaetan Chenevier, The p-adic analytic space of pseudocharacters of a profinite group and pseudorepresentations over arbitrary rings	T4-C7-SF-CHENEVIER-MATRIX-INDICES	no ID match	https://arxiv.org/abs/0809.0415	
+0809.3066	0809.3066	Some Notes on Standard Borel and Related Spaces	OA7-C6-2007-01, OA7-C6-2007-02, OA7-C6-2013-04, OA7-C6-2013-09	no ID match	https://arxiv.org/abs/0809.3066	
 0809.5267	0809.5267v1	Dimension and singularity theory for local rings of finite embedding dimension	RES-SCHT1	no ID match	https://arxiv.org/abs/0809.5267	
+0811.0190	0811.0190v4	Good formal structures for flat meromorphic connections, I: Surfaces	RES-KGF1, RES-KGF3, RES-KGJ5	no ID match	https://arxiv.org/abs/0811.0190	
+0811.2284	0811.2284v2	Spaces of operator-valued functions measurable with respect to the strong operator topology	OA7-C6-2098-02, OA7-C6-2098-05, OA7-C6-2098-06	no ID match	https://arxiv.org/abs/0811.2284	
+0812.4969	0812.4969v2	Infinite-Dimensional Representations of 2-Groups	OA7-C6-2058-15, OA7-C6-2058-18, OA7-C6-2058-23	no ID match	https://arxiv.org/abs/0812.4969	
+0903.2038	0903.2038v2	Properties of Representations of Operators acting between Spaces of Vector-Valued Functions	OA7-C6-2093-11, OA7-C6-2093-12, OA7-C6-2093-15	no ID match	https://arxiv.org/abs/0903.2038	
 0906.3875	0906.3875v3	Solution regularity and co-normal derivatives for elliptic systems with non-smooth coefficients on Lipschitz domains	OA-S112	no ID match	https://arxiv.org/abs/0906.3875	
+0909.4509	0909.4509v1	Lectures on Non-Archimedean Function Theory	RES-FRT18, RES-FRT20, RES-FRT21	no ID match	https://arxiv.org/abs/0909.4509	
 1003.5639	1003.5639v1	A classification of Artin-Schreier defect extensions and a characterization of defectless fields	RES-FKT12, RES-FKT20, RES-FKT21, RES-FKT22, RES-FKT23, RES-FKT24, RES-KUP2	no ID match	https://arxiv.org/abs/1003.5639	
-1003.5677	1003.5677v1	Maps on ultrametric spaces, Hensel's Lemma, and differential equations over valued fields	RES-FKT31, RES-FKT32, RES-FKT33	no ID match	https://arxiv.org/abs/1003.5677	
+1003.5677	1003.5677v1	Maps on ultrametric spaces, Hensel's Lemma, and differential equations over valued fields	RES-FKT31, RES-FKT32, RES-FKT33, RES-FKT34, RES-FKT35	no ID match	https://arxiv.org/abs/1003.5677	
 1003.5683	1003.5683v1	Additive Polynomials and Their Role in the Model Theory of Valued Fields	RES-FKT4, RES-KU1, RES-KU2, RES-KUB2	no ID match	https://arxiv.org/abs/1003.5683	
-1004.0466	1004.0466v5	Nonarchimedean geometry of Witt vectors	RES-KW1, RES-KW2, RES-KW3, RES-KW4, RES-KW5	no ID match	https://arxiv.org/abs/1004.0466	
+1003.5687	1003.5687v1	A correction to Epp's paper ``Elimination of wild ramification''	RES-KEP1	no ID match	https://arxiv.org/abs/1003.5687	
+1004.0466	1004.0466v5	Nonarchimedean geometry of Witt vectors	RES-KW1, RES-KW2, RES-KW3, RES-KW4, RES-KW5, RES-KWT1, RES-KWT11, RES-KWT2, RES-KWT5, RES-KWT9	no ID match	https://arxiv.org/abs/1004.0466	
 1004.2135	1004.2135v1	The defect	RES-FKT1, RES-FKT2, RES-FKT3	no ID match	https://arxiv.org/abs/1004.2135	
-1110.5001	1110.5001v1	Crystalline cohomology and de Rham cohomology	STR-3	no ID match	https://arxiv.org/abs/1110.5001	
+1006.4975	1006.4975	Crossed products and the Mackey–Rieffel–Green machine	OA7-C6-2039-10, OA7-C6-2039-12	no ID match	https://arxiv.org/abs/1006.4975	
+1007.0251	1007.0251v1	Zero-sum problems with congruence conditions	RES-GGS1, RES-GGS2, RES-GGS3, RES-GGS4, RES-GGS5, RES-GGS6	no ID match	https://arxiv.org/abs/1007.0251	
+1008.2074	1008.2074v3	Gerhard Pfister, Afshan Sadiq and Stefan Steidel, arXiv1008.2074v3	T1-C5-SF-PSS-FOOTNOTE10	no ID match	https://arxiv.org/abs/1008.2074	
+1010.2431	1010.2431v3	Proving the Birch and Swinnerton-Dyer conjecture for specific elliptic curves of analytic rank zero and one	S6A-I-SA-026	no ID match	https://arxiv.org/abs/1010.2431	
+1101.4195	1101.4195, 1101.4195v3	Grothendieck’s theorem, past and present, expanded version	OA7-C6-2111-04, OA7-C6-2111-06	no ID match	https://arxiv.org/abs/1101.4195	
+1107.0348	1107.0348v1	Antezana, Larotonda and Varela 1107.0348v1	AIR-f256-second	no ID match	https://arxiv.org/abs/1107.0348	
+1110.5001	1110.5001v1	Crystalline cohomology and de Rham cohomology	STR-3, TT-E09-sf-taylor-displacement	no ID match	https://arxiv.org/abs/1110.5001	
+1111.0702	1111.0702v2	William F. Sawin, arXiv:1111.0702v2	AIR-f048-dedekind	no ID match	https://arxiv.org/abs/1111.0702	
+1112.1790	1112.1790v4	Dykema, Heister and Juschenko, arXiv:1112.1790v4	AIR-f197-dhjFor	no ID match	https://arxiv.org/abs/1112.1790	
+1203.2484	1203.2484v2	Characteristic polyhedra of singularities without completion	RES-CP1, RES-CP2	no ID match	https://arxiv.org/abs/1203.2484	
+1206.2941	1206.2941v2	Ara arXiv:1206.2941v2	AIR-f312-aassoc, AIR-f312-acite, AIR-f312-acompose, AIR-f312-adivorder, AIR-f312-aneg	no ID match	https://arxiv.org/abs/1206.2941	
 1207.3648	1207.3648v1	Travaux de Gabber sur l'uniformisation locale et la cohomologie etale des schemas quasi-excellents. Seminaire a l'Ecole polytechnique 2006--2008	RES-IT1, RES-IT2, RES-IT3, RES-IT4	no ID match	https://arxiv.org/abs/1207.3648	
-1212.5788	1212.5788v3	Integrating Hasse-Schmidt derivations	RES-HK1, RES-HK2, RES-HK3, RES-HK4	no ID match	https://arxiv.org/abs/1212.5788	
+1211.2948	1211.2948v3	Raufi, Arkiv 53 (2015) and arXiv:1211.2948v3	AIR-f050-e4, AIR-f050-e5	no ID match	https://arxiv.org/abs/1211.2948	
+1212.0822	1212.0822v2	Kliuchnikov, Maslov and Mosca 1212.0822v2	AIR-f283-prefix	no ID match	https://arxiv.org/abs/1212.0822	
+1212.5788	1212.5788v3	Integrating Hasse-Schmidt derivations	RES-HK1, RES-HK2, RES-HK3, RES-HK4, RES-HKJ1, RES-HKJ2	no ID match	https://arxiv.org/abs/1212.5788	
 1302.1381	1302.1381v3	Tensor products of valued fields	RES-BY1, RES-BY2, RES-BY3, RES-BY4	no ID match	https://arxiv.org/abs/1302.1381	
 1304.0194	1304.0194v2	The algebra and model theory of tame valued fields	RES-FKT6	no ID match	https://arxiv.org/abs/1304.0194	
+1307.0981	1307.0981v2	Steenbock, arXiv:1307.0981v2	AIR-f196-st	no ID match	https://arxiv.org/abs/1307.0981	
+1307.4818	1307.4818	W*-algebras and noncommutative integration	OA7-C6-2071-09	no ID match	https://arxiv.org/abs/1307.4818	
 1310.0951	1310.0951v5	Fractional Laplacians on domains, a development of Hörmander’s theory of μ-transmission pseudodifferential operators	OA-S87, OA-S89, OA-S93	no ID match	https://arxiv.org/abs/1310.0951	
+1310.2315	1310.2315v1	Timothy B. P. Clark and Alexandre Tchernev, Regular CW-complexes and poset resolutions of monomial ideals	T5-BV-SF-0046	no ID match	https://arxiv.org/abs/1310.2315	
 1311.6086	1311.6086v1	On the fundamental group of a variety with quotient singularities	NOTE-BLOWUP	no ID match	https://arxiv.org/abs/1311.6086	
+1312.1495	1312.1495v2	Equivariant measurable liftings	OA7-C6-2090-17, OA7-C6-2090-18, OA7-C6-2094-14	no ID match	https://arxiv.org/abs/1312.1495	
+1402.4168	1402.4168v3	On Topological Structure of the First Non-abelian Cohomology of Topological Groups	OA7-C6-2023-23, OA7-C6-2023-24, OA7-C6-2023-57, OA7-C6-2023-58	no ID match	https://arxiv.org/abs/1402.4168	
+1404.1950	1404.1950v1	Kumar and Saraf, arXiv:1404.1950v1	AIR-f135-ks3	no ID match	https://arxiv.org/abs/1404.1950	
 1404.4715	1404.4715v3	Faithful tropicalisation and torus actions	RES-DP1	no ID match	https://arxiv.org/abs/1404.4715	
-1405.1687	1405.1687v3	Existence of unimodular triangulations - positive results	RES-HP1, RES-HP2, RES-HP3, RES-HP4, RES-HP5	no ID match	https://arxiv.org/abs/1405.1687	
+1404.6275	1404.6275v2	Floater and Gillette, arXiv:1404.6275v2	AIR-f197-fgWord	no ID match	https://arxiv.org/abs/1404.6275	
+1404.7044	1404.7044v3	Skeletons and tropicalizations	RES-FRT26	no ID match	https://arxiv.org/abs/1404.7044	
+1404.7475	1404.7475v3	Existentially closed fields with \(G\)-derivations	RES-HKM6	no ID match	https://arxiv.org/abs/1404.7475	
+1405.1687	1405.1687v3	Existence of unimodular triangulations - positive results	RES-FO23, RES-HP1, RES-HP2, RES-HP3, RES-HP4, RES-HP5	no ID match	https://arxiv.org/abs/1405.1687	
 1405.4948	1405.4948	Reproducing formulas for generalized translation invariant systems on locally compact abelian groups	OA-S92	no ID match	https://arxiv.org/abs/1405.4948	
-1407.2629	1407.2629v4	Torification of diagonalizable group actions on toroidal schemes	RES-AT1	no ID match	https://arxiv.org/abs/1407.2629	
+1407.1869	1407.1869v1	Topological properties of the unitary group	OA7-C6-2028-07, OA7-C6-2028-08, OA7-C6-2028-09	no ID match	https://arxiv.org/abs/1407.1869	
+1407.2629	1407.2629v4	Torification of diagonalizable group actions on toroidal schemes	RES-AT1, RES-AT13, RES-AT14, RES-AT15, RES-AT4, RES-AT6	no ID match	https://arxiv.org/abs/1407.2629	
 1407.3759	1407.3759v2	Notes on extremal and tame valued fields	RES-AK1, RES-AK2, RES-AK4	no ID match	https://arxiv.org/abs/1407.3759	
-1407.5325	1407.5325	Borel equivalence relations in the space of bounded operators	OA-S77	no ID match	https://arxiv.org/abs/1407.5325	
+1407.5325	1407.5325	Borel equivalence relations in the space of bounded operators	OA-S77, OA7-C6-2052-19	no ID match	https://arxiv.org/abs/1407.5325	
+1410.2216	1410.2216v3	Tropicalization is a non-Archimedean analytic stack quotient	RES-ULG1, RES-ULG2, RES-ULG4	no ID match	https://arxiv.org/abs/1410.2216	
+1410.3079	1410.3079v2	Metrization of differential pluriforms on Berkovich analytic spaces	RES-SL14, RES-SL15, RES-TLG3	no ID match	https://arxiv.org/abs/1410.3079	
 1410.5379	1410.5379v1	Operator-Valued Kirchberg Theory	ART-08	no ID match	https://arxiv.org/abs/1410.5379	
 1410.6892	1410.6892v2	Metric uniformization of morphisms of Berkovich curves	RES-TM10, RES-TM9	no ID match	https://arxiv.org/abs/1410.6892	
+1412.2224	1412.2224v2	On existence of canonical \(G\)-bases	RES-HOF1	no ID match	https://arxiv.org/abs/1412.2224	
 1412.3744	1412.3744	Regularity of spectral fractional Dirichlet and Neumann problems	OA-S110	no ID match	https://arxiv.org/abs/1412.3744	
 1412.8206	1412.8206v1	The Vojta conjecture implies Galois rigidity in dynamical families	ART-11-4	no ID match	https://arxiv.org/abs/1412.8206	
-1503.04086	1503.04086	Schwartz operators	OA-S145	no ID match	https://arxiv.org/abs/1503.04086	
-1506.04717	1506.04717v4	Artin Approximation	RES-RON1	no ID match	https://arxiv.org/abs/1506.04717	
+1503.01492	1503.01492v1	Ostrik 1503.01492v1	AIR-f208-OstrikIndex	no ID match	https://arxiv.org/abs/1503.01492	
+1503.04086	1503.04086	Schwartz operators	OA-S145, OA7-C6-2132-06, OA7-C6-2132-09, OA7-C6-2132-15, OA7-C6-2132-20, OA7-C6-2132-21, OA7-C6-2132-22	no ID match	https://arxiv.org/abs/1503.04086	
+1506.00742	1506.00742v7	Endomorphisms of power series fields and residue fields of Fargues--Fontaine curves	RES-SL18, RES-SL5, RES-SL6	no ID match	https://arxiv.org/abs/1506.00742	
+1506.04717	1506.04717v4	Artin Approximation	RES-PL20, RES-PL21, RES-PL22, RES-PL25, RES-PL26, RES-PL27, RES-PL29, RES-PL31, RES-PL34, RES-RDL1, RES-RON1	no ID match	https://arxiv.org/abs/1506.04717	
 1507.06009	1507.06009v3	Valuations and Frobenius	RES-DS1, RES-DS2, RES-DS3	no ID match	https://arxiv.org/abs/1507.06009	
 1507.07356	1507.07356v2	Ten equivalent definitions of the fractional Laplace operator	OA-S96	no ID match	https://arxiv.org/abs/1507.07356	
 1508.01836	1508.01836v3	On the algebraicity of generalized power series	RES-KD1, RES-KD2, RES-KD3	no ID match	https://arxiv.org/abs/1508.01836	
+1509.03362	1509.03362v1	On reduction theory and Brown measure for closed unbounded operators	OA7-C6-2060-07, OA7-C6-2060-08, OA7-C6-2060-11, OA7-C6-2060-14	no ID match	https://arxiv.org/abs/1509.03362	
+1509.04993	1509.04993v1	Zheng	T1-C6-SF-ZHENG-SUM	no ID match	https://arxiv.org/abs/1509.04993	
 1511.06875	1511.06875v1	Cech cohomology over $\mathbb{F}_{1^2}$	ART-01	no ID match	https://arxiv.org/abs/1511.06875	
+1602.03148	1602.03148v3	Integral \(p\)-adic Hodge theory	RES-WIN1, RES-WIN8	no ID match	https://arxiv.org/abs/1602.03148	
+1602.05738	1602.05738v1	Bhattacharya, arXiv:1602.05738v1	AIR-f155-shift	no ID match	https://arxiv.org/abs/1602.05738	
+1604.08241	1604.08241v2	Andrew Bridy, Automatic Sequences and Curves over Finite Fields	VP-SF-OA-BRIDY-06, VPO-SF-OA-BRIDY-06	no ID match	https://arxiv.org/abs/1604.08241	
+1605.01481	1605.01481v1	On the Birch and Swinnerton-Dyer conjecture for CM elliptic curves over \( Q\)	S6L-LLT2016-REGULATOR_FIELD, S6L-LLT2016-THEOREM_REFERENCE, S6L-LLT2016-ZERO_COEFFICIENTS	no ID match	https://arxiv.org/abs/1605.01481	
 1606.04027	1606.04027	Achinger Zdanowicz nonliftable 1606 04027	P09-EXT-19, P09-EXT-20, P09-EXT-21, P09-EXT-22	no ID match	https://arxiv.org/abs/1606.04027	
 1608.01361	1608.01361v1	Squarefree Doubly Primitive Divisors in Dynamical Sequences	ART-11-6	no ID match	https://arxiv.org/abs/1608.01361	
 1608.02518	1608.02518v2	Partial resolution by toroidal blow-ups	RES-KOL1, RES-KOL2, RES-KOL3	no ID match	https://arxiv.org/abs/1608.02518	
+1608.04525	1608.04525v3	Blow up of conductors	RES-CAN11, RES-CAN12, RES-CAN13, RES-CAN14, RES-CAN15, RES-CAN3, RES-CAN9	no ID match	https://arxiv.org/abs/1608.04525	
+1609.04187	1609.04187v2	Ravichandran 1609.04187v2	AIR-f283-cauchy, AIR-f283-keep, AIR-f283-roots, AIR-f283-weights	no ID match	https://arxiv.org/abs/1609.04187	
+1609.04622	1609.04622v1	Henry arXiv:1609.04622v1	AIR-f312-hhorn	no ID match	https://arxiv.org/abs/1609.04622	
 1609.08795	1609.08795v6	On the divisibility of odd perfect numbers, quasiperfect numbers and amicable numbers by a high power of a prime	ART-28	no ID match	https://arxiv.org/abs/1609.08795	
-1610.09162	1610.09162v2	Topological transcendence degree	RES-TM1, RES-TM2, RES-TM3, RES-TM7	no ID match	https://arxiv.org/abs/1610.09162	
+1610.09162	1610.09162v2	Topological transcendence degree	RES-SL11, RES-SL12, RES-SL13, RES-TM1, RES-TM2, RES-TM3, RES-TM7	no ID match	https://arxiv.org/abs/1610.09162	
+1612.02723	1612.02723v3	The trace of the canonical module	RES-HHS3	no ID match	https://arxiv.org/abs/1612.02723	
+1702.02255	1702.02255v2	Boris M. Bekker and Yuri G. Zarhin; C6ABekkerZarhin2017	T3A-err-bz-base-abscissa, T3A-err-bz-determinant-ordinate, T3A-err-bz-part-reference, T3B-E10-err-bz-base-abscissa, T3B-E10-err-bz-determinant-ordinate, T3B-E10-err-bz-part-reference	no ID match	https://arxiv.org/abs/1702.02255	
 1703.01124	1703.01124v2	Converging expansions for Lipschitz self-similar perforations of a plane sector	OA-S137	no ID match	https://arxiv.org/abs/1703.01124	
 1703.05058	1703.05058v3	The generalized Fermat equation with exponents 2, 3, n	ART-09	no ID match	https://arxiv.org/abs/1703.05058	
 1707.09712	1707.09712v2	Gross-Zagier Type CM Value Formulas on $X_{0}^{*}(p)$	ART-36	no ID match	https://arxiv.org/abs/1707.09712	
+1708.08773	1708.08773, 1708.08773v1	"Sa\""idi and Tamagawa, \emph{A refined version of Grothendieck\textquotesingle s anabelian conjecture for hyperbolic curves over finite fields} \cite{SaidiTamagawa2018}"	T3B-sf-saidi-tamagawa-complementary-field, T3B-sf-saidi-tamagawa-density	no ID match	https://arxiv.org/abs/1708.08773	
+1709.03185	1709.03185v1	Principalization of ideals on toroidal orbifolds	RES-FRT10	no ID match	https://arxiv.org/abs/1709.03185	
 1711.01507	1711.01507v1	The $abc$-Conjecture implies uniform bounds on dynamical Zsigmondy sets	ART-11-1	no ID match	https://arxiv.org/abs/1711.01507	
 1711.04296	1711.04296v2	Key polynomials and minimal pairs	RES-NOV1	no ID match	https://arxiv.org/abs/1711.04296	
+1711.05293	1711.05293v2	Bereznyuk, arXiv:1711.05293v2	AIR-f196-be1, AIR-f196-be2	no ID match	https://arxiv.org/abs/1711.05293	
 1801.08458	1801.08458v1	$p$-bases and differential operators on varieties defined over a non-perfect field	RES-AB1, RES-AB2, RES-AB3	no ID match	https://arxiv.org/abs/1801.08458	
 1803.08851	1803.08851	The Farey Maps Modulo N	ART-23	no ID match	https://arxiv.org/abs/1803.08851	
+1803.11183	1803.11183v1	The Arf--Brown TQFT of $Pin^-$ surfaces	S6R-III-SA-001	no ID match	https://arxiv.org/abs/1803.11183	
+1806.01838	1806.01838v1	Gilyén, Su, Low and Wiebe 1806.01838v1	AIR-f283-our, AIR-f283-range, AIR-f283-sparse	no ID match	https://arxiv.org/abs/1806.01838	
+1806.09168	1806.09168v3	Log smoothness and polystability over valuation rings	RES-ALV1, RES-ALV2, RES-ALV3, RES-ALV6	no ID match	https://arxiv.org/abs/1806.09168	
 1807.03281	1807.03281v7	Exodromy	ART-37	no ID match	https://arxiv.org/abs/1807.03281	
+1808.02172	1808.02172v1	Xuemiao Chen and Song Sun, Algebraic tangent cones of reflexive sheaves, arXiv:1808.02172v1 (2018), read 2026-12-12	AIR-f195-conormal	no ID match	https://arxiv.org/abs/1808.02172	
+1810.01837	1810.01837, 1810.01837v2	On S-Finite Measures and Kernels	OA7-C6-2046-05	no ID match	https://arxiv.org/abs/1810.01837	
+1810.03131	1810.03131v2	Semistable reduction in characteristic 0	RES-FO22	no ID match	https://arxiv.org/abs/1810.03131	
+1811.07737	1811.07737v2	Nitsche and Thom 1811.07737v2	AIR-f256-article	no ID match	https://arxiv.org/abs/1811.07737	
 1812.01836	1812.01836v1	"Correction and notes to the paper ""A classification of Artin-Schreier defect extensions and characterizations of defectless fields"""	RES-KUP2	no ID match	https://arxiv.org/abs/1812.01836	
-1901.09574	1901.09574v1	Gr{ö}bner bases over Tate algebras	RES-CVT1, RES-CVT2, RES-CVT3, RES-CVT4	no ID match	https://arxiv.org/abs/1901.09574	
+1901.09574	1901.09574v1	Gr{ö}bner bases over Tate algebras	RES-CVJ1, RES-CVT1, RES-CVT2, RES-CVT3, RES-CVT4	no ID match	https://arxiv.org/abs/1901.09574	
 1902.07885	1902.07885, 1902.07885v2	VanDobbenDeBruyn nonliftable 1902 07885	P09-EXT-12, P09-EXT-13, P09-EXT-14, P09-EXT-15, P09-EXT-16, P09-EXT-17, P09-EXT-18, P09-ORIG-03	no ID match	https://arxiv.org/abs/1902.07885	
 1904.09272	1904.09272v1	The Monsky–Washnitzer topos	NOTE-ENLARGE	no ID match	https://arxiv.org/abs/1904.09272	
 1906.00718	1906.00718v2	Maps with finitely many critical points into high dimensional manifolds	ART-26	no ID match	https://arxiv.org/abs/1906.00718	
+1907.01859	1907.01859v1	Essentially finite generation of valuation rings in terms of classical invariants	RES-GS7, RES-GS9	no ID match	https://arxiv.org/abs/1907.01859	
 1909.09733	1909.09733v3	Conservation of Singularities in Functional Equations Associated to Collatz-Type Dynamical Systems; or, Dreamcatchers for Hydra Maps	COL-CLM-0077, COL-CLM-0078, COL-CLM-0080, COL-CLM-0081, COL-CLM-0082, COL-CLM-0083, COL-CLM-0084, COL-CLM-0086, COL-CLM-0087, COL-CLM-0090, COL-CLM-0091	no ID match	https://arxiv.org/abs/1909.09733	
+1909.12132	1909.12132v2	Braga et al., arXiv:1909.12132v2	AIR-f330-blp, AIR-f330-bls	no ID match	https://arxiv.org/abs/1909.12132	
+1910.06549	1910.06549	Bilinear operator multipliers into the trace class	OA7-C6-2128-04	no ID match	https://arxiv.org/abs/1910.06549	
+1911.12033	1911.12033v4	An uncountable Moore--Schmidt theorem	OA7-C6-1979-03	no ID match	https://arxiv.org/abs/1911.12033	
 1912.06965	1912.06965v2	Equivariant KK-theory for non-Hausdorff groupoids	OA-S155	no ID match	https://arxiv.org/abs/1912.06965	
+1912.07262	1912.07262v1	Unitary representations of groups, duals, and characters	OA7-C6-2063-13	no ID match	https://arxiv.org/abs/1912.07262	
+1912.12947	1912.12947v2	Etingof and Ostrik 1912.12947v2	AIR-f208-EOcross, AIR-f208-EOdegrees, AIR-f208-EOindices, AIR-f208-EOranges	no ID match	https://arxiv.org/abs/1912.12947	
 2001.00210	2001.00210v1	Isogenies of certain abelian varieties over finite fields with p-ranks zero	ART-29	no ID match	https://arxiv.org/abs/2001.00210	
 2002.02660	2002.02660v2	The Only Complex 4-Net Is the Hesse Configuration	NOTE-NET	no ID match	https://arxiv.org/abs/2002.02660	
+2003.03659	2003.03659v2	Relative desingularization and principalization of ideals	RES-ATW1, RES-ATW2	no ID match	https://arxiv.org/abs/2003.03659	
 2003.06374	2003.06374v3	Local Uniformization of Abhyankar Valuations	RES-CU1	no ID match	https://arxiv.org/abs/2003.06374	
-2004.02383	2004.02383v1	Concise lectures on selected topics of von Neumann algebras	OA-S19, OA-S30	no ID match	https://arxiv.org/abs/2004.02383	
+2003.10499	2003.10499v4	Benson, Etingof and Ostrik, arXiv 2003.10499v4	AIR-f208-cover, AIR-f208-levelzero, AIR-f208-range, AIR-f208-small	no ID match	https://arxiv.org/abs/2003.10499	
+2004.02383	2004.02383v1	Concise lectures on selected topics of von Neumann algebras	OA-S19, OA-S30, OA7-C7-2179-02	no ID match	https://arxiv.org/abs/2004.02383	
+2007.07180	2007.07180v2	ACMV 2021, On the image of the second l-adic Bloch map	TT-C7-SF-ACMV-BLOCH-COTORSION	no ID match	https://arxiv.org/abs/2007.07180	
 2007.15936	2007.15936v3	The Collatz Conjecture & Non-Archimedean Spectral Theory: Part I -- Arithmetic Dynamical Systems and Non-Archimedean Value Distribution Theory	COL-CLM-0053, COL-CLM-0061, COL-CLM-0062, COL-CLM-0063, COL-CLM-0073, COL-CLM-0074, COL-CLM-0075, COL-CLM-0076	no ID match	https://arxiv.org/abs/2007.15936	
+2008.00066	2008.00066v2	What are GT-shadows?	T3B-E10-sf-dll-arity-three-reference	no ID match	https://arxiv.org/abs/2008.00066	
+2008.01908	2008.01908v2	Kweon	T1-C6-SF-KWEON-POINTS	no ID match	https://arxiv.org/abs/2008.01908	
+2008.04728	2008.04728v5	Frobenius--Witt differentials and regularity	RES-FSW1, RES-FSW2	no ID match	https://arxiv.org/abs/2008.04728	
+2009.11373	2009.11373v2	Naor, arXiv:2009.11373v2	AIR-f330-naor, AIR-f330-naorr	no ID match	https://arxiv.org/abs/2009.11373	
 2009.13258	2009.13258v2	The Elekes-Szabó Problem and the Uniformity Conjecture	ART-03	no ID match	https://arxiv.org/abs/2009.13258	
+2010.03254	2010.03254v3	Greenfeld and Tao, arXiv:2010.03254v3	AIR-f155-second	no ID match	https://arxiv.org/abs/2010.03254	
 2011.11182	2011.11182v1	Crystalline cohomology over general bases	ART-0bc0de9a1b5, ART-d8f3785d749, ART-fb56a5e6522	no ID match	https://arxiv.org/abs/2011.11182	
+2101.06515	2101.06515v2	Algebraic Tensor Products Revisited: Axiomatic Approach	OA7-C6-2110-06, OA7-C6-2110-08, OA7-C6-2110-18	no ID match	https://arxiv.org/abs/2101.06515	
+2101.08337	2101.08337v2	Essential finite generation of extensions of valuation rings	RES-GS6	no ID match	https://arxiv.org/abs/2101.08337	
+2102.04549	2102.04549v2	Lück, arXiv:2102.04549v2	AIR-f197-domain, AIR-f197-morphism, AIR-f197-zeromap	no ID match	https://arxiv.org/abs/2102.04549	
 2104.01919	2104.01919v2	Realisations of elliptic operators on compact manifolds with boundary	ART-89131a5e3b7, ART-b4efd37dc87	no ID match	https://arxiv.org/abs/2104.01919	
 2105.05240	2105.05240v3	The Uniform Boundedness and Dynamical Lang Conjectures for polynomials	ART-11-2	no ID match	https://arxiv.org/abs/2105.05240	
+2106.01996	2106.01996v2	A Jacobian criterion for nonsingularity in mixed characteristic	RES-HJ1, RES-HJ2	no ID match	https://arxiv.org/abs/2106.01996	
+2106.08090	2106.08090, 2106.08090v1	Tensors in computations	OA7-C6-2116-12	no ID match	https://arxiv.org/abs/2106.08090	
+2107.03125	2107.03125v2	Adrian Langer, 2107.03125v2	AIR-f195-spelling	no ID match	https://arxiv.org/abs/2107.03125	
 2107.08320	2107.08320v8	Moduli Spaces of Morphisms Into Solvable Algebraic Groups	RES-ZR1	no ID match	https://arxiv.org/abs/2107.08320	
 2111.01000	2111.01000v2	Pursuing Stacks · I. Take-off	PS-ERR-0001 through PS-ERR-1740, PS-SRC-I0001	no ID match	https://arxiv.org/abs/2111.01000	
 2111.07882	2111.07882v2	Functional Equations Associated to Collatz-Type Maps on Integer Rings of Algebraic Number Fields	COL-CLM-0138	no ID match	https://arxiv.org/abs/2111.07882	
 2111.07883	2111.07883v2	The Collatz Conjecture & Non-Archimedean Spectral Theory -- Part I.5 -- How To Write The (Weak) Collatz Conjecture As A Contour Integral	COL-CLM-0001, COL-CLM-0002, COL-CLM-0003, COL-CLM-0004, COL-CLM-0005, COL-CLM-0006, COL-CLM-0007, COL-CLM-0008, COL-CLM-0009, COL-CLM-0097, COL-CLM-0098, COL-CLM-0099, COL-CLM-0100, COL-CLM-0101, COL-CLM-0102, COL-CLM-0103, COL-CLM-0104, COL-CLM-0105, COL-CLM-0106, COL-CLM-0107, COL-CLM-0108, COL-CLM-0109, COL-CLM-0110, COL-CLM-0111, COL-CLM-0112, COL-CLM-0113, COL-CLM-0114	no ID match	https://arxiv.org/abs/2111.07883	
 2112.11166	2112.11166v4, 2112.11166v7	Functional Analysis, arXiv version 4	OA-S117, OA-S69, OA-S71	no ID match	https://arxiv.org/abs/2112.11166	
-2205.11312	2205.11312v1	Localizations of integer-valued polynomials and of their Picard group	ART-20	no ID match	https://arxiv.org/abs/2205.11312	
+2204.06954	2204.06954v2	Trace-Class and Nuclear Operators	OA7-C6-2126-04, OA7-C6-2126-07, OA7-C6-2127-13, OA7-C6-2127-21	no ID match	https://arxiv.org/abs/2204.06954	
+2205.11312	2205.11312v1	Localizations of integer-valued polynomials and of their Picard group	ART-20, T1-C6-SF-SPIRITO-PICARD-TYPES	no ID match	https://arxiv.org/abs/2205.11312	
 2206.08113	2206.08113v1	Orthogonality spaces associated with posets	ART-R39	no ID match	https://arxiv.org/abs/2206.08113	
 2206.08116	2206.08116v3	Splitting fields of $X^n-X-1$ (particularly for $n=5$), prime decomposition and modular forms	ART-32	no ID match	https://arxiv.org/abs/2206.08116	
 2206.14119	2206.14119	Florence Izquierdo LucchiniArteche 2206 14119	P09-EXT-30, P09-EXT-31	no ID match	https://arxiv.org/abs/2206.14119	
+2206.14864	2206.14864	Local vector measures	OA7-C6-2106-06, OA7-C6-2106-09, OA7-C6-2106-10, OA7-C6-2106-12	no ID match	https://arxiv.org/abs/2206.14864	
+2208.01428	2208.01428v1	Complements and Improvements Regarding Distributivity of the Product for \(\sigma\)-Algebras with Respect to the Intersection	OA7-C6-1986-03, OA7-C6-1986-05	listed in Google’s catalogue; this update did not compare the passages	https://arxiv.org/abs/2208.01428	
 2208.10186	2208.10186v2	An Approximate AKE Principle for Metric Valued Fields	RES-HL1, RES-HL2	no ID match	https://arxiv.org/abs/2208.10186	
 2208.11082	2208.11082v2	The Collatz Conjecture & Non-Archimedean Spectral Theory -- Part II -- (p,q)-Adic Fourier Analysis and Wiener's Tauberian Theorem	COL-CLM-0011, COL-CLM-0012, COL-CLM-0013, COL-CLM-0014, COL-CLM-0015, COL-CLM-0115, COL-CLM-0116, COL-CLM-0117, COL-CLM-0118, COL-CLM-0119, COL-CLM-0120, COL-CLM-0121, COL-CLM-0122, COL-CLM-0123, COL-CLM-0124, COL-CLM-0125, COL-CLM-0126, COL-CLM-0127, COL-CLM-0128, COL-CLM-0129, COL-CLM-0130, COL-CLM-0131, COL-CLM-0132, COL-CLM-0133, COL-CLM-0135	no ID match	https://arxiv.org/abs/2208.11082	
 2209.11816	2209.11816v3	Notes on Mitsui's Prime Number Theorem with Siegel zeros	ART-33	no ID match	https://arxiv.org/abs/2209.11816	
 2211.02349	2211.02349	Binomial rings and homotopy theory	ART-2f4628435d7	no ID match	https://arxiv.org/abs/2211.02349	
+2211.07140	2211.07140v1	Meyerovitch, Sanadhya and Solomon arXiv:2211.07140v1	AIR-f155-ambient	listed in Google’s catalogue; this update did not compare the passages	https://arxiv.org/abs/2211.07140	
+2211.07691	2211.07691v1	Amireddy et al., arXiv:2211.07691v1	AIR-f135-agg1	listed in Google’s catalogue; this update did not compare the passages	https://arxiv.org/abs/2211.07691	
 2211.07778	2211.07778v2	Bost-Connes-Marcolli system for the Siegel modular variety	ART-14-1	no ID match	https://arxiv.org/abs/2211.07778	
+2211.15847	2211.15847v3	Greenfeld and Tao, arXiv:2211.15847v3	AIR-f155-stars	no ID match	https://arxiv.org/abs/2211.15847	
+2301.13784	2301.13784v2	Harman and Snowden, Pre-Galois categories and Fraisse theorem	T1-C6-SF-HARMAN-SNOWDEN-FINAL-VARIABLE	no ID match	https://arxiv.org/abs/2301.13784	
+2302.00568	2302.00568v1	Lorenz Halbeisen and Norbert Hungerbühler; C6AHalbeisenHungerbuhler2023	T3A-err-hh-coefficient, T3A-err-hh-curve-variable, T3A-err-hh-doubled-point, T3A-err-hh-example-family, T3A-err-hh-half-index, T3A-err-hh-half-relation, T3B-E10-err-hh-coefficient, T3B-E10-err-hh-curve-variable, T3B-E10-err-hh-doubled-point, T3B-E10-err-hh-example-family, T3B-E10-err-hh-half-index, T3B-E10-err-hh-half-relation	no ID match	https://arxiv.org/abs/2302.00568	
+2304.09806	2304.09806v2	$p$-adic Waldspurger formula for non-split primes and converse of Gross--Zagier and Kolyvagin theorem	S6A-I-SA-027, S6A-I-SA-028, S6A-I-SA-029, S6A-I-SA-031, S6A-I-SA-043	no ID match	https://arxiv.org/abs/2304.09806	
 2305.04765	2305.04765v1	Notes on unique continuation properties for Partial Differential Equations -- Introduction to the stability estimates for inverse problems	ART-5208ea12760	no ID match	https://arxiv.org/abs/2305.04765	
+2305.07720	2305.07720v1	Amy et al. 2305.07720v1	AIR-f279-acomp, AIR-f279-aid, AIR-f279-amin	no ID match	https://arxiv.org/abs/2305.07720	
+2306.01723	2306.01723v4	Rosenthal 2306.01723v4	AIR-f283-exp	no ID match	https://arxiv.org/abs/2306.01723	
 2307.00436	2307.00436v1	Infinite Series Whose Topology of Convergence Varies From Point to Point	COL-CLM-0149, COL-CLM-0151, COL-CLM-0152, COL-CLM-0155, COL-CLM-0156, COL-CLM-0157, COL-CLM-0158	no ID match	https://arxiv.org/abs/2307.00436	
+2308.09600	2308.09600v1	Tilting and untilting for ideals in perfectoid rings	RES-WIN4	no ID match	https://arxiv.org/abs/2308.09600	
+2309.09504	2309.09504v2	Greenfeld and Tao, arXiv:2309.09504v2	AIR-f155-digitindices	no ID match	https://arxiv.org/abs/2309.09504	
+2403.05998	2403.05998v1	Xuan Kien Phung, Generalized Gottschalk’s conjecture for sofic groups and applications, arXiv:2403.05998v1	AIR-f197-labels	no ID match	https://arxiv.org/abs/2403.05998	
 2404.08357	2404.08357v2	A topological approach to key polynomials	RES-NNP1, RES-NNP10, RES-NNP2, RES-NNP3, RES-NNP4, RES-NNP5, RES-NNP6, RES-NNP7, RES-NNP8, RES-NNP9	no ID match	https://arxiv.org/abs/2404.08357	
 2405.08678	2405.08678v2	Wiener’s Tauberian theorem in classical and quantum harmonic analysis	OA-S100, OA-S101	no ID match	https://arxiv.org/abs/2405.08678	
+2405.16603	2405.16603v2	Borel fields and measured fields of Polish spaces, Banach spaces, von Neumann algebras and C*-algebras	OA7-C6-2051-06, OA7-C6-2051-12	no ID match	https://arxiv.org/abs/2405.16603	
+2405.19506	2405.19506v2	Coulembier and Flake 2405.19506v2	AIR-f208-HFcutoff, AIR-f208-HFprojtest, AIR-f208-HFsurj, AIR-f208-scalar	no ID match	https://arxiv.org/abs/2405.19506	
+2405.19964	2405.19964v1	A Proof of L²-Boundedness for Magnetic Pseudodifferential Super Operators via Matrix Representations With Respect to Parseval Frames	OA7-C6-2131-01, OA7-C6-2131-04	no ID match	https://arxiv.org/abs/2405.19964	
+2406.06217	2406.06217v1	Bürgisser, Completeness classes in algebraic complexity theory	VP-SF-BUR-MATRIX-TREE	no ID match	https://arxiv.org/abs/2406.06217	
+2407.05776	2407.05776, 2407.05776v1	Michael’s selection theorem and applications to the Maréchal topology	OA7-C6-1990-07, OA7-C6-1991-02, OA7-C6-1991-03	no ID match	https://arxiv.org/abs/2407.05776	
+2407.11891	2407.11891v3	Castella2025 (the run cites the work by this key; the record gives no title)	S6A-I-SA-014	no ID match	https://arxiv.org/abs/2407.11891	
+2407.19920	2407.19920	Carlson, Haine, and Wolf, \emph{Reconstruction of schemes from their étale topoi} \cite{ReconCHW}	T3B-sf-carlson-haine-wolf-residue-inclusion	no ID match	https://arxiv.org/abs/2407.19920	
 2408.13910	2408.13910v5	Esnault and Kerz · 2408.13910v5	ART-F98, NOTE-CENTRE, NOTE-FLAGS	no ID match	https://arxiv.org/abs/2408.13910	
 2410.21612	2410.21612v2	Artin-Schreier-Witt lifts of purely inseparable extensions	ART-E14	no ID match	https://arxiv.org/abs/2410.21612	
 2411.01509	2411.01509v6	On existence questions for the functional equations $f^8+g^8+h^8=1$ and $f^6+g^6+h^6=1$	ART-05	no ID match	https://arxiv.org/abs/2411.01509	
+2411.17441	2411.17441v2	The Synthetic Hilbert Additive Group Scheme	T3B-E10-sf-hedenlund-moulinos-binomial-basis	no ID match	https://arxiv.org/abs/2411.17441	
 2412.02902	2412.02902v1	(p,q)-adic Analysis and the Collatz Conjecture	COL-CLM-0045, COL-CLM-0139, COL-CLM-0140, COL-CLM-0141, COL-CLM-0144, COL-CLM-0145, COL-CLM-0146, COL-CLM-0147, COL-CLM-0148, COL-CLM-0150, COL-CLM-0153, COL-CLM-0154, COL-CLM-0189, COL-CLM-0190, COL-CLM-0191	no ID match	https://arxiv.org/abs/2412.02902	
+2502.05276	2502.05276v1, 2502.05276v2	Dennis Sweeney, \emph{Homotopy Types of Small Semigroups}.	T6-C3-SF-SWEENEY-001, T6-C3-SF-SWEENEY-002, T6-C3-SF-SWEENEY-003, T6-C3-SF-SWEENEY-V1-001, T6-C3-SF-SWEENEY-V1-002, T6-C3-SF-SWEENEY-V1-003	no ID match	https://arxiv.org/abs/2502.05276	
+2502.05956	2502.05956v2	"Divided powers and K\""ahler differentials"	TT-E09-sf-pd-presentation-sign	no ID match	https://arxiv.org/abs/2502.05956	
+2502.12357	2502.12357v3	"The Japanese and universally Japanese properties for valuation rings and Pr\""ufer domains"	RES-GS4, RES-GS5	no ID match	https://arxiv.org/abs/2502.12357	
+2503.00926	2503.00926v2	Principalization on logarithmically foliated orbifolds	RES-ABX1, RES-ABX2, RES-ABX3, RES-ABX4, RES-PL11, RES-PL12, RES-PL14, RES-PL15, RES-PL17, RES-PL18, RES-PL6, RES-PL8	no ID match	https://arxiv.org/abs/2503.00926	
 2503.17749	2503.17749v1	Small extensions of analytic fields	RES-TM4, RES-TM5, RES-TM6	no ID match	https://arxiv.org/abs/2503.17749	
+2504.20950	2504.20950v2	Yakov Shalunov, Improved Bounds on the Space Complexity of Circuit Evaluation, arXiv:2504.20950v2	AIR-f137-cable	no ID match	https://arxiv.org/abs/2504.20950	
 2505.00505	2505.00505v1	Generically trivial torsors under constant groups	RES-BCS1	no ID match	https://arxiv.org/abs/2505.00505	
 2506.10667	2506.10667v1	The Generalized Fermat Equation $x^2 + y^3 = z^{25}$	ART-09	no ID match	https://arxiv.org/abs/2506.10667	
 2506.11905	2506.11905v1	Pseudo-isotopy versus isotopy for homeomorphisms of 4-manifolds	ART-25	no ID match	https://arxiv.org/abs/2506.11905	
+2507.02722	2507.02722v1	Coulembier and Flake arXiv:2507.02722v1	AIR-f208-coordinates	no ID match	https://arxiv.org/abs/2507.02722	
 2507.08568	2507.08568v2	Some applications of the Nygaard filtration and quasisyntomic descent in positive characteristic	NOTE-FPPF, NOTE-WITT	no ID match	https://arxiv.org/abs/2507.08568	
 2507.13358	2507.13358v1	Algebras of p-Adic Distributions Induced by Pointwise Products of F-Series	COL-CLM-0160, COL-CLM-0161, COL-CLM-0162, COL-CLM-0163, COL-CLM-0164, COL-CLM-0165, COL-CLM-0166, COL-CLM-0167, COL-CLM-0168, COL-CLM-0170, COL-CLM-0171, COL-CLM-0172, COL-CLM-0173, COL-CLM-0174, COL-CLM-0175, COL-CLM-0176, COL-CLM-0177, COL-CLM-0178, COL-CLM-0179, COL-CLM-0180, COL-CLM-0181	no ID match	https://arxiv.org/abs/2507.13358	
+2507.15695	2507.15695v3	Philip Engel, Olivier de Gaay Fortman and Stefan Schreieder, Combinatorics and Hodge theory of degenerations of abelian varieties: A survey of the Mumford construction	TT-C6-SF-MUMFORD-CONE-SPAN	no ID match	https://arxiv.org/abs/2507.15695	
 2507.22056	2507.22056v1	$p$-integrability	NOTE-REGULAR	no ID match	https://arxiv.org/abs/2507.22056	
 2508.15971	2508.15971v5	On a relation between Deninger's foliated dynamical systems and Connes-Consani's adelic spaces	ART-31	no ID match	https://arxiv.org/abs/2508.15971	
 2510.00848	2510.00848v4	Closed exact categories of modules over generalized adic rings. Part 1 · The bounded case	ART-E16	no ID match	https://arxiv.org/abs/2510.00848	
 2510.00892	2510.00892v3	Fürnsinn and Pannier · 2510.00892v3	ART-F109, ART-F97, NOTE-SCALAR	no ID match	https://arxiv.org/abs/2510.00892	
+2510.04070	2510.04070v2	Markov kernels in Mathlib’s probability library	OA7-C6-2043-20, OA7-C6-2043-29, OA7-C6-2043-30	no ID match	https://arxiv.org/abs/2510.04070	
 2511.03987	2511.03987v2	An orthogonal perspective on Gauss composition	ART-R34	no ID match	https://arxiv.org/abs/2511.03987	
 2511.14731	2511.14731v1	Filtrations and cohomology II: the Gauss-Manin connection	NOTE-DR	no ID match	https://arxiv.org/abs/2511.14731	
 2511.22614	2511.22614v4	Differential graded algebras with divided powers and homotopy Lie algebras	ART-55625b1c06e	no ID match	https://arxiv.org/abs/2511.22614	
 2601.07933	2601.07933v1	p-Curvature and Non-Abelian Cohomology	NOTE-BRACKET, NOTE-CHERN, NOTE-GAUGE, NOTE-TAYLOR	no ID match	https://arxiv.org/abs/2601.07933	
 2601.14920	2601.14920v1	Diagonals and algebraicity modulo $p$: a sharper degree bound	RES-ABC1	no ID match	https://arxiv.org/abs/2601.14920	
 2601.17030	2601.17030v3	The Hydra Map and Numen Formalisms for Collatz-Type Problems	COL-CLM-0010, COL-CLM-0017, COL-CLM-0018, COL-CLM-0019, COL-CLM-0020, COL-CLM-0021, COL-CLM-0023, COL-CLM-0032, COL-CLM-0033, COL-CLM-0034, COL-CLM-0035, COL-CLM-0036, COL-CLM-0037, COL-CLM-0038, COL-CLM-0039, COL-CLM-0041, COL-CLM-0042, COL-CLM-0044, COL-CLM-0046, COL-CLM-0048, COL-CLM-0049, COL-CLM-0050, COL-CLM-0051, COL-CLM-0136, COL-CLM-0137, COL-CLM-0183, COL-CLM-0185, COL-CLM-0186, COL-CLM-0187, COL-CLM-0188	three issues in common across versions 3 and 4	https://arxiv.org/abs/2601.17030	https://github.com/google-deepmind/formal-papers-2026/blob/704d409a167f1834d9c4b31e8c03bba27373ed83/arxiv/2601.17030/README.md
-2602.11135	2602.11135v2	Divided powers on abelian varieties	NOTE-BASE, NOTE-CHOW, NOTE-FOURIER, NOTE-SECTION	no ID match	https://arxiv.org/abs/2602.11135	
+2601.18665	2601.18665v2	Pain 2601.18665v2	AIR-f283-wort	no ID match	https://arxiv.org/abs/2601.18665	
+2602.11135	2602.11135v2	Divided powers on abelian varieties	NOTE-BASE, NOTE-CHOW, NOTE-FOURIER, NOTE-SECTION, TT-C6-SF-KAHN-TORSION-PRODUCT-TYPES	no ID match	https://arxiv.org/abs/2602.11135	
 2602.16815	2602.16815v1	Classifying binary quadratic forms using Clifford invariants	ART-E13	no ID match	https://arxiv.org/abs/2602.16815	
 2602.19621	2602.19621v2	Arithmetic BF theory and the Cassels-Tate pairing	ART-04	no ID match	https://arxiv.org/abs/2602.19621	
+2604.01875	2604.01875v1	Cúth and Kalenda, arXiv:2604.01875v1	AIR-f330-ck	no ID match	https://arxiv.org/abs/2604.01875	
 2604.05238	2604.05238v1	A Prime-Generated Formalization of Nagata’s Factoriality Theorem in Lean4	ART-E10	no ID match	https://arxiv.org/abs/2604.05238	
 2604.20054	2604.20054v1	Non-Abelian p-Curvature and a Non-Abelian Katz's Formula	NOTE-ACTION, NOTE-BAND	no ID match	https://arxiv.org/abs/2604.20054	
 2605.04646	2605.04646v2	The geometry of wreath and semi-direct products	NOTE-BOREL	no ID match	https://arxiv.org/abs/2605.04646	
+2605.19158	2605.19158v1	An algorithm for invariants of elementary abelian groups	RES-ARG11, RES-ARG12, RES-ARG2, RES-ARG6, RES-ARG7, RES-ARG9	no ID match	https://arxiv.org/abs/2605.19158	
 2606.10573	2606.10573v1	The convergent stack	NOTE-LEVEL	no ID match	https://arxiv.org/abs/2606.10573	
 2606.14020	2606.14020v1	On $U_p$-congruences for meromorphic modular forms with supersingularity	NOTE-HASSE, NOTE-SLOPE	no ID match	https://arxiv.org/abs/2606.14020	
 2606.16873	2606.16873v1	The Grothendieck-Katz Conjecture for privileged local systems	NOTE-ISO, NOTE-UNIT	no ID match	https://arxiv.org/abs/2606.16873	
 2607.09231	2607.09231v1	A stabilizer interpretation of the Grothendieck-Teichmüller group $\mathsf{GRT}_1(\mathbf k)$	ART-19	no ID match	https://arxiv.org/abs/2607.09231	
+2607.20853	2607.20853v1	Gao and Zhao, \emph{Murmurations of Quadratic Hecke \(L\)-functions of the Gaussian Field} \cite{AnalyticGaoZhao2026}	T3B-sf-gao-zhao-dyadic-conductor, T3B-sf-gao-zhao-fixed-transform, T3B-sf-gao-zhao-residue-factor	no ID match	https://arxiv.org/abs/2607.20853	
 2607.28117	2607.28117v1	Homotopy limits of complexes	ART-E15	no ID match	https://arxiv.org/abs/2607.28117	
+2608.05390	2608.05390v1	The Brunn–Minkowski inequality for the Gaussian measure	OA7-C6-2106-14	no ID match	https://arxiv.org/abs/2608.05390	
 2608.24035	2608.24035v2	Sieve dimension and search depth for the Erdős-Straus conjecture, $n \equiv 1 \pmod{24}$	ART-24	no ID match	https://arxiv.org/abs/2608.24035	
+2608.28045	2608.28045v2	Klyachko, Mikheenko and Olshanskii 2608.28045v2	AIR-f256-depths, AIR-f256-plural	no ID match	https://arxiv.org/abs/2608.28045	
 2609.00974	2609.00974v1	On Algebraic Integrability of Vector Fields with Rational Function Coefficients that Separate Variables	NOTE-NORM, NOTE-SAT	no ID match	https://arxiv.org/abs/2609.00974	
 2609.06297	2609.06297v1	On the Matlis Reflexive Modules	ART-1086b801eed, ART-6152af2070d, ART-75c5f92fece, ART-e6ba22b22f5	no ID match	https://arxiv.org/abs/2609.06297	
+2609.17795	2609.17795v1	Arno van den Essen, arXiv:2609.17795v1	AIR-f047-vde, AIR-f047-vdespell1, AIR-f047-vdespell2	no ID match	https://arxiv.org/abs/2609.17795	
 2609.19053	2609.19053v1	Belyi's theorem: coverings, dessins, and fields of definition	NOTE-DESSIN	no ID match	https://arxiv.org/abs/2609.19053	
 2609.25409	2609.25409v1	Primary decompositions via exponent matrices	ART-E11	same passage	https://arxiv.org/abs/2609.25409	https://github.com/google-deepmind/formal-papers-2026/blob/704d409a167f1834d9c4b31e8c03bba27373ed83/arxiv/2609.25409/README.md
 2610.03968	2610.03968v1	Orientability of metric manifolds and metric spaces with curvature bounds	ART-E17	no ID match	https://arxiv.org/abs/2610.03968	
 2610.07929	2610.07929v2	Stability of plethysm coefficients and modified polynomial induction	ART-35	no ID match	https://arxiv.org/abs/2610.07929	
 2610.14257	2610.14257v1	Bounds for the residue of Dedekind zeta functions under GRH and applications	ART-10	no ID match	https://arxiv.org/abs/2610.14257	
 2610.23778	2610.23778v2	Dg models for derived differential operators	NOTE-DG	no ID match	https://arxiv.org/abs/2610.23778	
+2611.02819	2611.02819v1	He, Ou and Zhao 2611.02819v1	AIR-f283-article, AIR-f283-paren	no ID match	https://arxiv.org/abs/2611.02819	
+2611.08268	2611.08268v1	Jaikin-Zapirain, arXiv:2611.08268v1	AIR-f197-jzCref, AIR-f197-jzIdea, AIR-f197-jzModule	no ID match	https://arxiv.org/abs/2611.08268	
+2611.08668	2611.08668, 2611.08668v1	Standard Subspaces and Modular Theory. General theory and applications to QFT	OA7-C6-2054-11, OA7-C6-2057-06, OA7-C6-2057-07	no ID match	https://arxiv.org/abs/2611.08668	
 2611.08717	2611.08717v1	Composite witness sieves, Kneser--Plancherel containers, and the exponent $5/7$ for the Erdős--Straus conjecture	ART-24	no ID match	https://arxiv.org/abs/2611.08717	
 2611.08942	2611.08942v1	Bounds on Negligible Thresholds in Group Cohomology	NOTE-DEG, NOTE-NEG, NOTE-REAL	no ID match	https://arxiv.org/abs/2611.08942	
 2611.13896	2611.13896v3	Face lattices of polytopes and bipolar polytopes	NOTE-FEET	no ID match	https://arxiv.org/abs/2611.13896	
 2611.19007	2611.19007v1	On p-adic modularity of abelian threefolds with imaginary multiplication and rational p-isogeny	ART-1d7e63c9942	no ID match	https://arxiv.org/abs/2611.19007	
+2611.24471	2611.24471v2	Alexander Sherman, arXiv:2611.24471v2	AIR-f208-geometricref, AIR-f208-syzygy	no ID match	https://arxiv.org/abs/2611.24471	
+2611.29641	2611.29641v1	The Birch and Swinnerton--Dyer Formula for CM Elliptic Curves of Analytic Rank One	S6A-I-SA-034, S6A-I-SA-038	no ID match	https://arxiv.org/abs/2611.29641	
 2611.36073	2611.36073v1	Principalization of ideals using desingularization	RES-CPS1, RES-CPS2	no ID match	https://arxiv.org/abs/2611.36073	
 2612.00332	2612.00332v1	Griffiths non-vanishing in families of triple products of curves	NOTE-IMAGE	no ID match	https://arxiv.org/abs/2612.00332	
+2612.13506	2612.13506v1	On log canonical locally free foliations: local characterisation and relative resolution	RES-BSJ4, RES-BSJ5	no ID match	https://arxiv.org/abs/2612.13506	
 math/0006038	math/0006038v1	A note on the factorization theorem of toric birational maps after Morelli and its toroidal extension	RES-AM1, RES-AM2	no ID match	https://arxiv.org/abs/math/0006038	
+math/0011019	math/0011019v4	Benjamini and Schramm, arXiv:math/0011019v4	AIR-f330-bs	no ID match	https://arxiv.org/abs/math/0011019	
+math/0205186	math/0205186v1	Stephen Doty and Anne Henke, arXiv:math/0205186v1	AIR-f208-exponent, AIR-f208-truncation	no ID match	https://arxiv.org/abs/math/0205186	
+math/0206203	math/0206203v2	SGA 1, Expose XIII	TT-C7-SF-SGA1-KUNNETH-PROJECTIONS	no ID match	https://arxiv.org/abs/math/0206203	
+math/0209375	math/0209375v1	Constructive characterization of the reduction numbers	RES-NVT1, RES-NVT10, RES-NVT11, RES-NVT13, RES-NVT2, RES-NVT3, RES-NVT4, RES-NVT7, RES-NVT8, RES-NVT9	no ID match	https://arxiv.org/abs/math/0209375	
 math/0304159	math/0304159v1	Abhyankar places admit local uniformization in any characteristic	RES-KK1	no ID match	https://arxiv.org/abs/math/0304159	
+math/0309185	math/0309185v2	Measurable Categories	OA7-C6-2054-17, OA7-C6-2054-34, OA7-C6-2055-05	no ID match	https://arxiv.org/abs/math/0309185	
+math/0402103	math/0402103v2	William M. Goldman, An exposition of results of Fricke and Vogt	T4-C19-SF-GOLDMAN-FACTOR-INDEX	no ID match	https://arxiv.org/abs/math/0402103	
+math/0407113	math/0407113v3	Jets via Hasse--Schmidt derivations	RES-FRT6	no ID match	https://arxiv.org/abs/math/0407113	
+math/0602034	math/0602034v1	Model theory of partial differential fields: from commuting to noncommuting derivations	RES-SNG3, RES-SNG4, RES-SNG5, RES-SNG6, RES-SNG7, RES-SNG8	no ID match	https://arxiv.org/abs/math/0602034	
+math/0603666	math/0603666v1	Finite type and the effective Nullstellensatz	RES-HE1, RES-HE4, RES-HE5	no ID match	https://arxiv.org/abs/math/0603666	
+math/0607083	math/0607083v1	Donaldson, arXiv:math/0607083v1	AIR-f342-donaldson-spell	no ID match	https://arxiv.org/abs/math/0607083	
 math/0608206	math/0608206v1	Partial zeta functions	ART-27	no ID match	https://arxiv.org/abs/math/0608206	
+math/0608669	math/0608669v1	arXiv:math/0608669v1,27 August2006	PDE10-S9_EM193_SHE_05, PDE9-S9_EM193_SHE_05	no ID match	https://arxiv.org/abs/math/0608669	
+math/0609383	math/0609383v2	Tropical varieties for non-archimedean analytic spaces	RES-GUB2, RES-GUB3	no ID match	https://arxiv.org/abs/math/0609383	
+math/0612862	math/0612862v2	Jet schemes and singularities	RES-EMJ1	no ID match	https://arxiv.org/abs/math/0612862	
+math/9803039	math/9803039v1	Germs of arcs on singular algebraic varieties and motivic integration	RES-DLJ1	no ID match	https://arxiv.org/abs/math/9803039	
 math/9803126	math/9803126v2	A note on the factorization theorem of toric birational maps after Morelli and its toroidal extension	RES-AM1, RES-AM2, RES-AMR3, RES-AMR4, RES-AMR5	no ID match	https://arxiv.org/abs/math/9803126	
-math/9807186	math/9807186v1	Elementary properties of power series fields over finite fields	RES-KUP1	no ID match	https://arxiv.org/abs/math/9807186
+math/9805091	math/9805091v1	Effective Nullstellensatz for arbitrary ideals	RES-KN1	no ID match	https://arxiv.org/abs/math/9805091	
+math/9807186	math/9807186v1	Elementary properties of power series fields over finite fields	RES-KUP1	no ID match	https://arxiv.org/abs/math/9807186	
+quant-ph/0009063	quant-ph/0009063v1	Entanglement of Formation of an Arbitrary State of Two Rebits	OA7-C6-2117-03	no ID match	https://arxiv.org/abs/quant-ph/0009063	
+quant-ph/0109103	quant-ph/0109103v1	Lev quant-ph/0109103v1	AIR-f279-levzero	no ID match	https://arxiv.org/abs/quant-ph/0109103	
+quant-ph/0302102	quant-ph/0302102v1	Separable balls around the maximally mixed multipartite quantum states	OA7-C6-2117-07	no ID match	https://arxiv.org/abs/quant-ph/0302102	
+quant-ph/9511018	quant-ph/9511018v1	Vedral, Barenco and Ekert quant-ph/9511018v1	AIR-f279-vexp	no ID match	https://arxiv.org/abs/quant-ph/9511018
