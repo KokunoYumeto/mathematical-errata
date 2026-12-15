@@ -34,6 +34,6 @@ The identical unit segment \(\gamma_t=\eta_t=t\) gives \(0\le-t(1-t)\), false fo
 ~~~~
 
 **Attribution**  
-The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-ff5ee0242c1c82) · SF-STURM-COR25-ENDPOINT

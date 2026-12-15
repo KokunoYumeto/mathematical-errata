@@ -11,6 +11,17 @@ Each link gives the edition, passage and supporting argument or observation. The
 - In the affine line example, compactifying adds a puncture with geometric inertia. The fundamental group of the affine line in characteristic zero cannot recover that inertia.  
   [C. Barwick, S. Glasman, P. Haine, Example 12.7.2](../works/papers/exodromy-b3ee499.md#art-37)
 
+### Further passages used in the resolution proof
+
+- Canonical reduction of stabilizers for Artin stacks with good moduli spaces: one statement false as stated.  
+  [Dan Edidin and David Rydh, Proposition 3.7](../works/resolution/canonical-reduction-of-stabilizers-for-artin-b3d4770.md#res-erj1)
+
+- Integral Closure of Ideals, Rings, and Modules: two statements false as stated; nine statements used without a needed hypothesis.  
+  [Irena Swanson and Craig Huneke, Proposition 6.3.7](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo11) · [Irena Swanson and Craig Huneke, Lemma 6.4.1](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo12) · [Irena Swanson and Craig Huneke, Theorem 6.4.2](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo13) · [Irena Swanson and Craig Huneke, Example 6.7.5](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo2) · [Irena Swanson and Craig Huneke, Theorem 6.7.8](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo3) · [Irena Swanson and Craig Huneke, Theorem 6.7.9](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo4) · [Irena Swanson and Craig Huneke, passage 7](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo5) · [Irena Swanson and Craig Huneke, passage 8](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo6) · [Irena Swanson and Craig Huneke, Example 6.7.2](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo7) · [Irena Swanson and Craig Huneke, §6.1](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo8) · [Irena Swanson and Craig Huneke, Lemma 6.3.2](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo9)
+
+- Multi-centered Dilatations, Congruent Isomorphisms and Rost Double Deformation Space: two statements false as stated.  
+  [Arnaud Mayeux, p. 1823](../works/resolution/multi-centered-dilatations-congruent-isomorph-1758756.md#res-mayx2) · [Arnaud Mayeux, Proposition 2.49](../works/resolution/multi-centered-dilatations-congruent-isomorph-1758756.md#res-mayx3)
+
 ## Proof steps and calculations
 
 ### Pulling back modifications
@@ -22,3 +33,8 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 - In the limit theorem for morphisms of finite presentation cover the union of the two images before comparing maps. Lift the maps between triple overlaps by the injectivity part before passing to the cocycle.  
   [Alexander Grothendieck, with Jean Dieudonné, Theorem 8.8.2](../works/resolution/el-ements-de-g-eom-etrie-alg-ebrique-iv-etude-18aad3c.md#res-fo14) · [Alexander Grothendieck, with Jean Dieudonné, passage 2](../works/resolution/el-ements-de-g-eom-etrie-alg-ebrique-iv-etude-18aad3c.md#res-fo19)
+
+### Further passages used in the resolution proof
+
+- Integral Closure of Ideals, Rings, and Modules: ten gaps in proofs.  
+  [Irena Swanson and Craig Huneke, Example 6.7.6](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo1) · [Irena Swanson and Craig Huneke, Lemma 6.3.3](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo10) · [Irena Swanson and Craig Huneke, Proposition 6.6.4](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo25) · [Irena Swanson and Craig Huneke, Proposition 6.6.6](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo27) · [Irena Swanson and Craig Huneke, Theorem 6.6.7](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo28) · [Irena Swanson and Craig Huneke, passage 6](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo29) · [Irena Swanson and Craig Huneke, passage 7](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo30) · [Irena Swanson and Craig Huneke, passage 8](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo32) · [Irena Swanson and Craig Huneke, passage 9](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo33) · [Irena Swanson and Craig Huneke, Theorem 4.3.3](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-fo34)

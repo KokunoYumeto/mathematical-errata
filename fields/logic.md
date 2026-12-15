@@ -28,6 +28,10 @@ Allowing repeated subset codes and omitting the range condition lets larger stru
 **Open Logic Project, second-order logic**  
 [Argument and source](../works/logic/open-logic-project-second-order-logic-4f4564d.md#olp-2591213ba07)
 
+## Further passages
+
+[More on these topics](more-logic.md) · Further passages used in the resolution proof.
+
 ---
 
 Use `python find.py --catalogue --field logic` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

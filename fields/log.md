@@ -67,7 +67,7 @@ The [authors’ erratum](../comparisons/author.md) addresses a different issue. 
 
 ## Further passages
 
-[More on these topics](more-log.md) · Log discrepancies and Cartier operators, Subdivisions, characteristic monoids and descent, Reduction to a local model.
+[More on these topics](more-log.md) · Log discrepancies and Cartier operators, Subdivisions, characteristic monoids and descent, Reduction to a local model, Further passages used in the resolution proof.
 
 ---
 

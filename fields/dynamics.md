@@ -43,7 +43,7 @@ Use local finiteness for the preperiodic-or-escaping dichotomy. Impose integrali
 
 ## Further passages
 
-[More on these topics](more-dynamics.md) · Local heights and counting orbits.
+[More on these topics](more-dynamics.md) · Local heights and counting orbits, Further passages used in the resolution proof.
 
 ---
 

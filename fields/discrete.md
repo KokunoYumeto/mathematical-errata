@@ -119,7 +119,7 @@ The [discussion of the formula on Mathematics Stack Exchange](https://math.stack
 
 ## Further passages
 
-[More on these topics](more-discrete.md) · Carrying out the prime-power calculation, Constructing a regular refinement, Order and orthogonality, Farey maps and modular subgroups.
+[More on these topics](more-discrete.md) · Carrying out the prime-power calculation, Constructing a regular refinement, Order and orthogonality, Farey maps and modular subgroups, Further passages used in the resolution proof.
 
 ---
 

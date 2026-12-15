@@ -14,6 +14,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - The theorem invoked for the auxiliary primes uses 511 primes. A choice of at least three by itself does not ensure the required cardinality.  
   [C. Pagano, Thm. E.24](../works/papers/average-5-torsion-5f62958.md#art-14-3)
 
+### Further passages used in the resolution proof
+
+- Le corps des normes de certaines extensions infinies de corps locaux. Applications: one statement false as stated; two statements used without a needed hypothesis.  
+  [Jean-Pierre Wintenberger, Remark 4.3.6](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj4) · [Jean-Pierre Wintenberger, passage 2](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj5) · [Jean-Pierre Wintenberger, Lemma 4.2.2.1](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj7)
+
 ## Proof steps and calculations
 
 ### Trace formulas
@@ -33,6 +38,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 - Check the factor p+1 in the Siegel system and the stabilizer exponent in the CM value formula. The latter report concerns the cited preprint.  
   [I. Abouamal, Prop. 3.7](../works/papers/bost-connes-marcolli-system-for-the-siegel-mo-c09500e.md#art-14-1) · [D. Ye, Theorem 1.1](../works/papers/gross-zagier-type-cm-value-formulas-on-x-0-p-bca9f8c.md#art-36)
+
+### Further passages used in the resolution proof
+
+- Le corps des normes de certaines extensions infinies de corps locaux. Applications: two gaps in proofs.  
+  [Jean-Pierre Wintenberger, Remark 4.3.9.1](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj1) · [Jean-Pierre Wintenberger, §3.4.2.3](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj8)
 
 ## Related accounts and versions
 

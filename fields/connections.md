@@ -119,7 +119,7 @@ The distinction is classical for irregular connections.
 
 ## Further passages
 
-[More on these topics](more-connections.md) · Curvature, brackets and changes of trivialization, Monodromy and differential equations.
+[More on these topics](more-connections.md) · Curvature, brackets and changes of trivialization, Monodromy and differential equations, Further passages used in the resolution proof.
 
 ---
 

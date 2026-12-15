@@ -30,6 +30,10 @@ The [authors’ earlier formulas](https://arxiv.org/abs/2306.02640v1) already di
 **Adamczewski, Bostan and Caruso, §2**  
 [Argument and source](../works/resolution/diagonals-and-algebraicity-modulo-p-a-sharper-13f43e1.md#res-abc1)
 
+## Further passages
+
+[More on these topics](more-computation.md) · Further passages used in the resolution proof.
+
 ---
 
 Use `python find.py --catalogue --field computation` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

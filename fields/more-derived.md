@@ -18,3 +18,8 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 - A derivation into the differentials of each quotient need not induce an endomorphism of that quotient. Differentiating a power can lower its order by one.  
   [Masullo, A. M., Definition 3.2.5](../works/papers/crystalline-cohomology-over-general-bases-ef82b52.md#art-fb56a5e6522)
+
+### Further passages used in the resolution proof
+
+- Perfectoid spaces: two gaps in proofs.  
+  [Peter Scholze, Proposition 3.8](../works/resolution/perfectoid-spaces-9489df0.md#res-win2) · [Peter Scholze, Lemma 3.4](../works/resolution/perfectoid-spaces-9489df0.md#res-win3)

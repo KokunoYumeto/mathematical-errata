@@ -66,6 +66,47 @@ Each link gives the edition, passage and supporting argument or observation. The
 - When the valuation ring is a field, compute the Frobenius degree directly from the residue field.  
   [Rankeya Datta and Karen E. Smith, Lemma 2.2](../works/resolution/frobenius-and-valuation-rings-a822c77.md#res-ds3)
 
+### Further passages used in the resolution proof
+
+- Continuous derivations of valued fields: one statement used without a needed hypothesis.  
+  [Marius van der Put, Proposition 7.3](../works/resolution/continuous-derivations-of-valued-fields-97c550d.md#res-sl17)
+
+- Endomorphisms of power series fields and residue fields of Fargues--Fontaine curves: one statement false as stated.  
+  [Kiran S. Kedlaya and Michael Temkin, Lemma 2.4](../works/resolution/endomorphisms-of-power-series-fields-and-resi-bcc707c.md#res-sl1)
+
+- Essentially finite generation of valuation rings in terms of classical invariants: one statement used without a needed hypothesis.  
+  [Steven Dale Cutkosky and Josnei Novacoski, Example 2.5](../works/resolution/essentially-finite-generation-of-valuation-ri-5c5b9c3.md#res-gs8)
+
+- Geometric Aspects of Valuation Theory: one statement false as stated.  
+  [Bernard Teissier, p. 9](../works/resolution/geometric-aspects-of-valuation-theory-dc4fec9.md#res-gael1)
+
+- Hensel's Lemma: one statement false as stated.  
+  [Franz-Viktor Kuhlmann, Theorem 9.1](../works/resolution/hensel-s-lemma-bbe7f2c.md#res-khs1)
+
+- Model Theory of Valued Fields: two statements false as stated.  
+  [David Marker, Definition 3.20](../works/resolution/model-theory-of-valued-fields-3a9d7e7.md#res-mk11) · [David Marker, Theorem 3.24](../works/resolution/model-theory-of-valued-fields-3a9d7e7.md#res-mk13)
+
+- Non-Archimedean Analysis: one statement used without a needed hypothesis.  
+  [Siegfried Bosch, Ulrich Güntzer and Reinhold Remmert, §3.4.1](../works/resolution/non-archimedean-analysis-baaec0f.md#res-sl16)
+
+- Nonarchimedean geometry of Witt vectors: three statements false as stated; two statements used without a needed hypothesis.  
+  [Kiran S. Kedlaya, Definition 5.2](../works/resolution/nonarchimedean-geometry-of-witt-vectors-7df75f6.md#res-kwt10) · [Kiran S. Kedlaya, passage 2](../works/resolution/nonarchimedean-geometry-of-witt-vectors-7df75f6.md#res-kwt3) · [Kiran S. Kedlaya, Remark 5.15](../works/resolution/nonarchimedean-geometry-of-witt-vectors-7df75f6.md#res-kwt4) · [Kiran S. Kedlaya, Corollary 6.4](../works/resolution/nonarchimedean-geometry-of-witt-vectors-7df75f6.md#res-kwt6) · [Kiran S. Kedlaya, passage 5](../works/resolution/nonarchimedean-geometry-of-witt-vectors-7df75f6.md#res-kwt7)
+
+- The Japanese and universally Japanese properties for valuation rings and Prüfer domains: two statements false as stated; one statement used without a needed hypothesis.  
+  [Shiji Lyu, Remark 9](../works/resolution/the-japanese-and-universally-japanese-propert-cd35ae0.md#res-gs1) · [Shiji Lyu, passage 2](../works/resolution/the-japanese-and-universally-japanese-propert-cd35ae0.md#res-gs2) · [Shiji Lyu, Lemma 23](../works/resolution/the-japanese-and-universally-japanese-propert-cd35ae0.md#res-gs3)
+
+- Topological transcendence degree: two statements false as stated; one statement used without a needed hypothesis.  
+  [Michael Temkin, §4.1.5](../works/resolution/topological-transcendence-degree-af0de29.md#res-sl7) · [Michael Temkin, Lemma 4.1.8](../works/resolution/topological-transcendence-degree-af0de29.md#res-sl8) · [Michael Temkin, passage 3](../works/resolution/topological-transcendence-degree-af0de29.md#res-sl9)
+
+- Tropical varieties for non-archimedean analytic spaces: one statement used without a needed hypothesis.  
+  [Walter Gubler, §2.7](../works/resolution/tropical-varieties-for-non-archimedean-analyt-faca543.md#res-gub1)
+
+- Tropicalization is a non-Archimedean analytic stack quotient: one statement used without a needed hypothesis.  
+  [Martin Ulirsch, Lemma 4.2](../works/resolution/tropicalization-is-a-non-archimedean-analytic-fe6a6a0.md#res-ulg3)
+
+- Valued fields: one statement false as stated; two statements used without a needed hypothesis.  
+  [Michael Temkin, §1.2.10](../works/resolution/valued-fields-f1dc855.md#res-tvj4) · [Michael Temkin, passage 2](../works/resolution/valued-fields-f1dc855.md#res-tvj5) · [Michael Temkin, §1.2.12](../works/resolution/valued-fields-f1dc855.md#res-tvj6)
+
 ## Proof steps and calculations
 
 ### Defect, elementary equivalence and relative closure
@@ -133,6 +174,29 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 - On a clopen cover, one factor near one at a point need not make the entire product near one there. Check every factor in the product estimate.  
   [P. R. Chernoff, R. A. Rasala and W. C. Waterhouse](../works/papers/the-stoneweierstrass-theorem-for-valuable-fie-27b9aae.md#art-e20)
+
+### Further passages used in the resolution proof
+
+- A correction to Epp's paper ``Elimination of wild ramification'': one gap in a proof.  
+  [Franz-Viktor Kuhlmann](../works/resolution/a-correction-to-epp-s-paper-elimination-of-wi-1f44d36.md#res-kep2)
+
+- Endomorphisms of power series fields and residue fields of Fargues--Fontaine curves: three gaps in proofs.  
+  [Kiran S. Kedlaya and Michael Temkin, Lemma 2.4](../works/resolution/endomorphisms-of-power-series-fields-and-resi-bcc707c.md#res-sl2) · [Kiran S. Kedlaya and Michael Temkin, passage 2](../works/resolution/endomorphisms-of-power-series-fields-and-resi-bcc707c.md#res-sl3) · [Kiran S. Kedlaya and Michael Temkin, Theorem 1.2](../works/resolution/endomorphisms-of-power-series-fields-and-resi-bcc707c.md#res-sl4)
+
+- Hensel's Lemma: one gap in a proof.  
+  [Franz-Viktor Kuhlmann, Theorem 9.1](../works/resolution/hensel-s-lemma-bbe7f2c.md#res-khs2)
+
+- Metrization of differential pluriforms on Berkovich analytic spaces: two gaps in proofs.  
+  [Michael Temkin, Lemma 5.7.4](../works/resolution/metrization-of-differential-pluriforms-on-ber-b8f2abd.md#res-tlg1) · [Michael Temkin, Lemma 5.7.6](../works/resolution/metrization-of-differential-pluriforms-on-ber-b8f2abd.md#res-tlg2)
+
+- Nonarchimedean geometry of Witt vectors: one gap in a proof.  
+  [Kiran S. Kedlaya, Lemma 6.6](../works/resolution/nonarchimedean-geometry-of-witt-vectors-7df75f6.md#res-kwt8)
+
+- Topological transcendence degree: one gap in a proof.  
+  [Michael Temkin, Lemma 4.1.8](../works/resolution/topological-transcendence-degree-af0de29.md#res-sl10)
+
+- Valued fields: one gap in a proof.  
+  [Michael Temkin, Theorem 1.7.4](../works/resolution/valued-fields-f1dc855.md#res-tvj1)
 
 ## Related accounts and versions
 

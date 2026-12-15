@@ -16,6 +16,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - The description of a double polar by subquotients uses bounds in the ambient poset.  
   [Gejza Jenča, Corollary 4.5](../works/papers/orthogonality-spaces-associated-with-posets-0d574aa.md#art-r39)
 
+### Further passages used in the resolution proof
+
+- What is the Davenport Constant?: three statements used without a needed hypothesis.  
+  [Austin Antoniou, p. 2](../works/resolution/what-is-the-davenport-constant-903dc4f.md#res-ant1) · [Austin Antoniou, Theorem 3.4](../works/resolution/what-is-the-davenport-constant-903dc4f.md#res-ant5) · [Austin Antoniou, Definition 3.5](../works/resolution/what-is-the-davenport-constant-903dc4f.md#res-ant7)
+
 ## Proof steps and calculations
 
 ### Carrying out the prime-power calculation
@@ -27,6 +32,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 - Use the canonical vertices in the height construction, since the lattice can supply additional points.  
   [Christian Haase, Andreas Paffenholz, Lindsay C. Piechnik and Francisco Santos, Theorem 4.11](../works/resolution/existence-of-unimodular-triangulations-positi-0dc77c7.md#res-hp5)
+
+### Further passages used in the resolution proof
+
+- What is the Davenport Constant?: three gaps in proofs.  
+  [Austin Antoniou, Theorem 3.7](../works/resolution/what-is-the-davenport-constant-903dc4f.md#res-ant10) · [Austin Antoniou, Lemma 3.6](../works/resolution/what-is-the-davenport-constant-903dc4f.md#res-ant8) · [Austin Antoniou, passage 3](../works/resolution/what-is-the-davenport-constant-903dc4f.md#res-ant9)
 
 ## Related accounts and versions
 

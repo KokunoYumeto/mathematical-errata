@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+2 documented
 
 ## VP-SF-BALLMANN-CONE
 
@@ -37,3 +37,35 @@ Author-hosted NPC0606.pdf, creation metadata 2009-08-12
 The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-ff5ee0242c1c82) · SF-BALLMANN-CONE
+
+## VP-SF-BALLMANN-COSINE
+
+**Documented** · missing factor and incorrect equality criterion
+
+Proposition I.5.3 continuation p.21, first line; PDF p.23
+
+*Version*  
+Author-hosted NPC0606.pdf, creation metadata 2009-08-12
+
+**Reading or claim**
+
+~~~~text
+\(b\cos\alpha+\cos\beta=c_E\quad\text{if and only if }\Delta\text{ is flat}.\)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\(\text{With }c_E:\ b\cos\alpha+a\cos\beta=c_E\iff\alpha=\alpha_E.\quad\text{For flatness: }b\cos\alpha+a\cos\beta=c.\) The latter equality is the preceding Proposition I.5.2(iii). I.5.1 and I.5.9 do not use the erroneous sentence. Checked by this worker only.
+~~~~
+
+**Evidence**
+
+~~~~text
+\(\text{Euclidean equilateral side }2:\ 3/2\ne c_E=2.\ \text{After inserting }a,\text{ hyperbolic equilateral side }\operatorname{arcosh}2\text{ gives equality with }c_E\text{ but is not flat}.\)
+~~~~
+
+**Attribution**  
+The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-ff5ee0242c1c82) · SF-BALLMANN-COSINE

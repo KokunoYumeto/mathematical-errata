@@ -81,7 +81,7 @@
     "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
     "sha256": "12e99fab130e684808e35d76062ae806fa5f3c7143383c124368c9b0de00398f",
     "title": "The (3,4,∞) family of complex six-spheres · Paper I, v5, TeX as released on 15 December 2026",
-    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/I/v5"
+    "url": "https://openmaths.org/research/papers/s6-i/v5/S6_series_I.pdf"
   },
   "src-14dbc76345807f": {
     "attribution": "",
@@ -321,7 +321,7 @@
     "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
     "sha256": "4a8b5a6a4383dac77b83e0458e408ec05c8c3e9f05418ed96dd8cbedcf48aabd",
     "title": "The (3,4,∞) family of complex six-spheres · Paper IV, v2, TeX as released on 15 December 2026",
-    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/IV/v2"
+    "url": "https://openmaths.org/research/papers/s6-iv/v2/S6_series_IV.pdf"
   },
   "src-4aef705a3ea0a8": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -339,7 +339,7 @@
     "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
     "sha256": "4c3f29914f597762f4c035071ba84699bb6ea1b780ae52aec323abcd03cd6749",
     "title": "The (3,4,∞) family of complex six-spheres · Paper V, v7, TeX as released on 15 December 2026",
-    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/V/v7"
+    "url": "https://openmaths.org/research/papers/s6-v/v7/S6_series_V.pdf"
   },
   "src-4f695d1d65f71c": {
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.",
@@ -585,7 +585,7 @@
     "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
     "sha256": "837023bf3d6060cf2aa204b6302af467f8f79cfa55524002192fbd74fa10266c",
     "title": "The (3,4,∞) family of complex six-spheres · Paper II, v3, TeX as released on 15 December 2026",
-    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/II/v3"
+    "url": "https://openmaths.org/research/papers/s6-ii/v3/S6_series_II.pdf"
   },
   "src-839946b7810ace": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Unverified leads are marked individually.",
@@ -774,7 +774,7 @@
     "url": ""
   },
   "src-b49dc88cc0b43c": {
-    "attribution": "AI-produced mathematical notes, including earlier observations and corrections by authors of the works cited. The source notes credit GPT-6 Astra Pro among the readers. The work, edition and passage are given separately for each item.",
+    "attribution": "AI-produced mathematical notes, including earlier observations and corrections by authors of the works cited. The source notes credit OpenAI GPT-6 Astra in ChatGPT Pro mode among the readers. The work, edition and passage are given separately for each item.",
     "sha256": "b49dc88cc0b43c625dda1e8c8b094d4cfefe1704a6d13df27fb407800553a150",
     "title": "Operator algebras, analysis and related literature · S01–S156",
     "url": ""
@@ -861,7 +861,7 @@
     "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
     "sha256": "c311a6b5b61ce0b80180ef64dd8ed50da4c43b0695382836aacbeaa4edb4d256",
     "title": "The (3,4,∞) family of complex six-spheres · Paper III, v2, TeX as released on 15 December 2026",
-    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/III/v2"
+    "url": "https://openmaths.org/research/papers/s6-iii/v2/S6_series_III.pdf"
   },
   "src-c3f08d65103c47": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",

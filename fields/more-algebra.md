@@ -50,6 +50,29 @@ Each link gives the edition, passage and supporting argument or observation. The
 - Products of the displayed open ideals have only terms of degree at least two. Their closure cannot contain the prescribed linear generator.  
   [Francesco Baldassarri, Example 2.4.8](../works/papers/closed-exact-categories-of-modules-over-gener-c404875.md#art-e16)
 
+### Further passages used in the resolution proof
+
+- Base change and normalization, Appendix to Gopal Prasad and Jiu-Kang Yu, On…: one statement used without a needed hypothesis.  
+  [Brian Conrad, Lemma A.9](../works/resolution/base-change-and-normalization-appendix-to-gop-99cc1c4.md#res-bcn4)
+
+- Constructive characterization of the reduction numbers: one statement false as stated; two statements used without a needed hypothesis.  
+  [Ngô Viêt Trung, Theorem 2.1](../works/resolution/constructive-characterization-of-the-reductio-30cb883.md#res-nvt12) · [Ngô Viêt Trung, Corollary 2.4](../works/resolution/constructive-characterization-of-the-reductio-30cb883.md#res-nvt5) · [Ngô Viêt Trung, Example 2.5](../works/resolution/constructive-characterization-of-the-reductio-30cb883.md#res-nvt6)
+
+- Effective Nullstellensatz for arbitrary ideals: one statement used without a needed hypothesis.  
+  [János Kollár, Lemma 2.3](../works/resolution/effective-nullstellensatz-for-arbitrary-ideal-ee64ee3.md#res-kn2)
+
+- Finite type and the effective Nullstellensatz: two statements used without a needed hypothesis.  
+  [Gordon Heier, §2.1](../works/resolution/finite-type-and-the-effective-nullstellensatz-1b587f2.md#res-he2) · [Gordon Heier, §3.1](../works/resolution/finite-type-and-the-effective-nullstellensatz-1b587f2.md#res-he3)
+
+- Ideals of Subspace Arrangements: two statements false as stated.  
+  [Francesca Gandini, p. 31](../works/resolution/ideals-of-subspace-arrangements-fe14cf7.md#res-gnd1) · [Francesca Gandini, Theorem III.18](../works/resolution/ideals-of-subspace-arrangements-fe14cf7.md#res-gnd5)
+
+- On the subalgebra of invariant elements: Finiteness and immersions: one statement false as stated; three statements used without a needed hypothesis.  
+  [J. Martín Ovejero, A. L. Muñoz Castañeda and F. J. Plaza Martín, Definition 4.3](../works/resolution/on-the-subalgebra-of-invariant-elements-finit-ec6621b.md#res-ompc1) · [J. Martín Ovejero, A. L. Muñoz Castañeda and F. J. Plaza Martín, Example 4.2](../works/resolution/on-the-subalgebra-of-invariant-elements-finit-ec6621b.md#res-ompc2) · [J. Martín Ovejero, A. L. Muñoz Castañeda and F. J. Plaza Martín, passage 3](../works/resolution/on-the-subalgebra-of-invariant-elements-finit-ec6621b.md#res-ompc3) · [J. Martín Ovejero, A. L. Muñoz Castañeda and F. J. Plaza Martín, Proposition 4.9](../works/resolution/on-the-subalgebra-of-invariant-elements-finit-ec6621b.md#res-ompc5)
+
+- The trace of the canonical module: two statements used without a needed hypothesis.  
+  [Jürgen Herzog, Takayuki Hibi and Dumitru I. Stamate, §1](../works/resolution/the-trace-of-the-canonical-module-d1f5868.md#res-hhs1) · [Jürgen Herzog, Takayuki Hibi and Dumitru I. Stamate, Remark 1.2](../works/resolution/the-trace-of-the-canonical-module-d1f5868.md#res-hhs5)
+
 ## Proof steps and calculations
 
 ### Integral closure and valuation tests
@@ -86,6 +109,17 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 - For a polynomial over the fraction field, test the value in the localized ideal of values. Membership in the local ring itself is stronger.  
   [D. Spirito, Proposition 3.3](../works/papers/localizations-of-integer-valued-polynomials-a-c314ef0.md#art-20)
+
+### Further passages used in the resolution proof
+
+- Artin approximation: one gap in a proof.  
+  [Guillaume Rond, Example 1.5](../works/resolution/artin-approximation-6eafde8.md#res-rdl2)
+
+- Ideals of Subspace Arrangements: two gaps in proofs.  
+  [Francesca Gandini, Lemma III.14](../works/resolution/ideals-of-subspace-arrangements-fe14cf7.md#res-gnd2) · [Francesca Gandini, Proposition III.17](../works/resolution/ideals-of-subspace-arrangements-fe14cf7.md#res-gnd4)
+
+- The trace of the canonical module: two gaps in proofs.  
+  [Jürgen Herzog, Takayuki Hibi and Dumitru I. Stamate, Lemma 1.5](../works/resolution/the-trace-of-the-canonical-module-d1f5868.md#res-hhs2) · [Jürgen Herzog, Takayuki Hibi and Dumitru I. Stamate, Proposition 1.4](../works/resolution/the-trace-of-the-canonical-module-d1f5868.md#res-hhs4)
 
 ## Related accounts and versions
 
