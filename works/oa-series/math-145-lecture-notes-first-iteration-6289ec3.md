@@ -4,7 +4,7 @@ University of Waterloo, course notes hosted by Jason P. Bell
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-6 documented
+3 documented
 
 ## OA7-C6-2021-03
 
@@ -37,38 +37,6 @@ Uniqueness concerns positive integers without leading zeros. For arbitrary radix
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-03
-
-## OA7-C6-2021-01
-
-**Documented** · duplicated fragment in electronic text
-
-§14 p. 36, induction at \\(s=k\\), 4714-line rendering lines 2200–2202 and 2455-line rendering line 1073.
-
-*Version*  
-MATH 145 lecture notes, first iteration, undated online copy, indexed PDF text · undated online copy
-
-**Reading or claim**
-
-~~~~text
-The sentence introducing the leading digit contains “there is a unique It then follows”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep only the clause introducing the unique leading digit.
-~~~~
-
-**Evidence**
-
-~~~~text
-Two consecutive introductions lead to the same digit, and the first is unfinished.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-01
 
 ## OA7-C6-2021-02
 
@@ -133,67 +101,3 @@ For \(b=3\), \(m=2\) and \(A=1\), repeating the one-digit expansion gives \(1/2\
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-04
-
-## OA7-C6-2021-05
-
-**Documented** · divisor differs between digital versions
-
-§14 p. 37, general denominator step. Plain URL, 4714-line rendering at 2254–2261, compared with the 2455-line mathematical rendering indexed at page 37, line 1107.
-
-*Version*  
-MATH 145 lecture notes, first iteration, undated online copy, indexed PDF text · undated online copy
-
-**Reading or claim**
-
-~~~~text
-After equality of two remainders modulo \(B\), one extraction says that \(b^j-b^i\) is a multiple of \(A\). The other gives \(B\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-The divisor is \(B\), as required by the next equation \(b^j-b^i=BC\). The shorter rendering has this reading. No conclusion about printed typography is drawn.
-~~~~
-
-**Evidence**
-
-~~~~text
-Take \(b=2,\ A=5,\ B=7,\ i=0,\ j=3\). The powers agree modulo seven. Their difference is seven, which is not divisible by five.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-05
-
-## OA7-C6-2021-06
-
-**Documented** · electronic radix mark
-
-§14 p. 37, shift by \\(i\\) digits. Compare plain URL line 2279 with mathematical rendering line 1117.
-
-*Version*  
-MATH 145 lecture notes, first iteration, undated online copy, indexed PDF text · undated online copy
-
-**Reading or claim**
-
-~~~~text
-The shorter rendering omits the radix point in the shifted block, whereas the longer rendering places it before the initial zeros.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Put the radix point before the initial zeros. Both versions describe the correct shift in words.
-~~~~
-
-**Evidence**
-
-~~~~text
-The block represents \(b^{-i}r/(b^{j-i}-1)\), which is between zero and one. A string of integral digits without a radix point does not express that shift.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-06

@@ -4,45 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
-
-## T3B-sf-sga-marked-fiber
-
-**Documented** · Misprint in the supplied text (the marked fiber); original-printing provenance is unresolved.
-
-Expos\\'e~V, Proposition~6.13, lines~9620--9639; original margin p.~140
-
-*Version*  
-The supplied corrected French TeX, \\nolinkurl{smf\_doc-math\_3\_01.tex}; original-printing provenance of this mismatch unresolved
-
-**Reading or claim**
-
-~~~~text
-The paragraph first defines \(a\in F(S)\), then its final stabilizer clause calls \(a\) an element of \(F(X)\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-The stabilizer clause must refer to \(a\in F(S)\). The source leaves the proposition proof to the reader; no complete printed proof is claimed to have been inspected.
-~~~~
-
-**Evidence**
-
-~~~~text
-Lines~9620--9625 define the connected object \(S\) and \(a\in F(S)\). Line~9628 defines the slice-category fiber as the inverse image of \(a\) under \(F(X')\to F(S)\). These same-paragraph definitions fix the required fiber.
-~~~~
-
-**Scope**
-
-~~~~text
-What still holds: Propositions~\ref{prop:sec-functoriality} and~\ref{prop:sec-fixed-point-lifting}, and Lemma~\ref{lem:sec-neighbourhoods}, use the fiber of the actual chosen cover. Their finite and local neighborhood consequences are unchanged.
-~~~~
-
-**Attribution**  
-No original PDF page was consulted for this mismatch. The reading does not decide whether it arose in original printing or transcription; no independent-proof credit is claimed. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:sga-marked-fiber
+2 documented
 
 ## T3B-sf-sga-product-exact-sequence
 

@@ -4,7 +4,7 @@ D. N. Yetter
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-41 documented · 1 editorial
+40 documented · 1 editorial
 
 ## OA7-C6-2054-41
 
@@ -229,38 +229,6 @@ The inverse image needs a set or fibre parameter. A Borel measure such as twice 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2054-35
-
-## OA7-C6-2054-36
-
-**Documented** · unrelated sigma-algebras and missing braces
-
-Example 37 p. 18, lines 1290–1293.
-
-*Version*  
-Measurable Categories, arXiv:math/0309185v2 (2004). Supplied measuredcats.tex. · 2004
-
-**Reading or claim**
-
-~~~~text
-The second space is denoted \((Y,S)\) and the fibre is rendered \(X\times y\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \((Y,T)\) and \(X\times\{y\}\) with the singleton braces typeset.
-~~~~
-
-**Evidence**
-
-~~~~text
-The given sigma-algebra on the first space need not be a family of subsets of the second space, and a parameter need not itself be a singleton.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2054-36
 
 ## OA7-C6-2054-37
 

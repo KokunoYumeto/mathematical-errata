@@ -4,7 +4,7 @@ Carlos S. Kubrusly
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-12 documented · 1 editorial
+10 documented · 1 editorial
 
 ## OA7-C6-2110-07
 
@@ -198,38 +198,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2110-04
 
-## OA7-C6-2110-06
-
-**Documented** · transposition in the indexed prose
-
-§3 p. 5, line 243.
-
-*Version*  
-arXiv:2101.06515v2 indexed author text. · 2021, arXiv:2101.06515v2, 30 August 2021
-
-**Reading or claim**
-
-~~~~text
-The sentence about the next proofs reads “form Definition”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “from Definition”.
-~~~~
-
-**Evidence**
-
-~~~~text
-It cites Definition 3.1 as its premise.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2110-06
-
 ## OA7-C6-2110-05
 
 **Documented** · scaling over a two-element field
@@ -357,38 +325,6 @@ Taking scalar \(1\) makes (iii) and (iv) individually zero in the free space.
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2110-02
-
-## OA7-C6-2110-01
-
-**Documented** · second coordinate additivity
-
-§4 p. 11, relation (ii) and displayed generating set for M, indexed lines 757 and 764.
-
-*Version*  
-arXiv:2101.06515v2 indexed author text. · 2021, arXiv:2101.06515v2, 30 August 2021
-
-**Reading or claim**
-
-~~~~text
-Both first subscripts in the indexed second-coordinate relations use \(y_1+x_2\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(e_{(x,y_1+y_2)}-e_{(x,y_1)}-e_{(x,y_2)}\) at both places.
-~~~~
-
-**Evidence**
-
-~~~~text
-The vector \(x_2\) belongs to the first space and cannot in general be added to \(y_1\). Even over one common scalar space, varying \(x_2\) independently of \(y_2\) destroys annihilation by multiplication.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2110-01
 
 ## OA7-C6-2110-18
 

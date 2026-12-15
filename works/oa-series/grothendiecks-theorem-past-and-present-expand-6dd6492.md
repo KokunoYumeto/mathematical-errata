@@ -4,7 +4,7 @@ Gilles Pisier
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-5 documented
+4 documented
 
 ## OA7-C6-2111-03
 
@@ -37,38 +37,6 @@ Let \(X=Y\) be an infinite-dimensional Hilbert space with a Hamel basis indexed 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2111-03
-
-## OA7-C6-2111-09
-
-**Documented** · projective subscript in tensor norm duality
-
-§3 p. 12 after the formula for the dual of H, mathematical line 430, plain lines 1188–1200, compare arXiv:1101.4195v3 source grothendieck.bams-june3.tex line 666.
-
-*Version*  
-G. Pisier, 2013 author expansion. Mathematical indexed rendering of https://webusers.imj-prg.fr/~gilles.pisier/grothendieck.UNCUT.pdf compared with the plain version and supplied June 2011 TeX. This is an electronic discrepancy only. · 2012 · Bulletin of the American Mathematical Society 49, 237–323; expanded author version · arXiv:1101.4195
-
-**Reading or claim**
-
-~~~~text
-The mathematical rendering puts the H norm on the left of the implication giving injective norm on the dual. The plain version and the supplied TeX give the projective norm there.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read the first norm as projective, in agreement with the surrounding sentence on duality. Testing a dual tensor on a presentation costs at most the product of its injective norm and the presentation cost. Testing on single tensors from the two unit balls gives the corresponding supremum on the original spaces.
-~~~~
-
-**Evidence**
-
-~~~~text
-Let both factors be the Euclidean plane, \(u=\sum_{j=1}^2 e_j\otimes e_j\), \(v=\sum_{j=1}^2 e_j^*\otimes e_j^*\). In (3.5) this representation gives \(\|u\|_H\le1\). But \(\langle u,v\rangle=2\), so the dual H norm of the second tensor is at least two, whereas its injective norm is one by Cauchy–Schwarz and the first coordinate test.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2111-09
 
 ## OA7-C6-2111-04
 

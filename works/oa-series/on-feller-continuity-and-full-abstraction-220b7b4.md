@@ -4,7 +4,7 @@ Gilles Barthe, Raphaëlle Crubillé, Ugo Dal Lago and Francesco Gavazzo
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-6 documented
+5 documented
 
 ## OA7-C6-2006-04
 
@@ -69,38 +69,6 @@ For \(X\) a singleton the probabilities form one point, while subprobabilities h
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2006-05
-
-## OA7-C6-2006-09
-
-**Documented** · indicator type and argument order
-
-p. 120:7, Proposition 2.5 proof, final equality. Compare long version p. 9, Proposition 2.10, last display.
-
-*Version*  
-On Feller Continuity and Full Abstraction (2022), Padua indexed text, PACMPL 6 article 120. Proposition 2.5 checked also against the indexed July long version, Proposition 2.10 p. 9. · 2022
-
-**Reading or claim**
-
-~~~~text
-The indexed display tests \(f(r,r^{\prime})\in O\) for every real \(r^{\prime}\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\forall r^{\prime}\in\mathbb R,\ f_{\widetilde O}(r^{\prime},r)=1\), equivalently \((r^{\prime},r)\in\widetilde O\) for every such input, with the enlarged Borel set in the preceding correction. Under the characterization of contextual equivalence used there this restores the claimed section.
-~~~~
-
-**Evidence**
-
-~~~~text
-The defined function returns zero or one and \(O\) consists of pairs. The argument \(x\) supplied to the program occupies the first input of \(f_O(x,r)\), with fixed parameter \(r\) second.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2006-09
 
 ## OA7-C6-2006-06
 

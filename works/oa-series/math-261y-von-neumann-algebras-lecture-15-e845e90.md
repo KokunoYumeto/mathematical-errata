@@ -4,7 +4,7 @@ Jacob Lurie
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-9 documented · 1 editorial
+7 documented · 1 editorial
 
 ## OA7-C6-2101-03
 
@@ -69,38 +69,6 @@ The paragraph ends by using countably many coordinates to induce a metrizable to
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2101-01
-
-## OA7-C6-2022-10
-
-**Documented** · adjective form
-
-Proposition 7, p. 3, end of (3) to (4)
-
-*Version*  
-Math 261y, Lecture 15, indexed text · 2011 course
-
-**Reading or claim**
-
-~~~~text
-The electronic text has “separably Hilbert space”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read separable Hilbert space.
-~~~~
-
-**Evidence**
-
-~~~~text
-The property is separability of the representation space.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2022-10
 
 ## OA7-C6-2022-07
 
@@ -229,38 +197,6 @@ For the two-dimensional diagonal algebra evaluation at one coordinate is cyclic 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2022-09
-
-## OA7-C6-2101-02
-
-**Documented** · scalar convention
-
-Proposition 7, proof of (1) to (2), p. 3, target of the evaluation map and final box.
-
-*Version*  
-Math 261y, Lecture 15, 3 October 2011, Harvard indexed text and corresponding page text. · 2011 course
-
-**Reading or claim**
-
-~~~~text
-The indexed text places the scalar evaluations in \(\mathbb R^{\mathbb N}\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\mathbb C^{\mathbb N}\) with disk tests or record both real and imaginary coordinates.
-~~~~
-
-**Evidence**
-
-~~~~text
-For the complex algebra \(\mathbb C\) the predual evaluation on 1 at the operator \(i\) is \(i\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2101-02
 
 ## OA7-C6-2101-04
 

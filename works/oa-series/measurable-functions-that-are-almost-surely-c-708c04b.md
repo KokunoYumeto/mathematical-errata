@@ -4,7 +4,7 @@ Matt Rosenzweig
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-13 documented
+11 documented
 
 ## OA7-C6-2038-17
 
@@ -37,38 +37,6 @@ The sentence links two infinitives.
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2038-17
-
-## OA7-C6-2038-18
-
-**Documented** · name in the electronic text
-
-Attribution of the countable–cocountable example, line 47.
-
-*Version*  
-Matt Rosenzweig, Measurable Functions that Are Almost Surely Constant on Atoms, 10 July 2014, author HTML. · 10 July 2014, Math by Matt
-
-**Reading or claim**
-
-~~~~text
-The surname is spelled Elredge.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use Eldredge. His identity example gives zero mass to every singleton.
-~~~~
-
-**Evidence**
-
-~~~~text
-The answer at https://mathoverflow.net/questions/149936/are-measurable-functions-almost-surely-constant-on-atoms is signed Nate Eldredge on 25 November 2013.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2038-18
 
 ## OA7-C6-2038-20
 
@@ -229,38 +197,6 @@ On \(\mathbb N\) every set is both countable and cocountable.
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2038-22
-
-## OA7-C6-2038-24
-
-**Documented** · missing term in the electronic text
-
-Lemma 3 proof, line 63, first display.
-
-*Version*  
-Matt Rosenzweig, Measurable Functions that Are Almost Surely Constant on Atoms, 10 July 2014, author HTML. · 10 July 2014, Math by Matt
-
-**Reading or claim**
-
-~~~~text
-After the complement symbol the union over \(I_2\) has no operand.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\Omega\setminus\bigcup_{n\in I_2}A_n=\bigcap_{n\in I_2} A_n^c\). Only infer countability of that intersection from a countable factor when \(I_2\) is nonempty.
-~~~~
-
-**Evidence**
-
-~~~~text
-The following intersection concerns precisely the complements of the sets indexed by \(I_2\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2038-24
 
 ## OA7-C6-2038-23
 

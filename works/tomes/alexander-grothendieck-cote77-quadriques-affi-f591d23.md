@@ -4,42 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
-
-## T4-C20-SF-GROTH-DIMENSION-FACTOR
-
-**Documented** · dimension formula correction with a retained source-reading qualification
-
-cote77 physical153/printed152; comparison physical154/printed153
-
-*Version*  
-Open Montpellier manuscript; exact supplied primary PDF hash retained.
-
-**Reading or claim**
-
-~~~~text
-The supplied earlier correction record reads an additional factor \(1/2\) multiplying the stabilizer’s final sum \(\sum_i d_i(d_i-1)/2\). The source’s next dimension line uses the correctly counted expression; the retouched handwritten factor is qualified.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the fully proved coordinate counts and the displayed kernel-to-chart maps, with no extra uncancelled half factor.
-~~~~
-
-**Evidence**
-
-~~~~text
-The explicit affine kernel coordinates give \(u_D=d^2+d\rho-\sum_i d_i(d_i+1)/2\). Adding the quotient dimensions gives \(\dim P_D=d^2+d\rho+\rho(\rho-1)/2+\sum_i d_i(d_i-1)/2\). At \(d=2,\rho=0,d_1=2\), the dimensions are \(1\) and \(5\); the extra half factor gives \(5/2\) and \(9/2\).
-~~~~
-
-**Scope**  
-What still holds: The manuscript homogeneous flag construction and its corrected dimension equations retain their stated scope. No stronger glyph reading is claimed.
-
-**Attribution**  
-The final handwritten retouch is not assigned stronger paleographic certainty. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-GROTH-DIMENSION-FACTOR
+1 documented
 
 ## T4-C20-SF-GROTH-ODD-RANK
 

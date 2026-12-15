@@ -4,7 +4,7 @@ Edward Boey
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-9 documented · 1 editorial
+8 documented · 1 editorial
 
 ## OA7-C6-2139-11
 
@@ -37,38 +37,6 @@ Both readings contrast the preceding indefinite article for the left ideal with 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2139-11
-
-## OA7-C6-2139-02
-
-**Documented** · domain of the weight
-
-Lemma 3.3 p. 18, E859–862, P919–923.
-
-*Version*  
-Edward Boey, On the Modular Theory of von Neumann Algebras, University of Waterloo thesis (2010). E denotes the 4437-line indexed electronic text. P denotes the 6503-line alternate PDF extraction. No assertion about differing print or glyphs. · Master of Mathematics thesis, University of Waterloo, 2010
-
-**Reading or claim**
-
-~~~~text
-The locus defining \(\mathfrak m_\phi^+\) at this point is rendered with a star on \(M\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(x\in M_+\) and \(\phi(x)<\infty\).
-~~~~
-
-**Evidence**
-
-~~~~text
-The weight is initially evaluated only on positive elements. It is not an operation on dual functionals.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2139-02
 
 ## OA7-C6-2139-03
 

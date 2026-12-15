@@ -4,39 +4,7 @@ François Le Maître
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-64 documented · 2 editorial
-
-## OA7-C6-2023-42
-
-**Documented** · order convention and direction in the indexed text
-
-After Definition 3.27 p. 70, containment under extension.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The indexed implication for \(t<s\) is \(F_t\subseteq F_s\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-If \(t\) is a prefix of \(s\), use \(F_s\subseteq F_t\). With the reverse extension order the inequality symbol must be read accordingly. This note concerns the order convention and the indexed symbols.
-~~~~
-
-**Evidence**
-
-~~~~text
-Under the proper-prefix convention \(t=\varnothing,s=(0)\), take a root with two points and a first child containing just one. The condition of Definition 3.27 holds but this inclusion fails.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-42
+44 documented · 2 editorial
 
 ## OA7-C6-2023-41
 
@@ -70,70 +38,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-41
 
-## OA7-C6-2035-12
-
-**Documented** · electronic spelling
-
-Chapter 6 p. 87, line before §6.1, R 4690 and M 2638.
-
-*Version*  
-2017–2018 unfinished course notes, indexed PDF. R denotes the 5850-line text layer and M the 3367-line mathematical rendering. Differences below concern electronic versions only. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The name in the R text ends “Bendixon”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use Cantor–Bendixson.
-~~~~
-
-**Evidence**
-
-~~~~text
-The corresponding M line includes the s.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-12
-
-## OA7-C6-2023-27
-
-**Documented** · spelling in the indexed text
-
-Definition 1.102 p. 34.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The finite subcover condition is introduced by “whener”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use “whenever”. The open-cover definition remains unchanged.
-~~~~
-
-**Evidence**
-
-~~~~text
-The following clause quantifies over all open covers.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-27
-
 ## OA7-C6-2023-44
 
 **Documented** · redundant binary condition or incomplete index range
@@ -165,102 +69,6 @@ Definition 3.27 already requires nesting for every index. A check of only two ch
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-44
-
-## OA7-C6-2023-45
-
-**Documented** · incomplete definition in the indexed text
-
-Definition 3.29 p. 70.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The definition ends with “proper if” and the next sentence gives a consequence, switching to a family U.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(F_{si}\cap F_{sj}=\varnothing\) whenever \(i\ne j\). Descendants of two distinct children remain disjoint. The consequence applies to incomparable words.
-~~~~
-
-**Evidence**
-
-~~~~text
-The defining condition is absent. The stated consequence about distinct words on the same level requires disjoint sibling cells.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-45
-
-## OA7-C6-2023-56
-
-**Documented** · repeated introduction in the indexed text
-
-Definition 4.9 p. 76.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The indexed definition uses “is a family” followed by “be a family” in one clause.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use “is a family” once and follow the indexing formula by “of subsets of X”. The neighbourhood condition is unchanged.
-~~~~
-
-**Evidence**
-
-~~~~text
-The family is already introduced before its indexing formula.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-56
-
-## OA7-C6-2023-35
-
-**Documented** · spelling in the indexed text
-
-Exercise 1.31 p. 43.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The indexed text has “ineed”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “indeed”. No mathematical change.
-~~~~
-
-**Evidence**
-
-~~~~text
-The adverb affirms that the previously defined family is a topology.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-35
 
 ## OA7-C6-2023-40
 
@@ -550,38 +358,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-06
 
-## OA7-C6-2035-07
-
-**Documented** · electronic spelling
-
-Proposition 1.74 p. 25, R 1388 and M 797.
-
-*Version*  
-2017–2018 unfinished course notes, indexed PDF. R denotes the 5850-line text layer and M the 3367-line mathematical rendering. Differences below concern electronic versions only. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The R stream spells the embedding claim “homeomorhism”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “homeomorphism”, subject to separation.
-~~~~
-
-**Evidence**
-
-~~~~text
-The parallel M stream supplies the omitted letter.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-07
-
 ## OA7-C6-2035-09
 
 **Documented** · change of notation
@@ -678,70 +454,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-10
 
-## OA7-C6-2035-17
-
-**Documented** · electronic repetition
-
-Proposition 6.6 p. 88, R 4807–4808, M 2680.
-
-*Version*  
-2017–2018 unfinished course notes, indexed PDF. R denotes the 5850-line text layer and M the 3367-line mathematical rendering. Differences below concern electronic versions only. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The R text repeats the indefinite article at a line break.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain one article.
-~~~~
-
-**Evidence**
-
-~~~~text
-The M text retains a single article before the closed subset.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-17
-
-## OA7-C6-2035-19
-
-**Documented** · electronic punctuation
-
-Proposition 6.6 p. 89, first proof sentence R 4814 and M 2683.
-
-*Version*  
-2017–2018 unfinished course notes, indexed PDF. R denotes the 5850-line text layer and M the 3367-line mathematical rendering. Differences below concern electronic versions only. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The R text places the next imperative directly after the first, without a stop after X.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-End the first sentence at X.
-~~~~
-
-**Evidence**
-
-~~~~text
-The M text separates the definition of the original topology from the finer choice.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-19
-
 ## OA7-C6-2035-18
 
 **Documented** · closed domain omitted in image and proof
@@ -806,38 +518,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-30
 
-## OA7-C6-2023-34
-
-**Documented** · closure needed in this rendering
-
-Theorem 1.134 p. 43, final choice of the compact neighbourhood.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The indexed formula reads \(F=W\cap U_1\), followed by an assertion that it is closed in \(K\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the closure of \(W\cap U_1\). It lies in the closed compact set \(K\) and avoids the open \(U_2\). No assertion is made about the printed symbol.
-~~~~
-
-**Evidence**
-
-~~~~text
-For an open interval \(W\) lying inside \(U_1\) and compact \(K\), the intersection need not be closed in \(K\). The following discussion suggests a closure mark may have been lost in extraction.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-34
-
 ## OA7-C6-2023-33
 
 **Documented** · open shrinking needed
@@ -869,134 +549,6 @@ With \(K=[-2,2]\) and \(V=[-1,1]\) at zero the difference is not closed in the c
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-33
-
-## OA7-C6-2023-32
-
-**Documented** · spelling in the indexed text
-
-Theorem 1.134(ii) pp. 42–43 and its proof.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The indexed text has the spelling “neigbhorhood” twice and “neigborhood” once.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use “neighborhood” throughout. This does not change the condition.
-~~~~
-
-**Evidence**
-
-~~~~text
-All three refer to the same local compactness condition.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-32
-
-## OA7-C6-2023-46
-
-**Documented** · unfinished argument in the indexed text
-
-Theorem 3.30 p. 70 with Definition 2.19 p. 56.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The proof of the continuous bijection with inverse of Baire class 1 stops at the intention to construct a proper scheme.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-In a complete metric partition each cell recursively by the first member of a countable open cover of diameter at most \(2^{-n}\) at level \(n\). To ensure that branch limits remain in the cells, use successive covers by open balls with closures inside the finite list of positively chosen open tests on the branch. The negative tests are closed and need no extra shrinking. Each cell is an intersection of finitely many open and closed conditions, hence \(F_\sigma\). Keep only nonempty words. The branch space of the tree is closed. Along a branch the nested closures give a unique point by completeness. Every positive test holds by the next shrinking and every negative test by closedness. The resulting map is continuous by the diameter bounds and bijective by the partitions. Images of cylinders are the cells, so preimages of opens under the inverse are countable unions of \(F_\sigma\) sets. For the empty space use the empty domain.
-~~~~
-
-**Evidence**
-
-~~~~text
-Neither the closed domain nor preimages under the inverse are specified.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-46
-
-## OA7-C6-2023-47
-
-**Documented** · empty-target exception and unfinished argument in the indexed text
-
-Theorem 3.31 p. 70.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-An open continuous surjection from Baire space is promised for every Polish space, followed by a proof label without the construction.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-For a nonempty Polish target use a complete metric. Start with the whole space and cover each open cell by a countable sequence of nonempty open children with closures inside the parent and diameters at most two to the negative level, repeating cells if needed. Nested closures along each path have singleton intersection inside every chosen cell. Each point in a cell can be followed through its descendants. Thus every cylinder maps onto its open cell, proving surjectivity and openness. Shrinking diameters give continuity.
-~~~~
-
-**Evidence**
-
-~~~~text
-There is no map from nonempty Baire space into the empty space.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-47
-
-## OA7-C6-2035-11
-
-**Documented** · concordance of electronic renderings
-
-Theorem 3.32 p. 71, R 3627–3629 and M 2157–2158, supplement to C6-2023-50.
-
-*Version*  
-2017–2018 unfinished course notes, indexed PDF. R denotes the 5850-line text layer and M the 3367-line mathematical rendering. Differences below concern electronic versions only. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The R stream locates the closure in \(Y\) and the M stream in \(\widehat Y\). Both use \(V_s\) before its introduction.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read the closure in the completion, as in M, and \(Y_s\subseteq U_s\). The earlier observation is specific to the R text for the missing hat. No printed symbol is inferred.
-~~~~
-
-**Evidence**
-
-~~~~text
-The new scheme is on the completion. If \(Y\) is the irrationals and \(Y_s=Y\), the interior in the completion of the relative closure is empty. Taking both operations in the completion gives the whole line.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-11
 
 ## OA7-C6-2023-51
 
@@ -1094,38 +646,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-49
 
-## OA7-C6-2023-50
-
-**Documented** · ambient space and label in the indexed formula
-
-Theorem 3.32 p. 71, open sets in the completion.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The definition of \(U_s\) refers to closure in \(Y\), then the text uses \(V_s\subseteq U_s\) before the family \(V\) is introduced.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Take interiors and closures in \(\widehat Y\) and read \(Y_s\subseteq U_s\). For the later refinement it is useful to choose ambient opens with exact traces, as specified separately.
-~~~~
-
-**Evidence**
-
-~~~~text
-Closure in an incomplete \(Y\) followed by interior in its completion can lose every point, as for the irrationals in the line. The original open images are denoted \(Y_s\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-50
-
 ## OA7-C6-2023-48
 
 **Documented** · missing surjectivity unless implicit
@@ -1157,70 +677,6 @@ Take a one-point discrete \(X\) and let \(Y\) be the topological sum of that poi
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-48
-
-## OA7-C6-2035-14
-
-**Documented** · different electronic indices
-
-Theorem 6.3 p. 88, union step, R 4754–4756, M 2666.
-
-*Version*  
-2017–2018 unfinished course notes, indexed PDF. R denotes the 5850-line text layer and M the 3367-line mathematical rendering. Differences below concern electronic versions only. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The R text chooses \(\tau_n\) but calls \(A_n\) clopen in the original \(\tau\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\tau_n\)-clopen as in M. The union is then open for the join.
-~~~~
-
-**Evidence**
-
-~~~~text
-A proper open interval of the ordinary line is an eligible set by Lemma 6.1 but is not closed in the original topology.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-14
-
-## OA7-C6-2035-16
-
-**Documented** · electronic spelling
-
-Theorem 6.5 p. 88, join step, R 4799, M 2677.
-
-*Version*  
-2017–2018 unfinished course notes, indexed PDF. R denotes the 5850-line text layer and M the 3367-line mathematical rendering. Differences below concern electronic versions only. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The R stream has “stilll”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use “still”.
-~~~~
-
-**Evidence**
-
-~~~~text
-The M stream uses two final l letters.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-16
 
 ## OA7-C6-2023-36
 
@@ -1285,38 +741,6 @@ The displayed word \(s\) has no coordinates named \(x_i\).
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-38
-
-## OA7-C6-2023-39
-
-**Documented** · missing subject in the indexed text
-
-p. 63, following the finite tuple.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The clause is “To lighten the notation, will also write”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Supply “we” before “will”. The word convention is clear.
-~~~~
-
-**Evidence**
-
-~~~~text
-The subject of “will” is omitted.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-39
 
 ## OA7-C6-2035-15
 
@@ -1446,38 +870,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-37
 
-## OA7-C6-2023-21
-
-**Documented** · unresolved reference
-
-§3, Theorem 3.11 proof p. 67, after the two splitting formulas.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-“Figure ??” occurs in the indexed text.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-The corrected splitting recursion above describes every node without requiring the illustration.
-~~~~
-
-**Evidence**
-
-~~~~text
-The indexed passage gives no figure number for the reader to follow.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-21
-
 ## OA7-C6-2023-20
 
 **Documented** · letter switch
@@ -1509,38 +901,6 @@ The construction there assigns closed sets to words under the first letter only.
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-20
-
-## OA7-C6-2023-19
-
-**Documented** · labels and initial index in the indexed formulas
-
-§3, Theorem 3.11 proof pp. 66–67, finite cover followed by binary splitting.
-
-*Version*  
-Théorie descriptive des ensembles, 2017–2018 course, author’s unfinished DSTnotes.pdf, indexed text. Formula details refer to this rendering. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The family is introduced as \(F_i\), then referred to as \(X_i\), with \(F_{0^i}\) the union from \(X_i\) through \(X_n\) and \(F_{0^i1}=X_i\) for \(i<n\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Write \(X_i\) for the covering cells. Put \(F_{0^{i-1}}=\bigcup_{j=i}^n X_j\) for \(1\le i\le n\), \(F_{0^{i-1}1}=X_i\) for \(i<n\). At a one-cell split give both children the same cell to advance the level. Repeat at every leaf with shrinking closed covers, obtaining the required surjection.
-~~~~
-
-**Evidence**
-
-~~~~text
-The cover begins at 1, so the formula with \(i=1\) gives \(F_0=X\) and no \(F_1\). For two covering cells the two root children and the recursive assignments are not specified by that indexing.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-19
 
 ## OA7-C6-2023-12
 

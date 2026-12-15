@@ -4,7 +4,7 @@ Oleg Pikhurko
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-5 documented
+4 documented
 
 ## OA7-C6-2037-16
 
@@ -69,38 +69,6 @@ On two points the family of the two singleton sets generates the power set, yet 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2037-15
-
-## OA7-C6-2037-12
-
-**Documented** · lost equality in one extraction only
-
-Lemma 5.5 p. 280, definition of the tail sets immediately before the last paragraph of proof, indexed line 663.
-
-*Version*  
-Borel combinatorics of locally finite graphs, author URL https://pikhurko.github.io/E/Pikhurko21bcc.pdf#page=14, indexed extraction compared with the supplied PDF · 2021 · Surveys in Combinatorics 2021, 267–319 · 10.1017/9781009036214.008
-
-**Reading or claim**
-
-~~~~text
-The plain-text extraction has \(c(x)>k\) instead of the inclusive comparison.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read \(c(x)\geq k\), as in the supplied page image and the search excerpt. The actual page is correct.
-~~~~
-
-**Evidence**
-
-~~~~text
-If \(c(x)=0\), the strict test would exclude \(x\) from \(B_0\) and therefore from \(B_0\setminus B_1\). The next line identifies the latter set with the zeroth colour.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2037-12
 
 ## OA7-C6-2037-14
 

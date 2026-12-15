@@ -4,7 +4,7 @@ Burkhard Kümmerer and Rainer Nagel
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+1 documented
 
 ## OA7-C6-2120-18
 
@@ -37,35 +37,3 @@ Let \(M=B(\ell^2)\) with matrix units \(e_{ij}\). Take \(T_n(A)=A_{nn}e_{n1}\), 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2120-18
-
-## OA7-C6-2120-19
-
-**Documented** · electronic page range
-
-Opening line of the separate article, indexed line 0.
-
-*Version*  
-B. Kümmerer and R. Nagel, Mean ergodic semigroups on W\*-algebras, Acta Sci. Math. (Szeged) 41 (1979), indexed journal issue and separate article. · 1979
-
-**Reading or claim**
-
-~~~~text
-The separate indexed header gives an end page 132 below its start 151.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read pp. 151–159. This records an electronic discrepancy only.
-~~~~
-
-**Evidence**
-
-~~~~text
-The proposition is on p. 157 and the journal article filename and the Bielefeld bibliography entry [87], lines 8842–8843, give the range 151–159.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2120-19

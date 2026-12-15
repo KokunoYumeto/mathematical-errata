@@ -4,7 +4,7 @@ Gihyun Lee and Max Lein
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-5 documented
+4 documented
 
 ## OA7-C6-2131-05
 
@@ -37,38 +37,6 @@ In \(\ell^2\) take \(G_1=e_1/\sqrt2,\ G_2=i e_1/\sqrt2\) and \(G_{n+1}=e_n\) for
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2131-05
-
-## OA7-C6-2131-01
-
-**Documented** · institution spelling in both electronic readings
-
-Title page affiliation, M11–14, arXiv PDF lines 14–17.
-
-*Version*  
-G. Lee and M. Lein, arXiv:2405.19964v1, May 2024. A denotes the author preprint as rendered in arXiv HTML, M the indexed PDF in the Max Planck repository. Readings compared to the arXiv PDF. · 2024, arXiv:2405.19964v1
-
-**Reading or claim**
-
-~~~~text
-The second affiliation says “Postdam”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read Potsdam.
-~~~~
-
-**Evidence**
-
-~~~~text
-The street address below gives Potsdam and the institutional email has the same letter order.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2131-01
 
 ## OA7-C6-2131-02
 

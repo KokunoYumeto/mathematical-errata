@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-35 documented · 1 rejected · 3 unresolved
+35 documented · 1 rejected · 2 unresolved
 
 ## T4-sf-trialitarian-fixed-point-converse
 
@@ -263,7 +263,7 @@ Actual Montpellier primary images and supplied French transcription, distinguish
 **Reading or claim**
 
 ~~~~text
-The cross comparison is written with inequality; the supplied within-product transcription loses a prime in its second comparison.
+The cross comparison is written with inequality.
 ~~~~
 
 **Correction or proposal**
@@ -279,7 +279,7 @@ Keeping both within coordinates different but changing shared-coordinate equalit
 ~~~~
 
 **Scope**  
-What still holds: The27-line model, SRG(27,10,1,5), all grid/plane correspondences and all correctly scoped counts survive.
+What still holds: The27-line model, SRG(27,10,1,5), all grid/plane correspondences and all correctly scoped counts survive.; The record's further clause, about a prime lost in our transcription of the same page, is left out: it concerns our text, not the manuscript.
 
 **Attribution**  
 Independent proof fixations precede matching primary/modern proof comparisons. Earlier overflowed image batch excluded from viewing credit. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
@@ -1230,41 +1230,6 @@ What still holds: The retained source constructions are valid at those scopes; n
 No cold editor or novelty claim. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · par:trialitarian-cover-scope
-
-## T4-sf-three-net-completion-symbol
-
-**Unresolved** · ambiguous handwritten glyph / transcription choice
-
-scan14 third incidence equation
-
-*Version*  
-Montpellier primary scan; supplied French transcription separately identified
-
-**Reading or claim**
-
-~~~~text
-Supplied transcription has e where the point is (a,b,c).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use completion with c and retain the glyph uncertainty.
-~~~~
-
-**Evidence**
-
-~~~~text
-The displayed f3(x)=x^-1c^-1 completes the equation with c; actual small handwritten glyph admits c/e.
-~~~~
-
-**Scope**  
-What still holds: All explicit group completion maps and involutions remain valid.
-
-**Attribution**  
-Actual images7,14,15,34,36 and details33/34; source16/17 read in full supplied transcription. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-f3b1b688b2e5d2) · sf:three-net-completion-symbol
 
 ## T4-sf-cubic-cancelled-sixer-trial
 

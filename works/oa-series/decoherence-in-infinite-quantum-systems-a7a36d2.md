@@ -4,7 +4,7 @@ Mario Hellmich
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-12 documented
+10 documented
 
 ## OA7-C6-2120-27
 
@@ -37,38 +37,6 @@ Distinct faithful states both have full support and cannot be orthogonal. On the
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2120-27
-
-## OA7-C6-2120-16
-
-**Documented** · notation and incompatible projection conditions
-
-Lemma 1.20 pp. 41–42, Bielefeld lines 2122–2123, 2133–2145, 2160–2161 and DNB lines 876–892.
-
-*Version*  
-M. Hellmich, Decoherence in Infinite Quantum Systems, Bielefeld dissertation, January 2009, §1.4.2. Compared the DNB mathematical and Bielefeld plain electronic readings. · 2009, Bielefeld dissertation
-
-**Reading or claim**
-
-~~~~text
-The preadjoints are placed in a space with the subscript outside the parentheses. The proof requests mutually orthogonal projections also decreasing to zero. The two extractions differ on the duplicated article, a family label and a closing parenthesis. Both use an undefined lower cutoff in the tail estimate.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\mathcal L(M_*)\), the single article, the family \(T\in S\), balanced delimiters, and the previously introduced cutoff \(n_0\) for \(m\). In the orthogonal-projection criterion take arbitrary mutually orthogonal projections, which are strongly null. Allow equality in the intermediate estimate or reduce the threshold. None of these editorial changes supplies the false uniform implication.
-~~~~
-
-**Evidence**
-
-~~~~text
-Preadjoints act on \(M_*\). If \(p_{k+1}\le p_k\) and \(p_{k+1}\perp p_k\), then \(p_{k+1}=0\), so this test misses the matrix-unit sequence \(p_k=e_{kk}\). Subtracting two inequalities with upper bound \(\varepsilon/4\) gives at most \(\varepsilon/2\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2120-16
 
 ## OA7-C6-2120-15
 
@@ -229,38 +197,6 @@ For \(0<q<1\), such a state vanishes at the nonzero positive \(1-q\). Even for t
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2120-26
-
-## OA7-C6-2120-28
-
-**Documented** · real inner product in the normal state representation
-
-Proposition 1.26 p. 47, plain 2390–2411 and mathematical 1031–1047.
-
-*Version*  
-Mario Hellmich, 2009 dissertation, indexed text of https://noah.nrw/ubbihs/download/pdf/5120323 compared with the mathematical rendering at https://d-nb.info/993086705/34. All electronic discrepancies refer to those readings. · 2009, Bielefeld dissertation
-
-**Reading or claim**
-
-~~~~text
-The proposed real inner product on the images of self-adjoint elements is \(\varphi(xy)\). This need not be real or symmetric for a normal state. One coefficient line in the plain reading also loses \(y\) and the mathematical rendering inserts an unjustified final equality with \(\varphi(xy)\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the complex GNS spaces with product \(\varphi(x^*y)\), linear in \(y\), or take the real part on the real spaces. The contractions from (1.42) give coefficients \(\varphi(x^*T(y))\). They determine \(T\) by faithfulness of the family. For completeness, the pointwise ultraweak closed convex hull is compact and consists of normal maps by the orbit argument above, applied also to convex combinations. Its lifted image is weak-operator compact by the coefficient formula and density. For any finite tuple in the Hilbert sum, choose the minimum-norm element of its closed convex orbit under the diagonal action. It is fixed by all the contractions by uniqueness. Each contraction and its adjoint fix the common fixed subspace, so that tuple is exactly the tuple of orthogonal projections there. Thus the projection is in the lifted closure and commutes with every lift. Injectivity returns the asserted normal projection.
-~~~~
-
-**Evidence**
-
-~~~~text
-On two-by-two matrices choose state density \(\operatorname{diag}(3/4,1/4)\), \(x=e_{12}+e_{21}\), \(y=i(e_{21}-e_{12})\). Then \(\varphi(xy)=i/2\). Even the identity semigroup meets the stated hypotheses. For the final equality take the diagonal expectation preserving this state and use \(y=x\) equal to the off-diagonal flip. The expectation kills the flip while its square is the identity.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2120-28
 
 ## OA7-C6-2120-12
 

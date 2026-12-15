@@ -4,39 +4,7 @@ William F. Donoghue, Jr.
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
-
-## OA7-C6-2067-05
-
-**Documented** · bibliographic transcription
-
-Reference \[3\], p. 914, indexed line 62. Compare the title on p. 109 of the German paper, Göttingen viewer, volume 165, image 114.
-
-*Version*  
-W. F. Donoghue, Jr., On the lifting property, Proc. Amer. Math. Soc. 16 (1965), 913–914, indexed journal text. · Proc. Amer. Math. Soc. 16 (1965), 913–914
-
-**Reading or claim**
-
-~~~~text
-The indexed citation has “von Masse Null” in the title.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use “vom Maße Null”. This is a comparison of the indexed reference with the original title, without assigning the variant to the printed reference.
-~~~~
-
-**Evidence**
-
-~~~~text
-The German title image directly uses the contraction “vom” and the dative “Maße”.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2067-05
+1 documented
 
 ## OA7-C6-2067-04
 

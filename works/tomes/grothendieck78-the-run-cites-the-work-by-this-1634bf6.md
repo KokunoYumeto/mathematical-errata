@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-10 documented
+9 documented
 
 ## T4-IV95-F1-INFINITE-POWERS
 
@@ -40,41 +40,6 @@ What still holds: The source power composition, equality modulo sign and automor
 Check events recorded: targeted proof check; computation or formal certificate. The record names 3 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV95-F1-INFINITE-POWERS
-
-## T4-IV95-F2-FIRST-SQUARE-ALLEGATION
-
-**Documented** · unsupported historical allegation; retained qualification
-
-Cote 78 physical 73, printed 72; initial six-weight table and later first-square entry
-
-*Version*  
-130-page source PDF SHA-256 9e254c049c32c4bb5c492dc96baf2a851616f7287d715c78e94660d96c817ab9
-
-**Reading or claim**
-
-~~~~text
-The inherited index alleges that the first-square eigenvalue was printed as \(\zeta\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Do not endorse the alleged first-square source error. Preserve the inherited allegation and current source-reading evidence separately.
-~~~~
-
-**Evidence**
-
-~~~~text
-The initial table and current transcription already give \(\zeta^2\), and the enlarged actual first-square crop supports that reading. The algebraic identity \(T(x^2)=\zeta^2x^2\) alone does not establish an ink error.
-~~~~
-
-**Scope**  
-What still holds: The first-square mathematical weight and the complete monomial residue rule are already correct in the human source.
-
-**Attribution**  
-Check events recorded: targeted proof check; computation or formal certificate. The record names 3 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV95-F2-FIRST-SQUARE-ALLEGATION
 
 ## T4-IV95-F3-SECOND-SQUARE
 

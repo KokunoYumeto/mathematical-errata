@@ -4,7 +4,7 @@ Delio Mugnolo and Robin Nittka
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-12 documented
+8 documented
 
 ## OA7-C6-2093-06
 
@@ -70,38 +70,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-03
 
-## OA7-C6-2093-10
-
-**Documented** · prime on wrong target in the representability assertion
-
-Immediately after Definition 2.1, p. 2, plain 234–240 and mathematical 62–63.
-
-*Version*  
-ArXiv:0903.2038v2, 12 March 2009. Two indexed text extractions of the preprint. No print or journal attribution. · 2009, arXiv:0903.2038v2 of 12 March, journal reference Positivity 15 (2011), 135–154
-
-**Reading or claim**
-
-~~~~text
-Both readings assume \(F\) is a separable dual and claim Bochner representability for every bounded operator into \(F^\prime\) with finite source measure.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-The target itself must be the separable dual in this sufficient condition. Use \(F\) as the target, as in the very next definition of the Radon–Nikodym property, or assume \(F^\prime\) is a separable dual. This distinction is exactly why a weak-star density need not be a Bochner density.
-~~~~
-
-**Evidence**
-
-~~~~text
-Take \(F=\ell^1=c_0^*\), \(F^\prime=\ell^\infty\). On the Lebesgue unit interval let \(Tf=(\int f r_n)_n\) for the binary sign functions \(r_n\) of OA 0169. The operator norm is at most one. A Bochner density would agree coordinate by coordinate almost everywhere with \(r_n\), by testing against all integrable scalar functions. Countability makes the exceptional set common. The sign vectors at distinct nondyadic points are pairwise at distance two, so they cannot lie almost everywhere in a separable normed subspace. A strongly measurable density has separable essential range by its countable sequence of simple approximants.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-10
-
 ## OA7-C6-2093-05
 
 **Documented** · complex inequality
@@ -133,38 +101,6 @@ The complex case is explicit on p. 3. For a single atom and \(f=i\), the propose
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-05
-
-## OA7-C6-2093-04
-
-**Documented** · doubled word
-
-Proof of Theorem 2.4 p. 4, plain 517 versus mathematical 127.
-
-*Version*  
-ArXiv:0903.2038v2, 12 March 2009. Two indexed text extractions of the preprint. No print or journal attribution. · 2009, arXiv:0903.2038v2 of 12 March, journal reference Positivity 15 (2011), 135–154
-
-**Reading or claim**
-
-~~~~text
-In the plain text extraction the conjunction before the pointwise bound is repeated.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep one conjunction.
-~~~~
-
-**Evidence**
-
-~~~~text
-The sentence joins the linearity and the bound on evaluation.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-04
 
 ## OA7-C6-2093-02
 
@@ -294,38 +230,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-14
 
-## OA7-C6-2093-13
-
-**Documented** · bound variable
-
-§3 definition of the projective tensor product p. 4, indexed 642–654.
-
-*Version*  
-ArXiv:0903.2038v2, indexed text only. No inference about the journal typography. · 2009, arXiv:0903.2038v2 of 12 March, journal reference Positivity 15 (2011), 135–154
-
-**Reading or claim**
-
-~~~~text
-The symbol for the fixed bilinear map of the pair \((H,\chi)\) appears as \(\varphi\) before being used for a variable bilinear map.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\chi:E\times F\to H\) for the map in the pair. Reserve \(\varphi:E\times F\to G\) for the variable bilinear map.
-~~~~
-
-**Evidence**
-
-~~~~text
-The cross-norm condition and diagram require the fixed map to be \(\chi\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-13
-
 ## OA7-C6-2093-15
 
 **Documented** · notation for the target norm
@@ -357,35 +261,3 @@ The target need not be the scalar field.
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-15
-
-## OA7-C6-2093-12
-
-**Documented** · missing words in the indexed text
-
-§3 opening p. 4, indexed 629–632.
-
-*Version*  
-ArXiv:0903.2038v2, indexed text only. No inference about the journal typography. · 2009, arXiv:0903.2038v2 of 12 March, journal reference Positivity 15 (2011), 135–154
-
-**Reading or claim**
-
-~~~~text
-The transition reads “want out the similarity”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Insert “to point” between those two verbs or write “wish to emphasize the similarity”.
-~~~~
-
-**Evidence**
-
-~~~~text
-The next definition is introduced for comparison with a later one.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-12

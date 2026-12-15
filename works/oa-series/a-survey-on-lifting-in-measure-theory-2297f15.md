@@ -4,71 +4,7 @@ Siegfried Graf
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 documented
-
-## OA7-C6-2078-06
-
-**Documented** · norms and exceptional set
-
-Supremum and essential norms across pp. 95–96, mathematical lines 39–43, plain 37–40.
-
-*Version*  
-Fourth Winter School 1976, DML-CZ mathematical extraction at #page=4 compared with plain OCR. Observations on indexed readings, no print attribution. · 1976, Abstracta, 4th Winter School on Abstract Analysis, pp. 95–108
-
-**Reading or claim**
-
-~~~~text
-The mathematical reading labels the sup norm of \(\ell(f)\) by \(\|f(x)\|\) and drops the set notation for the exceptional event.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\|\ell(f)\|_\infty=\sup_{x\in X}|\ell(f)(x)|\) and \(\|f\|_{\mathcal M}=\inf\{t\ge0:\{x:|f(x)|>t\}\in\mathcal M\}\). A weak comparison at the threshold gives the same infimum by enlarging \(t\).
-~~~~
-
-**Evidence**
-
-~~~~text
-With the identity lifting on two points and \(f\) their first singleton indicator, the norm is one but the absolute value at the second point is zero. The essential bound is tested against an ideal of sets.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2078-06
-
-## OA7-C6-2078-05
-
-**Documented** · bibliographic recognition
-
-Title and byline p. 95, lines 24–28 versus plain 16–18 and header 0–4.
-
-*Version*  
-Fourth Winter School 1976, DML-CZ mathematical extraction at #page=4 compared with plain OCR. Observations on indexed readings, no print attribution. · 1976, Abstracta, 4th Winter School on Abstract Analysis, pp. 95–108
-
-**Reading or claim**
-
-~~~~text
-The mathematical extraction names GRAP. The plain title contains Off and THEOR3T.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use Siegfried Graf, A survey on lifting in measure theory.
-~~~~
-
-**Evidence**
-
-~~~~text
-The header supplies both correct strings. The plain byline and the mathematical title independently agree with the header.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2078-05
+4 documented
 
 ## OA7-C6-2078-09
 
@@ -165,38 +101,6 @@ On a one-point space with the zero measure, even a density sending both constant
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2078-11
-
-## OA7-C6-2078-07
-
-**Documented** · missing comparison
-
-§I Theorems 1–2, p. 96, mathematical lines 52–56 and plain 47–52.
-
-*Version*  
-Fourth Winter School 1976, DML-CZ mathematical extraction at #page=4 compared with plain OCR. Observations on indexed readings, no print attribution. · 1976, Abstracta, 4th Winter School on Abstract Analysis, pp. 95–108
-
-**Reading or claim**
-
-~~~~text
-The two cardinal comparisons appear as k-card in the mathematical reading.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read \(k<\operatorname{card}(\mathcal U/\mathcal M)\) in the second. The parallel reading in the first is plausible but the symbols there were not recovered with certainty. Neither theorem is used here.
-~~~~
-
-**Evidence**
-
-~~~~text
-A hyphen supplies no range for the completeness hypotheses. In the plain reading the second theorem displays a strict less-than sign.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2078-07
 
 ## OA7-C6-2078-08
 

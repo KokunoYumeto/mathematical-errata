@@ -4,39 +4,7 @@ Bruce K. Driver
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-14 documented
-
-## OA7-C6-2118-04
-
-**Documented** · unbounded supremum in extraction
-
-Lemma 6.17, (6.12), lines 6045–6046.
-
-*Version*  
-Lecture notes, 22 February 2013. Indexed text only. No inference about uninspected print glyphs. · Lecture notes, 22 February 2013
-
-**Reading or claim**
-
-~~~~text
-The second supremum still ranges over nonzero arguments with no denominator.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Take the second supremum on unit balls. Homogeneity gives the ratio formula for nonzero factors. The all-zero map has norm zero also if a space vanishes.
-~~~~
-
-**Evidence**
-
-~~~~text
-For complex multiplication the ratio equals 1, while values at (t,1) are unbounded as t increases.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-04
+10 documented
 
 ## OA7-C6-2118-07
 
@@ -101,38 +69,6 @@ An estimate on elementary tensors alone need not preclude a kernel on sums.
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-06
-
-## OA7-C6-2118-05
-
-**Documented** · restriction notation and transcription
-
-Proposition 6.18 proof, lines 6085–6088 and 6102.
-
-*Version*  
-Lecture notes, 22 February 2013. Indexed text only. No inference about uninspected print glyphs. · Lecture notes, 22 February 2013
-
-**Reading or claim**
-
-~~~~text
-The sphere set uses x as variable and x_k in the test, the preposition appears as form, and g=f is requested.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the same dummy throughout, use from, and write the restriction of f to T equals g as on line 6102.
-~~~~
-
-**Evidence**
-
-~~~~text
-The domain of g is the sphere product T. The original multilinear f is defined on the entire product.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-05
 
 ## OA7-C6-2118-08
 
@@ -230,38 +166,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-10
 
-## OA7-C6-2118-14
-
-**Documented** · reference and constraint in extraction
-
-Remark 6.25 p. 74, lines 6274–6288.
-
-*Version*  
-Lecture notes, 22 February 2013. Indexed text only. No inference about uninspected print glyphs. · Lecture notes, 22 February 2013
-
-**Reading or claim**
-
-~~~~text
-The infimum is identified by an unresolved equation reference and the condition shows X containing C.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Refer to the quotient infimum on p. 73. Require a finite subset A of X and require its elementary tensors to sum to C. Grouping repeated tails makes a finite set suffice without increasing cost.
-~~~~
-
-**Evidence**
-
-~~~~text
-C is a quotient element, not a subset of X.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-14
-
 ## OA7-C6-2118-11
 
 **Documented** · type of quotient value
@@ -293,38 +197,6 @@ The argument x is a tuple in the Cartesian product.
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-11
-
-## OA7-C6-2118-12
-
-**Documented** · support reversed in extraction
-
-Remark 6.25, line 6231.
-
-*Version*  
-Lecture notes, 22 February 2013. Indexed text only. No inference about uninspected print glyphs. · Lecture notes, 22 February 2013
-
-**Reading or claim**
-
-~~~~text
-K is the inverse image of zero.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Take the nonzero support of f. The grouping by the last coordinates then preserves the tensor.
-~~~~
-
-**Evidence**
-
-~~~~text
-Taking the delta at (1,1) in two scalar factors, all the selected coefficients vanish while the tensor equals 1.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-12
 
 ## OA7-C6-2118-13
 

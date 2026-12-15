@@ -4,7 +4,7 @@ Karl-Hermann Neeb
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-20 documented · 2 editorial
+14 documented · 2 editorial
 
 ## OA7-C6-2132-01
 
@@ -70,38 +70,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-25
 
-## OA7-C6-2123-11
-
-**Documented** · terminal wording in the electronic readings
-
-End of Proposition A.22 and Exercise A.8, p. 87, P5927–5934 and M6412–6424.
-
-*Version*  
-K.-H. Neeb, Operator Algebras, 8 February 2017, FAU PDF. P denotes its plain electronic reading, M the mathematical index. The observations concern the text as indexed. The scalar product is linear in the second variable by P174–175 and M159. · 2017
-
-**Reading or claim**
-
-~~~~text
-The last sentence of the proof lacks verb agreement in both readings. The plain text gives an extra t instead of the conditional f at the start of the exercise.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the third-person singular proves, and the conditional if as in the mathematical reading.
-~~~~
-
-**Evidence**
-
-~~~~text
-The subject of the first sentence is singular. The exercise states a hypothesis on two orthonormal systems and then the resulting norm formula.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2123-11
-
 ## OA7-C6-2132-02
 
 **Documented** · choice of the closed set and lost closure bar
@@ -134,38 +102,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-02
 
-## OA7-C6-2132-04
-
-**Documented** · lost inner complement in one electronic reading
-
-Exercise A.7(d) hint p. 81, M5826–5848 against P5486–5495.
-
-*Version*  
-K.-H. Neeb, Operator Algebras, 8 February 2017, FAU author PDF. P denotes plain text and M denotes the mathematical reading. · 2017
-
-**Reading or claim**
-
-~~~~text
-M writes \(U=f(O)^c\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(U=Y\setminus f(X\setminus O)\) as in P. By (a) this set is open. It contains \(E\), and its inverse image lies in \(O\). This is a comparison of transcriptions.
-~~~~
-
-**Evidence**
-
-~~~~text
-For the identity of a singleton and \(E=O=X\) this gives an empty set, so it cannot contain \(E\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-04
-
 ## OA7-C6-2132-24
 
 **Documented** · finite measure needed in the approximation step
@@ -197,134 +133,6 @@ Take the proper identity on an uncountable topological disjoint union of unit in
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-24
-
-## OA7-C6-2132-33
-
-**Documented** · missing article in electronic text
-
-Proposition 2.21, proof, M1823–1829.
-
-*Version*  
-K.-H. Neeb, Operator Algebras, 8 February 2017, FAU author PDF. P denotes plain text and M denotes the mathematical reading. · 2017
-
-**Reading or claim**
-
-~~~~text
-The proof proposes to show “that such function can be approximated”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “that such a function can be approximated”.
-~~~~
-
-**Evidence**
-
-~~~~text
-The singular count noun refers to a characteristic function of a finite-measure set.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-33
-
-## OA7-C6-2123-01
-
-**Documented** · sign before squaring and index in the basis
-
-Proposition A.19(i), p. 82, P5558–5570 and M5927–5936.
-
-*Version*  
-K.-H. Neeb, Operator Algebras, 8 February 2017, FAU PDF. P denotes its plain electronic reading, M the mathematical index. The observations concern the text as indexed. The scalar product is linear in the second variable by P174–175 and M159. · 2017
-
-**Reading or claim**
-
-~~~~text
-The operator norm lower approximation is squared for arbitrary positive epsilon. The mathematical reading also puts the basis vector itself in the index set.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Deal with the zero operator directly. Otherwise choose \(0<\varepsilon<\|A\|\) and include an approximating unit vector in an orthonormal basis. P5560–5561 correctly puts the subscript in the index set.
-~~~~
-
-**Evidence**
-
-~~~~text
-For a zero operator and any positive \(\varepsilon\), the unsquared estimate holds but \(0\ge\varepsilon^2\) fails. For the zero Hilbert space no unit vector exists at all.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2123-01
-
-## OA7-C6-2123-02
-
-**Documented** · differences in the electronic readings
-
-Proposition A.19(vi) and Definition A.20, p. 83, P5651 and P5658–5659 versus M5990 and M6003–6006.
-
-*Version*  
-K.-H. Neeb, Operator Algebras, 8 February 2017, FAU PDF. P denotes its plain electronic reading, M the mathematical index. The observations concern the text as indexed. The scalar product is linear in the second variable by P174–175 and M159. · 2017
-
-**Reading or claim**
-
-~~~~text
-P repeats the subject of the truncation step. M loses the absolute value in the trace norm supremum.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the single subject of M5990 and the supremum of \(|\langle A,B\rangle|\) in P5659.
-~~~~
-
-**Evidence**
-
-~~~~text
-In dimension one, varying the scalar test over the complex unit disk gives a disk of possible values for nonzero \(A\). They have no ordered supremum.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2123-02
-
-## OA7-C6-2123-12
-
-**Documented** · absolute values in one electronic reading
-
-Proposition A.21(iii) p. 84, P5675 vs M6058–6060.
-
-*Version*  
-K.-H. Neeb, Operator Algebras (FAU, 8 February 2017). P is the plain electronic text and M is the mathematical extraction. The inner product is linear in the second variable at P174–175 and M159. · 2017
-
-**Reading or claim**
-
-~~~~text
-The last equality in the mathematical extraction omits the absolute values around the two conjugate expressions. The plain text has the moduli.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(|\langle A^*,X\rangle|=|\langle X^*,A\rangle|=|\langle A,X^*\rangle|\) as in P5675.
-~~~~
-
-**Evidence**
-
-~~~~text
-For \(A=iI,\ X=I\) in one dimension one gets \(\langle X^*,A\rangle=i\) and \(\langle A,X^*\rangle=-i\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2123-12
 
 ## OA7-C6-2123-04
 

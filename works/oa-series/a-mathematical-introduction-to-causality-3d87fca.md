@@ -4,7 +4,7 @@ Patrick Forré and Joris M. Mooij
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-20 documented
+16 documented
 
 ## OA7-C6-2049-05
 
@@ -166,38 +166,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-01
 
-## OA7-C6-2043-04
-
-**Documented** · case and measurable-space notation in the index
-
-Definition 2.3.11 and Remark 2.3.12, p. 22, indexed lines 753, 764, 770.
-
-*Version*  
-A Mathematical Introduction to Causality, 18 July 2025, indexed Amsterdam author PDF. Page numbers by printed footers. Electronic readings only. · 18 July 2025
-
-**Reading or claim**
-
-~~~~text
-The indexed measurable tests use \(\mathcal B_w\) and a measurable target abbreviated by its underlying half-line.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\mathcal B_{\mathcal W}\) on the domain and \(\mathcal B_{\mathbb R_{\ge0}}\) on the value space.
-~~~~
-
-**Evidence**
-
-~~~~text
-The varying point \(w\) does not index an algebra. Definition 2.3.13 uses the target space and the Borel structure of the half-line.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-04
-
 ## OA7-C6-2043-05
 
 **Documented** · adverb in the English terminology
@@ -325,70 +293,6 @@ Put probability \(2^{-n}\) at the positive integer \(n\) and assign it value \((
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-04
-
-## OA7-C6-2049-03
-
-**Documented** · word forms in the indexed text
-
-Notation 2.2.13 p. 17, plain lines 556–577, formula lines 522–534.
-
-*Version*  
-A Mathematical Introduction to Causality, author notes dated 18 July 2025, indexed readings · 18 July 2025
-
-**Reading or claim**
-
-~~~~text
-The plain reading has “interchangably” and both readings have “absolute continuous” in the density alternative.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “interchangeably” and “absolutely continuous” in both occurrences of the latter phrase. No claim about print.
-~~~~
-
-**Evidence**
-
-~~~~text
-The phrase concerns the equivalence of the preceding integral notations and then describes the probability relative to Lebesgue measure. The formula rendition already restores the first spelling.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-03
-
-## OA7-C6-2049-12
-
-**Documented** · spelling in one indexed text
-
-Notation 2.3.4(3), p. 19, plain line 699 and formula rendering line 619.
-
-*Version*  
-A Mathematical Introduction to Causality, 18 July 2025, comparison of the plain indexed text and the formula rendering. · 18 July 2025
-
-**Reading or claim**
-
-~~~~text
-The plain text uses “indentify” for the correspondence between the one-argument and two-argument presentations.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use “identify”. No print defect is claimed.
-~~~~
-
-**Evidence**
-
-~~~~text
-The identification is by evaluation at the event in the second step of the correspondence. The formula rendering already has the correct verb.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-12
 
 ## OA7-C6-2043-03
 
@@ -613,35 +517,3 @@ Integral boundedness alone would not suffice. In this calculation \(\int_{\{G_n^
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-12
-
-## OA7-C6-2049-06
-
-**Documented** · spelling in the indexed text
-
-Theorem A.4.2(4) p. 351, plain line 18112, compared with Theorem 2.2.12 p. 17.
-
-*Version*  
-A Mathematical Introduction to Causality, author notes dated 18 July 2025, indexed readings · 18 July 2025
-
-**Reading or claim**
-
-~~~~text
-The appendix has “probablity” in the statement about the measure space.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “probability”. The same result appears in 2.2.12. No print defect is inferred.
-~~~~
-
-**Evidence**
-
-~~~~text
-The object \(\mathcal P(\mathcal W)\) is defined explicitly in A.3.10 on p. 350.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-06

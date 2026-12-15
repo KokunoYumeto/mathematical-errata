@@ -4,7 +4,7 @@ Bruce Blackadar
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-42 documented · 2 editorial
+41 documented · 2 editorial
 
 ## OA7-C6-2043-18
 
@@ -165,38 +165,6 @@ The space in the statement is \(X\) and the lower-case variable is reserved for 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2105-16
-
-## OA7-C6-2105-09
-
-**Documented** · missing internal references
-
-XIII.11.6.5 p. 1565, chain upper bound and maximality argument.
-
-*Version*  
-Real Analysis, incomplete preliminary edition, 23 October 2026. Supplied PDF. · 2026 · Author manuscript · https://bruceblackadar.com/Mathematics/Meas.pdf
-
-**Reading or claim**
-
-~~~~text
-Empty references follow the union-point cluster claim and the extraction of a subnet at the maximal partial point.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Apply XIII.3.2.19 and XIII.3.2.20 respectively. Compactness in the new coordinate gives a further subnet by XIII.11.2.1. The earlier coordinates still converge on it.
-~~~~
-
-**Evidence**
-
-~~~~text
-The first needs the criterion of hitting every tail in every basic neighbourhood. The second needs an actual subnet.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2105-09
 
 ## OA7-C6-2105-07
 

@@ -4,7 +4,7 @@ Carlos S. Kubrusly
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-31 documented · 1 editorial
+30 documented · 1 editorial
 
 ## OA7-C6-2112-07
 
@@ -901,38 +901,6 @@ The zero operator has zero support even in a nonzero ambient space. A rank-one s
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2127-26
-
-## OA7-C6-2112-06
-
-**Documented** · dual-space superscript
-
-§3 p. 3, injective norm before Theorem 3.1, source line 306.
-
-*Version*  
-C. S. Kubrusly, Trace-Class and Nuclear Operators, supplied source 2204.06954v2 main.tex with the arXiv PDF. · 2022 · Concrete Operators 9 (2022), 53–69 · arXiv:2204.06954v2
-
-**Reading or claim**
-
-~~~~text
-The source places the star for the second factor on the baseline in the index of the supremum.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Write \(g\in Y^*\), using the same convention as in the preceding definition.
-~~~~
-
-**Evidence**
-
-~~~~text
-The map \(g\) must accept a vector \(y_i\in Y\) and produce a scalar, just as \(f\) does on \(X\). The corresponding star in the condition on \(f\) is a superscript.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2112-06
 
 ## OA7-C6-2127-12
 

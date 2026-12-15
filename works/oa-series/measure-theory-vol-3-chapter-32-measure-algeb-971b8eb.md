@@ -4,7 +4,7 @@ D. H. Fremlin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 documented
+4 documented
 
 ## OA7-C6-2103-03
 
@@ -38,38 +38,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2103-03
 
-## OA7-C6-2103-01
-
-**Documented** · name of the completion isomorphism
-
-322D(a) p. 6, plain lines 350–358 and mathematical lines 283–288.
-
-*Version*  
-D. H. Fremlin, indexed Essex Chapter 32. Compared the plain text with the mathematical text of https://www1.essex.ac.uk/maths/people/fremlin/chap32.pdf#page=35. The observations address these readings, without an inference about the printed glyphs. · 2002, chapter version 21 July 2011
-
-**Reading or claim**
-
-~~~~text
-Both readings define φ for the completion, switch to π at the surjectivity step and in the conclusion, and return to φ in the measure identity.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use φ in the surjectivity display and isomorphism conclusion. Inclusion preserves the original null ideal and each completed set differs from an original one by a completed null set.
-~~~~
-
-**Evidence**
-
-~~~~text
-The target of π in part (b) is the algebra of the complete locally determined version. For a one-point space of infinite mass its measure is identically zero by 213F(c), whereas completion preserves the two-element algebra. Thus π in that sense need not be injective.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2103-01
-
 ## OA7-C6-2103-04
 
 **Documented** · choice of a finite preimage
@@ -101,38 +69,6 @@ Adjoin to a point of mass one a point of infinite mass, with all subsets measura
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2103-04
-
-## OA7-C6-2103-05
-
-**Documented** · order direction in one extraction
-
-322D(b)(i) p. 7, mathematical line 306 against plain lines 402–403.
-
-*Version*  
-D. H. Fremlin, indexed Essex Chapter 32. Compared the plain text with the mathematical text of https://www1.essex.ac.uk/maths/people/fremlin/chap32.pdf#page=35. The observations address these readings, without an inference about the printed glyphs. · 2002, chapter version 21 July 2011
-
-**Reading or claim**
-
-~~~~text
-The mathematical text asks for an element a not below the chosen positive element b, equating this with their intersection being different from b.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Choose a that does not contain b, as in the plain text. Otherwise b would be a positive lower bound. Then the intersection is strictly below b.
-~~~~
-
-**Evidence**
-
-~~~~text
-The family consisting only of zero has infimum zero. Its sole member lies below b and does not contain b.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2103-05
 
 ## OA7-C6-2103-02
 
@@ -197,35 +133,3 @@ Refer directly to 313F(c), which proves exactly this by testing first the comple
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2071-07
-
-## OA7-C6-2071-06
-
-**Documented** · electronic overline loss
-
-323J p. 20, unanchored lines 1245–1250 versus mathematical reading lines 925–927.
-
-*Version*  
-D. H. Fremlin, Measure Theory III, Essex Chapter 32, compared with the mathematical extraction at PDF anchor 20 and with Chapter 31. · 2002, chapter version 21 July 2011
-
-**Reading or claim**
-
-~~~~text
-The plain extraction identifies the original algebra and its closure by the same letter, even in the final equality.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep the overline on the topological closure in the conclusion and in both inclusions, as in the mathematical extraction. No attribution to the printed book.
-~~~~
-
-**Evidence**
-
-~~~~text
-On the positive integers with weights \(2^{-n}\), finite sets approximate every set in the measure metric by truncation. The finite-cofinite algebra omits the odd integers but its closure contains them.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2071-06

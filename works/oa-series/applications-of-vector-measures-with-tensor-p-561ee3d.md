@@ -4,7 +4,7 @@ Philip Ludwig Scheberan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-39 documented · 1 editorial
+33 documented
 
 ## OA7-C6-2114-08
 
@@ -70,38 +70,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-20
 
-## OA7-C6-2114-19
-
-**Documented** · title and city in extraction
-
-Bibliography p. 99 \[Gr1\] and \[Gr2\], lines 8030–8033.
-
-*Version*  
-TU Wien 2022, doi:10.34726/hss.2022.101805, indexed thesis text unless otherwise specified. No assertion about unverified print glyphs. · Diplomarbeit, TU Wien, 26 September 2022, doi:10.34726/hss.2022.101805
-
-**Reading or claim**
-
-~~~~text
-The indexed thesis bibliography reads nucléares and São Paolo.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use nucléaires and São Paulo. No inference on the publication year of the second paper is needed.
-~~~~
-
-**Evidence**
-
-~~~~text
-Compare the first title in Grothendieck (1952), bibliography [5] p. 112, and the São Paulo journal listed in https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/AG-bibliotex.pdf.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-19
-
 ## OA7-C6-2125-01
 
 **Documented** · missing target and completion
@@ -133,38 +101,6 @@ For \(X=Y=\mathbb C\) and \(Z=\mathbb C^2\) the bilinear maps are parametrized b
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2125-01
-
-## OA7-C6-2125-03
-
-**Documented** · notation in indexed version
-
-Corollary 4.1.11 p. 51 proof lines 3832 and 3839.
-
-*Version*  
-TU Wien thesis, 26 September 2022. Indexed repository text. No conclusion about unseen print glyphs. · Diplomarbeit, TU Wien, 26 September 2022, doi:10.34726/hss.2022.101805
-
-**Reading or claim**
-
-~~~~text
-The subscript for bounded maps changes to a capital letter, and the space of forms is written using two arguments separated by a comma.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(L_b(X,Y^*)\) and \(B(X\times Y)\) consistently as in the statement and the start of the proof.
-~~~~
-
-**Evidence**
-
-~~~~text
-The domain of the inverse map is the bounded operator space from the corollary statement. Its values are scalar forms on the Cartesian product.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2125-03
 
 ## OA7-C6-2125-02
 
@@ -678,38 +614,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2218-02
 
-## OA7-C6-2114-16
-
-**Documented** · modulus missing in extraction
-
-Remark 2.4.8 p. 38 lines 3009–3011.
-
-*Version*  
-TU Wien 2022, doi:10.34726/hss.2022.101805, indexed thesis text unless otherwise specified. No assertion about unverified print glyphs. · Diplomarbeit, TU Wien, 26 September 2022, doi:10.34726/hss.2022.101805
-
-**Reading or claim**
-
-~~~~text
-The extracted weighted norm sums the evaluations without an absolute value.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Take the modulus of each evaluation before summing. The unit-ball bound gives convergence and the dense test family separates points.
-~~~~
-
-**Evidence**
-
-~~~~text
-On a nonzero complex dual that sum is linear wherever it converges, and no such scalar function is a norm since negation changes its sign.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-16
-
 ## OA7-C6-2114-14
 
 **Documented** · partial evaluation
@@ -773,38 +677,6 @@ For a finite-dimensional Hilbert space its operator space is finite-dimensional,
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-30
-
-## OA7-C6-2118-33
-
-**Documented** · symbols in extraction
-
-Same proof p. 92 lines 7393–7406, 7418, 7438–7440 and 7472.
-
-*Version*  
-Diplomarbeit, TU Wien, 26 September 2022, doi:10.34726/hss.2022.101805. Indexed text only. No inference about uninspected print glyphs. · Diplomarbeit, TU Wien, 26 September 2022, doi:10.34726/hss.2022.101805
-
-**Reading or claim**
-
-~~~~text
-The sequence space reads as 21, the separator changes from ξ to Ψ, and the summation index i is mixed with n.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the space of absolutely summable X* sequences, ξ throughout and n in every summand and corresponding index.
-~~~~
-
-**Evidence**
-
-~~~~text
-The dual of c0(X) is used through a summable sequence and the only separator defined before (7.2) is ξ.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-33
 
 ## OA7-C6-2114-01
 
@@ -1062,70 +934,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-12
 
-## OA7-C6-2114-13
-
-**Documented** · sequence type
-
-Theorem 4.1.6 p. 50, line 3738.
-
-*Version*  
-TU Wien 2022, doi:10.34726/hss.2022.101805, indexed thesis text unless otherwise specified. No assertion about unverified print glyphs. · Diplomarbeit, TU Wien, 26 September 2022, doi:10.34726/hss.2022.101805
-
-**Reading or claim**
-
-~~~~text
-The indexed membership places a whole sequence in \(X\times Y\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Write “a sequence in \(X\times Y\)” or range each pair separately.
-~~~~
-
-**Evidence**
-
-~~~~text
-Each term is a pair, while the sequence is a function on \(\mathbb N\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-13
-
-## OA7-C6-2118-34
-
-**Documented** · reversed factors
-
-Theorem 7.1.11 p. 97 lines 7915, 7927–7938, 7955.
-
-*Version*  
-Diplomarbeit, TU Wien, 26 September 2022, doi:10.34726/hss.2022.101805. Indexed text only. No inference about uninspected print glyphs. · Diplomarbeit, TU Wien, 26 September 2022, doi:10.34726/hss.2022.101805
-
-**Reading or claim**
-
-~~~~text
-The inverse correspondence uses v with the factors in the wrong order. The input to the functional on the projective product is also reversed. The unit ball is printed in the extraction with plural units.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use X* ⊗ X for v and x ⊗ x* for the input of ζ(S). Read unit ball.
-~~~~
-
-**Evidence**
-
-~~~~text
-By (7.4), κ acts on a functional followed by a vector. The test for ζ(S) acts on a vector followed by a functional.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-34
-
 ## OA7-C6-2118-35
 
 **Documented** · bounded simultaneous approximation
@@ -1253,35 +1061,3 @@ That comparison is Theorem 5.2.17. Theorem 6.2.7 compares Pietsch integral with 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-36
-
-## OA7-C6-2114-06
-
-**Editorial** · number agreement
-
-Definition 3.1.1 p. 42 line 3264, Theorem 4.1.6 p. 50 line 3736, and the ending of the proof of Theorem 2.4.7 p. 38, line 2994.
-
-*Version*  
-TU Wien 2022, doi:10.34726/hss.2022.101805, indexed thesis text unless otherwise specified. No assertion about unverified print glyphs. · Diplomarbeit, TU Wien, 26 September 2022, doi:10.34726/hss.2022.101805
-
-**Reading or claim**
-
-~~~~text
-The indexed expressions have a singular object after “all bilinear” and plural nouns after an indefinite article in the other two occurrences.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use “all bilinear mappings”, “a bilinear function”, and “as a function”.
-~~~~
-
-**Evidence**
-
-~~~~text
-The defining space takes all maps. The other two passages refer to one map each.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-06

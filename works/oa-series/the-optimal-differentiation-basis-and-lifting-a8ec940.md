@@ -4,39 +4,7 @@ Jürgen Bliedtner and Peter A. Loeb
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-14 documented · 1 editorial
-
-## OA7-C6-2096-02
-
-**Documented** · repeated verb in one digital rendering
-
-Introduction p. 4694, formula rendering line 36 and plain lines 50–51.
-
-*Version*  
-J. Bliedtner and P. A. Loeb, Transactions of the American Mathematical Society 352 (2000). Indexed PDF in both readings, with formula rendering at #page=16. No claim of a printing error. · Transactions of the American Mathematical Society 352 (2000), pp. 4693–4710 · Transactions of the American Mathematical Society 352, 4693–4710 · 10.1090/S0002-9947-00-02615-5
-
-**Reading or claim**
-
-~~~~text
-The formula rendering gives the verb “uses” twice with the same subject and no conjunction.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-In that electronic reading replace the first “uses” by “in”. Both versions retain the same claim about measurable sets acting as functionals on the class.
-~~~~
-
-**Evidence**
-
-~~~~text
-The plain reading connects the method of differentiating measures to a suitable class by the preposition in. Only the later “uses” then serves as the verb.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2096-02
+7 documented · 1 editorial
 
 ## OA7-C6-2090-04
 
@@ -134,134 +102,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2090-03
 
-## OA7-C6-2090-05
-
-**Documented** · total variation bars misplaced
-
-§3 Theorem 3.10 p. 4697, first estimate, mathematical 169–175 versus plain 245–253.
-
-*Version*  
-Bliedtner and Loeb, 2000, indexed transcriptions of journal PDF. No inference about print. · Transactions of the American Mathematical Society 352 (2000), pp. 4693–4710 · Transactions of the American Mathematical Society 352, 4693–4710 · 10.1090/S0002-9947-00-02615-5
-
-**Reading or claim**
-
-~~~~text
-The mathematical reading places absolute values around the signed mass of each set in the comparison from \(A\) to \(B\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Bound by \(|\mu-c\sigma|(A)/\sigma(A)\le2|\mu-c\sigma|(B)/\sigma(B)\) using the variation measure, as in the plain text.
-~~~~
-
-**Evidence**
-
-~~~~text
-On two points of equal mass take \(B=X\), \(A\) the first singleton, \(c=1\) and \(\mu\) with density two on \(A\) and zero on its complement. The signed mass of \(B\) vanishes and the mass of \(A\) does not.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2090-05
-
-## OA7-C6-2090-08
-
-**Documented** · test set reversed
-
-§8 Proposition 8.1 end of proof, p. 4706, mathematical 695–703 versus plain 691–692.
-
-*Version*  
-Bliedtner and Loeb, 2000, indexed transcriptions of journal PDF. No inference about print. · Transactions of the American Mathematical Society 352 (2000), pp. 4693–4710 · Transactions of the American Mathematical Society 352, 4693–4710 · 10.1090/S0002-9947-00-02615-5
-
-**Reading or claim**
-
-~~~~text
-The comparison is printed in the electronic rendering with \(B=\{f<1/n\}\) in both restricted densities.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Compare \(\mathbf1_{B^c}\le nf\mathbf1_{B^c}\). If \(x\in Z_{f\sigma}\), then restriction followed by positive rescaling puts \(x\) in the zero set of the larger density, hence in \(e(B)\).
-~~~~
-
-**Evidence**
-
-~~~~text
-On \(B\) one has \(nf<1\), opposite to the inequality needed for this application of antitonicity.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2090-08
-
-## OA7-C6-2090-06
-
-**Documented** · lost complement on the defining set
-
-§8 Proposition 8.1 p. 4706, mathematical 667–678 versus plain 678–684.
-
-*Version*  
-Bliedtner and Loeb, 2000, indexed transcriptions of journal PDF. No inference about print. · Transactions of the American Mathematical Society 352 (2000), pp. 4693–4710 · Transactions of the American Mathematical Society 352, 4693–4710 · 10.1090/S0002-9947-00-02615-5
-
-**Reading or claim**
-
-~~~~text
-The mathematical extraction gives \(e(A)=Z_{\mathbf1_A\sigma}\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(e(A)=Z_{\mathbf1_{X\setminus A}\sigma}\). This gives the two correct constant values.
-~~~~
-
-**Evidence**
-
-~~~~text
-This sends the empty set to \(Z_0=X\), whereas the next line requires \(e(\varnothing)=Z_\sigma=\varnothing\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2090-06
-
-## OA7-C6-2090-07
-
-**Documented** · lost complements inside the proof
-
-§8 Proposition 8.1 proof p. 4706, mathematical 679–694 versus plain 683–690.
-
-*Version*  
-Bliedtner and Loeb, 2000, indexed transcriptions of journal PDF. No inference about print. · Transactions of the American Mathematical Society 352 (2000), pp. 4693–4710 · Transactions of the American Mathematical Society 352, 4693–4710 · 10.1090/S0002-9947-00-02615-5
-
-**Reading or claim**
-
-~~~~text
-The same extraction uses \(A\cup B\) in the computation leading to \(e(A\cap B)\), and says \(\sigma_A(A)=0\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\mathbf1_{A^c\cup B^c}\) between the sum and its half. This gives the required equality of zero sets. Apply 4.1(v) to \(\sigma_{A^c}\) on \(A\).
-~~~~
-
-**Evidence**
-
-~~~~text
-For \(A=X\) the restriction \(\sigma_A\) has positive mass on \(A\). Also the complement of the desired intersection is the union of the complements.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2090-07
-
 ## OA7-C6-2090-10
 
 **Documented** · strict threshold
@@ -293,38 +133,6 @@ On two equal atoms \(p,q\) with identity density take \(x=p,\ g(p)=0,\ g(q)=1/2,
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2090-10
-
-## OA7-C6-2090-11
-
-**Documented** · lost complement
-
-§8 Theorem 8.4 p. 4707 converse, mathematical 814–827 versus plain 794–797.
-
-*Version*  
-Bliedtner and Loeb, 2000, indexed transcriptions of journal PDF. No inference about print. · Transactions of the American Mathematical Society 352 (2000), pp. 4693–4710 · Transactions of the American Mathematical Society 352, 4693–4710 · 10.1090/S0002-9947-00-02615-5
-
-**Reading or claim**
-
-~~~~text
-The mathematical extraction intersects \(S\) with \(\{f>\varepsilon\}\) in a formula for \(S\cap\{f\le\varepsilon\}\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Remove \(\{f>\varepsilon\}\) from \(S\) instead. The removed portion is null, hence the lower density is unchanged.
-~~~~
-
-**Evidence**
-
-~~~~text
-The two intersections are disjoint and already differ for \(f=0\) and \(S=X\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2090-11
 
 ## OA7-C6-2090-09
 
@@ -389,38 +197,6 @@ If one instead took \(X=[0,1]\) and relative balls, the indicator would be ident
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2096-01
-
-## OA7-C6-2090-02
-
-**Documented** · misread reference measure
-
-§9 Remark 9.3, p. 4708, mathematical 849 versus plain 812.
-
-*Version*  
-Bliedtner and Loeb, 2000, indexed transcriptions of journal PDF. No inference about print. · Transactions of the American Mathematical Society 352 (2000), pp. 4693–4710 · Transactions of the American Mathematical Society 352, 4693–4710 · 10.1090/S0002-9947-00-02615-5
-
-**Reading or claim**
-
-~~~~text
-The mathematical reading has \(Z_{f_0}\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(Z_{f\sigma}\) as in the plain reading.
-~~~~
-
-**Evidence**
-
-~~~~text
-The input of the zero-set map is a measure with density \(f\), not an indexed function.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2090-02
 
 ## OA7-C6-2090-01
 

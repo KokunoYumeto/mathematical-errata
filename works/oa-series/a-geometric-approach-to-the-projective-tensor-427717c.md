@@ -4,7 +4,7 @@ Sandra Lang
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-9 documented
+7 documented
 
 ## OA7-C6-2113-14
 
@@ -37,38 +37,6 @@ Associativity on the right alone would permit a constant map to one point on a t
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2113-14
-
-## OA7-C6-2113-13
-
-**Documented** · word in electronic heading
-
-§3.2.1 p. 65, heading, indexed line 3578.
-
-*Version*  
-Darmstadt 2022 thesis. Indexed version only, without attributing the reading to the original typography. · TU Darmstadt dissertation, 2022, urn:nbn:de:tuda-tuprints-203316
-
-**Reading or claim**
-
-~~~~text
-The indexed heading reads Lef.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read Left.
-~~~~
-
-**Evidence**
-
-~~~~text
-The subsequent definition names left actions.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2113-13
 
 ## OA7-C6-2113-15
 
@@ -197,38 +165,6 @@ Let the group of order two swap the two points of \(X\), let \(Y=X\) and keep on
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2113-02
-
-## OA7-C6-2113-03
-
-**Documented** · index mismatch and small-order exception
-
-§3.2.3 p. 67, example and final warning, lines 3645–3661.
-
-*Version*  
-Darmstadt 2022, indexed thesis text. The original typography has not been verified visually. · TU Darmstadt dissertation, 2022, urn:nbn:de:tuda-tuprints-203316
-
-**Reading or claim**
-
-~~~~text
-The tuple ends at \(r\) in the formula on \(X^n\). The comparison with left multiplication is extracted with exponent \(2\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-End the tuple at \(n\). Compare actions on the permutation subset of \(X^n\), with \(X\) the first \(n\) positive integers. They differ as actions for \(n\ge3\).
-~~~~
-
-**Evidence**
-
-~~~~text
-With \(n=2\), every permutation is self-inverse and the group is abelian, so \(x\pi^{-1}=\pi x\) on the permutation subset. With \(n=3\), take \(x\) the identity and \(\pi\) a three-cycle.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2113-03
 
 ## OA7-C6-2113-04
 

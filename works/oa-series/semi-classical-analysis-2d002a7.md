@@ -4,7 +4,7 @@ Victor Guillemin and Shlomo Sternberg
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-12 documented
+10 documented
 
 ## OA7-C7-2261-01
 
@@ -69,38 +69,6 @@ Take scalar \(a=0\), \(b=1\), \(z=2\), and \(n=1\). Then \(R(z,a)=1/2\) and \(R(
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2261-05
-
-## OA7-C7-2261-07
-
-**Documented** · local index glyph misprint
-
-Section12.7.3, equation(12.34), p.433.
-
-*Version*  
-Guillemin, V., &amp; Sternberg, S. (2010, January13). Semi-classical analysis. Author manuscript. · 13 January2010 · Author manuscript · https://math.mit.edu/~vwg/semiclassGuilleminSternberg.pdf
-
-**Reading or claim**
-
-~~~~text
-The remainder in(12.34) contains \(X_{n+!}\). The sequence is defined immediately below by \(X_j=[C(b,a)^j]I\), and no index \(n+!\) is defined.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Replace \(X_{n+!}\) by \(X_{n+1}\), giving the remainder \(R(z,b)X_{n+1}R(z,a)^{n+1}\). This is only the index correction; it does not assert an independent audit of the full surrounding Kantorovitz theorem.
-~~~~
-
-**Evidence**
-
-~~~~text
-The source geometric remainder has order \(n+1\). Already for \(n=0\), the inverse-difference identity requires the first commutator term \(X_1=[C(b,a)]I=b-a\); an exclamation-mark index does not denote a member of the defined sequence.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2261-07
 
 ## OA7-C7-2261-02
 
@@ -293,38 +261,6 @@ On the Borel unit interval take the measure zero on countable sets and infinite 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2135-05
-
-## OA7-C6-2135-02
-
-**Documented** · lost complex conjugations in the plain text
-
-p. 509, P29395, P29408–29409, P29416 and p. 510 P29427, against M22019, M22032, M22036, M22052.
-
-*Version*  
-V. Guillemin and S. Sternberg, Semi-classical analysis, 13 January 2010 MIT copy, §15.16. M denotes its mathematical index and P its plain text extraction. Notes concern these readings, without inferring what may be printed differently. · 13 January 2010
-
-**Reading or claim**
-
-~~~~text
-P loses the bar on one matrix factor, on the second tensor space, on the scalar in the conjugate space and on the input basis value of the kernel.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain the bars in M. In particular use \(a_{ij}\overline{a_{ij}}\), \(H\otimes\overline H\) and \(e_i(x)\overline{e_j(y)}\).
-~~~~
-
-**Evidence**
-
-~~~~text
-For \(A=iI\) on one dimension the unbarred product is \(-1\), whereas the squared norm is 1. The rank-one operation is conjugate-linear in the input vector.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2135-02
 
 ## OA7-C6-2135-04
 

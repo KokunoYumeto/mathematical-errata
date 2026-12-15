@@ -21,4 +21,4 @@ arXiv:0708.4039v3 (16 Sep 2007)
 Minor indexing adjustment in a 2007 arXiv preprint: printed strict prefix in Lemma 11's construction leaves the last jump supported on two vertices rather than one open vertex star; using the inclusive prefix repairs the construction and leaves Lemma 11's conclusion unchanged (noted in Hexagon 2612.00406v2 Section 6 footnote).
 ~~~~
 
-[Source](../../SOURCES.md#src-541305553f18f6) · ERR-30 · [Original passage or record](https://arxiv.org/abs/0708.4039v3)
+[Source](../../SOURCES.md#src-04cf9e11f5e794) · ERR-30 · [Original passage or record](https://arxiv.org/abs/0708.4039v3)

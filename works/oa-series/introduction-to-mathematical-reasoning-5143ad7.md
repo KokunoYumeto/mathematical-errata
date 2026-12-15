@@ -4,7 +4,7 @@ Chris Woodward
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-19 documented
+14 documented
 
 ## OA7-C6-2021-07
 
@@ -230,38 +230,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-10
 
-## OA7-C6-2021-14
-
-**Documented** · electronic wording
-
-§17.3 p. 56, Definition 17.10(2) and proof of Theorem 17.12(1).
-
-*Version*  
-Introduction to Mathematical Reasoning, 2009, Rutgers University notes, indexed PDF text · 2009, Rutgers University notes
-
-**Reading or claim**
-
-~~~~text
-The index shows “a a constant”, “sesquences” and “forall”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “a constant”, “sequences” and “for all”. The proof is unaffected.
-~~~~
-
-**Evidence**
-
-~~~~text
-These occur respectively in the lower bound and the introductory line of the proof of boundedness under addition.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-14
-
 ## OA7-C6-2021-15
 
 **Documented** · signed coordinates and lengths
@@ -325,38 +293,6 @@ The function equal to one at zero and zero elsewhere has punctured limit zero th
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-18
-
-## OA7-C6-2021-16
-
-**Documented** · summation variable
-
-§17.4 p. 56, defining series display.
-
-*Version*  
-Introduction to Mathematical Reasoning, 2009, Rutgers University notes, indexed PDF text · 2009, Rutgers University notes
-
-**Reading or claim**
-
-~~~~text
-The indexed partial sum has \(f(n)\) as summand with summation variable \(i\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\lim_{n\to\infty}\sum_{i=1}^{n} f(i)\).
-~~~~
-
-**Evidence**
-
-~~~~text
-With \(f(i)=2^{-i}\), the sum from one tends to one. The literal expression \(n2^{-n}\) tends to zero.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-16
 
 ## OA7-C6-2021-17
 
@@ -454,38 +390,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-20
 
-## OA7-C6-2021-19
-
-**Documented** · wording and quantifier scope
-
-§17.5 p. 56, introduction before Definition 17.16.
-
-*Version*  
-Introduction to Mathematical Reasoning, 2009, Rutgers University notes, indexed PDF text · 2009, Rutgers University notes
-
-**Reading or claim**
-
-~~~~text
-The electronic text reads “expressions such decimal expressions” and states that rational representations are not finite or unique.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “decimal expressions such as” and say that a representation need not terminate and can fail to be unique.
-~~~~
-
-**Evidence**
-
-~~~~text
-The fraction \(1/2\) has a finite decimal representation, while \(1/3\) has a unique infinite decimal expansion. The intended failures concern general guarantees.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-19
-
 ## OA7-C6-2021-25
 
 **Documented** · positive denominator convention
@@ -549,67 +453,3 @@ With \(n=3\) and \(a/b=4/3\), the quotient is four, which is not a ternary digit
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-24
-
-## OA7-C6-2021-22
-
-**Documented** · opposite sign on the tail
-
-§17.5 p. 57, proposed solution of Problem 17.20, rows 2, 3, 5 and 6.
-
-*Version*  
-Introduction to Mathematical Reasoning, 2009, Rutgers University notes, indexed PDF text · 2009, Rutgers University notes
-
-**Reading or claim**
-
-~~~~text
-In the electronic text the error for \(1/6\) subtracts \(1/10\) but adds \(\sum_{d=2}^n6\,10^{-d}\). Row 3 then negates the sum on only one side of an equality.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Subtract the entire partial decimal. The exact error is \((2/3)10^{-n}\), and six times the error is \(4\,10^{-n}\). Hence the stated decimal does represent \(1/6\).
-~~~~
-
-**Evidence**
-
-~~~~text
-At \(n=2\) this gives \(1/6-1/10+6/100=19/150\), whereas the actual error is \(1/150\). The former even tends to \(2/15\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-22
-
-## OA7-C6-2021-23
-
-**Documented** · electronic formula ambiguity
-
-§17.5 p. 57, proposed solution of Problem 17.20, rows 2, 4 and 6.
-
-*Version*  
-Introduction to Mathematical Reasoning, 2009, Rutgers University notes, indexed PDF text · 2009, Rutgers University notes
-
-**Reading or claim**
-
-~~~~text
-The electronic version loses a comparison before \(1/m\) and the exponent in row 4 is indexed as \(-n-1\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read \(|1/6-S_n|<1/m\) eventually for each \(m\ge1\), and \(6(1/6-S_n)=4\,10^{-n}\) for \(S_n\) the partial decimal. This is a reading of the transcription without attributing missing symbols to the printed page.
-~~~~
-
-**Evidence**
-
-~~~~text
-At \(n=2\), six times the exact error equals \(0.04\), whereas \(4\,10^{-3}=0.004\). The limit test needs a strict upper bound with positive \(m\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-23

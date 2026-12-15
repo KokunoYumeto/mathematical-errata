@@ -4,7 +4,7 @@ Kalle Mikkola
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-22 documented
+16 documented
 
 ## OA7-C6-2065-07
 
@@ -37,38 +37,6 @@ On the binary sequence space take \(E_k\) to be the set on which digit \(k\) is 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2065-07
-
-## OA7-C6-2065-08
-
-**Documented** · restriction target
-
-Appendix B PDF p. 7, Lemma B.2.5(d1), indexed lines 483–490.
-
-*Version*  
-Report A452 (2002), Appendix B. Indexed PDF transcription only. No visual or print attribution. · Helsinki University of Technology, Report A452, 2002, vol. 3
-
-**Reading or claim**
-
-~~~~text
-The restricted function is printed in the extraction as a map from \(Q_n\) to \(Q\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep \(B\) as the target, changing only the domain and using the restricted measure.
-~~~~
-
-**Evidence**
-
-~~~~text
-The original function takes values in \(B\). For example a nonzero constant on a singleton domain need not take its value in that singleton.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2065-08
 
 ## OA7-C6-2065-09
 
@@ -262,38 +230,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2097-06
 
-## OA7-C6-2097-04
-
-**Documented** · transcription qualification
-
-F.1.3(f2), pp. 3–4, mathematical lines 176–179 and plain 329–340.
-
-*Version*  
-A452 (2002), Appendix F, text extractions of thesisf.pdf, page-numbered and mathematical versions. · Helsinki University of Technology, Report A452, 2002, vol. 3
-
-**Reading or claim**
-
-~~~~text
-The indexed formula gives strict finiteness for a continuous field and loses the infinity superscript of the strong space.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the extended supremum for a continuous field and finite norm for bounded continuous fields. This concerns the indexed rendering. It does not establish that the printed comparison was strict.
-~~~~
-
-**Evidence**
-
-~~~~text
-The plain version preserves the superscript and has a damaged comparison glyph as at line 358. On \(\mathbb R\) with Lebesgue measure take the scalar field \(F(t)=t\). It is continuous with infinite essential supremum.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2097-04
-
 ## OA7-C6-2097-05
 
 **Documented** · types of restricted maps
@@ -358,38 +294,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2097-07
 
-## OA7-C6-2097-08
-
-**Documented** · exponent placement in mathematical extraction
-
-F.1.5(f), p. 8, (F.3)–(F.4), mathematical lines 557–580 versus page-indexed lines 995–1040.
-
-*Version*  
-HUT Research Reports A452, 2002, Appendix F. Indexed mathematical text with page-indexed extraction comparisons. No claim about a print glyph. · Helsinki University of Technology, Report A452, 2002, vol. 3
-
-**Reading or claim**
-
-~~~~text
-The mathematical extraction takes powers \(p\) of the norms in (F.4), leaving the coefficient \(\varepsilon^{-1}\) unchanged. The page-indexed text shows only one \(p\) per norm, consistent with subscripts.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Apply Minkowski to (F.3) to bound the unpowered \(L^p\) norm by \(\varepsilon^{-1}\sum_k\|fb_k\|_p\), also valid for \(p=\infty\). Separate the zero-dimensional case before taking the unit-sphere minimum.
-~~~~
-
-**Evidence**
-
-~~~~text
-For \(p=4\) on a unit atom and standard coordinates of \(\mathbb C^2\), let \(T(z_1,z_2)=z_1+z_2\). With Euclidean norms \(\varepsilon=1\), \(\|T\|^4=4>2=\sum_k\|Te_k\|^4\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2097-08
-
 ## OA7-C6-2097-09
 
 **Documented** · factor from summation
@@ -422,38 +326,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2097-09
 
-## OA7-C6-2097-10
-
-**Documented** · cross-references in indexed readings
-
-F.1.5(g1), proof p. 8, mathematical lines 590–594, page-indexed 1067–1071 against F.1.3, mathematical line 111.
-
-*Version*  
-HUT Research Reports A452, 2002, Appendix F. Indexed mathematical text with page-indexed extraction comparisons. No claim about a print glyph. · Helsinki University of Technology, Report A452, 2002, vol. 3
-
-**Reading or claim**
-
-~~~~text
-The action step cites F.1.3(a1) and the mathematical extraction cites B.2.5(c(d1)) for gluing.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use F.1.3(a) and B.2.5(d1) respectively.
-~~~~
-
-**Evidence**
-
-~~~~text
-The action of a strongly measurable operator on a measurable vector is in F.1.3(a). The gluing assertion on countably many measurable pieces is B.2.5(d1), also the locator in the page-indexed reading.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2097-10
-
 ## OA7-C6-2097-11
 
 **Documented** · non-atomicity does not supply the countable cover in (g1)
@@ -485,38 +357,6 @@ Let \(I\) be uncountable and take \(I\times[0,1]\). Use the sigma-algebra of set
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2097-11
-
-## OA7-C6-2065-02
-
-**Documented** · domain and order of factors in indexed text
-
-Lemma F.1.3(b), proof step 2, Appendix F PDF p. 4, mathematical extraction lines 210–215.
-
-*Version*  
-HUT Research Reports A452, 2002, Appendix F, indexed mathematical and PDF text extractions only · Helsinki University of Technology, Report A452, 2002, vol. 3
-
-**Reading or claim**
-
-~~~~text
-In justifying \([GF]\) the text takes \(B_0\subset B\) containing almost all \(F(q)x\), compares \(F,F^\prime\) there and concludes with \(FG\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-For fixed \(x\), take a separable subspace of \(B_2\) containing \(F(q)x=F^\prime(q)x\) off a null set. On a countable dense subset of that subspace compare \(G,G^\prime\), take one conull set, then extend by continuity. This gives \(GFx=G^\prime F^\prime x\) a.e. for each \(x\).
-~~~~
-
-**Evidence**
-
-~~~~text
-For \(F:B\to B_2\), \(G:B_2\to B_3\), images of the first map lie in \(B_2\). If the three spaces have dimensions one, two, three respectively, the reversed composite is not even defined.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2065-02
 
 ## OA7-C6-2065-03
 
@@ -581,38 +421,6 @@ On two disjoint abstract singleton measure spaces there is no specified subtract
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2065-04
-
-## OA7-C6-2065-01
-
-**Documented** · direction needed in the indexed text
-
-Lemma F.1.3(f1), proof step 1, Appendix F PDF p. 5, mathematical extraction lines 245–262.
-
-*Version*  
-HUT Research Reports A452, 2002, Appendix F, indexed mathematical and PDF text extractions only · Helsinki University of Technology, Report A452, 2002, vol. 3
-
-**Reading or claim**
-
-~~~~text
-The last displayed comparison following the positive-measure argument reads \(\sup_k\|Fb_k\|_\infty\le\operatorname{ess\,sup}\|F\|\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-The inferred direction is \(\ge\). Together with the first estimate this gives equality, even with infinite supremum. The pointwise norm calculation does not use the comparison. The raw extraction is ambiguous about the glyph, and the original print has not been visually checked.
-~~~~
-
-**Evidence**
-
-~~~~text
-This repeats the easy upper estimate. Each \(M\) strictly below the right side gives a positive-measure set where the norm exceeds it. This set is the countable union of corresponding sets for \(b_k\), so some \(k\) has essential bound above \(M\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2065-01
 
 ## OA7-C6-2065-05
 

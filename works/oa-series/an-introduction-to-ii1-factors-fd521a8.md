@@ -4,7 +4,7 @@ Claire Anantharaman; Sorin Popa
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-29 documented · 2 editorial
+27 documented · 2 editorial
 
 ## OA7-C6-2108-10
 
@@ -325,38 +325,6 @@ The first term has no assigned set. The asserted strict separation is valid when
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2108-14
-
-## OA7-C6-2136-08
-
-**Documented** · symbol in electronic extraction
-
-Remark 10.3.2 p. 166, UCLA lines 19063–19069.
-
-*Version*  
-C. Anantharaman and S. Popa, An introduction to II₁ factors. Supplied draft generated 19 September 2019, printed pages, compared near the remark with the UCLA electronic reading. · undated draft · Author-hosted draft · https://www.math.ucla.edu/~popa/Books/IIun.pdf
-
-**Reading or claim**
-
-~~~~text
-The dense subspace and final range condition are transcribed with a trailing c on \(M\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read \(\widehat M\) in both places. No error in the page image is inferred.
-~~~~
-
-**Evidence**
-
-~~~~text
-The supplied page image shows the hat on \(M\), the subspace of trace vectors represented by bounded algebra elements.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2136-08
 
 ## OA7-C6-2108-02
 
@@ -709,38 +677,6 @@ The indicator of a point has zero Lebesgue essential supremum, but integration a
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2108-05
-
-## OA7-C6-2108-04
-
-**Documented** · dual space in the electronic rendering
-
-Theorem 3.3.1(ii) p. 55, first approximation paragraph. Compare indexed UCLA line 2754.
-
-*Version*  
-C. Anantharaman and S. Popa, An introduction to II₁ factors, supplied draft. Where indicated compare the UCLA indexed PDF. · undated draft · Author-hosted draft · https://www.math.ucla.edu/~popa/Books/IIun.pdf
-
-**Reading or claim**
-
-~~~~text
-The indexed wording gives the dual for the Goldstine density assertion. The supplied page has the correct bidual.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep bidual as printed in the supplied copy.
-~~~~
-
-**Evidence**
-
-~~~~text
-A bounded Borel function acts on the bounded measures by integration. These measures form \(C([0,1])^*\), so the action is an element of \(C([0,1])^{**}\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2108-04
 
 ## OA7-C6-2108-06
 

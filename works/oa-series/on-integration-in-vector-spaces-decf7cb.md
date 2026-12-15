@@ -4,39 +4,7 @@ B. J. Pettis
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-5 documented
-
-## OA7-C6-2062-10
-
-**Documented** · repetition in electronic text
-
-p. 277, introduction, acknowledgement footnote, indexed lines 32–33.
-
-*Version*  
-On integration in vector spaces, 1938, SciSpace indexed scan text · 1938 · Transactions of the American Mathematical Society 44, 277–304 · doi:10.1090/S0002-9947-1938-1501970-8
-
-**Reading or claim**
-
-~~~~text
-The preposition “for” occurs at the end of one line and the beginning of the next.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep only one occurrence. This observation does not establish whether the repetition is in print.
-~~~~
-
-**Evidence**
-
-~~~~text
-The sentence thanking McShane requires a single preposition before the object of thanks. The duplicated word occurs across the line break in the indexed reading.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2062-10
+3 documented
 
 ## OA7-C6-2062-06
 
@@ -101,38 +69,6 @@ If scalar measurability means the original sigma-field on a noncomplete space, t
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2062-07
-
-## OA7-C6-2062-09
-
-**Documented** · binder inconsistency in indexed text
-
-§1, proof of Theorem 1.1 p. 278, indexed line 69.
-
-*Version*  
-On integration in vector spaces, Trans. Amer. Math. Soc. 44 (1938). Indexed article text. Ambiguous binder glyphs are reported only for that text. · 1938 · Transactions of the American Mathematical Society 44, 277–304 · doi:10.1090/S0002-9947-1938-1501970-8
-
-**Reading or claim**
-
-~~~~text
-The norm-attaining functional is introduced as \(g\) but evaluated as \(f\) in this extraction.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(g\) at this evaluation as well. No assertion about the type in the printed copy.
-~~~~
-
-**Evidence**
-
-~~~~text
-The element of the sphere used to compute the norm is the one just chosen. A separate arbitrary functional would not suffice.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2062-09
 
 ## OA7-C6-2062-08
 

@@ -4,7 +4,7 @@ Camillo Brena and Nicola Gigli
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 documented · 1 editorial
+4 documented · 1 editorial
 
 ## OA7-C6-2106-07
 
@@ -70,38 +70,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2106-05
 
-## OA7-C6-2106-12
-
-**Documented** · redundant limit notation
-
-Corollary A proof p. 75, line 3684, compared with preprint p. 48 lines 4045–4052.
-
-*Version*  
-JFA 286 (2024) 110202, indexed SNS copy, compared with arXiv:2206.14864 pp. 47–48. · Journal of Functional Analysis 286 (2024), 110202, doi:10.1016/j.jfa.2023.110202 · Journal of Functional Analysis 286, 110202 · doi:10.1016/j.jfa.2023.110202
-
-**Reading or claim**
-
-~~~~text
-The indexed display uses a limit operator and a final convergence arrow on the resulting limit.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\sup_l\operatorname{diam}(\mathcal E_l^k)\to0\) as \(k\to\infty\), or replace the arrow by equality after the limit operator.
-~~~~
-
-**Evidence**
-
-~~~~text
-The initial limit already binds the refinement index.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2106-12
-
 ## OA7-C6-2106-10
 
 **Documented** · measurability convention
@@ -165,70 +133,6 @@ Take a nonempty null first generator \(N\) and \(f=\mathbf1_N\). All the atom av
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2106-11
-
-## OA7-C6-2106-08
-
-**Documented** · closing delimiter in the extraction
-
-Theorem A(i) p. 47 and Corollary A(i) p. 48, indexed lines 3933, 4014.
-
-*Version*  
-arXiv:2206.14864, indexed pages compared with journal pp. 73–75. · arXiv:2206.14864, 2022
-
-**Reading or claim**
-
-~~~~text
-In both null-set equalities the indexed preprint closes the inner set map but not the outer measure.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\mathfrak m(X\setminus\operatorname{Leb}([f]))=0\). No conclusion on the original glyphs is drawn.
-~~~~
-
-**Evidence**
-
-~~~~text
-The journal version has both closing delimiters in the corresponding formulas.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2106-08
-
-## OA7-C6-2106-09
-
-**Documented** · average sign lost in an indexed reading
-
-Theorem A, (A.1) p. 74, lines 3593–3600 versus preprint p. 48, lines 3968–3982.
-
-*Version*  
-JFA 286 (2024) 110202, indexed SNS copy, compared with arXiv:2206.14864 pp. 47–48. · Journal of Functional Analysis 286 (2024), 110202, doi:10.1016/j.jfa.2023.110202 · Journal of Functional Analysis 286, 110202 · doi:10.1016/j.jfa.2023.110202
-
-**Reading or claim**
-
-~~~~text
-The mathematical journal transcription displays an integral without a visible normalization, whereas the preprint extraction separates a dash immediately above the integral.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Divide the integral on each positive atom by its mass. This gives the conditional expectation, as required by the martingale argument. No print defect is inferred.
-~~~~
-
-**Evidence**
-
-~~~~text
-For the constant 1 and two equal atoms in a probability space, plain integrals give \(1/2\) on each atom forever if the partition is unchanged. This violates (ii).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2106-09
 
 ## OA7-C6-2106-06
 

@@ -4,39 +4,7 @@ Jesse Peterson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
-
-## OA7-C6-2120-09
-
-**Documented** · phrasing of convergence
-
-Lemma 8.4.2, p. 146, proof lines 7492–7495 and Corollary 8.4.3, lines 7500–7502.
-
-*Version*  
-J. Peterson, Notes on operator algebras, Vanderbilt author text dated 27 April 2020, indexed electronic rendering. · 27 April 2020
-
-**Reading or claim**
-
-~~~~text
-The indexed first implication inserts is in the convergence phrase, and the next assertion repeats topology in the same phrase.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read in the weak-star topology and compact for pointwise weak operator convergence.
-~~~~
-
-**Evidence**
-
-~~~~text
-The convergence is tested at every \(y\in Y\) after fixing \(x\in X\). For bounded operators on a Hilbert space the corollary compares the pointwise weak operator and pointwise weak-star tests on bounded sets.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2120-09
+1 documented
 
 ## OA7-C6-2120-08
 

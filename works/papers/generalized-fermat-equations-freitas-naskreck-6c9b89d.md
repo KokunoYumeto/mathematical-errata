@@ -21,4 +21,4 @@ Freitas-Stoll (2025) arXiv:2506.10667v1; Freitas-Naskrecki-Stoll (2020) Composit
 Three live code/math bugs in Freitas-Stoll 2025 Sec. 7 + Magma script, Sec. 9 sieve5 local unit test bug, FNS 2020 Lemma 7.5 counterexamples over C/Q_2, and Stoll 2017/2018 Theorem 9.1 local parameter/sign repair.
 ~~~~
 
-[Source](../../SOURCES.md#src-541305553f18f6) · ERR-09
+[Source](../../SOURCES.md#src-04cf9e11f5e794) · ERR-09

@@ -4,39 +4,7 @@ Michael Schrödl-Baumann
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-5 documented
-
-## OA7-C6-2056-03
-
-**Documented** · electronic omission of overlines
-
-Appendix A p. 96, A.2(2) and the scalar product immediately preceding A.3, indexed lines 4777 and 4780–4786.
-
-*Version*  
-Michael Schrödl-Baumann, ℓ²-Invariants under Coarse Equivalence and Benjamini-Schramm Convergence (2019), indexed KIT dissertation. Appendix A precedes the Appendix B material used in this entry. No claim that character extraction errors occur on the printed page. · KIT doctoral dissertation, 2019
-
-**Reading or claim**
-
-~~~~text
-The indexed version shows no complex conjugation on the character of the inverse or in the scalar product.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\chi(g^{-1})=\overline{\chi(g)}\) and conjugate one argument in the character scalar product. These are checks on the indexed rendering only.
-~~~~
-
-**Evidence**
-
-~~~~text
-For the degree-one character of the cyclic group of order three taking the generator to \(\omega=\exp(2\pi i/3)\), the inverse takes it to \(\bar\omega\ne\omega\). Averaging its square gives zero even though A.3 requires squared norm one.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2056-03
+3 documented
 
 ## OA7-C6-2056-04
 
@@ -101,38 +69,6 @@ Take the quaternion group of order eight and \(E=\mathbb R\). Send the generator
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2056-05
-
-## OA7-C6-2056-02
-
-**Documented** · agreement in indexed text
-
-Definition B.2 and Proposition B.4, indexed lines 4892 and 4902.
-
-*Version*  
-Michael Schrödl-Baumann, ℓ²-Invariants under Coarse Equivalence and Benjamini-Schramm Convergence, 2019. Indexed KIT PDF, Appendix B, p. 99. · KIT doctoral dissertation, 2019
-
-**Reading or claim**
-
-~~~~text
-The indexed text reads “sequence ... of element” and “there exist a unique”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “of elements” and “there exists a unique”. No attribution to the printed characters is required.
-~~~~
-
-**Evidence**
-
-~~~~text
-The sequence has entries in the given linear space. The uniqueness clause refers to one measurable structure.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2056-02
 
 ## OA7-C6-2056-01
 

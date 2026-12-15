@@ -35,6 +35,6 @@ For a fixed span X←Y→X with legs f₁,f₂, a moving edge consists of distin
 If a faithful functor into a quasi-filtered mono-category existed, the image of this span would have a finite quasi-filter. In the cycle convention of §A.2 this gives q arrows αᵢ:X→Z with αᵢ f_{aᵢ}=αᵢ₊₁ f_{bᵢ} cyclically, aᵢ,bᵢ∈{1,2}, and Σ(aᵢ−bᵢ)=1, writing the same letters for images. Take n>2q+2 and start at j=q+1. A link applied to p_{j−(aᵢ−1)} gives αᵢ rⱼ=αᵢ₊₁ r_{j+bᵢ−aᵢ}. Update j by bᵢ−aᵢ each time. All indices remain in range. A full circuit gives α₀r_{q+1}=α₀r_q. Monicity and faithfulness contradict the distinct arrows.
 ~~~~
 
-[Source](../../SOURCES.md#src-541305553f18f6) · ERR-38 · [Original passage or record](https://doi.org/10.21136/CMJ.1981.101753)
+[Source](../../SOURCES.md#src-04cf9e11f5e794) · ERR-38 · [Original passage or record](https://doi.org/10.21136/CMJ.1981.101753)
 
 [Source of the argument](../../SOURCES.md#src-c860a29ebf34b3) · lines 77–235

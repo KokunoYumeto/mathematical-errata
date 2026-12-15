@@ -4,7 +4,7 @@ Michael Keyl, Jukka Kiukas and Reinhard F. Werner
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-24 documented · 1 editorial
+22 documented · 1 editorial
 
 ## OA7-C6-2132-30
 
@@ -390,38 +390,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-17
 
-## OA7-C6-2132-11
-
-**Documented** · complex conjugation in the plain extraction
-
-Lemmas 2.6–2.7, T517, 538, 540, 579–581 against R777–785, 822–853 and 970–985.
-
-*Version*  
-M. Keyl, J. Kiukas and R. F. Werner, Schwartz operators. T denotes supplied arXiv:1503.04086 main.tex with v1 pagination. R denotes the indexed revised author copy at Aberystwyth University, schwartz\_RMP\_revised.pdf. R line numbers refer to the 4503-line text. · 2015 preprint, 2016 article · Reviews in Mathematical Physics 28(3), 1630001 · 10.1142/S0129055X16300016; arXiv:1503.04086
-
-**Reading or claim**
-
-~~~~text
-Several bars are invisible in the plain text, including the one above the test function \(\psi(q)\) and those on the input factor of rank-one kernels.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep the TeX factors \(\overline{\psi(q)}\) in the pairing and \(\varphi_k(q)\overline{\psi_k(q^{\prime})}\) in the singular expansion, and conjugate the input factor likewise in Lemma 2.7. This is an extraction issue.
-~~~~
-
-**Evidence**
-
-~~~~text
-The TeX contains the conjugates. Taking an imaginary multiple of the tested vector gives conjugate scaling on the left, and the missing bar would give the opposite scaling on the right.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-11
-
 ## OA7-C6-2132-28
 
 **Documented** · input of weighted square sum
@@ -677,38 +645,6 @@ For one position dimension take \(B(\psi,\psi^{\prime})=\overline{\psi_2}\psi^{\
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-23
-
-## OA7-C6-2132-21
-
-**Documented** · multi-index notation
-
-Theorem 3.12 proof, T894–896 and R1787–1790.
-
-*Version*  
-M. Keyl, J. Kiukas and R. F. Werner, Schwartz operators. T denotes supplied arXiv:1503.04086 main.tex with v1 pagination. R denotes the indexed revised author copy at Aberystwyth University, schwartz\_RMP\_revised.pdf. R line numbers refer to the 4503-line text. · 2015 preprint, 2016 article · Reviews in Mathematical Physics 28(3), 1630001 · 10.1142/S0129055X16300016; arXiv:1503.04086
-
-**Reading or claim**
-
-~~~~text
-The pure seminorms use \(\beta\vee 0\) and \(0\vee\beta\) while quantifying \(\beta,\beta^{\prime}\). The mixed exponent appears as \(2\beta\vee\beta^{\prime}\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(0\vee\beta^{\prime}\) for the second pure seminorm and \(2(\beta\vee\beta^{\prime})=(2\beta)\vee(2\beta^{\prime})\) in the mixed sum. The subsequent Cauchy–Schwarz estimate is unchanged.
-~~~~
-
-**Evidence**
-
-~~~~text
-The next expression has both component powers doubled. A literal concatenation of \(2\beta\) and \(\beta^{\prime}\) would yield only the first doubling.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-21
 
 ## OA7-C6-2132-08
 

@@ -4,7 +4,7 @@ Marcin Kysiak
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-15 documented · 2 editorial
+14 documented · 2 editorial
 
 ## OA7-C6-2030-03
 
@@ -325,38 +325,6 @@ For \(\kappa=1,\lambda=1\), the whole line is a covering but is the only possibl
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2030-25
-
-## OA7-C6-2030-07
-
-**Documented** · transcription in the manuscript
-
-§2.2, p. 3, sentence before Proposition 2.7.
-
-*Version*  
-Author manuscript, seven-page supplied version in part 8, compared with the page images. · 2009 · Central European Journal of Mathematics 7, 725–731 · 10.2478/s11533-009-0053-0
-
-**Reading or claim**
-
-~~~~text
-The word after leave is “ot”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “it”.
-~~~~
-
-**Evidence**
-
-~~~~text
-The pronoun refers to the proof just mentioned.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2030-07
 
 ## OA7-C6-2030-08
 

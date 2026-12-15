@@ -4,7 +4,7 @@ Eusebio Gardella and Martino Lupini
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-12 documented
+7 documented
 
 ## OA7-C6-2099-12
 
@@ -102,102 +102,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-08
 
-## OA7-C6-2099-10
-
-**Documented** · different electronic readings of the approximants
-
-Definition 2.5 p. 97, journal lines 191–193 and alternate 107.
-
-*Version*  
-Münster J. Math. 9 (2016) pp. 93–118, indexed journal text at https://www.uni-muenster.de/FB10/mjm/vol\_9/mjm\_vol\_9\_05.pdf#page=6 and alternate mathematical reading https://noah.nrw/ulbmshsnoah/download/pdf/4279733#page=6. Textual differences concern these electronic readings only. · Münster J. Math. 9 (2016), 93–118
-
-**Reading or claim**
-
-~~~~text
-The mathematical rendering requires injections. The journal text has functions.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Follow the journal reading with arbitrary functions. No injectivity is needed for the displayed composition argument.
-~~~~
-
-**Evidence**
-
-~~~~text
-A constant function at the index of the target zero, repeated at every step, is a valid approximation to the zero map under the latter reading. It is never injective on the natural numbers.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-10
-
-## OA7-C6-2099-11
-
-**Documented** · output metric for countable normed algebras
-
-Definition 2.5(1)–(2) p. 97, journal lines 195–198 and alternate 108–110. Compare Definition 2.9(1) p. 98.
-
-*Version*  
-Münster J. Math. 9 (2016) pp. 93–118, indexed journal text at https://www.uni-muenster.de/FB10/mjm/vol\_9/mjm\_vol\_9\_05.pdf#page=6 and alternate mathematical reading https://noah.nrw/ulbmshsnoah/download/pdf/4279733#page=6. Textual differences concern these electronic readings only. · Münster J. Math. 9 (2016), 93–118
-
-**Reading or claim**
-
-~~~~text
-The two readings test outputs in \(d_A\) with limit in \(\widehat A\) for an arrow from \(\widehat A\) to \(\widehat{A^{\prime}}\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Test the outputs in \(d_{A^{\prime}}\) and take limits in \(\widehat{A^{\prime}}\). Use the source norm for the inputs of the contractivity estimate.
-~~~~
-
-**Evidence**
-
-~~~~text
-Index two copies of the Gaussian rationals by the natural numbers and transfer their algebra operations and ordinary absolute value. Fix distinct indices \(c_{n,k}\) leaving infinitely many unused, and distinct integers \(b(n,k)>n\). At these indices enumerate \(2^{-b(n,k)}\) in the source and \((-1)^n(1+2^{-b(n,k)})\) in the target. Each partial enumeration extends to a bijection since both complements are countably infinite. For every \(n\), the function \(k\mapsto c_{n,k}\) is injective. These functions converge uniformly to the zero morphism in the source completion, whereas at each input the target values fail to be Cauchy.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-11
-
-## OA7-C6-2099-03
-
-**Documented** · source seminorm applied to output
-
-Definition 2.7(1) p. 98, mathematical line 137, plain lines 232–236. Compare §2.6 and Definition 2.9(1) on pp. 97–98.
-
-*Version*  
-Münster J. Math. 9 (2016). Indexed readings from the institutional PDF, https://noah.nrw/ulbmshsnoah/download/pdf/4279733 and mathematical #page=6. Statements about symbols are confined to those readings. · Münster J. Math. 9 (2016), 93–118
-
-**Reading or claim**
-
-~~~~text
-For a map from the completion for δ to that for δ′ the electronic readings test convergence of the output words with δ.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the target pseudometric given by δ′ on differences of outputs and take the limit in its Hausdorff completion. Keep δ on the input side of the bound in (2). This agrees with testing output words at the target tuple in Definition 2.9.
-~~~~
-
-**Evidence**
-
-~~~~text
-Take two dense sequences in the complex numbers with the first generator X evaluated as zero for δ and as one for δ′. For every input polynomial let the output at step n be the word X times the alternating sign. This is uniformly zero in the source seminorm, so its source limit even gives a zero morphism satisfying the contractive inequality. The target values alternate between one and minus one and are not Cauchy.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-03
-
 ## OA7-C6-2099-14
 
 **Documented** · scope of essential surjectivity
@@ -294,38 +198,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-06
 
-## OA7-C6-2099-13
-
-**Documented** · electronic variant on the zero sequence
-
-§2.8 p. 98, journal lines 255–257 and alternate 144–145.
-
-*Version*  
-Münster J. Math. 9 (2016) pp. 93–118, indexed journal text at https://www.uni-muenster.de/FB10/mjm/vol\_9/mjm\_vol\_9\_05.pdf#page=6 and alternate mathematical reading https://noah.nrw/ulbmshsnoah/download/pdf/4279733#page=6. Textual differences concern these electronic readings only. · Münster J. Math. 9 (2016), 93–118
-
-**Reading or claim**
-
-~~~~text
-The mathematical reading says “there” in the comparison with the earlier paper, where the journal text has “here”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Follow the journal reading “here”.
-~~~~
-
-**Evidence**
-
-~~~~text
-The immediately preceding construction in this paper explicitly deletes the zero sequence.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-13
-
 ## OA7-C6-2099-04
 
 **Documented** · additional argument for the stronger Borel comparisons
@@ -357,35 +229,3 @@ On a separable space the squared norm of the difference of two operator values o
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-04
-
-## OA7-C6-2099-05
-
-**Documented** · word form in the indexed text
-
-§2.8 p. 98, mathematical line 144 and plain line 260.
-
-*Version*  
-Münster J. Math. 9 (2016). Indexed readings from the institutional PDF, https://noah.nrw/ulbmshsnoah/download/pdf/4279733 and mathematical #page=6. Statements about symbols are confined to those readings. · Münster J. Math. 9 (2016), 93–118
-
-**Reading or claim**
-
-~~~~text
-The product description has “countable many”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read countably many.
-~~~~
-
-**Evidence**
-
-~~~~text
-The factors are indexed by the natural numbers. The adverb modifies many.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-05

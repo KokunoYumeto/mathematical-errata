@@ -4,7 +4,7 @@ Rémy Degenne
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-12 documented
+9 documented
 
 ## OA7-C6-2043-24
 
@@ -37,70 +37,6 @@ For arbitrary nonmeasurable \(C\), the value of a kernel on \(B\times C\) need n
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-24
-
-## OA7-C6-2043-19
-
-**Documented** · omitted copula in the electronic text
-
-§3 p. 10, line 317, immediately after the definition of disintegration.
-
-*Version*  
-Markov kernels in Mathlib’s probability library, arXiv:2510.04070v2, 23 April 2026, indexed text. · arXiv:2510.04070v2, 23 April 2026
-
-**Reading or claim**
-
-~~~~text
-The clause reads “where X the unit space”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “where \(X\) is the unit space”.
-~~~~
-
-**Evidence**
-
-~~~~text
-The author is identifying the source of a constant measure kernel with the one-point space.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-19
-
-## OA7-C6-2043-20
-
-**Documented** · spelling in the electronic text
-
-§3 p. 11, line 345, before Theorem 3.2.
-
-*Version*  
-Markov kernels in Mathlib’s probability library, arXiv:2510.04070v2, 23 April 2026, indexed text. · arXiv:2510.04070v2, 23 April 2026
-
-**Reading or claim**
-
-~~~~text
-The transition is spelled “Futhermore”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use “Furthermore”.
-~~~~
-
-**Evidence**
-
-~~~~text
-The adverb introduces the assertion about equivalent versions.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-20
 
 ## OA7-C6-2043-21
 
@@ -165,38 +101,6 @@ Let \(X,Y\) be singletons, \(Z=\varnothing\) with its standard Borel structure a
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-22
-
-## OA7-C6-2043-23
-
-**Documented** · conditional clause in the electronic wording
-
-§3 p. 12, line 386, default value in withDensity.
-
-*Version*  
-Markov kernels in Mathlib’s probability library, arXiv:2510.04070v2, 23 April 2026, indexed text. · arXiv:2510.04070v2, 23 April 2026
-
-**Reading or claim**
-
-~~~~text
-The indexed text reads “default value 0 is f is not jointly measurable”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “default value zero if \(f\) is not jointly measurable”.
-~~~~
-
-**Evidence**
-
-~~~~text
-The default is specified by failure of joint measurability.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-23
 
 ## OA7-C6-2043-26
 

@@ -4,7 +4,7 @@ Ethan Akin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-13 documented
+9 documented
 
 ## OA7-C6-2050-04
 
@@ -38,38 +38,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-04
 
-## OA7-C6-2050-37
-
-**Documented** · domain subscript in indexed text
-
-Lemma 2.9 p. 22, two terms following (2.33), lines 876–879.
-
-*Version*  
-Measures on Cantor Space, Topology Proceedings 24 (1999), indexed journal PDF. Mathematical checks on that reading, without attributing possible extraction defects to printed characters. · Topology Proceedings 24, Summer 1999, 1–34
-
-**Reading or claim**
-
-~~~~text
-The second member of the preimage pair enters \(F_{\mu_2}(x^-)\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(F_{\mu_1}(x^-)\) in both occurrences. The common target value is \(F_{\mu_2}(y^\pm)\).
-~~~~
-
-**Evidence**
-
-~~~~text
-Both \(x^-\) and \(x^+\) lie in \(X_1\), which may be disjoint from \(X_2\). The diagram applies \(F_{\mu_1}\) on the left in both cases.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-37
-
 ## OA7-C6-2050-11
 
 **Documented** · nonempty-domain convention carried from (3.7)
@@ -101,38 +69,6 @@ At \(U=\varnothing\), the formula \(\mu(B)/\mu(U)\) would be \(0/0\).
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-11
-
-## OA7-C6-2050-10
-
-**Documented** · duplicate number in electronic text
-
-Lemma preceding (3.10) p. 29, compared with Lemma 2.3 p. 14 and Corollary 3.3 p. 27.
-
-*Version*  
-Measures on Cantor Space, Topology Proceedings 24 (1999), indexed journal PDF. Mathematical checks on that reading, without attributing possible extraction defects to printed characters. · Topology Proceedings 24, Summer 1999, 1–34
-
-**Reading or claim**
-
-~~~~text
-The clopen-values lemma is numbered 2.3 in the indexed rendering.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Identify this lemma by (3.10)–(3.11), naturally Lemma 3.4.
-~~~~
-
-**Evidence**
-
-~~~~text
-The earlier Lemma 2.3 concerns a Lipschitz order isomorphism. The clopen-values lemma occurs between Corollary 3.3 and Theorem 3.5.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-10
 
 ## OA7-C6-2050-07
 
@@ -326,38 +262,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-09
 
-## OA7-C6-2050-12
-
-**Documented** · false field equality as transcribed
-
-§3 p. 29, (3.15), indexed lines 1147–1156. Definition of the field on p. 28, lines 1111–1113.
-
-*Version*  
-Measures on Cantor Space, Topology Proceedings 24 (1999), indexed journal PDF. Mathematical checks on that reading, without attributing possible extraction defects to printed characters. · Topology Proceedings 24, Summer 1999, 1–34
-
-**Reading or claim**
-
-~~~~text
-The transcription gives \(\mathbb R=\mathbb Q[A^*]\) from maximal algebraic independence. The notation denotes the smallest field containing the rationals and \(A^*\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Each real is algebraic over the generated field by maximality. An infinite field and its algebraic extension have the same cardinality by counting polynomials and their finite root sets. A finite or countable basis would thus make the reals countable. This gives \(|A^*|=|\mathbb R|\) as needed for the bijection and the subsequent rational rescalings.
-~~~~
-
-**Evidence**
-
-~~~~text
-If \(\sqrt2=P(a)/Q(a)\) for rational polynomials evaluated at a finite tuple of distinct members of \(A^*\), then \(P^2-2Q^2\) vanishes at this tuple. Algebraic independence makes this a polynomial identity. Evaluating at any rational tuple where \(Q\ne0\) gives a rational square root of two, impossible.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-12
-
 ## OA7-C6-2050-14
 
 **Documented** · false inclusion
@@ -389,35 +293,3 @@ By (3.17), \(D_2\) includes zero and one. No algebraically independent set over 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-14
-
-## OA7-C6-2050-13
-
-**Documented** · spelling in transcription
-
-§3 p. 31, following (3.26), indexed line 1213.
-
-*Version*  
-Measures on Cantor Space, Topology Proceedings 24 (1999), indexed journal PDF. Mathematical checks on that reading, without attributing possible extraction defects to printed characters. · Topology Proceedings 24, Summer 1999, 1–34
-
-**Reading or claim**
-
-~~~~text
-The expansion mentions \(2k\) “summards”.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read summands, with signs in the expansion and the endpoint values themselves in the given set.
-~~~~
-
-**Evidence**
-
-~~~~text
-The expansion is a sum of \(k\) endpoint differences.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-13

@@ -4,7 +4,7 @@ Robert L. Wolpert
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+3 documented
 
 ## OA7-C6-2044-01
 
@@ -37,38 +37,6 @@ For \(X=-1\) it is a signed measure with total mass \(-1\), outside the positive
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2044-01
-
-## OA7-C6-2044-04
-
-**Documented** · indicator subscript in electronic rendition
-
-§10.2.1 p. 4, Fall 2015 indexed line 100 versus the 2016 course copy, lines 175–177.
-
-*Version*  
-STA 711, Conditional Expectation, Duke Fall 2015 indexed version, compared with 2016 course copy dated 7 February 2017 · Duke University, Fall 2016 course, version dated 7 February 2017
-
-**Reading or claim**
-
-~~~~text
-The earlier transcription places the argument inside the subscript of the indicator and renders \(X\mathbf 1_{\{\Lambda_n\}}\) in the numerator.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\mathbf 1_{\Lambda_n}(\omega)\) and \(\mathbb E[X\mathbf 1_{\Lambda_n}]\) as in the second indexed version. No print defect is inferred.
-~~~~
-
-**Evidence**
-
-~~~~text
-The singleton containing an event need not even be an event in the sample space. Take the partition by the two faces on a two-point coin space.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2044-04
 
 ## OA7-C6-2044-02
 
