@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+6 documented
 
 ## PDE10-S9_EP196_FARIS_03
 
@@ -75,6 +75,76 @@ What still holds: The adopted Fourier convention and the principal-value transfo
 No human-expert or formal-machine verification is recorded. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-9fce00ce299d14) · S9\_EP196\_FARIS\_03
+
+## PDE10-S9_EP196_FARIS_04
+
+**Documented** · normalization error
+
+printed13, second integral in(1.39)
+
+*Version*  
+06
+
+**Reading or claim**
+
+~~~~text
+The half-line cosine integral retains coefficient \(1/(2\pi)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(\delta(x)=\pi^{-1}\int_0^\infty\cos(kx)\,dk\) in the distributional sense.
+~~~~
+
+**Evidence**
+
+~~~~text
+Combining the positive and negative frequency halves doubles the cosine integral. With Abel damping, \((2\pi)^{-1}\int_0^\infty e^{-\epsilon k}\cos(kx)\,dk=\epsilon/(2\pi(\epsilon^2+x^2))\), which tends to \(\delta/2\).
+~~~~
+
+**Scope**  
+What still holds: The adjacent sine representation of the principal value in(1.40) is correct; this finding is confined to the cosine coefficient.
+
+**Attribution**  
+No human-expert or formal-machine verification is recorded. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-db814d0daa6edc) · S9\_EP196\_FARIS\_04
+
+## PDE9-S9_EP196_FARIS_04
+
+**Documented** · normalization error
+
+printed13, second integral in(1.39)
+
+*Version*  
+06
+
+**Reading or claim**
+
+~~~~text
+The half-line cosine integral retains coefficient \(1/(2\pi)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(\delta(x)=\pi^{-1}\int_0^\infty\cos(kx)\,dk\) in the distributional sense.
+~~~~
+
+**Evidence**
+
+~~~~text
+Combining the positive and negative frequency halves doubles the cosine integral. With Abel damping, \((2\pi)^{-1}\int_0^\infty e^{-\epsilon k}\cos(kx)\,dk=\epsilon/(2\pi(\epsilon^2+x^2))\), which tends to \(\delta/2\).
+~~~~
+
+**Scope**  
+What still holds: The adjacent sine representation of the principal value in(1.40) is correct; this finding is confined to the cosine coefficient.
+
+**Attribution**  
+No human-expert or formal-machine verification is recorded. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-9fce00ce299d14) · S9\_EP196\_FARIS\_04
 
 ## PDE10-S9_EP196_FARIS_02
 

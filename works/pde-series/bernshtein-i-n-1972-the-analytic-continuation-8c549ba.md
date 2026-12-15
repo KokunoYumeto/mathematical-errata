@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+6 documented
 
 ## PDE10-S9_EP196_BERN_03
 
@@ -145,3 +145,73 @@ What still holds: The next line and the claimed multiplicity estimate use the co
 The cited records retain the actual chronology, including later corroboration. No human-expert or formal-machine verification is recorded. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-9fce00ce299d14) · S9\_EP196\_BERN\_01
+
+## PDE10-S9_EP196_BERN_02
+
+**Documented** · quotient-dimension subtraction error
+
+Printed283, final paragraph of the codimension-one embedding argument before part2; physical11
+
+*Version*  
+06
+
+**Reading or claim**
+
+~~~~text
+After defining \(a_n=\dim(M^n/(M^n\cap tM))\), the printed equality subtracts \(\dim(M^n/(M^n\cap tM))\) again from \(\dim M^n\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(a_n=\dim M^n-\dim(M^n\cap tM)\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The dimension identity instead subtracts \(\dim(M^n\cap tM)\). For \(M=K[t]\) with its degree filtration at \(n=2\), the quotient has dimension one, while the printed right side is \(3-1=2\). The corrected subtraction is \(3-2=1\). Since multiplication by \(t\) is injective here and \(tM^{n-1}\subset M^n\cap tM\), the subsequent bound by \(\dim M^n-\dim M^{n-1}\) follows from the corrected equality.
+~~~~
+
+**Scope**  
+What still holds: The filtration estimate follows after this local algebraic repair; the selected radial calculation and complex-power threshold are unaffected.
+
+**Attribution**  
+The cited records retain the actual chronology, including later corroboration. No human-expert or formal-machine verification is recorded. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-db814d0daa6edc) · S9\_EP196\_BERN\_02
+
+## PDE9-S9_EP196_BERN_02
+
+**Documented** · quotient-dimension subtraction error
+
+Printed283, final paragraph of the codimension-one embedding argument before part2; physical11
+
+*Version*  
+06
+
+**Reading or claim**
+
+~~~~text
+After defining \(a_n=\dim(M^n/(M^n\cap tM))\), the printed equality subtracts \(\dim(M^n/(M^n\cap tM))\) again from \(\dim M^n\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(a_n=\dim M^n-\dim(M^n\cap tM)\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The dimension identity instead subtracts \(\dim(M^n\cap tM)\). For \(M=K[t]\) with its degree filtration at \(n=2\), the quotient has dimension one, while the printed right side is \(3-1=2\). The corrected subtraction is \(3-2=1\). Since multiplication by \(t\) is injective here and \(tM^{n-1}\subset M^n\cap tM\), the subsequent bound by \(\dim M^n-\dim M^{n-1}\) follows from the corrected equality.
+~~~~
+
+**Scope**  
+What still holds: The filtration estimate follows after this local algebraic repair; the selected radial calculation and complex-power threshold are unaffected.
+
+**Attribution**  
+The cited records retain the actual chronology, including later corroboration. No human-expert or formal-machine verification is recorded. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-9fce00ce299d14) · S9\_EP196\_BERN\_02
