@@ -88,6 +88,7 @@ register	line	id	field	priority	type	lead
 -	0	RES-FO34	geometry	argument	-	-
 -	0	RES-IT2	geometry	argument	-	-
 -	0	ART-37	geometry	paper	-	-
+-	0	ART-49	geometry	paper	-	-
 -	0	MC-STK-ERR-0079	geometry	source-math	-	-
 -	0	MC-STK-ERR-0080	geometry	source-math	-	-
 -	0	MC-STK-ERR-0084	geometry	source-math	-	-
@@ -21299,6 +21300,8 @@ stacks-fr-w	15	FR-ST-FC934106B9DC2D	geometry	register	-	-
 -	0	ART-31	arithmetic	paper	-	-
 -	0	ART-32	arithmetic	paper	-	-
 -	0	ART-36	arithmetic	paper	-	-
+-	0	ART-47	arithmetic	paper	-	-
+-	0	ART-51	arithmetic	paper	-	-
 -	0	P09-EXT-02	arithmetic	source-math	-	-
 -	0	P09-EXT-03	arithmetic	source-math	-	-
 -	0	P09-EXT-04	arithmetic	source-math	-	-
@@ -23160,6 +23163,7 @@ openstax	303	A00-UP-0303	teaching	register	-	-
 openstax	304	A00-UP-0304	teaching	register	-	-
 -	0	ART-38	categories	statement	statement	ART-38
 -	0	ART-2f4628435d7	categories	statement	statement	ART-2f4628435d7
+-	0	ART-52	categories	paper	-	-
 -	0	TAG-0633e52f122	categories	source-math	-	-
 -	0	TAG-13959cab7e2	categories	source-math	-	-
 -	0	TAG-27a1bca8ad5	categories	source-math	-	-
@@ -27673,6 +27677,7 @@ stacks-fr-t	4	FR-ST-F8D694F784A61F	categories	register	-	-
 -	0	RES-SW7	algebra	argument	-	-
 -	0	ART-20	algebra	paper	-	-
 -	0	ART-45	algebra	paper	-	-
+-	0	ART-53	algebra	paper	-	-
 -	0	ART-E10	algebra	paper	-	-
 -	0	ART-E16	algebra	paper	-	-
 -	0	GAL-W04-SE001	algebra	source-math	-	-
@@ -33554,6 +33559,7 @@ stacks-fr-m	75	FR-ST-FFD2DC728FA8B8	algebra	register	-	-
 -	0	NOTE-LIFTS	derived	unchecked	proof	NOTE-LIFTS
 -	0	RES-WIN2	derived	argument	-	-
 -	0	RES-WIN3	derived	argument	-	-
+-	0	ART-50	derived	paper	-	-
 -	0	ART-E15	derived	paper	-	-
 -	0	ART-fb56a5e6522	derived	paper	-	-
 -	0	ILL-001	derived	source-math	-	-
@@ -37592,6 +37598,7 @@ stacks-fr-s	189	FR-ST-FF9D7CDC002ED7	derived	register	-	-
 -	0	ART-19	groups	paper	-	-
 -	0	ART-35	groups	paper	-	-
 -	0	ART-39	groups	paper	-	-
+-	0	ART-48	groups	paper	-	-
 -	0	OA-S100	groups	paper	-	-
 -	0	OA-S101	groups	paper	-	-
 -	0	OA-S103	groups	paper	-	-
@@ -38948,7 +38955,6 @@ stacks-fr-s	189	FR-ST-FF9D7CDC002ED7	derived	register	-	-
 -	0	OA7-C6-2035-06	logic	reading	-	-
 -	0	OA7-C6-2035-08	logic	reading	-	-
 -	0	OA7-C6-2035-09	logic	reading	-	-
--	0	OA7-C6-2035-10	logic	reading	-	-
 -	0	OA7-C6-2035-13	logic	reading	-	-
 -	0	OA7-C6-2035-15	logic	reading	-	-
 -	0	OA7-C6-2035-18	logic	reading	-	-
@@ -43962,7 +43968,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-1993-03	operators	reading	-	-
 -	0	OA7-C6-1996-04	operators	reading	-	-
 -	0	OA7-C6-1996-05	operators	reading	-	-
--	0	OA7-C6-1997-03	operators	reading	-	-
 -	0	OA7-C6-2000-04	operators	reading	-	-
 -	0	OA7-C6-2000-05	operators	reading	-	-
 -	0	OA7-C6-2000-07	operators	reading	-	-
@@ -44073,7 +44078,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2018-01	operators	reading	-	-
 -	0	OA7-C6-2018-02	operators	reading	-	-
 -	0	OA7-C6-2018-03	operators	reading	-	-
--	0	OA7-C6-2018-04	operators	reading	-	-
 -	0	OA7-C6-2018-05	operators	reading	-	-
 -	0	OA7-C6-2018-06	operators	reading	-	-
 -	0	OA7-C6-2018-07	operators	reading	-	-
@@ -44114,7 +44118,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2024-03	operators	reading	-	-
 -	0	OA7-C6-2024-04	operators	reading	-	-
 -	0	OA7-C6-2024-05	operators	reading	-	-
--	0	OA7-C6-2024-07	operators	reading	-	-
 -	0	OA7-C6-2025-01	operators	reading	-	-
 -	0	OA7-C6-2025-02	operators	reading	-	-
 -	0	OA7-C6-2025-03	operators	reading	-	-
@@ -44220,7 +44223,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2044-15	operators	reading	-	-
 -	0	OA7-C6-2044-16	operators	reading	-	-
 -	0	OA7-C6-2045-01	operators	reading	-	-
--	0	OA7-C6-2045-07	operators	reading	-	-
 -	0	OA7-C6-2045-08	operators	reading	-	-
 -	0	OA7-C6-2045-13	operators	reading	-	-
 -	0	OA7-C6-2045-14	operators	reading	-	-
@@ -44417,7 +44419,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2093-11	operators	reading	-	-
 -	0	OA7-C6-2093-14	operators	reading	-	-
 -	0	OA7-C6-2093-15	operators	reading	-	-
--	0	OA7-C6-2094-04	operators	reading	-	-
 -	0	OA7-C6-2094-05	operators	reading	-	-
 -	0	OA7-C6-2094-07	operators	reading	-	-
 -	0	OA7-C6-2094-08	operators	reading	-	-
@@ -44802,7 +44803,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2134-14	operators	reading	-	-
 -	0	OA7-C6-2134-15	operators	reading	-	-
 -	0	OA7-C6-2134-16	operators	reading	-	-
--	0	OA7-C6-2134-17	operators	reading	-	-
 -	0	OA7-C6-2134-19	operators	reading	-	-
 -	0	OA7-C6-2134-20	operators	reading	-	-
 -	0	OA7-C6-2134-21	operators	reading	-	-
@@ -45331,7 +45331,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2105-10	operators	editorial	-	-
 -	0	OA7-C6-2105-17	operators	editorial	-	-
 -	0	OA7-C6-2108-11	operators	editorial	-	-
--	0	OA7-C6-2111-04	operators	editorial	-	-
 -	0	OA7-C6-2114-04	operators	editorial	-	-
 -	0	OA7-C6-2114-17	operators	editorial	-	-
 -	0	OA7-C6-2116-05	operators	editorial	-	-
@@ -45383,6 +45382,7 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2121-06	operators	discarded	-	-
 -	0	AN04-SOURCE-REPAIR-H4-MATRIX-COMMUTATOR	pde	step	proof	AN04-SOURCE-REPAIR-H4-MATRIX-COMMUTATOR
 -	0	ART-5208ea12760	pde	step	formula	ART-5208ea12760
+-	0	ART-46	pde	paper	-	-
 -	0	ART-89131a5e3b7	pde	paper	-	-
 -	0	ART-b4efd37dc87	pde	paper	-	-
 -	0	OA-S107	pde	paper	-	-
@@ -46976,7 +46976,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2004-09	probability	reading	-	-
 -	0	OA7-C6-2010-01	probability	reading	-	-
 -	0	OA7-C6-2013-16	probability	reading	-	-
--	0	OA7-C6-2013-17	probability	reading	-	-
 -	0	OA7-C6-2026-04	probability	reading	-	-
 -	0	OA7-C6-2026-05	probability	reading	-	-
 -	0	OA7-C6-2026-06	probability	reading	-	-
@@ -47010,7 +47009,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2039-07	probability	reading	-	-
 -	0	OA7-C6-2040-09	probability	reading	-	-
 -	0	OA7-C6-2041-01	probability	reading	-	-
--	0	OA7-C6-2041-02	probability	reading	-	-
 -	0	OA7-C6-2041-05	probability	reading	-	-
 -	0	OA7-C6-2041-06	probability	reading	-	-
 -	0	OA7-C6-2041-08	probability	reading	-	-
@@ -47094,7 +47092,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2080-06	probability	reading	-	-
 -	0	OA7-C6-2081-01	probability	reading	-	-
 -	0	OA7-C6-2085-02	probability	reading	-	-
--	0	OA7-C6-2085-04	probability	reading	-	-
 -	0	OA7-C6-2086-01	probability	reading	-	-
 -	0	OA7-C6-2086-02	probability	reading	-	-
 -	0	OA7-C6-2086-03	probability	reading	-	-
@@ -47117,7 +47114,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2089-16	probability	reading	-	-
 -	0	OA7-C6-2089-18	probability	reading	-	-
 -	0	OA7-C6-2089-19	probability	reading	-	-
--	0	OA7-C6-2092-04	probability	reading	-	-
 -	0	OA7-C6-2094-01	probability	reading	-	-
 -	0	OA7-C6-2094-02	probability	reading	-	-
 -	0	OA7-C6-2094-03	probability	reading	-	-
@@ -47126,7 +47122,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	OA7-C6-2103-02	probability	reading	-	-
 -	0	OA7-C6-2103-04	probability	reading	-	-
 -	0	OA7-C6-2104-02	probability	reading	-	-
--	0	OA7-C6-2104-03	probability	reading	-	-
 -	0	OA7-C6-2104-05	probability	reading	-	-
 -	0	OA7-C6-2106-05	probability	reading	-	-
 -	0	OA7-C6-2106-07	probability	reading	-	-
@@ -51062,6 +51057,7 @@ stacks-fr-t	74	FR-ST-F573CB939BD566	topology	register	-	-
 -	0	RES-TVJ1	valuation	argument	-	-
 -	0	ART-40	valuation	paper	-	-
 -	0	ART-43	valuation	paper	-	-
+-	0	ART-54	valuation	paper	-	-
 -	0	ART-E20	valuation	paper	-	-
 -	0	OA-S34	valuation	paper	-	-
 -	0	OA-S35	valuation	paper	-	-
