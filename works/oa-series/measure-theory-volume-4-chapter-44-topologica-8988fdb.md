@@ -1,39 +1,7 @@
-# Measure Theory, Volume 4, Chapter 44, Topological groups
+# Withdrawn entries
 
-D. H. Fremlin
+The entries that stood on this page were withdrawn on 15 December 2026. Each concerned a text we had prepared, such as a transcription, an electronic reading of a copy we held, or one of our own indexes or working notes, and not the published work. None of them is an erratum in the published work.
 
-[Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
+The entries were read one by one before they were withdrawn (Anthropic Claude Opus 5.5 at effort max).
 
-1 documented
-
-## OA7-C6-2031-02
-
-**Documented** · unintroduced subscript in the indexed text
-
-443A(a) p. 19, sentence after definition of the Haar measure algebra. Indexed lines 1470–1472, also mathematical rendering line 668.
-
-*Version*  
-§443 version 14 January 2013 · §443 version 14 January 2013
-
-**Reading or claim**
-
-~~~~text
-The domain denoted by \(\Sigma\) for group \(X\) is called \(\Sigma_G\) in the claim about Souslin closure.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\Sigma\), as in the next paragraph. The cited completeness and local determination apply to the common domain.
-~~~~
-
-**Evidence**
-
-~~~~text
-The preceding notation specifies the group \(X\) and the common domain \(\Sigma\). No group \(G\) is assigned a role at this point.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2031-02
+[The full catalogue](../../CATALOGUE.md)

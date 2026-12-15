@@ -1,39 +1,7 @@
-# Decomposable Measure Spaces
+# Withdrawn entries
 
-D. H. Fremlin
+The entries that stood on this page were withdrawn on 15 December 2026. Each concerned a text we had prepared, such as a transcription, an electronic reading of a copy we held, or one of our own indexes or working notes, and not the published work. None of them is an erratum in the published work.
 
-[Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
+The entries were read one by one before they were withdrawn (Anthropic Claude Opus 5.5 at effort max).
 
-1 documented
-
-## OA7-C6-2082-05
-
-**Documented** · lost delimiter
-
-Example 5(a), p. 162, final observation and display. Mathematical lines 171–174 versus plain 128–130.
-
-*Version*  
-Decomposable Measure Spaces (1978). Comparison of two electronic readings, no claim of print error. · 1978, Z. Wahrscheinlichkeitstheorie verw. Gebiete 45, 159–167
-
-**Reading or claim**
-
-~~~~text
-In the mathematical extraction the opening aside about the multiplicative lifting has no closing parenthesis.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-End the parenthetical observation immediately after the formula selecting the full fibres. The formula itself is unchanged.
-~~~~
-
-**Evidence**
-
-~~~~text
-The next line begins Example 5(b). The unanchored OCR retains the final parenthesis after the display.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2082-05
+[The full catalogue](../../CATALOGUE.md)

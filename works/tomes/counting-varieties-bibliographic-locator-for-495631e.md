@@ -1,42 +1,7 @@
-# Counting Varieties bibliographic locator for Schaefer (1978)
+# Withdrawn entries
 
-Not stated separately in the record
+The entries that stood on this page were withdrawn on 15 December 2026. Each concerned a text we had prepared, such as a transcription, an electronic reading of a copy we held, or one of our own indexes or working notes, and not the published work. None of them is an erratum in the published work.
 
-[Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
+The entries were read one by one before they were withdrawn (Anthropic Claude Opus 5.5 at effort max).
 
-1 documented
-
-## T1-C6-SF-SCHAEFER-STATEMENT-PAGE
-
-**Documented** · bibliographic page correction
-
-CV-ST-BILINEAR-HARD, first Schaefer1978SAT locator
-
-*Version*  
-Supplied a record of the run, physical original928, first Schaefer1978SAT literature locator
-
-**Reading or claim**
-
-~~~~text
-The first indexed locator places Theorem2.1 itself on p.218.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Cite the theorem statement at p.217 and its one-in-three application at p.218.
-~~~~
-
-**Evidence**
-
-~~~~text
-The actual scan prints the complete Theorem2.1 statement on p.217. Its one-in-three application is on p.218; the second indexed locator correctly distinguishes the application.
-~~~~
-
-**Scope**  
-What still holds: The hardness conclusion is unchanged. The reader also provides a complete direct circuit reduction and uses Schaefer for the alternative reduction provenance.
-
-**Attribution**  
-The later complete dichotomy proof was not read for this correction. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-d1a3eb302a2295) · C6-SF-SCHAEFER-STATEMENT-PAGE
+[The full catalogue](../../CATALOGUE.md)

@@ -1,39 +1,7 @@
-# The spaces of measure preserving equivalence relations and graphs
+# Withdrawn entries
 
-Alexander S. Kechris
+The entries that stood on this page were withdrawn on 15 December 2026. Each concerned a text we had prepared, such as a transcription, an electronic reading of a copy we held, or one of our own indexes or working notes, and not the published work. None of them is an erratum in the published work.
 
-[Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
+The entries were read one by one before they were withdrawn (Anthropic Claude Opus 5.5 at effort max).
 
-1 documented
-
-## OA7-C6-1990-01
-
-**Documented** · domain clarification in text layer
-
-Section 2, p. 7, display defining the coordinates on the countable dense set
-
-*Version*  
-Caltech manuscript, 2024, indexed page text · 2024
-
-**Reading or claim**
-
-~~~~text
-The display for \(f_F^0(x_0)=d(x_0,F)\) ranges over \(x_0\in X\) directly before the identification with a subset of \([0,1]^{X_0}\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Restrict the displayed variable to \(x_0\in X_0\). The values on the rest of \(X\) are recovered by uniform approximation of evaluations. All conclusions stand.
-~~~~
-
-**Evidence**
-
-~~~~text
-For \(X=[0,1]\), \(X_0=\mathbb Q\cap X\), an irrational point is an index of the full code but not of the announced restricted code.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-1990-01
+[The full catalogue](../../CATALOGUE.md)

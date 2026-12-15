@@ -1,39 +1,7 @@
-# Representable Operators and the Dunford-Pettis Theorem
+# Withdrawn entries
 
-Klaus Floret
+The entries that stood on this page were withdrawn on 15 December 2026. Each concerned a text we had prepared, such as a transcription, an electronic reading of a copy we held, or one of our own indexes or working notes, and not the published work. None of them is an erratum in the published work.
 
-[Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
+The entries were read one by one before they were withdrawn (Anthropic Claude Opus 5.5 at effort max).
 
-1 documented
-
-## OA7-C6-2122-09
-
-**Documented** · surname in extraction
-
-§1.2 p. 3 line 87.
-
-*Version*  
-IMECC, Universidade Estadual de Campinas, Relatório Técnico 42/91, September 1991. Indexed text only. No claim about uninspected print glyphs. · IMECC, Universidade Estadual de Campinas, Relatório Técnico 42/91, September 1991
-
-**Reading or claim**
-
-~~~~text
-The name in the series attribution appears as Grothendick.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use Grothendieck.
-~~~~
-
-**Evidence**
-
-~~~~text
-The tensor product author is Alexandre Grothendieck, as also verified in the Numdam original at OA 058R.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2122-09
+[The full catalogue](../../CATALOGUE.md)
