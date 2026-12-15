@@ -1453,7 +1453,7 @@ Applies to both
 P001256 · Label below equation (20)
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 

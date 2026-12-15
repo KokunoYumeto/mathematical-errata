@@ -45,7 +45,7 @@ Applies to both
 P000447 · isomorphism margin
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 

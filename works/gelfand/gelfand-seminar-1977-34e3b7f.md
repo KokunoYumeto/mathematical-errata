@@ -3181,7 +3181,7 @@ Applies to both
 P000752 · Final handwritten sentence
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 

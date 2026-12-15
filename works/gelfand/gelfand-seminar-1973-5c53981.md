@@ -1997,7 +1997,7 @@ Applies to both
 P000501 · Manin heading: X
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 

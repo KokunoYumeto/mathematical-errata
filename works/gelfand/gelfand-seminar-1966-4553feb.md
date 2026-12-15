@@ -1997,7 +1997,7 @@ Applies to both
 P000161 · opening analytic-index paragraph
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -2029,7 +2029,7 @@ Applies to both
 P000161 · opening analytic-index paragraph
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -2189,7 +2189,7 @@ Applies to both
 P000166 · word after map to the circle
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -2285,7 +2285,7 @@ Applies to both
 P000169 · last abbreviation
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -2893,7 +2893,7 @@ Applies to both
 P000187 · seminar plan, index lectures
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 

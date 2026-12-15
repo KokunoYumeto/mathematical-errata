@@ -109,7 +109,7 @@ Applies to both
 P001364 · cube-problem parenthesis
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -269,7 +269,7 @@ Applies to both
 P001383 · historical name
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 

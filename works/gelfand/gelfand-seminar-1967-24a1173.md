@@ -2477,7 +2477,7 @@ Applies to both
 P000212 · Commuting-map periodic-point remark
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -3085,7 +3085,7 @@ Applies to both
 P000277 · Spherical segment in Theorem 2
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -3181,7 +3181,7 @@ Applies to both
 P000281 · Cohomological degree
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 

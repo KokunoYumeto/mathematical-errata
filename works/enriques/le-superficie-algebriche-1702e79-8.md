@@ -13,7 +13,7 @@ Federigo Enriques
 p. 407 · s216R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -45,7 +45,7 @@ D0218: A clear upper point and lower curved tail form a semicolon.
 p. 407 · s216R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -109,7 +109,7 @@ D0219: The low mark is tiny and the surrounding image has stray marks; its statu
 p. 409 · s217R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -141,7 +141,7 @@ D0220: The bracket corners are faint but visible, particularly the inward stroke
 p. 409 · s217R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -173,7 +173,7 @@ Evitato che il compositore collochi le note nella pagina di lettura precedente a
 p. 409 · s217R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -205,7 +205,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 41
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -292,7 +292,7 @@ D0028: The lower comma is clear but the possible upper point is very faint; the 
 p. 411 · s218R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -324,7 +324,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 412 · s219L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -356,7 +356,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 413 · s219R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -388,7 +388,7 @@ D0221: The magnification shows two adjacent prime strokes.
 p. 413 · s219R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -420,7 +420,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 414 · s220L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -452,7 +452,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 415 · s220R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -484,7 +484,7 @@ D0222: The overbar continues across the phi and the parenthesized variables; the
 p. 415 · s220R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -516,7 +516,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 415 · s220R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -548,7 +548,7 @@ Uniformata la modalità matematica del cartellino della formula; stesso simbolo 
 p. 416 · s221L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -580,7 +580,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 417 · s221R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -612,7 +612,7 @@ D0223: The punctuation has a curved descender below the baseline: comma.
 p. 417 · s221R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -644,7 +644,7 @@ The final equals on the first display line and initial equals on the next line a
 p. 417 · s221R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -676,7 +676,7 @@ Segnatura tipografica conservata nel margine documentario, fuori dal periodo cor
 p. 417 · s221R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -708,7 +708,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 418 · s222L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -740,7 +740,7 @@ D0224: The raised mark is a distinct narrow oblique prime in the expected positi
 p. 418 · s222L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -772,7 +772,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 419 · s222R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -804,7 +804,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 42 · s031L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -836,7 +836,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 421 · s223R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -868,7 +868,7 @@ One operator is repeated across the printed line break; collapse the typographic
 p. 422
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -923,7 +923,7 @@ D0225: The short low mark could be a damaged full stop, a dash fragment, or debr
 p. 422 · s224L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -955,7 +955,7 @@ Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separa
 p. 422 · s224L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -987,7 +987,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 424 · s225L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1051,7 +1051,7 @@ D0226: A comma is certain; a separate low point is visible, but the page is mott
 p. 425 · s225R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1083,7 +1083,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 426
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1138,7 +1138,7 @@ D0227: The radical subscript has a clear two-stroke n. The earlier inline subscr
 p. 426 · s226L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1170,7 +1170,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 428 · s227L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1202,7 +1202,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 429 · s227R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1234,7 +1234,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 43
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1289,7 +1289,7 @@ D0029: The enlarged lower comma is visible, but the putative upper point is fain
 p. 43 · s031R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1321,7 +1321,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 430
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1344,7 +1344,7 @@ Audit A6-097: La scansione mostra dopo «formano» un punto compatto sulla linea
 p. 430 · s228L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1408,7 +1408,7 @@ D0229: The intervening mark is faint and short; the crop does not decisively dis
 p. 430 · s228L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1440,7 +1440,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 431 · s228R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1472,7 +1472,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 432 · s229L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1504,7 +1504,7 @@ Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separa
 p. 432 · s229L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1536,7 +1536,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 433
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1559,7 +1559,7 @@ Audit A6-103: La scansione mostra, a confronto con la segnatura di p. 449, le st
 p. 433 · s229R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1623,7 +1623,7 @@ D0231: The title is clearly italic, but the slight gaps cannot establish whether
 p. 433 · s229R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1655,7 +1655,7 @@ Segnatura tipografica conservata nel margine documentario, fuori dal periodo cor
 p. 433 · s229R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1687,7 +1687,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 433 · s229R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1716,7 +1716,7 @@ Audit A6-103: XI-U04; % ?? at original TeX line 2300. Printed p.433, PDF page 63
 p. 435 · s230R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1748,7 +1748,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 436 · s231L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1780,7 +1780,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 438 · s232L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1812,7 +1812,7 @@ D0232: The punctuation has an upper point and lower comma tail: semicolon.
 p. 438 · s232L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1844,7 +1844,7 @@ Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separa
 p. 438 · s232L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1876,7 +1876,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 44
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1931,7 +1931,7 @@ D0030: La posizione alla base della lettera è compatibile con un punto tipograf
 p. 44 · s032L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -1963,7 +1963,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 440
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2018,7 +2018,7 @@ D0233: The terminal low mark is elongated and irregular; it may be a short hyphe
 p. 440 · s233L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2050,7 +2050,7 @@ One operator is repeated across the printed line break; collapse the typographic
 p. 441 · s233R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2082,7 +2082,7 @@ diciamo $L_P$ e $L_{I'}$
 p. 441 · s233R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2114,7 +2114,7 @@ D0234: The subscript is an I with a stem and serifs, with no bowl of P, followed
 p. 441 · s233R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2146,7 +2146,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 442
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2201,7 +2201,7 @@ D0235: A low point follows the note marker, but the isolated dot has no discrimi
 p. 443 · s234R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2233,7 +2233,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 444
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2288,7 +2288,7 @@ D0236: The short hyphen between le and quali is clear. The raised mark after si 
 p. 445
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2311,7 +2311,7 @@ Audit A6-128: La scansione mostra dopo « grado » soltanto un minuscolo punto t
 p. 445
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2398,7 +2398,7 @@ D0238: The mark is a broken horizontal cluster with a faint low tail; it could b
 p. 445 · s235R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2430,7 +2430,7 @@ D0239: No accent is attached to e; the isolated higher speck is too far above th
 p. 445 · s235R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2462,7 +2462,7 @@ Evitato che il compositore collochi le note nella pagina di lettura precedente a
 p. 445 · s235R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2494,7 +2494,7 @@ Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separa
 p. 445 · s235R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2526,7 +2526,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 445 · s235R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2555,7 +2555,7 @@ Audit A6-129: XI-U11; % ?? at original TeX line 2722. Printed p.445, PDF page 75
 p. 446 · s236L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2587,7 +2587,7 @@ Ricongiunta una parola divisa dalla fine della pagina; eliminato soltanto il tra
 p. 446 · s236L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2619,7 +2619,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 448
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2674,7 +2674,7 @@ D0240: The small angled stroke above and to the right of p lies near prime posit
 p. 448 · s237L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2706,7 +2706,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 449 · s237R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2738,7 +2738,7 @@ Segnatura tipografica conservata nel margine documentario, fuori dal periodo cor
 p. 45 · s032R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2770,7 +2770,7 @@ D0031: The enlargement shows a definite short horizontal stroke, on the mathemat
 p. 45 · s032R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2802,7 +2802,7 @@ D0032: The tiny mark is separated from nf by an unusually large gap and has the 
 p. 45 · s032R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2834,7 +2834,7 @@ Ricongiunta la formula di pp. 44–45; conservati tutti gli elementi dei determi
 p. 45 · s032R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2866,7 +2866,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 450 · s239L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2898,7 +2898,7 @@ p. 450 · s239L
 p. 450 · s239L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2930,7 +2930,7 @@ D0241: The subscript has the central crossbar and enclosed upper part of e, rath
 p. 450 · s239L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2962,7 +2962,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 451 · s239R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -2994,7 +2994,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 452 · s240L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3026,7 +3026,7 @@ Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separa
 p. 452 · s240L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3058,7 +3058,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 453
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3113,7 +3113,7 @@ D0242: The mark after (234) is low and horizontally smeared; either a damaged pe
 p. 453 · s240R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3145,7 +3145,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 453 · s240R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3174,7 +3174,7 @@ Audit A6-145: XI-U15; % ?? at original TeX line 2991. Printed p.453, PDF page 83
 p. 454 · s241L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3206,7 +3206,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 455 · s241R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3238,7 +3238,7 @@ D0243: The vowel is a closed round o, with no crossbar of e. Preserve the printe
 p. 455 · s241R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3270,7 +3270,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 457 · s242R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3302,7 +3302,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 458 · s243L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3334,7 +3334,7 @@ D0244: The loop has a curved lower return rather than the straight descender of 
 p. 459 · s243R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3366,7 +3366,7 @@ del Cap. VIII,\footnote{Considerazioni
 p. 459 · s243R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3398,7 +3398,7 @@ D0245: The enlarged mark has an upper head and a tail descending leftward, visib
 p. 459 · s243R
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3430,7 +3430,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 46 · s033L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3462,7 +3462,7 @@ At enlargement, the final K has exactly the same continuous upper serif as the t
 p. 46 · s033L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3494,7 +3494,7 @@ D0033: At enlargement, the final K has exactly the same continuous upper serif a
 p. 46 · s033L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3538,7 +3538,7 @@ Remove the terminal continuation plus between the two derivative determinants; r
 p. 460
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3593,7 +3593,7 @@ D0246: The very small baseline mark could be a period or a speck; its irregular 
 p. 461
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3648,7 +3648,7 @@ D0247: The short stroke after ellittiche is angled and uneven; a damaged hyphen 
 p. 462 · s245L
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -3680,7 +3680,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 p. 463
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 

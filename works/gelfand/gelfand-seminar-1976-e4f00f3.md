@@ -2541,7 +2541,7 @@ Applies to both
 P000670 · caption for excluded even term in image of odd generator
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -3053,7 +3053,7 @@ Applies to both
 P000700 · regular representation
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -3149,7 +3149,7 @@ Applies to both
 P000704 · bottom monodromy diagram
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 

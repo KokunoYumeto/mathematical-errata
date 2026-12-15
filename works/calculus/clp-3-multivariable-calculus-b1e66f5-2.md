@@ -2826,7 +2826,7 @@ inherited_source_image_description_gap; severity=medium; unit=clp3.section.sec_s
 CLP 3 · Indonesian text and parallel editions
 
 *Version*  
-PreTeXt and LaTeX source readings
+Our AI-translated Indonesian edition. The entry concerns our edition, not the source.
 
 **Reading or claim**
 

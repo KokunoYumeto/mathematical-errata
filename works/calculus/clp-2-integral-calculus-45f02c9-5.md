@@ -2510,7 +2510,7 @@ The subsequent geometric-series evaluation and the reverse derivation both requi
 pretext/text/integral11.xml and latex/textbook/clp\_integral\_notes.tex, paragraph before example eg\_MidpointErr2 / eg:MidpointErr2
 
 *Version*  
-PreTeXt and LaTeX source readings
+Our AI-translated Indonesian edition. The entry concerns our edition, not the source.
 
 **Reading or claim**
 

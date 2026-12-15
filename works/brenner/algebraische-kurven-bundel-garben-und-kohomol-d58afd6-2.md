@@ -825,7 +825,7 @@ none
 lecture\_1\_set\_builder
 
 *Version*  
-Wikiversity lecture page 165889 revision 1108084 SHA1 sbohlbklicv2bb3w2dxf1d2h6qa1ogt
+Our AI-translated Indonesian edition of Wikiversity lecture page 165889 revision 1108084 SHA1 sbohlbklicv2bb3w2dxf1d2h6qa1ogt. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1057,7 +1057,7 @@ prevents_a_convention_shift_from_being_mistaken_for_new_curve_data
 lecture\_6\_cubic\_image
 
 *Version*  
-Wikiversity Lecture 6 revision 1112253 image position for File:Cubic with double point.svg; source caption is empty
+Our AI-translated Indonesian edition of Wikiversity Lecture 6 revision 1112253 image position for File:Cubic with double point.svg; source caption is empty. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1115,7 +1115,7 @@ restores_polynomial_arity_and_notation
 lecture\_7\_empty\_caption\_media
 
 *Version*  
-Wikiversity Lecture 7 revision 1057689 image positions
+Our AI-translated Indonesian edition of Wikiversity Lecture 7 revision 1057689 image positions. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1144,7 +1144,7 @@ none
 lecture\_8\_definition\_equality
 
 *Version*  
-Wikiversity Lecture 8 revision 1051293; source formula at the definition-equality step
+Our AI-translated Indonesian edition of Wikiversity Lecture 8 revision 1051293; source formula at the definition-equality step. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1173,7 +1173,7 @@ none
 lecture\_8\_media\_positions
 
 *Version*  
-Wikiversity Lecture 8 revision 1051293 image positions; RIGHTS-unit-08.csv
+Our AI-translated Indonesian edition of Wikiversity Lecture 8 revision 1051293 image positions; RIGHTS-unit-08.csv. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1231,7 +1231,7 @@ quantifies_the_same_reachability_claim
 pdf\_diocles\_cissoid\_float
 
 *Version*  
-Unit 6 lecture image authority/assets/Dioklova\_kisoida.png
+Our AI-translated Indonesian edition of Unit 6 lecture image authority/assets/Dioklova\_kisoida.png. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1260,7 +1260,7 @@ none
 pdf\_gif\_surfaces
 
 *Version*  
-RIGHTS.csv rows br-ak-media-003 and br-ak-media-020
+Our AI-translated Indonesian edition of RIGHTS.csv rows br-ak-media-003 and br-ak-media-020. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1289,7 +1289,7 @@ none
 pdf\_hydrant\_float
 
 *Version*  
-Unit 4 lecture image authority/assets/Hydrant\_Insel\_Krk\_Kroatien-500.jpg
+Our AI-translated Indonesian edition of Unit 4 lecture image authority/assets/Hydrant\_Insel\_Krk\_Kroatien-500.jpg. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1318,7 +1318,7 @@ none
 pdf\_media\_credit\_kappa
 
 *Version*  
-Unit 1 media credit for File:Elliptic curve simple.svg
+Our AI-translated Indonesian edition of Unit 1 media credit for File:Elliptic curve simple.svg. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1347,7 +1347,7 @@ none
 pdf\_starred\_exercise\_markers
 
 *Version*  
-All translated worksheet headings with source-star markers through Unit 5
+Our AI-translated Indonesian edition of All translated worksheet headings with source-star markers through Unit 5. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1376,7 +1376,7 @@ none
 pdf\_svg\_surface
 
 *Version*  
-RIGHTS.csv row br-ak-media-005
+Our AI-translated Indonesian edition of RIGHTS.csv row br-ak-media-005. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1405,7 +1405,7 @@ none
 pdf\_third\_level\_headings\_through\_unit\_6
 
 *Version*  
-Cumulative Indonesian reader through Unit 6; source/id-ID/pdf-header.tex
+Our AI-translated Indonesian edition of Cumulative Indonesian reader through Unit 6; source/id-ID/pdf-header.tex. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1434,7 +1434,7 @@ none
 pdf\_unit\_6\_cubic\_svg
 
 *Version*  
-RIGHTS-unit-06.csv row br-ak-u06-media-002
+Our AI-translated Indonesian edition of RIGHTS-unit-06.csv row br-ak-u06-media-002. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1463,7 +1463,7 @@ none
 pdf\_unit\_7\_conic\_sections\_svg
 
 *Version*  
-RIGHTS-unit-07.csv row br-ak-u07-media-002
+Our AI-translated Indonesian edition of RIGHTS-unit-07.csv row br-ak-u07-media-002. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1492,7 +1492,7 @@ none
 unit\_08\_commons\_uploader\_name
 
 *Version*  
-Commons File:Ellipse tri.png; rights witness in authority/RIGHTS-unit-08.csv
+Our AI-translated Indonesian edition of Commons File:Ellipse tri.png; rights witness in authority/RIGHTS-unit-08.csv. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1521,7 +1521,7 @@ none
 unit\_7\_animated\_orbit\_media
 
 *Version*  
-RIGHTS-unit-07.csv rows br-ak-u07-media-007 through br-ak-u07-media-009
+Our AI-translated Indonesian edition of RIGHTS-unit-07.csv rows br-ak-u07-media-007 through br-ak-u07-media-009. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1550,7 +1550,7 @@ none
 unit\_8\_animated\_media
 
 *Version*  
-RIGHTS-unit-08.csv rows br-ak-u08-media-001 and br-ak-u08-media-004
+Our AI-translated Indonesian edition of RIGHTS-unit-08.csv rows br-ak-u08-media-001 and br-ak-u08-media-004. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1579,7 +1579,7 @@ none
 units\_1\_7\_field\_and\_quotient\_ring
 
 *Version*  
-Indonesian terminology QA report SHA-256 379478bd8ad2cfb82a2df22208b51a63c438b1cc0d86bec46d43f7573ed6d1f9; manifest SHA-256 ee90cac811cf13acb7db45fa067e404b8a474c12518a37d2b693edf8fc133a36; DOI 10.29244/jmap.16.2.13-26 and DOI 10.20956/jmsk.v11i1.3431
+Our AI-translated Indonesian edition of Indonesian terminology QA report SHA-256 379478bd8ad2cfb82a2df22208b51a63c438b1cc0d86bec46d43f7573ed6d1f9; manifest SHA-256 ee90cac811cf13acb7db45fa067e404b8a474c12518a37d2b693edf8fc133a36; DOI 10.29244/jmap.16.2.13-26 and DOI 10.20956/jmsk.v11i1.3431. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1724,7 +1724,7 @@ preserves_the_full_source_quantifier_and_the_distinct_morphism_fibers
 worksheet\_2\_exercise\_2\_16
 
 *Version*  
-Wikiversity Worksheet 2 revision 1062654; expanded LaTeX SHA-256 1f3568806f039cdcd7761b7cc21c904ce43daa7636ef31455925b38281b19a64
+Our AI-translated Indonesian edition of Wikiversity Worksheet 2 revision 1062654; expanded LaTeX SHA-256 1f3568806f039cdcd7761b7cc21c904ce43daa7636ef31455925b38281b19a64. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1753,7 +1753,7 @@ restores_source_semantics
 worksheet\_2\_exercise\_2\_21
 
 *Version*  
-Wikiversity Worksheet 2 revision 1062654; expanded LaTeX SHA-256 1f3568806f039cdcd7761b7cc21c904ce43daa7636ef31455925b38281b19a64
+Our AI-translated Indonesian edition of Wikiversity Worksheet 2 revision 1062654; expanded LaTeX SHA-256 1f3568806f039cdcd7761b7cc21c904ce43daa7636ef31455925b38281b19a64. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1782,7 +1782,7 @@ restores_source_semantics
 worksheet\_7\_exercise\_7\_27
 
 *Version*  
-Wikiversity exercise page 18912 revision 858073 SHA1 f2c87ca0352ad2e84c7b0136d1816156cd581489
+Our AI-translated Indonesian edition of Wikiversity exercise page 18912 revision 858073 SHA1 f2c87ca0352ad2e84c7b0136d1816156cd581489. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1869,7 +1869,7 @@ none
 worksheet\_solution\_10\_6
 
 *Version*  
-Indonesian worksheet-10-solutions.md protected-surface QA before the Unit 12 release
+Our AI-translated Indonesian edition of Indonesian worksheet-10-solutions.md protected-surface QA before the Unit 12 release. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -1985,7 +1985,7 @@ semantic_clarification_only
 worksheet\_solution\_2\_16\_mathml
 
 *Version*  
-Wikiversity public solution page 94378 revision 1112335 SHA1 f8cdee48d06320bcc5057014a26369e727c364f1; Indonesian Worksheet 2 solution source
+Our AI-translated Indonesian edition of Wikiversity public solution page 94378 revision 1112335 SHA1 f8cdee48d06320bcc5057014a26369e727c364f1; Indonesian Worksheet 2 solution source. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 
@@ -2014,7 +2014,7 @@ none
 worksheet\_solution\_7\_10\_infinite\_descent
 
 *Version*  
-Wikiversity solution page 53310 revision 1113188 uses Absteigende Induktion
+Our AI-translated Indonesian edition of Wikiversity solution page 53310 revision 1113188 uses Absteigende Induktion. The entry concerns our edition, not the source page.
 
 **Reading or claim**
 

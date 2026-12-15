@@ -813,7 +813,7 @@ Applies to both
 P001188--P001190 · Institutional report
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -845,7 +845,7 @@ Applies to English
 P001189--P001190 · Grothendieck programme terminology
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 

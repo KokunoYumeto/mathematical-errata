@@ -13,7 +13,7 @@ Federigo Enriques
 p. XI (contents opening, unnumbered)
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 
@@ -36,7 +36,7 @@ Audit A1-004: La scansione mostra dopo «Capitolo» soltanto una minuscola macch
 p. XI (contents opening, unnumbered)
 
 *Version*  
-1949
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
 
 **Reading or claim**
 

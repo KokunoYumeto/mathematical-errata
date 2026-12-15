@@ -2989,7 +2989,7 @@ Applies to both
 P000483 · Henkin point 2: submanifold
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
@@ -3213,7 +3213,7 @@ Applies to both
 P000492 · Tyurina attribution
 
 *Version*  
-Russian seminar records and companion edition
+Our AI-produced transcription and translation of the Russian seminar records (companion edition). The entry concerns our text, not the records.
 
 **Reading or claim**
 
