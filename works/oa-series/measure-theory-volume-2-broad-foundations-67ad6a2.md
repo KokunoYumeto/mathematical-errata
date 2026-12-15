@@ -4,7 +4,7 @@ D. H. Fremlin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-9 documented
+7 documented
 
 ## OA7-C6-2080-03
 
@@ -229,67 +229,3 @@ Give the positive integers masses \(2^{-k}\). Set \(u(k)=2^k/[k(k+1)]\), of inte
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2075-03
-
-## OA7-C6-2104-02
-
-**Documented** · class superscripts
-
-§243G(a)–(b) pp. 23–25, mathematical 1137, 1141, 1235, 1250 and plain 2857–2863, 2884, 3002–3012, 3028–3036.
-
-*Version*  
-Fremlin chapter 24, Essex author text. Compare the plain reading with the mathematical reading of the same URL at #page=26. The discrepancies refer to the electronic renderings. · 2001 · Torres Fremlin; author online chapter25 · https://www1.essex.ac.uk/maths/people/fremlin/chap25.pdf
-
-**Reading or claim**
-
-~~~~text
-The mathematical text sometimes uses a star and sometimes a small circle on a representative where its almost everywhere class is needed.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the class bullet throughout, for instance \(h((\chi_F)^\bullet)\). Keep the star for the dual space.
-~~~~
-
-**Evidence**
-
-~~~~text
-The input to \(h\) is an element of \(L^1\). Values of \(h\) on equivalent indicators must agree.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2104-02
-
-## OA7-C6-2104-05
-
-**Documented** · restriction symbol in pasting
-
-§243G(b)(v) p. 25, mathematical 1237 versus plain 3013–3016.
-
-*Version*  
-Fremlin chapter 24, Essex author text. Compare the plain reading with the mathematical reading of the same URL at #page=26. The discrepancies refer to the electronic renderings. · 2001 · Torres Fremlin; author online chapter25 · https://www1.essex.ac.uk/maths/people/fremlin/chap25.pdf
-
-**Reading or claim**
-
-~~~~text
-The alternate vertical bar before \(F\) could be taken for a separator in a set description.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read \(g_F\!\upharpoonright F\) for each finite-measure \(F\). This is the restriction in the plain text.
-~~~~
-
-**Evidence**
-
-~~~~text
-Local densities agree almost everywhere on the intersections of their pieces. Zero extensions for two disjoint pieces of positive finite measure need not agree on the full space.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2104-05

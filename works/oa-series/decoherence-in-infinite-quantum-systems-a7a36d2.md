@@ -226,7 +226,7 @@ Complex test values have no ordinary supremum. Even with the modulus, OA 058Q pr
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 40: "Any cross norm β induces a norm β\* on X\_1\* ⊙ X\_2\* by β\*(φ) = sup{⟨x, φ⟩ : x ∈ X\_1 ⊙ X\_2, β(x) ≤ 1}" (1.41), without absolute value.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2120-12
 

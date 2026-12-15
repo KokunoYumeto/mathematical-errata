@@ -162,7 +162,7 @@ The pointwise convergence and separable range tests are those of the given seque
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): Appendix B, PDF p. 8, proof of B.2.5(c): "Λh is measurable, so we only have to show that h is almost separably-valued … h\_n(t) → h(t)", for the f\_n and f of the statement.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2065-12
 
@@ -258,7 +258,7 @@ For \(F=G=I\) on a two-dimensional space, \(X=Y\) a proper line containing both 
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): Appendix F, PDF pp. 5–6: "We now show that F(q)\|\_X ∈ 𝒢ℬ(B, B\_2) for all q ∈ Q", then "an open V ⊂ ℬ(X, Y) s.t. F(q\_0) ∈ V".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2097-05
 
@@ -322,7 +322,7 @@ Take \(p=2\), counting measure on two points, scalar domain and Euclidean two-di
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): Appendix F, PDF p. 8, (F.5): "‖fx‖\_p ≤ ε^{-1} Σ\_{k=1}^{n} ‖Λ\_k fx‖\_p ≤ ε^{-1}‖f‖\_{L^p\_weak}".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2097-09
 
@@ -386,7 +386,7 @@ The orbit takes values in \(B_2\), whereas the class being proved is for maps \(
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): Appendix F, PDF p. 4, proof of F.1.3(c): "Now Hx = lim\_n H\_n x a.e. hence Hx ∈ L\_strong, for any x ∈ B". (The text layer of this PDF is unreadable; the page image is the reading.)
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2065-03
 

@@ -130,6 +130,6 @@ Lemma 4.1 concerns the sets \(Q_\alpha\) and compact subsets of a parameter spac
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): Canadian J. Math. 8 (1956), p. 452, page image of the publisher's scan: "Thus the result follows from Lemma 4.1."
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2026-01

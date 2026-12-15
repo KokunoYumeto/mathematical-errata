@@ -4,39 +4,7 @@ Siegfried Graf
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
-
-## OA7-C6-2078-09
-
-**Documented** · level of the containment
-
-§I Corollary 1, p. 96, mathematical line 63 and plain 60–61.
-
-*Version*  
-Fourth Winter School 1976, DML-CZ mathematical extraction at #page=4 compared with plain OCR. Observations on indexed readings, no print attribution. · 1976, Abstracta, 4th Winter School on Abstract Analysis, pp. 95–108
-
-**Reading or claim**
-
-~~~~text
-The ideal is written as a member of \(\mathcal U\) rather than a subfamily.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\mathcal M\subseteq\mathcal U\), retaining the ideal condition in the power set and \(X\notin\mathcal M\).
-~~~~
-
-**Evidence**
-
-~~~~text
-An ideal of sets consists of elements of the field. Even the trivial ideal contains the empty set as an element and need not itself be a subset of the underlying space.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2078-09
+2 documented · 2 rejected
 
 ## OA7-C6-2078-10
 
@@ -102,14 +70,50 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2078-11
 
+## OA7-C6-2078-09
+
+**Rejected** · level of the containment
+
+§I Corollary 1, p. 96, mathematical line 63 and plain 60–61.
+
+*Version*  
+Fourth Winter School 1976, DML-CZ mathematical extraction at #page=4 compared with plain OCR. Observations on indexed readings, no print attribution. · 1976, Abstracta, 4th Winter School on Abstract Analysis, pp. 95–108
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
+
+**Reading or claim**
+
+~~~~text
+The ideal is written as a member of \(\mathcal U\) rather than a subfamily.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(\mathcal M\subseteq\mathcal U\), retaining the ideal condition in the power set and \(X\notin\mathcal M\).
+~~~~
+
+**Evidence**
+
+~~~~text
+Not an error: the page image shows the ideal as a subfamily, \(\mathcal M\subset\mathfrak A\); the membership sign came from the electronic reading of the scan.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): the page shows p. 96, Corollary 1 (DML-CZ scan): "𝓜 ⊂ 𝔄 an ideal in 𝔓(X)": the ideal is a subfamily, as it should be.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2078-09
+
 ## OA7-C6-2078-08
 
-**Documented** · argument of pointwise comparison
+**Rejected** · argument of pointwise comparison
 
 §I remark following Theorem 2, p. 96, mathematical line 59 and plain 55–56.
 
 *Version*  
 Fourth Winter School 1976, DML-CZ mathematical extraction at #page=4 compared with plain OCR. Observations on indexed readings, no print attribution. · 1976, Abstracta, 4th Winter School on Abstract Analysis, pp. 95–108
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -126,10 +130,10 @@ The pointwise domination in question is \(\varphi(A)\subseteq\psi(A)\) for each 
 **Evidence**
 
 ~~~~text
-The common domain is the Boolean algebra \(\mathcal U\), whose members \(A\) are the inputs. The plain version starts the comparison at \(\varphi(A)\).
+Not an error: the page image shows \(\varphi(A)\subset\psi(A)\) for all \(A\in\mathfrak A\), with the bound variable used; \(\varphi(\mathfrak A)\) came from the electronic reading of the scan.
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): the page shows p. 96 (DML-CZ scan): "there is no lifting ψ with φ(A) ⊂ ψ(A) ∀A ∈ 𝔄": the comparison is at A, not at 𝔄; the reading φ(𝔄) came from the electronic reading.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2078-08

@@ -98,7 +98,7 @@ The test set for the squared probability identity is the arbitrary Borel set jus
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 (Anthropic Claude Opus 5.5 at effort max): The draft of 20 March 2026 that the run read is no longer online. The author's current file (23 April 2026), Proposition 7.19, still prints "For any A ∈ ℬ, we have P(X ∈ B)P(X ∈ B) = P(X ∈ B)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2038-07
 

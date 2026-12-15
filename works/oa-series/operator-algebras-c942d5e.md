@@ -4,7 +4,7 @@ Karl-Hermann Neeb
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-14 documented · 2 editorial
+13 documented · 2 editorial
 
 ## OA7-C6-2132-01
 
@@ -69,38 +69,6 @@ The second verb has no subject. The object intended is the theorem to be quoted.
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-25
-
-## OA7-C6-2132-02
-
-**Documented** · choice of the closed set and lost closure bar
-
-Exercise A.6 hint p. 81, M5794–5797 compared with P5466.
-
-*Version*  
-K.-H. Neeb, Operator Algebras, 8 February 2017, FAU author PDF. P denotes plain text and M denotes the mathematical reading. · 2017
-
-**Reading or claim**
-
-~~~~text
-M specifies \(A=\overline Y\cap O\), where \(O=\bigcup_i O_i\). P omits the bar.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Put \(A=\overline Y\). Then \(O_i\cap A\subseteq\overline{O_i\cap Y}\subseteq Y\), by openness and the compact closures. Thus \(O\cap A=Y\).
-~~~~
-
-**Evidence**
-
-~~~~text
-For \(Y=(0,1)\) and the cover by intervals with compact closures in \(Y\), both readings return \(Y\), which is not closed in the ambient real line.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2132-02
 
 ## OA7-C6-2132-24
 
@@ -258,7 +226,7 @@ A rank-one operator on the scalar Hilbert space has only one nonzero singular va
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 85: "X\_n = Σ\_{j=1}^{n} c\_j P\_{v\_j,w\_j}, where c\_j = 1/(‖v\_j‖·‖w\_j‖) if P\_{v\_j,w\_j} ≠ 0. Then ‖X‖ ≤ 1 follows from Exercise A.8"; p. 86: "A = Σ\_{n=1}^{∞} λ\_n P\_{v\_n}, where (v\_n)\_{n∈ℕ} is an orthonormal system".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2123-06
 
@@ -322,7 +290,7 @@ For the identity scalar functional, testing at 1 forces the representing scalar 
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 86: "f(X) = ⟨X, Y\*⟩ = tr(XY\*) holds for all X ∈ B\_2(H)" and "f(P\_{v,w}) = ⟨v, a\_w⟩".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2123-08
 
@@ -386,7 +354,7 @@ With \(B=P_{e_2,e_1}\), \(A=P_{e_1,e_2}\), the product \(AB\) has trace one. Rep
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 87: "Let B = Σ\_{i,j∈J} b\_{i,j} P\_{e\_j,e\_i} be a finite sum", then "\| tr(AB)\| ≤ Σ\_{i,j} \|b\_{i,j} tr(AP\_{e\_i,e\_j})\|".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2123-10
 
@@ -418,7 +386,7 @@ In dimension one take \(A=iI=P_{i,1}\) as defined in A.21(v). Then \(\langle Ae,
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): pp. 84–86: "P\_{x,y}(z) = ⟨y, z⟩x"; Proposition A.22 defines "tr A := Σ\_{j∈J} ⟨Ae\_j, e\_j⟩"; (iv) states "tr A = Σ ⟨w\_n, v\_n⟩" and its proof ends "tr A = … = Σ ⟨v\_j, w\_j⟩".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2123-03
 

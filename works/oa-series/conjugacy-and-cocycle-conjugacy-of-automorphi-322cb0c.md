@@ -34,7 +34,7 @@ The arrows go from \(A\) to \(A^{\prime}\) and from \(A^{\prime}\) to \(A^{\prim
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 97: "the composition of (A, A′, Φ) and (A′, A″, Φ′) is (A′, A″, Φ′ ∘ Φ)" and "a good parametrization in the sense of Definition 2.3".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-12
 
@@ -66,7 +66,7 @@ The objects before and after refer to the same category. The three headings refe
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 96: "then (X, f) is a good parametrization of 𝒞 in the sense of \[14, Def. 2.1\]" and "Two good parametrizations … of 𝒞 are said to be equivalent", where 𝒟 is meant; "𝒞\_Ξ̂, 𝒞\_Ξ, and 𝒞\_Γ … defined in Sections 2.6, 2.4, and 2.8", while 𝒞\_Ξ̂ is §2.4 and 𝒞\_Ξ is §2.6.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2099-09
 

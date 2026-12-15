@@ -34,7 +34,7 @@ A length-one interval \([-1/2,1/2]\) allows the two endpoints at distance 1, whi
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 116: "Choose n so that 1/(n+1) &lt; ε … Then x\_k, x\_l ∈ C\_{a↾n}, so d(x\_k, x\_l) ≤ 1/(n+1) &lt; ε", while (ii) gives diam(C\_s) ≤ 1/n; the continuity step reads "d(f(a), y) ≤ 1/(m+1) &lt; 1/m by (i)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2014-07
 
@@ -98,7 +98,7 @@ Use the real line with a dense list of rationals. Along a branch choose centres 
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): Lemma 11.1 (printed p. 116 of the notes of 13 September 2024): condition (iv) reads "If s ⊆ t then center(C\_t) ⊆ C\_s", and the construction then says that (ii) and (iv) hold.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2014-05
 

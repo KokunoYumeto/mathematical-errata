@@ -98,6 +98,6 @@ For identical nonzero measures and \(G\) the whole space, \(M=1\) on the support
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): 472E, p. 24: the statement bounds λ{x : x ∈ Z, M(x) ≥ t}, the proof treats H\_t = {x : x ∈ Z ∩ G, M(x) &gt; t} and ends "as claimed".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2094-03

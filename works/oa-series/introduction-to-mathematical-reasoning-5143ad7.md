@@ -98,7 +98,7 @@ The remainder may be zero or need fewer digits, as for \(b^k\) and \(b^k+1\) wit
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 53: Theorem 16.19 names the bijection ρ\_b; its proof starts from 1 ("Clearly 1 is in the image of a unique sequence") and writes "r = ρ\_k(n\_0, …, n\_{k−1})".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-13
 
@@ -194,7 +194,7 @@ The units digit is necessary to distinguish 320 and 321. The numerical example i
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 53: "a sequence of digits d\_k … d\_1" before n = Σ\_{j=0}^{k} d\_j 10^j, and "that is the sequence if digits d\_2 = 3, d\_1 = 2, d\_0 = 1 qwe mean the number".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-09
 
@@ -322,7 +322,7 @@ Even replacing \(f(n)\) by \(x^i\) leaves a missing term one. At \(x=1/2\) the i
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 56, proof of Theorem 17.13: "lim\_{n→∞} Σ\_{i=1}^{n} f(n) = lim\_{n→∞} (1 − x^{n+1})/(1 − x)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2021-17
 

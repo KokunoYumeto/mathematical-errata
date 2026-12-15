@@ -66,7 +66,7 @@ The measure is \(\nu\), whereas \(d(\zeta)\) was just defined in C.21. No second
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 106: "∫\_Z^⊕ H(ζ)d(ζ)"; Definition C.22: "the H(ζ) for a ν-measurable field"; p. 107: "then ζ ↦ a\_n forms a fundamental sequence".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2063-08
 
@@ -130,7 +130,7 @@ Even in dimension one this requires two orthogonal unit vectors within the span 
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 106, Lemma C.21(ii): "if d(ζ) &lt; ℵ\_0, the y\_0(ζ), y\_1(ζ), …, y\_{d(ζ)}(ζ) form an orthonormal system".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2063-07
 
@@ -162,6 +162,6 @@ With \(\zeta\) fixed the indicated function of \(\lambda\) is constant, so it ca
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 107, Proposition C.24: "x ∈ F is measurable, if the functions λ ↦ (x(ζ), x\_i(ζ)) are measurable".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2063-11

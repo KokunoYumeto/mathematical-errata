@@ -4,7 +4,7 @@ Rolando de Santiago and Brent Nelson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+3 documented · 1 rejected
 
 ## OA7-C6-2102-01
 
@@ -104,12 +104,14 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 ## OA7-C6-2102-02
 
-**Documented** · predual subscript
+**Rejected** · predual subscript
 
 Transition from Theorem 3.3.4 to Theorem 3.3.5 p. 41, indexed line 2127 compared with 2106, 2146.
 
 *Version*  
 GOALS W\*-minicourse, author-hosted indexed text. No assertion as to typography in print. · author-hosted undated notes, course also listed for July 2024
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -126,10 +128,10 @@ Use \(M_*\) for the quotient and \(M\) for its dual.
 **Evidence**
 
 ~~~~text
-Theorem 3.3.4 and the next proof both identify the quotient with \(M_*\). For \(M=B(\ell^2)\) the trace class is separable by finite-rank approximation, whereas the diagonal projections already give an uncountable norm-separated subset of \(M\).
+Not an error: the page image shows that the transition identifies the predual \(M_*\), with its subscript, with \(L^1(B(\mathcal H))/M_\perp\), and \(M\) with the dual of that quotient. The subscript was lost in the electronic reading.
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): the page shows p. 43: "We will use the previous theorem to identify M\_\* with L¹(B(ℋ))/M\_⊥ and establish (L¹(B(ℋ))/M\_⊥)^\* ≅ M." The predual M\_\*, not M, is identified with the quotient; the electronic reading had dropped the subscript.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2102-02

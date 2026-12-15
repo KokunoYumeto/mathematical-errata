@@ -21,4 +21,4 @@ Math. Nachr. 296(10) (2023), 4738-4755; arXiv:2205.11312v1
 Printed assertion f(t) in D_P need not hold for arbitrary f in K[X]; required membership is f(t) in f(D_P)D_P = f(D)D_P since t in T subset D_P, which yields the same contradiction and leaves Proposition 3.6(d) (p. 7) unaffected.
 ~~~~
 
-[Source](../../SOURCES.md#src-04cf9e11f5e794) · ERR-20 · [Original passage or record](https://arxiv.org/abs/2205.11312v1)
+[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-20 · [Original passage or record](https://arxiv.org/abs/2205.11312v1)

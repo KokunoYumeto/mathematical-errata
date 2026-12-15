@@ -162,7 +162,7 @@ For \(x=1,\ y=i\), the sum is \(-i\) whereas \(z=i\). The earlier average with i
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 18, proof of Lemma 3.3: "z = (1/4) Σ\_{j=1}^{n} Σ\_{k=0}^{3} i^k (x\_j + i^k y\_j)^\*(x\_j + i^k y\_j)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2139-06
 
@@ -194,7 +194,7 @@ The representation acts on the completed quotient. Its vector \(q_\phi(y)\) need
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 19: "ω\_y(T) = &lt;Tq\_φ(y), q\_φ(y)&gt;", then "lim\_i ω\_{q\_φ(y)} ∘ π\_φ(x − x\_i)", "ω\_{q\_φ(y)} ∘ π\_φ is normal" and "{ω\_y : y ∈ n\_φ}".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2139-07
 
@@ -226,7 +226,7 @@ For an arbitrary earlier weight, \(\mathfrak n_\tau\) need not lie in \(\mathfra
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 20: "(Jπ\_τ(a)J)q\_φ(x) = q\_τ((ax\*)\*) = q\_τ(xa\*) = π′\_τ(a\*)q\_φ(x)" and "π\_τ(a)π′\_τ(b)q\_τ(x) = q\_τ(axb) = π′\_τ(b)π\_τ(a)q\_φ(x)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2139-09
 

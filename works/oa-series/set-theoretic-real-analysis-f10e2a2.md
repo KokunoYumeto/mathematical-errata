@@ -4,7 +4,7 @@ Krzysztof Ciesielski
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+1 documented
 
 ## OA7-C6-2042-03
 
@@ -37,35 +37,3 @@ For a non-Lebesgue-measurable \(N\subseteq[0,1]\), the set \(\{0\}\times N\) is 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2042-03
-
-## OA7-C6-2042-02
-
-**Documented** · dummy variable switch
-
-Theorem 2.1 p. 146, indexed line 48.
-
-*Version*  
-Indexed WVU author reprint of Journal of Applied Analysis 3 (1997) · Journal of Applied Analysis 3 (1997), 143–190
-
-**Reading or claim**
-
-~~~~text
-The second repeated integral ends in \(dx\), but the reduced integral is written with \(dy\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep \(dx\) in the reduced integral, or explicitly rename the dummy variable.
-~~~~
-
-**Evidence**
-
-~~~~text
-The inner integral over \(y\) leaves the variable \(x\). The remaining integrand is identically one, so the value is unaffected.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2042-02

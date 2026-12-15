@@ -4,7 +4,7 @@ Bruce K. Driver
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-10 documented
+9 documented · 1 rejected
 
 ## OA7-C6-2118-07
 
@@ -130,7 +130,7 @@ The preceding inequality is for the projective norm, and only a nonzero scalar h
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 73, proof of Proposition 6.24: "‖A‖\_p ≤ \|λ\| ‖λ^{-1}A‖ ⟹ \|λ\|^{-1}‖A‖\_p ≤ ‖λ^{-1}A‖", the norms on the right without the subscript p.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-09
 
@@ -165,38 +165,6 @@ The delta at (0,1) for two scalar factors is nonzero there but has weight zero.
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-10
-
-## OA7-C6-2118-11
-
-**Documented** · type of quotient value
-
-Remark 6.25, line 6222.
-
-*Version*  
-Lecture notes, 22 February 2013. Indexed text only. No inference about uninspected print glyphs. · Lecture notes, 22 February 2013
-
-**Reading or claim**
-
-~~~~text
-The image of the delta at x is written as x itself.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read its image as the elementary tensor of the components under (6.10).
-~~~~
-
-**Evidence**
-
-~~~~text
-The argument x is a tuple in the Cartesian product.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-11
 
 ## OA7-C6-2118-13
 
@@ -290,7 +258,7 @@ G acts on tuples, whereas h belongs to the free vector space. The factorized val
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 71, proof of Theorem 6.15: "one easily checks that G(h) = 0 where h is as in Eq. (6.9)", with G and not its extension Ĝ, and "G̃π(δ\_x) → ⊗(x) for all x ∈ X\_1 × ⋯ × X\_n".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-02
 
@@ -325,3 +293,37 @@ The previous sentence gives [31].
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-03
+
+## OA7-C6-2118-11
+
+**Rejected** · type of quotient value
+
+Remark 6.25, line 6222.
+
+*Version*  
+Lecture notes, 22 February 2013. Indexed text only. No inference about uninspected print glyphs. · Lecture notes, 22 February 2013
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
+
+**Reading or claim**
+
+~~~~text
+The image of the delta at x is written as x itself.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read its image as the elementary tensor of the components under (6.10).
+~~~~
+
+**Evidence**
+
+~~~~text
+Not an error: the page image shows "(here \(\pi(\delta_{\mathbf x})\cong\otimes(\mathbf x)\))", the elementary tensor of the components, as in (6.10). The \(\otimes\) was lost in the electronic reading.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): the page shows p. 73, Remark 6.25: "(here π(δ\_x) ≅ ⊗(x))". The image of the delta at x is written as the elementary tensor ⊗(x), not as x; the ⊗ was lost in the electronic reading.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2118-11

@@ -4,7 +4,7 @@ Joseph Diestel, Jan H. Fourie and Johan Swart
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-6 documented
+5 documented
 
 ## OA7-C6-2112-04
 
@@ -37,38 +37,6 @@ If \(X=0\), then \(S_X=\varnothing\), while the elementary dual tensor and the p
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2112-04
-
-## OA7-C6-2124-01
-
-**Documented** · choice of the approximation errors
-
-Proposition 1.1.4, p. 10, lines 646–657.
-
-*Version*  
-J. Diestel, J. H. Fourie and J. Swart, The Metric Theory of Tensor Products (2008), indexed AMS preview. Exponents are restored in the natural geometric reading of the flattened text. · 2008
-
-**Reading or claim**
-
-~~~~text
-The initial allowance \(\varepsilon 2^{-n-2}\) does not by itself imply the displayed bound for the first block with its extra error, or the subsequent bound for the two errors in a difference.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Choose the approximants with errors below \(\varepsilon 2^{-n-3}\) from the start. Density permits this stronger choice. The initial sum is then below \(\varepsilon/8\) plus the target norm and the next bounds follow.
-~~~~
-
-**Evidence**
-
-~~~~text
-On the scalar product space take \(u=0,\ \varepsilon=1,\ u_1=1/10,\ u_2=-1/20\), with all later terms zero. The stated allowances hold, but \(1/10+1/16>1/8\) and \(3/20>1/16+1/32\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2124-01
 
 ## OA7-C6-2115-10
 

@@ -98,7 +98,7 @@ The complex case is explicit on p. 3. For a single atom and \(f=i\), the propose
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): arXiv:0903.2038v2, p. 4: "because ϱ(f)(ω) ≤ ess sup\_{ω∈Ω} \|f(ω)\| for every f ∈ L^∞(Ω)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-05
 
@@ -258,6 +258,6 @@ The target need not be the scalar field.
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 4: "‖φ‖ denotes the least constant c such that \|φ(u, v)\| ≤ c‖u‖ ‖v‖ holds for all u ∈ E and v ∈ F", for φ with values in G.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2093-15

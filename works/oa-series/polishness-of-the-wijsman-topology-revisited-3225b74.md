@@ -4,7 +4,7 @@ László Zsilinszky
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+2 documented
 
 ## OA7-C6-1990-02
 
@@ -69,35 +69,3 @@ Page 1 requires the response to equal the tactic value. The latter is \(U_i^n\).
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-1990-03
-
-## OA7-C6-1990-04
-
-**Documented** · index or inclusion slip in both consulted text versions
-
-p. 2, proof of Theorem 2, displayed inclusion following the definition of the closed set of witnesses
-
-*Version*  
-Polishness of the Wijsman topology revisited, UNCG author manuscript, 1998, indexed page text · 1998 · Proceedings of the American Mathematical Society 126(12), 3763–3765 · DOI 10.1090/S0002-9939-98-04526-2
-
-**Reading or claim**
-
-~~~~text
-The display ends with \(M(B_{n+1})^c=M(\widetilde D_n)^c\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(M(B_{n+1})^c\subseteq M(B_n)^c=M(\widetilde D_n)^c\), which follows from the preceding nesting argument. The positive lower margin and both theorem conclusions are preserved.
-~~~~
-
-**Evidence**
-
-~~~~text
-By the response definition \(B_n=\widetilde D_n\). A later challenge can add exclusions. On a pair of points at distance one, allow no lower bounds at first, then restrict to distance greater than \(1/2\) from one point. The second reply excludes that point while the first excluded no point.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-1990-04

@@ -4,39 +4,7 @@ Arthur Bartels, Christopher L. Douglas and André Henriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
-
-## OA7-C6-2131-08
-
-**Documented** · cross terms in the modular conjugation reading
-
-Example 2.9 p. 295, M226–230 versus P240–248.
-
-*Version*  
-A. Bartels, C. L. Douglas and A. Henriques, Quantum Topology 5 (2014). P denotes the EMS journal PDF text with nt=1 and M the alternate mathematical index for the same EMS document. Extraction comparisons do not assert errors in the typeset copy. · 2014
-
-**Reading or claim**
-
-~~~~text
-M gives only the fixed positive diagonal tensors, while P retains two variables in the adjoint formula.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep \(J(\xi\otimes\bar\eta)=\eta\otimes\bar\xi\), and specialize to equal vectors for the positive case.
-~~~~
-
-**Evidence**
-
-~~~~text
-For the matrix unit \(E_{12}\) on \(\mathbb C^2\), conjugation gives \(E_{21}\). The fixed diagonal formula is correct but omits this action on an arbitrary simple tensor.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2131-08
+1 documented
 
 ## OA7-C6-2131-07
 

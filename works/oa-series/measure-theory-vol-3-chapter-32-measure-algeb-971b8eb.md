@@ -4,39 +4,7 @@ D. H. Fremlin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
-
-## OA7-C6-2103-03
-
-**Documented** · quotient symbols and measure decorations in the mathematical text
-
-322D proof pp. 6–7, plain lines 343–346, 360–365, 409–416 and mathematical lines 282–284, 293–297, 316–327.
-
-*Version*  
-D. H. Fremlin, indexed Essex Chapter 32. Compared the plain text with the mathematical text of https://www1.essex.ac.uk/maths/people/fremlin/chap32.pdf#page=35. The observations address these readings, without an inference about the printed glyphs. · 2002, chapter version 21 July 2011
-
-**Reading or claim**
-
-~~~~text
-The three quotient signs collapse to stars or bullets. The kernel comparison in line 293 uses the original measure on both sides, and several bars for the algebra measures become tildes.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Keep distinct original, completed and locally determined quotient signs, in that order. In the kernel of the third quotient on original sets use the complete locally determined measure. Its zero sets include the original null sets. Use the corresponding algebra measures on quotient classes.
-~~~~
-
-**Evidence**
-
-~~~~text
-For the one-point infinite-mass example the original full set gives a nonzero original class and a zero class for the complete locally determined version. Line 327 appears to give one and the same class as both nonzero and zero.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2103-03
+3 documented
 
 ## OA7-C6-2103-04
 
@@ -98,7 +66,7 @@ The chosen element is an original finite element whose π-image belongs to the a
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): 322D(b)(i), p. 7: "As c is arbitrary, φ\[𝔄^f\] = 𝔄^f\_2", for the map called π throughout the paragraph.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2103-02
 

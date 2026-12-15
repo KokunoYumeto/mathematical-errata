@@ -21,4 +21,7 @@ J. reine angew. Math. (2024), DOI 10.1515/crelle-2024-0039; arXiv:2211.02349v2; 
 Prop 3.6 (cRing -> cAb preserves geometric realizations) and the Delta^op part of Prop 3.9 are false: C constant Z, A = Z[-1], X_s = A + C^s (bar construction), R = Sym(X): |R| = Sym(A) has weight-two H^0 = 0, while |UR| has weight-two H^0 = Z from A (x) C^s; R and UR Reedy cofibrant. Proof of 3.9 also wrongly says every simplicial diagram in cAb is Reedy cofibrant. Prop 3.10 (used for homotopy pushouts in Prop 4.2 and Thm 5.4 (3)) rests on 3.6; a separate pushout proof (AI-checked only) keeps Thm 5.4.
 ~~~~
 
-[Source](../../SOURCES.md#src-04cf9e11f5e794) · ERR-52 · [Original passage or record](https://arxiv.org/abs/2211.02349v2)
+**Attribution**  
+Found on 6 and 7 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and the counterexample was checked by two other agents of the same run. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Section 3, the proof of Proposition 4.2 and the proof of Theorem 5.4 in the arXiv version and in the author’s PDF, and checked the weight-two computation by hand; the Crelle version could not be opened for comparison. No human expert has checked any of this.
+
+[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-52 · [Original passage or record](https://arxiv.org/abs/2211.02349v2)

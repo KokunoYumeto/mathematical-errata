@@ -18,20 +18,23 @@ Bliedtner and Loeb, 2000, indexed transcriptions of journal PDF. No inference ab
 **Reading or claim**
 
 ~~~~text
-The newly defined value uses \(Z_h\) followed by \(Z_{h\sigma}\). The displayed bound gives only one comparison before the invocation of (ii).
+The displayed bound gives only one comparison before the invocation of (ii).
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Define \(Z_{h\sigma}=Z_{(h\wedge1)\sigma}\). Use both bounds \(\min(c,1)(h\wedge1)\le(ch)\wedge1\le\max(c,1)(h\wedge1)\), antitonicity on bounded densities and invariance under positive rescaling.
+Use both bounds \(\min(c,1)(h\wedge1)\le(ch)\wedge1\le\max(c,1)(h\wedge1)\), antitonicity on bounded densities and invariance under positive rescaling.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The input is \(h\sigma\), and \((ch)\wedge1\) is generally not a scalar multiple of \(h\wedge1\). Take \(h\) equal to \(1/4\) and \(1\) on two positive atoms and \(c=2\).
+\((ch)\wedge1\) is generally not a scalar multiple of \(h\wedge1\). Take \(h\) equal to \(1/4\) and \(1\) on two positive atoms and \(c=2\).
 ~~~~
+
+**Scope**  
+Restated on 15 December 2026: the finding also said that the newly defined value uses Z\_h followed by Z\_{hσ}; that reading rests on the placement of subscripts in a flattened text layer and is withdrawn until it is checked against the printed page.
 
 **Attribution**  
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.

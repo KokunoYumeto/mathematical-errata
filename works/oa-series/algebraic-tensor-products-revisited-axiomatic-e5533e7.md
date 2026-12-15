@@ -34,7 +34,7 @@ For two multiples \(e,2e\) expanded in the singleton generator \(\{e\}\), no sin
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 7: "F = Σ\_{i=1}^{n} (Σ\_{j=1}^{m} β\_j e\_{i,j} ⊗ Σ\_{k=1}^{ℓ} γ\_k d\_{i,k}) = Σ\_{i,j,k}^{n,m,ℓ} β\_j γ\_k (e\_{i,j} ⊗ d\_{i,k})".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2110-07
 
@@ -66,7 +66,7 @@ For a two-by-two family with \((1,1)\) selected, the supposed remaining set cont
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 7: "I′ = {j, k = 1 to m, ℓ : j ≠ j′, k ≠ k′}".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2110-10
 
@@ -98,7 +98,7 @@ For \(m=2,\ell=1\), position \((2,1)\) is not an entry of a one-row matrix.
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 7: "Π\_{j,k} ∈ 𝒵 is the ℓ×m matrix whose entry at position j, k is 1", for j ≤ m and k ≤ ℓ.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2110-08
 
@@ -290,7 +290,7 @@ For scalar multiplication the values at \((1,1)\) and \((1,0)\) are distinct.
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): arXiv:2101.06515v2, p. 12: "Moreover, since Φ̃(e\_{(x\_i, y\_i)}) = φ(x, y), then".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2110-03
 

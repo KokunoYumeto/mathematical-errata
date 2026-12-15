@@ -4,7 +4,7 @@ Raymond A. Ryan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-14 documented
+13 documented
 
 ## OA7-C7-2215-02
 
@@ -261,38 +261,6 @@ Let \(Q:\ell^1_2\to\mathbb C\) be first-coordinate projection, take the second s
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2124-08
-
-## OA7-C6-2124-07
-
-**Documented** · identity letter and the support
-
-Proposition 2.8 p. 21, lines 1195–1203.
-
-*Version*  
-R. A. Ryan, Introduction to Tensor Products of Banach Spaces (2002), indexed DjVu text. These notes concern the electronic reading and its implicit conventions only. · 2002 · Springer Monographs in Mathematics · DOI 10.1007/978-1-4471-3903-4
-
-**Reading or claim**
-
-~~~~text
-The indexing letter is repeated for the identity, which is then written with a different letter. A countable support can also be finite or empty.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Write \(I_Y\) consistently for the identity on the second space. Enumerate a finite support just once and use zero pairs to extend the resulting series if needed.
-~~~~
-
-**Evidence**
-
-~~~~text
-In the zero tensor case the zero lift has empty support. A singleton support cannot be enumerated injectively over all positive integers.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2124-07
 
 ## OA7-C7-2215-01
 

@@ -66,7 +66,7 @@ With indices starting at zero the mixture of probabilities has total mass two. W
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 25: "Q(W ∈ D) := Σ\_{n∈ℕ} 2^{−n} μ(D ∩ 𝒲\_n)/μ(𝒲\_n)"; p. 28: "ℰ\_0 := {𝒲}, ℰ\_{n+1} := (⋃\_{D∈ℰ\_n} {D ∖ D\_n, D ∩ D\_n}) ∖ {∅}, n ∈ ℕ", with S = {D\_n \| n ∈ ℕ}.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-07
 
@@ -130,7 +130,7 @@ A set of measures cannot in general be evaluated by a measure on the original sp
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 17, Definition 2.2.10: after "the smallest σ-algebra ℬ", the display reads "ℬ\_{ℳ(𝒲)} := σ({ev\_B^{-1}((r, ∞)) \| B ∈ ℬ, r ∈ ℝ\_{≥0}})".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-02
 

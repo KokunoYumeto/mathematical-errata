@@ -226,7 +226,7 @@ The displayed expression denotes a nonnegative scalar. The condition is that thi
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 508: "This condition and sum does not depend on the orthonormal basis and is denoted by ‖A‖²\_HS".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2135-01
 
@@ -290,7 +290,7 @@ On the two-point counting space \(A=E_{12}\) has \(a_{21}=1\) and all other entr
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 508: "a\_ij := (Ae\_i, e\_j)"; p. 509: "E\_ij(x) := (x, e\_j)e\_i"; p. 510: "K = Σ a\_ij K\_ij with a\_ij the matrix of A as above".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2135-04
 
@@ -306,22 +306,25 @@ V. Guillemin and S. Sternberg, Semi-classical analysis, 13 January 2010 MIT copy
 **Reading or claim**
 
 ~~~~text
-The expanded first integral without a bar on \(e_j(y)\) does not give the projection coefficient. The domains change from \(M\) to \(V\) and \(Y\), and the differential changes from the specified measure.
+The domains change from \(M\) to \(V\) and \(Y\), and the differential changes from the specified measure.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Both integrals should be over \(M\) against \(dm(y)\), with integrand \(e_i(x)\overline{e_j(y)}\psi(y)\) in agreement with the kernel at M22052.
+Both integrals should be over \(M\) against \(dm(y)\).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-On a point of mass one, choose basis function \(e_1=i\) and input 1. The projection is identity while the unbarred product gives \(-1\).
+The space is \(\mathfrak H=L_2(M,dm)\) with \(e_{ij}\in L_2(M\times M)\), but the two displayed integrals are over \(V\) and \(Y\) against \(dy\).
 ~~~~
 
+**Scope**  
+Restated after a page check on 15 December 2026: the finding also said that the bar on e\_j(y) was missing; the page image shows the bar, so that part was a reading artefact and is withdrawn.
+
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): the page shows p. 509: "(E\_ij ψ)(x) = (ψ, e\_j)e\_i(x) = ∫\_V ψ(y) e\_j(y)-bar e\_i(x) dy = ∫\_Y K\_ij(x, y)ψ(y) dy", in the space ℌ = L\_2(M, dm). The bar on e\_j(y) is printed; the domains V and Y and the differential dy are as the finding says.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2135-03

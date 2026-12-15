@@ -31,6 +31,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Differential graded algebras with divided powers and homotopy Lie algebras](differential-graded-algebras-with-divided-pow-16f8090.md) | Antoine Caradot and Zongzhu Lin | [1](differential-graded-algebras-with-divided-pow-16f8090.md) |
 | [Effective Congruences for Mock Theta Functions](effective-congruences-for-mock-theta-function-1052557.md) | N. Andersen, H. Friedlander, J. Fuller, H. Goodson | [1](effective-congruences-for-mock-theta-function-1052557.md) |
 | [Embedding theorem · Part I](embedding-theorem-part-i-90d0f81.md) | J. Adamek, V. Koubek, J. Reiterman | [1](embedding-theorem-part-i-90d0f81.md) |
+| [Endomorphisms of power series fields and residue fields of Fargues-Fontaine curves](endomorphisms-of-power-series-fields-and-resi-50018a7.md) | K. S. Kedlaya, M. Temkin | [1](endomorphisms-of-power-series-fields-and-resi-50018a7.md) |
 | [Esnault and Kerz · 2408.13910v5](esnault-and-kerz-2408-13910v5-d68e6d0.md) | Esnault and Kerz | [1](esnault-and-kerz-2408-13910v5-d68e6d0.md) |
 | [Exodromy](exodromy-b3ee499.md) | C. Barwick, S. Glasman, P. Haine | [1](exodromy-b3ee499.md) |
 | [Farey maps and graph diameters](farey-maps-and-graph-diameters-3f9ad99.md) | M. Stanier | [1](farey-maps-and-graph-diameters-3f9ad99.md) |
@@ -43,6 +44,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Integral Closure of Ideals, Rings, and Modules](integral-closure-of-ideals-rings-and-modules-6aaf6cd.md) | I. Swanson, C. Huneke | [1](integral-closure-of-ideals-rings-and-modules-6aaf6cd.md) |
 | [Irreducibility and Deterministic r-th Root Finding over Finite Fields](irreducibility-and-deterministic-r-th-root-fi-36b7d51.md) | V. Bhargava, G. Ivanyos, R. Mittal, N. Saxena | [1](irreducibility-and-deterministic-r-th-root-fi-36b7d51.md) |
 | [Isogenies of certain abelian varieties over finite fields with p-ranks zero](isogenies-of-certain-abelian-varieties-over-f-71908a4.md) | S. Thakur | [1](isogenies-of-certain-abelian-varieties-over-f-71908a4.md) |
+| [Linked spaces and exit paths](linked-spaces-and-exit-paths-e300b1b.md) | O. Tetik | [1](linked-spaces-and-exit-paths-e300b1b.md) |
 | [Localizations of integer-valued polynomials and of their Picard group](localizations-of-integer-valued-polynomials-a-c314ef0.md) | D. Spirito | [1](localizations-of-integer-valued-polynomials-a-c314ef0.md) |
 | [Maps with finitely many critical points into high dimensional manifolds](maps-with-finitely-many-critical-points-into-0eb30b5.md) | L. Funar | [1](maps-with-finitely-many-critical-points-into-0eb30b5.md) |
 | [Maximally complete fields](maximally-complete-fields-7edbd20.md) | B. Poonen | [1](maximally-complete-fields-7edbd20.md) |
@@ -50,15 +52,18 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Model Theory of Valued Fields](model-theory-of-valued-fields-73480f5.md) | D. Marker | [1](model-theory-of-valued-fields-73480f5.md) |
 | [Modules over Dedekind rings and valuation rings](modules-over-dedekind-rings-and-valuation-rin-4d79ea0.md) | Irving Kaplansky | [1](modules-over-dedekind-rings-and-valuation-rin-4d79ea0.md) |
 | [Multi-centered dilatations, congruent isomorphisms and Rost double deformation space](multi-centered-dilatations-congruent-isomorph-683063f.md) | A. Mayeux | [1](multi-centered-dilatations-congruent-isomorph-683063f.md) |
+| [Nonarchimedean geometry of Witt vectors](nonarchimedean-geometry-of-witt-vectors-b021c65.md) | K. S. Kedlaya | [1](nonarchimedean-geometry-of-witt-vectors-b021c65.md) |
 | [Nonarchimedean integral geometry](nonarchimedean-integral-geometry-8a42a72.md) | P. Bürgisser, A. Kulkarni and A. Lerario | [1](nonarchimedean-integral-geometry-8a42a72.md) |
 | [Notes on Mitsui's Prime Number Theorem with Siegel zeros](notes-on-mitsui-s-prime-number-theorem-with-s-f0677c1.md) | W. Kai | [1](notes-on-mitsui-s-prime-number-theorem-with-s-f0677c1.md) |
 | [Notes on unique continuation properties for Partial Differential Equations – Introduction to the stability estimates for inverse problems](notes-on-unique-continuation-properties-for-p-06170b7.md) | Vessella, Sergio | [1](notes-on-unique-continuation-properties-for-p-06170b7.md) |
 | [On a relation between Deninger's foliated dynamical systems and Connes-Consani's adelic spaces](on-a-relation-between-deninger-s-foliated-dyn-c0afecb.md) | M. Morishita | [1](on-a-relation-between-deninger-s-foliated-dyn-c0afecb.md) |
 | [On existence questions for the functional equations $f^8+g^8+h^8=1$ and $f^6+g^6+h^6=1$](on-existence-questions-for-the-functional-equ-93fac2c.md) | Xiao-Min Li, Hong-Xun Yi, Risto Korhonen | [1](on-existence-questions-for-the-functional-equ-93fac2c.md) |
 | [On logarithmic derivatives](on-logarithmic-derivatives-0dbe750.md) | Shuen Yuan | [1](on-logarithmic-derivatives-0dbe750.md) |
+| [On p-adic modularity of abelian threefolds with imaginary multiplication and rational p-isogeny](on-p-adic-modularity-of-abelian-threefolds-wi-73d4271.md) | T. Berger, K. Klosin | [1](on-p-adic-modularity-of-abelian-threefolds-wi-73d4271.md) |
 | [On p-adic modularity of abelian threefolds with imaginary multiplication and rational p-isogeny](on-p-adic-modularity-of-abelian-threefolds-wi-8fe3376.md) | Tobias Berger and Krzysztof Klosin | [1](on-p-adic-modularity-of-abelian-threefolds-wi-8fe3376.md) |
 | [On the Matlis Reflexive Modules](on-the-matlis-reflexive-modules-d40929e.md) | B. Sadeqi | [1](on-the-matlis-reflexive-modules-d40929e.md) |
 | [On the Matlis Reflexive Modules](on-the-matlis-reflexive-modules-a2e8fc9.md) | Behruz Sadeqi | [4](on-the-matlis-reflexive-modules-a2e8fc9.md) |
+| [On the algebraicity of generalized power series](on-the-algebraicity-of-generalized-power-seri-f69e816.md) | K. S. Kedlaya | [1](on-the-algebraicity-of-generalized-power-seri-f69e816.md) |
 | [On the divisibility of odd perfect numbers, quasiperfect numbers and amicable numbers by a high power of a prime](on-the-divisibility-of-odd-perfect-numbers-qu-979f625.md) | T. Yamada | [1](on-the-divisibility-of-odd-perfect-numbers-qu-979f625.md) |
 | [Operator-Valued Kirchberg Theory](operator-valued-kirchberg-theory-31ee01c.md) | J. Liang, S. Rezvani | [1](operator-valued-kirchberg-theory-31ee01c.md) |
 | [Orientability of metric manifolds and metric spaces with curvature bounds](orientability-of-metric-manifolds-and-metric-13abe62.md) | Nicola Cavallucci, Denis Marti, Andrea Mondino and Raquel Perales | [1](orientability-of-metric-manifolds-and-metric-13abe62.md) |
@@ -81,6 +86,8 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [The Vojta conjecture implies Galois rigidity in dynamical families](the-vojta-conjecture-implies-galois-rigidity-bef257e.md) | W. Hindes | [1](the-vojta-conjecture-implies-galois-rigidity-bef257e.md) |
 | [The effective Chebotarev density theorem and modular forms modulo 𝔪](the-effective-chebotarev-density-theorem-and-9864831.md) | S. Lichtenstein | [1](the-effective-chebotarev-density-theorem-and-9864831.md) |
 | [The local index formula in noncommutative geometry](the-local-index-formula-in-noncommutative-geo-7df97a8.md) | A. Connes &amp; H. Moscovici | [1](the-local-index-formula-in-noncommutative-geo-7df97a8.md) |
+| [Topological transcendence degree](topological-transcendence-degree-79b62cd.md) | M. Temkin | [1](topological-transcendence-degree-79b62cd.md) |
+| [Torification of diagonalizable group actions on toroidal schemes](torification-of-diagonalizable-group-actions-76a77a3.md) | D. Abramovich, M. Temkin | [1](torification-of-diagonalizable-group-actions-76a77a3.md) |
 | [Trace ideals · manuscript](trace-ideals-manuscript-7dac3d7.md) | Alexander Grothendieck | [3](trace-ideals-manuscript-7dac3d7.md) |
 | [Treelike structures arising from continua and convergence groups](treelike-structures-arising-from-continua-and-e7c88e8.md) | B. H. Bowditch | [1](treelike-structures-arising-from-continua-and-e7c88e8.md) |
 | [Two sieve arguments](two-sieve-arguments-9056483.md) | B. Dahan | [1](two-sieve-arguments-9056483.md) |

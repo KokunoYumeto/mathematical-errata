@@ -4,7 +4,7 @@ Tim Eden Traynor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-11 documented · 1 editorial
+10 documented · 1 editorial
 
 ## OA7-C6-2077-05
 
@@ -293,38 +293,6 @@ An enumeration may list a larger element before a smaller one. In the empty chai
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2077-02
-
-## OA7-C6-2076-01
-
-**Documented** · legibility of a negation in the supplied scan
-
-p. 267, second line of the set notation. Compare publisher indexed formula with #page=2, line 39.
-
-*Version*  
-T. Traynor, An elementary proof of the lifting theorem, Pacific J. Math. 53 (1974). Supplied publisher scan checked directly. · 1974, Pacific Journal of Mathematics 53, pp. 267–272 · Pacific Journal of Mathematics 53, 267–272 · Pacific J. Math. 53(1), 267–272
-
-**Reading or claim**
-
-~~~~text
-The second membership sign in the difference formula resembles ordinary membership at normal resolution. At high magnification only fragments of the oblique mark are visible.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read \(A\setminus B=\{s\in A:s\notin B\}\) as printed in the indexed formula. The observation concerns the quality of the supplied image and does not allege a typesetting error.
-~~~~
-
-**Evidence**
-
-~~~~text
-The positive reading gives intersection and would imply \(S\setminus S=S\) on a nonempty space. This contradicts the very next complement convention.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2076-01
 
 ## OA7-C6-2076-12
 

@@ -21,4 +21,7 @@ Compositio Math. 154 (2018), 850-882; arXiv:1510.01357v3
 The proof reduces the corollary to: s fixed by infinitely many phi_v with s-bar algebraic implies s algebraic. False: E: y^2 = x^3 - x over Q(i), e = (a^* + i)/(2i) for a(x,y) = (-x, iy) has e-bar = 0, is fixed at all places above p = 1 mod 4, and is not in the image of Q(i). The step s - t in Fil^1 End needs s - t to vanish on Fil^1 too. Density 1/2, so no counterexample to the corollary (beta > 3/4); the corollary and Theorem 5.3.1 are left unproved. No repair claimed.
 ~~~~
 
-[Source](../../SOURCES.md#src-04cf9e11f5e794) · ERR-47 · [Original passage or record](https://arxiv.org/abs/1510.01357v3)
+**Attribution**  
+Found on 14 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode); a second agent of that run reconstructed the example after reading the first one’s note. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Section 5.2, Lemma 2.1.3, Definition 2.3.1 and Section 5.3 in arXiv:1510.01357v3 and checked the example by hand; the version in Compositio was not compared. No human expert has checked it.
+
+[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-47 · [Original passage or record](https://arxiv.org/abs/1510.01357v3)

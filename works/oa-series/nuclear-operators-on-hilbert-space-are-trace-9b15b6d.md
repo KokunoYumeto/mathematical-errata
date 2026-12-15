@@ -98,7 +98,7 @@ The square root \(S\) is already defined on \(H\) and is an operator. The basis 
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): slide 8: "where S is the Hilbert-Schmidt and W a bounded operator on H" and "If T ∈ B\_1(h), and (e\_n) is a basis for H".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2129-07
 

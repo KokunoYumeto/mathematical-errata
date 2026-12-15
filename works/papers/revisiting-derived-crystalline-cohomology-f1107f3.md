@@ -21,4 +21,7 @@ Bull. Soc. Math. France 152 (2024), 659-784; arXiv:2107.02921v2
 Lemma 3.55 asserts a functorial section (I/I^2)[1] -> L_{(A/I)/A} of the truncation for every pair; false even non-functorially: A = Z/8, I = (4): L_{B/A} = [B --2--> B] (degrees 2, 1) and every map F_2[1] -> L induces 0 on H_1. Tag 08RA gives only H^0 = 0, H^{-1} = I/I^2 (the canonical map L -> (I/I^2)[1]). Corollary 3.58 stands (L 1-truncated on Pair^st; invert the canonical map).
 ~~~~
 
-[Source](../../SOURCES.md#src-04cf9e11f5e794) · ERR-50 · [Original passage or record](https://arxiv.org/abs/2107.02921v2)
+**Attribution**  
+Found on 13 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and a second agent of that run reviewed it. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Lemmas 3.55 and 3.57, Remark 3.56 and Corollary 3.58 in arXiv:2107.02921v2, the version accepted by the journal, together with Stacks Project Tag 08RA, and checked the example by hand. No human expert has checked it.
+
+[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-50 · [Original passage or record](https://arxiv.org/abs/2107.02921v2)

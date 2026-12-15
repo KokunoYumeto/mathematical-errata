@@ -34,7 +34,7 @@ Definition 3.1.1 uses \(B(X\times Y)\) for the scalar bilinear forms.
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 43: "represent the same element of B(X,Y)^\*"; p. 44, Remark 3.1.7: "B\_{x\*,y\*} ∈ B(X,Y) is defined by B\_{x\*,y\*}(x, y) = x\*(x)y\*(y), ."
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-08
 
@@ -130,7 +130,7 @@ For \(T:X\to Y^*\) evaluation requires a vector of \(Y\). Even on scalars with \
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 51, proof of Corollary 4.1.11: "If T ∈ L\_b(X, Y′) then B(x, y) = ⟨x, T(x)⟩ defines an element of ℬ(X, Y)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2125-02
 
@@ -226,7 +226,7 @@ This leaves the second entry \(y\) in evaluation at \((x,y)\) unbound.
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 42, Definition 3.1.2: "For x ∈ X and x ∈ Y we define x ⊗ y".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-07
 
@@ -354,7 +354,7 @@ The parenthesis for the inverse argument already closes before the elementary te
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 51: "‖(Ψ^{-1}A)(x, y)‖ = ‖Ψ(Ψ^{-1}A)(x ⊗ y))‖".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-15
 
@@ -386,7 +386,7 @@ Only indices up to \(n-1\) occur in the dependence relation for \(y_n\).
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 43: "If y\_n = Σ\_{j=1}^{n−1} λ\_j y\_j with λ\_1, … λ\_n ∈ ℂ".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-09
 
@@ -418,7 +418,7 @@ The selected functional is denoted by \(z^*\) in the preceding evaluation.
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 44: "Since this holds true for all z ∈ Z^\*", after the functional z^\*.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-10
 
@@ -642,7 +642,7 @@ The operator takes inputs from \(X\), whereas \(y\in Y\).
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 50, Remark 4.1.7: "x ∈ X define T\_B(x) : Y → ℂ by T\_B(y) = B(x, y)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2114-14
 

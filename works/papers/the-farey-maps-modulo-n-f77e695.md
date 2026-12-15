@@ -21,4 +21,4 @@ Acta Math. Univ. Comenianae 89(1) (2020), 39-52; arXiv:1803.08851
 Two minor convention/expository slips noted in Hexagon 2612.00009v3 Remark 5.5: displayed determinant condition for modular group writes +-1 instead of +1, and p. 43 states Gamma_1(n) is normal in Gamma when XUX^{-1} has lower-left entry -1 for n>2. Index calculations and primitive-vector construction do not depend on that normality assertion.
 ~~~~
 
-[Source](../../SOURCES.md#src-04cf9e11f5e794) · ERR-23 · [Original passage or record](https://arxiv.org/abs/1803.08851)
+[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-23 · [Original passage or record](https://arxiv.org/abs/1803.08851)

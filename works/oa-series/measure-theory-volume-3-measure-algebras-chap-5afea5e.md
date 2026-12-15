@@ -66,7 +66,7 @@ The expression is a set depending on a particular class. The notation in (d) has
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): 341G(i), p. 5: "H\_km(a)△G\_a is negligible", then the display "H̃\_km = φ\_m G\_a = θ\_m a = θ\_n a" (φ and θ underlined), with H̃\_km written without its argument.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2074-03
 

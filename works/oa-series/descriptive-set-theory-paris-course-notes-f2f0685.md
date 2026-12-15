@@ -66,7 +66,7 @@ Definition 3.27 already requires nesting for every index. A check of only two ch
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 70, Definition 3.28(a): "for every s ∈ ℕ^{&lt;ℕ} and every i ∈ {0, 1} we have closure(F\_{si}) ⊆ F\_s".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-44
 
@@ -130,7 +130,7 @@ The index \(i\) is free here. An arbitrary other ball can miss the member chosen
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 37, Lemma 1.113: "for every k = 1, …, n we have B(x\_i, 2ε\_i) ⊆ U\_{i\_k}".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-28
 
@@ -290,7 +290,7 @@ The product topology requires \(V\) to contain a neighbourhood of \(y\). Taking 
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 42, Proposition 1.133: "we find neighborhoods U of x and V of Y such that U × V ⊆ W".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-31
 
@@ -322,7 +322,7 @@ This only repeats the assumption at \(x\), whereas the sentence and the proof re
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 5, Proposition 1.7(v): "such that V is a neighbourhood of every y ∈ W (∀y ∈ W, V ∈ 𝒱\_x)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-26
 
@@ -386,7 +386,7 @@ The proposition denotes this topology by \(\tau\) and introduces no second topol
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 25, proof of Proposition 1.74: "Since ⋃\_{i∈I} f\_{i\*}τ\_i generates τ\_∞".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-09
 
@@ -674,7 +674,7 @@ The choice must associate the set with the stated accuracy, but \(q\) has not be
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 55: "if for every ε ∈ ℚ^{&gt;0} we fix a finite set F\_q which is ε-dense, then ⋃\_{q∈ℚ^{&gt;0}} F\_q is a countable dense subset".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-36
 
@@ -706,7 +706,7 @@ The displayed word \(s\) has no coordinates named \(x_i\).
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 63: "tuples of the form s = (s\_0, …, s\_{n−1}) where x\_i ∈ {0, 1} for all i ∈ {0, …, n − 1}".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-38
 
@@ -770,7 +770,7 @@ Even for \(K=\{0\},F=\{1\}\), arbitrary \(x=1\) would give zero despite disjoint
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 41, Proposition 1.126: "for all k ∈ K and f ∈ F, we have d(x, f) ⩾ ε".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-18
 
@@ -866,7 +866,7 @@ The construction there assigns closed sets to words under the first letter only.
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 67: the closed sets of the scheme are F\_s, but the map is defined by "{f(x)} = ⋂\_{n∈ℕ} closure of U\_{x↾n}" and the choice rule asks "y ∈ U\_{x\_0…x\_n}".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-20
 
@@ -994,7 +994,7 @@ The two sets given by a bit in position five form a clopen cover with \(n=2\) an
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 75, Lemma 4.6: "each U\_i is a reunion of cylinder sets of length N. So if we pick for each s ∈ 2^n some s̃ ∈ N\_s and define a function f\_N ∈ D\_N by f\_N(x) = f(x↾N with a tilde)".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-07
 
@@ -1026,7 +1026,7 @@ For \(\varepsilon=1\), a singleton image at \(0.22\) is covered by the open ball
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 74: the cover (f\_0^{-1}(B(y, ε/5)))\_{y∈Y} "admits a finite subcover (f\_0^{-1}(B(y\_i, ε/4)))\_{i=1}^{n}", and then C\_i = f\_0^{-1}(B^≤(y\_i, ε/5)).
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-14
 
@@ -1154,7 +1154,7 @@ The map \(f\) just defined agrees near every \(x\in K_n\) with the continuous fu
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 76: "The continuity of X follows from the fact that K\_n is contained in the interior of K\_{n+1}".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-04
 
@@ -1250,7 +1250,7 @@ For \(X=\mathbb R\), \(K_n=[-n,n]\) and \(Y=\{3\}\), the constant zero map into 
 ~~~~
 
 **Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. Checked on 15 December 2026 against an image of the printed page (Anthropic Claude Opus 5.5 at effort max): p. 76, Proposition 4.8: "π\_n : C(X, K\_{n+1}) → C(K\_n, Y) be the restriction maps".
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2023-01
 

@@ -4,39 +4,7 @@ Mario Hellmich
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
-
-## OA7-C6-2120-21
-
-**Documented** · adjoint inside the first argument of the state test
-
-§3 p. 7, Proposition 3.1, condition (3.1), indexed lines 624–641.
-
-*Version*  
-Mario Hellmich, Quantum Dynamical Semigroups and Decoherence, 2011. Compared the publisher HTML with the indexed article at https://www.researchgate.net/publication/258379702\_Quantum\_Dynamical\_Semigroups\_and\_Decoherence . Formula (3.1) is absent from the extracted publisher HTML and is assessed only as rendered in the second text. · 2011
-
-**Reading or claim**
-
-~~~~text
-The displayed sufficient condition uses \(T(x^*)T(x)\) for a family of normal contractions without assuming adjoint preservation. Even when the resulting comparison is real, it need not imply the pointwise orbit condition.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read \(T(x)^*T(x)\) for the square estimate, as in (1.42) of the 2009 thesis, or require adjoint preservation. Restrict that argument to the pointwise conclusion unless a separate uniform argument applies. The thesis comparison below shows why.
-~~~~
-
-**Evidence**
-
-~~~~text
-On \(\ell^\infty(\mathbb N)\) let \(T_n(a)=i a_n e_1\), \(n\ge2\), with \(e_1\) the first coordinate vector. These normal contractions satisfy \(T_n(a^*)T_n(a)=-|a_n|^2 e_1\), so the displayed inequality holds for the faithful normal state of weights \(2^{-j}\). But the predual orbit of the first evaluation consists of \(i\delta_n\). No subnet along the sequence converges weakly in \(\ell^1\), as the coordinate tests force limit zero and the constant-one test gives \(i\). Adding zero and the identity even gives a semigroup.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2120-21
+2 documented
 
 ## OA7-C6-2120-22
 
