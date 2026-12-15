@@ -37,7 +37,7 @@ The actual page image repeats the word cofibrant; the following theorem requires
 What still holds: The surrounding model-category statements and their proof mechanisms remain valid; no global theorem is refuted.
 
 **Attribution**  
-Both read the exact primary paragraphs and actual retained page images. Only these local wording and typing repairs are established; no independent first derivation, human review, global invalidation or priority claim. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Both read the exact primary paragraphs and actual retained page images. Only these local wording and typing repairs are established; no independent first derivation, human review, global invalidation or priority claim. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-GJ-II173
 
@@ -72,6 +72,6 @@ The same paragraph first specifies \(g_i:RQX\to RQY\) as extensions of \(j_Yf_i:
 What still holds: The surrounding model-category statements and their proof mechanisms remain valid; no global theorem is refuted.
 
 **Attribution**  
-Both read the exact primary paragraphs and actual retained page images. Only these local wording and typing repairs are established; no independent first derivation, human review, global invalidation or priority claim. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Both read the exact primary paragraphs and actual retained page images. Only these local wording and typing repairs are established; no independent first derivation, human review, global invalidation or priority claim. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-GJ-II175

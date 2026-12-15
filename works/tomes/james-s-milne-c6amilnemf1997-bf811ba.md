@@ -4,7 +4,77 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-10 documented
+14 documented
+
+## T3A-err-milne-order-ideal-coefficient
+
+**Documented** · false equivalence for a nonmaximal order; wrong coefficient order
+
+p.116, Proposition12.3(c) and its parenthetical local description
+
+*Version*  
+Modular Functions and Modular Forms, version1.10 (1997), MF110.pdf
+
+**Reading or claim**
+
+~~~~text
+For an order \(R\subset K\), projectivity and multiplier ring \(R\) are said equivalent to \(\mathfrak a=x\mathcal O_K\) for an idele \(x\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Under the intended nonzero fractional-lattice hypothesis, the locally principal condition is \(\widehat{\mathfrak a}=u\widehat R\) for \(u\in\mathbb A_{K,f}^\times\); use the order \(R\), rather than its maximal overorder, throughout the local description. The local projectivity equivalence is explained in the appendix.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(K=\mathbb Q(i)\), \(R=\mathbb Z+2\mathbb Zi\), and \(\mathfrak a=\mathcal O_K=\mathbb Z[i]\). Condition(c) holds with \(x=1\), but the multiplier ring of \(\mathfrak a\) is \(\mathcal O_K\ne R\), contradicting(b).
+~~~~
+
+**Scope**  
+What still holds: The maximal-order specialization used for the two CM models is unchanged. The cited Shimura proof was not opened, so no claim about its wording or correctness is made.
+
+**Attribution**  
+No human expert review or whole-source review. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-7e282997e10b2a) · err:milne-order-ideal-coefficient
+
+## T3B-E10-err-milne-order-ideal-coefficient
+
+**Documented** · false equivalence for a nonmaximal order; wrong coefficient order
+
+p.116, Proposition12.3(c) and its parenthetical local description
+
+*Version*  
+Modular Functions and Modular Forms, version1.10 (1997), MF110.pdf
+
+**Reading or claim**
+
+~~~~text
+For an order \(R\subset K\), projectivity and multiplier ring \(R\) are said equivalent to \(\mathfrak a=x\mathcal O_K\) for an idele \(x\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Under the intended nonzero fractional-lattice hypothesis, the locally principal condition is \(\widehat{\mathfrak a}=u\widehat R\) for \(u\in\mathbb A_{K,f}^\times\); use the order \(R\), rather than its maximal overorder, throughout the local description. The local projectivity equivalence is explained in the appendix.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(K=\mathbb Q(i)\), \(R=\mathbb Z+2\mathbb Zi\), and \(\mathfrak a=\mathcal O_K=\mathbb Z[i]\). Condition(c) holds with \(x=1\), but the multiplier ring of \(\mathfrak a\) is \(\mathcal O_K\ne R\), contradicting(b).
+~~~~
+
+**Scope**  
+Recorded in checkpoint 10 of the run; not in its later checkpoint (records), and the records do not say why
+
+**Attribution**  
+No human expert review or whole-source review. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-d82047445c3827) · err:milne-order-ideal-coefficient
 
 ## T3A-err-milne-classgroup-field-symbol
 
@@ -75,6 +145,76 @@ Recorded in checkpoint 10 of the run; not in its later checkpoint (records), and
 No human expert review or whole-source review. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-d82047445c3827) · err:milne-classgroup-field-symbol
+
+## T3A-err-milne-j-integral-base
+
+**Documented** · base-field subscript error; false literal stronger conclusion
+
+p.119, Corollary12.15
+
+*Version*  
+Modular Functions and Modular Forms, version1.10 (1997), MF110.pdf
+
+**Reading or claim**
+
+~~~~text
+For an elliptic curve over a number field \(k\) with CM, the displayed conclusion is \(j(E)\in\mathcal O_K\), with capital \(K\) the CM field.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Replace the conclusion by \(j(E)\in\mathcal O_k\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The argument proves integrality in the field of definition \(k\). A CM field with class number greater than one has \([K(j(E)):K]=h_K>1\) by Ghate Theorem6.3, so its CM j-invariant is not even in \(K\). The example \(K=\mathbb Q(\sqrt{-5})\) has class number two, as the printed ideal-norm calculation shows.
+~~~~
+
+**Scope**  
+What still holds: The integrality theorem remains true over the correct field of definition. No full potential-good-reduction or CM-theorem proof review is claimed for this finding.
+
+**Attribution**  
+No human expert review or whole-source review. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-7e282997e10b2a) · err:milne-j-integral-base
+
+## T3B-E10-err-milne-j-integral-base
+
+**Documented** · base-field subscript error; false literal stronger conclusion
+
+p.119, Corollary12.15
+
+*Version*  
+Modular Functions and Modular Forms, version1.10 (1997), MF110.pdf
+
+**Reading or claim**
+
+~~~~text
+For an elliptic curve over a number field \(k\) with CM, the displayed conclusion is \(j(E)\in\mathcal O_K\), with capital \(K\) the CM field.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Replace the conclusion by \(j(E)\in\mathcal O_k\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The argument proves integrality in the field of definition \(k\). A CM field with class number greater than one has \([K(j(E)):K]=h_K>1\) by Ghate Theorem6.3, so its CM j-invariant is not even in \(K\). The example \(K=\mathbb Q(\sqrt{-5})\) has class number two, as the printed ideal-norm calculation shows.
+~~~~
+
+**Scope**  
+Recorded in checkpoint 10 of the run; not in its later checkpoint (records), and the records do not say why
+
+**Attribution**  
+No human expert review or whole-source review. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-d82047445c3827) · err:milne-j-integral-base
 
 ## T3A-err-milne-tate-module-symbol
 

@@ -4,7 +4,7 @@ Michael Temkin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+5 documented
 
 ## RES-SL14
 
@@ -40,6 +40,76 @@ Used in the resolution argument · cor:c3-d06-thin
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · SL14
+
+## RES-TLG1
+
+**Documented** · gap in a proof
+
+Lemma~5.7.4, p.~39, proof after the display defining the logarithmic derivative of a polynomial unit.
+
+*Version*  
+arXiv:1410.3079v2, 18 September 2015
+
+**Reading or claim**
+
+~~~~text
+For the Gauss field \(K(t)\) the proof writes a nonzero integral element as \(a t^\ell u/v\) with \(a\in K^\times\), integral exponent vector and ordinary polynomials \(u,v\) of Gauss norm one.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use Laurent polynomials of norm one by dividing numerator and denominator separately by a monomial of maximal norm, including its coefficient. The finite logarithmic derivative formula applies to signed exponents and proves the same assertion.
+~~~~
+
+**Evidence**
+
+~~~~text
+Over trivially valued \(\mathbf Q\) with \(|t|=2\), only nonzero constants among ordinary polynomials have norm one, while \((1+t)^{-1}\) is integral and is not a monomial. With \(|x|=|y|=1/2\), a similar obstruction applies to \(x+y\), since both norm-one polynomials would have nonzero constant term and hence zero orders along \(x,y\). The monomial factor would then be constant.
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c8-log-tests
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TLG1
+
+## RES-TLG2
+
+**Documented** · gap in a proof
+
+Lemma~5.7.6, p.~40, final inference from orthonormality.
+
+*Version*  
+arXiv:1410.3079v2, 18 September 2015
+
+**Reading or claim**
+
+~~~~text
+The estimate for the differential in an orthonormal basis is applied directly to individual monomials in each coefficient.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Among counterexamples with tied term norms minimize the number of terms and then the degree. If \(\alpha_i-\beta_i\) is a residue unit, \(t_i\partial_{t_i}-\beta_i\) preserves the upper norm bound, kills the \(\beta\)-term and retains the full \(\alpha\)-term. Drop smaller terms for a contradiction. Otherwise in positive residue characteristic \(p\), remove the common residue monomial, then use the approximate \(p\)-th roots in the proof. Mixed coefficients are divisible by \(p\), so the shorter polynomial is a counterexample of no more terms and smaller degree.
+~~~~
+
+**Evidence**
+
+~~~~text
+The coefficient of \(dt_i/t_i\) is the whole sum \(\sum_\ell\ell_i a_\ell t^\ell\). In the absence of the Gauss property under proof the norm of a sum need not dominate the individual norms.
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c8-all-tests
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · TLG2
 
 ## RES-SL15
 

@@ -4,7 +4,42 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+4 documented
+
+## T3B-E10-C6-A-EWING-1979-NORMALIZATION
+
+**Documented** · gap in a proof
+
+Lemma 3.1 proof, pp. 58–59
+
+*Version*  
+Published 1979 version, Mathematische Zeitschrift 165, pp. 53–71; actual GDZ scans of pp. 57–60. Image hashes in the complete source notes.
+
+**Reading or claim**
+
+~~~~text
+The plane curve \(z_0^p-z_1^p+z_1^{p-q}z_2^q=0\), with \(jq\equiv-1\pmod p\), is used as a smooth surface with tangent multiplier \(\lambda^j\) at \([0,0,1]\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Take the smooth projective normalization. Its unique local branch has \(v=t^p\), \(u=t^{p-q}(t^{pq}-1)^{1/p}\); the action lifts as \(t\mapsto\lambda^j t\). Other fixed points have tangent multiplier \(\lambda\), and the points at infinity form a free orbit.
+~~~~
+
+**Evidence**
+
+~~~~text
+At \(p=5,j=2,q=2\), the affine equation \(u^5-v^5+v^3=0\) has both derivatives zero at the origin.
+~~~~
+
+**Scope**  
+Recorded in checkpoint 10 of the run; not in its later checkpoint (records), and the records do not say why
+
+**Attribution**  
+Two source-aware GPT-6 Astra (OpenAI), ChatGPT Pro mode readers at the exact scopes above; actual source images read. No human expert review, whole-paper review, independent discovery or global earlier-notice claim. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-d82047445c3827) · C6-A-EWING-1979-NORMALIZATION
 
 ## T3B-E10-C6-A-EWING-1979-ABSOLUTE-VALUE
 

@@ -13,7 +13,7 @@ Not stated separately in the record
 Appendix manuscript p.~15, archive leaf~351, footer~350, retained final parenthesis before the deleted concluding sentence; definition of \\(V'\_0\\) on p.~14, leaf~350. Edition printed p.~11, PDF leaf~12, same parenthesis and footnote~8. Compare the earlier author correction on manuscript p.~11, leaf~346, lower-left margin, reproduced in edition footnote~7, printed p.~8, PDF leaf~9.
 
 *Version*  
-Original archive PDF \\url{https://grothendieck.umontpellier.fr/157-3.pdf}, 356 leaves, and \\url{https://webusers.imj-prg.fr/~georges.maltsiniotis/groth/ps/Der-ChXIIapp-19-06-03.pdf}, version 20 June 2003, 14 leaves. Exact SHA-256 digests and read scopes are in \\texttt{PRIMARY\\\_SOURCE\\\_RECEIPTS.json}.
+Original archive PDF \\url{https://grothendieck.umontpellier.fr/157-3.pdf}, 356 leaves, and \\url{https://webusers.imj-prg.fr/~georges.maltsiniotis/groth/ps/Der-ChXIIapp-19-06-03.pdf}, version 20 June 2003, 14 leaves. Exact SHA-256 digests and read scopes are in \\texttt{PRIMARY\\\_SOURCE\\a record of the run}.
 
 **Reading or claim**
 
@@ -40,6 +40,6 @@ What still holds: The four-object category has sphere type, is simply connected,
 ~~~~
 
 **Attribution**  
-No statement-blind discovery, new human review, priority claim, or repair of the entire surrounding argument is asserted. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+No statement-blind discovery, new human review, priority claim, or repair of the entire surrounding argument is asserted. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-XII-001

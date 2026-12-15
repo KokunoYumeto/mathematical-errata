@@ -78,7 +78,7 @@ What still holds: The K\"unneth statement and the current odd-quotient consequen
 ~~~~
 
 **Attribution**  
-The original 1971 printing was not separately inspected. The later disposition links this existing evidence and is not another discovery or independent proof; a separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The original 1971 printing was not separately inspected. The later disposition links this existing evidence and is not another discovery or independent proof. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:sga-product-exact-sequence
 
@@ -116,6 +116,6 @@ What still holds: The K\"unneth proposition statement is unchanged. Proposition~
 ~~~~
 
 **Attribution**  
-The original 1971 printing was not separately inspected. The later disposition links this existing evidence and is not another discovery or independent proof; a separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The original 1971 printing was not separately inspected. The later disposition links this existing evidence and is not another discovery or independent proof. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:sga-product-projection

@@ -4,7 +4,7 @@ Kiran S. Kedlaya
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-10 documented
+16 documented
 
 ## RES-KWT1
 
@@ -41,6 +41,76 @@ Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT1
 
+## RES-KWT6
+
+**Documented** · false as stated
+
+Corollary 6.4, p. 28, proof, first sentence.
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+Every nonzero \(x\) of \(W^\dagger(\operatorname{Frac}\mathfrak o)\) is written \([y]z\) with \(0\ne y\in\mathfrak o\) and \(z\equiv1\bmod p\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For the stable nonzero elements needed in the forward implication take \(y=x_0\in\operatorname{Frac}(\mathfrak o)^\times\). Units have nonzero zeroth digit by reduction in the full Witt ring.
+~~~~
+
+**Evidence**
+
+~~~~text
+The element \(p\) has zero zeroth digit. The unit \([a^{-1}]\), with \(0<\alpha(a)<1\), has its zeroth digit outside \(\mathfrak o\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-witt-normal
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT6
+
+## RES-KWT7
+
+**Documented** · missing hypothesis
+
+Corollary 6.4, p. 28, second equivalence, compared with Definition 6.2.
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+Absence of Newton slopes, if it means only vanishing of multiplicities in the indicated finite interval, is used as the criterion for stable nonzero elements.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Require \(x_0\ne0\) as well as absence of slopes in \([-(\log p)^{-1},0)\), with KWT5 corrected. Then a tie or failure of strict dominance yields a segment in that interval.
+~~~~
+
+**Evidence**
+
+~~~~text
+The single term \(p\) has no finite segment of negative slope but is a nonunit and is not stable. A separate convention counting a vertical contribution could exclude this case.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-witt-normal
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT7
+
 ## RES-KWT5
 
 **Documented** · misprint
@@ -75,6 +145,76 @@ Used in the resolution argument · lem:c3-witt-normal
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT5
+
+## RES-KWT10
+
+**Documented** · missing hypothesis
+
+Hypothesis 5.1 and Definition 5.2, p. 24, special notation for the equation \\(p-\[u\]\\).
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+The norm bound on \(u\) alone need not place the special equation under the standing unit-digit condition at \(p=2\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Keep the unit condition explicitly at \(p=2\), or pass to completion for the norm formulas. In KWT3--4 both \(1-u\) and \(1-uz\) were inverted already.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(R=\mathbb F_2[X]^{\mathrm{perf}}\), \(u=X\), \(\alpha(X)=1/2\), one has \(2-[u]=[u]+2(1-[u])\). The digit at \(2^1\) is \(1-u\), a nonunit by evaluation at \(X=1\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c3-witt-norm
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT10
+
+## RES-KWT3
+
+**Documented** · false as stated
+
+Hypothesis 5.1, pp. 23--24, Definition 5.2 p. 24 and Remark 5.14, p. 27, first paragraph.
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+For a multiplicative norm the radius-zero kernel is identified with divisibility by \(\pi\) in \(W(R)\), with no completeness assumption.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The kernel equals \(W(R)\cap\pi W(\widehat R)\), by multiplicativity and completion. For \(p-[u]\) with \(u\ne0\) the condition \(u\widehat R\cap R=uR\) suffices for descent by successive digits. Complete valuation rings in the application satisfy it.
+~~~~
+
+**Evidence**
+
+~~~~text
+In \(\mathcal O_{\mathbb C_p^\flat}\) take \(u=p^\flat\), \(z^\sharp=1\) transcendental over \(\mathbb F_p(u)\), and \(b=(p-[uz])/(p-[u])\). Take the perfection of the polynomial algebra on \(u,uz\) and independent approximants to all digits of \(b\), inverting \(1-u,1-uz\). Then \(b\in W(\widehat R)\) yet \(b_0=z\notin R\). Thus \(p-[uz]\) is in the kernel but is not divisible by \(\pi=p-[u]\) in \(W(R)\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-witt-normal
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT3
 
 ## RES-KWT11
 
@@ -219,6 +359,41 @@ Author’s errata, with no separate reporter named for this item Review attribut
 **External comparison**  
 [Author’s errata](https://kskedlaya.org/papers/witt-errata.pdf#page=2) · Kedlaya gives componentwise convergence in Lemma 5.5. Compared with the archived 5 December 2015 copy. The live endpoint returned HTTP 406.
 
+## RES-KWT8
+
+**Documented** · gap in a proof
+
+Lemma 6.6(a), p. 29, proof, paragraph introducing the completed ring and its reduction.
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+The proposed Laurent generator of \(\kappa_S\) is the reduction of \(x[\bar x^{-1}]-1\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Choose the least \(q>0\) with \(p^{-q}=\alpha(b)\) for some \(b\). The endpoint segment ensures existence. Use \(p^q/[b]\) as Laurent generator. After division by one maximal term, the reduction has at least two surviving terms, hence is a nonunit.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(\alpha(a)=p^{-1}\), \(x=[a^2]+p^2\). The endpoint segment has height two. Writing \(T=p/[a]\), the proposed element reduces to \(T^2\) in \(\kappa_{\mathfrak o}[T,T^{-1}]\), which cannot generate \(T\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-witt-normal
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT8
+
 ## RES-KWT9
 
 **Documented** · misprint
@@ -288,6 +463,41 @@ Used in the resolution argument · thm:c3-disc-unique
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · KW5
+
+## RES-KWT4
+
+**Documented** · false as stated
+
+Remark 5.15, p. 27, first sentence, with Hypothesis 5.1 and Definition 5.2.
+
+*Version*  
+arXiv:1004.0466v5, 15 February 2012
+
+**Reading or claim**
+
+~~~~text
+Vanishing of \(H(\alpha,u,0)(p-[u^\prime])\) is taken to give association of the two primitive elements in \(W(R)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Association in \(W(\widehat R)\) suffices for equality of all the stated seminorms, by density and the isometric change of variable by a unit. The application to the complete valuation rings in \S6 is unaffected.
+~~~~
+
+**Evidence**
+
+~~~~text
+KWT3 uses \(u^\prime=uz\) of precisely the same norm as \(u\). Both primitive equations meet Hypothesis 5.1 at every prime. The required multiplier has zeroth digit \(z\notin R\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-witt-normal
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KWT4
 
 ## RES-KW4
 

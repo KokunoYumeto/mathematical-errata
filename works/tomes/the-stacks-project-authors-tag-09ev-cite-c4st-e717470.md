@@ -40,6 +40,6 @@ What still holds: The preceding degree/ramification argument and the tame lemma 
 ~~~~
 
 **Attribution**  
-The event is a source-aware local proof check with no theorem change or independent-proof claim; a separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The event is a source-aware local proof check with no theorem change or independent-proof claim. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:stacks-tame-unit

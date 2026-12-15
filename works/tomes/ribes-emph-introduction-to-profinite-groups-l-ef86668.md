@@ -37,6 +37,6 @@ Use \[\ker\varphi_{i_0}\subseteq\bigcap_{j=1}^t\ker\varphi_{i_j}.\] This contain
 What still holds: The current residual and compactness arguments retain characteristic residual kernels, finite-quotient extension closure, and common-refinement compatibility; none requires equality with a prescribed coarse kernel.
 
 **Attribution**  
-The disposition is a source-aware link, not a new independent proof; a separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The disposition is a source-aware link, not a new independent proof. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:ribes-dominating-kernel

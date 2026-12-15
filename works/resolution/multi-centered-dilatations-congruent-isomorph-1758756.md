@@ -4,7 +4,42 @@ Arnaud Mayeux
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-6 documented
+8 documented
+
+## RES-MAYX2
+
+**Documented** · false as stated
+
+Dilatations of modules, p.~1823, definition above Proposition~2.48.
+
+*Version*  
+Transformation Groups 31 (2026), 1801--1850, DOI 10.1007/s00031-024-09894-9
+
+**Reading or claim**
+
+~~~~text
+The underlying classes are written \(lm/a^\nu\), with \(l\in L^\nu\) and \(m\in M\), and are added by the usual fraction law.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Allow every numerator in the submodule \(L^\nu M\), that is, finite sums of products. Inside the localization these fractions are closed under addition and the dilatation algebra acts. Proposition~2.48 follows by applying its displayed identity to each summand.
+~~~~
+
+**Evidence**
+
+~~~~text
+Let \(A=k[x,y,z]\), \(a=x\), \(L=(x,y,z)\), and \(M=A^2\). The sum of \((y,0)/x\) and \((0,z)/x\) is not in \(M\). A single-product expression at denominator \(x^n\), \(n>0\), would require \(l\in L^n\) dividing both \(x^{n-1}y\) and \(x^{n-1}z\). Such a nonzero divisor of \(x^{n-1}\) cannot belong to \(L^n\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-chain-dilatation
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MAYX2
 
 ## RES-MAYX1
 
@@ -110,6 +145,41 @@ Used in the resolution argument · lem:c3-chain-dilatation
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · MAYX8
+
+## RES-MAYX3
+
+**Documented** · false as stated
+
+Proposition~2.49, p.~1824, displayed universal property.
+
+*Version*  
+Transformation Groups 31 (2026), 1801--1850, DOI 10.1007/s00031-024-09894-9
+
+**Reading or claim**
+
+~~~~text
+For \(F:M\to M^\prime\) with every \(a_i\) regular on \(M^\prime\), existence of an extension from the dilated module is characterized by \(L_iM^\prime=a_iM^\prime\) for all \(i\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Require \(F(L^\nu M)\subseteq a^\nu M^\prime\) for every finite multi-index \(\nu\). This is necessary by clearing denominators. It suffices because the localized map then lands in \(M^\prime\), which embeds in its localization. Restriction gives the unique extension. The printed condition suffices by iteration. The ring result, Proposition~2.29, is unaffected.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(A=M=M^\prime=\mathbf Z\), \(a=2\), \(L=A\), \(F=0\). The domain of the extension is \(\mathbf Z[1/2]\). The zero extension exists uniquely by cancellation of powers of two, although \(2\mathbf Z\ne\mathbf Z\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-chain-dilatation
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MAYX3
 
 ## RES-MAYX6
 

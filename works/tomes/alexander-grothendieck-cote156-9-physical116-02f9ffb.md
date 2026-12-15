@@ -30,7 +30,7 @@ If e0=0,omit that added coordinate and use P(I). If e0 is nonzero,retain it and 
 **Evidence**
 
 ~~~~text
-Take L={0,1},I={i},e_i=1,e=1,e0=0. Both subset inputs satisfy both displayed admissibility identities. The generated Boolean algebra has exactly2 elements; the augmented index set has2 indices and its powerset4 subsets. Empty and the singleton added coordinate both map to0,so the canonical join map is not injective. The added family also fails the preceding nonzero-member premise. Whole native116 confirms no visible nonzero-e0 qualifier. Workeran agent of the run complete symbolic controls agree; no program.
+Take L={0,1},I={i},e_i=1,e=1,e0=0. Both subset inputs satisfy both displayed admissibility identities. The generated Boolean algebra has exactly2 elements; the augmented index set has2 indices and its powerset4 subsets. Empty and the singleton added coordinate both map to0,so the canonical join map is not injective. The added family also fails the preceding nonzero-member premise. Whole native116 confirms no visible nonzero-e0 qualifier. Two agents of the run: complete symbolic controls agree; no program.
 ~~~~
 
 **Scope**  

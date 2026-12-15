@@ -168,7 +168,7 @@ For \(P=\mathbb P^1\setminus\{0,1,\infty\}\), unbased homotopy equivalences are 
 What still holds: The ordered three-punctured geometric curve has one projective class by the homogeneous map and its inverse. No general DNB theorem or standalone falsity of a dimension formula is inferred.
 
 **Attribution**  
-Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in CHECK\_EVENTS.tsv. Check events recorded: independent re-proof; targeted proof check; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in a record of the run. Check events recorded: independent re-proof; targeted proof check; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV-SF-C67-PERIPHERAL-MARKING
 
@@ -206,7 +206,7 @@ What still holds: The sphere remains the universal cover of the unpunctured proj
 ~~~~
 
 **Attribution**  
-Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in CHECK\_EVENTS.tsv. Check events recorded: independent re-proof; targeted proof check; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in a record of the run. Check events recorded: independent re-proof; targeted proof check; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV-SF-C67-PUNCTURED-UNIVERSAL-COVER
 
@@ -241,7 +241,7 @@ The Klein-four action has no common fixed point, but \(g_r=4r^2|dz|^2/(1+r^2|z|^
 What still holds: The invariant uniqueness statement and the two-fixed-point or reflection-circle alternatives survive. The trivial group has the full three-dimensional parameter space.
 
 **Attribution**  
-Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in CHECK\_EVENTS.tsv. Check events recorded: independent re-proof; targeted proof check; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in a record of the run. Check events recorded: independent re-proof; targeted proof check; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV-SF-C67-INVARIANT-METRIC
 
@@ -276,7 +276,7 @@ The reversed set difference is empty. The three-punctured sphere has actual comp
 What still holds: The source exceptional list stands with the corrected difference. The affine-line glyph is not diplomatically reconstructed; the precise established analytic inputs and their bounded readings are stated.
 
 **Attribution**  
-Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in CHECK\_EVENTS.tsv. Check events recorded: independent re-proof; targeted proof check; used and rechecked in this run; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in a record of the run. Check events recorded: independent re-proof; targeted proof check; used and rechecked in this run; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV-SF-C67-OPEN-COMPLEMENT-ORDER
 
@@ -311,7 +311,7 @@ The actual inclusion of stabilizers is \(A_3\hookrightarrow S_3\). A face has st
 What still holds: The normalizer extension, the preceding opposite-pair insertion and the established normalizer calculation stand. The source of the centralizer/normalizer method and its characteristic scope are retained.
 
 **Attribution**  
-Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in CHECK\_EVENTS.tsv. Check events recorded: independent re-proof; targeted proof check; used and rechecked in this run; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in a record of the run. Check events recorded: independent re-proof; targeted proof check; used and rechecked in this run; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV-SF-C67-OPPOSITE-FACE-SECTION
 
@@ -346,6 +346,6 @@ In characteristic five, the unpaired six-set is \(\mathbb P^1(\mathbb F_5)\), wi
 What still holds: The field scope is the explicitly proved quadratically closed characteristic different from two. The existing RF normalizer and reconstruction results retain their sources and proofs. No inferred characteristic-five exclusion is assigned to the original image.
 
 **Attribution**  
-Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in CHECK\_EVENTS.tsv. Check events recorded: independent re-proof; targeted proof check; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Full printed proof, fixed statement-only independent proof and subsequent author comparison at the displayed scope. Exact original-image and human-input reading boundaries are in a record of the run. Check events recorded: independent re-proof; targeted proof check; refuted, with the refined statement's id. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV-SF-C67-PAIRED-GROUPOID-SCOPE

@@ -1,0 +1,30 @@
+# On the Birch and Swinnerton-Dyer conjecture for CM elliptic curves over \\(\\mathbb Q\\)
+
+Yongxiong Li, Yu Liu, and Ye Tian
+
+[Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
+
+1 documented
+
+## S6-IE14
+
+**Documented** · remark: Local normalizations in Li–Liu–Tian
+
+pp. 2–4, 6–8
+
+*Version*  
+Preprint, arXiv:1605.01481v1, 5 May 2016; https://arxiv.org/abs/1605.01481v1
+
+**Reading or claim**
+
+~~~~text
+The version of CrLLT2016 considered here is arXiv:1605.01481v1. Its ordinary-prime BSD statement is stronger than a comparison of analytic leading factors, but the following corrections are needed in its printed local conventions and proof. \par\medskip\noindent{The unramified factor.} The definition on p.~2 allows conductor exponent \(n=0\) in \[ \tau(\chi,\psi)=p^{-n} \int_{v_p(t)=-n}\chi^{-1}(t)\psi(t)\,dt, \qquad \operatorname{vol}(\mathbb Z_p)=1, \] where \(\psi\) has conductor \(\mathbb Z_p\). For an unramified \(\chi\), its restriction to \(\mathbb Z_p^\times\) is trivial, as is \(\psi\). The displayed integral is therefore \(1-p^{-1}\), of valuation \(-1\). This contradicts Lemma~2.3 on p.~3: take \(E:y^2=x^3-x\), \(K=\mathbb Q(i)\), \(p=5\), \(\varphi_0=\varphi\), and identical periods. The curve has discriminant \(64\) and \(8\) points over \(\mathbb F_5\), so the good ordinary hypotheses hold, but the asserted valuation is \(v_5(4/5)=-1\). The standard unramified normalization needed here is \(\tau(\chi,\psi)=1\) for \(n=0\); the integral is retained for \(n\geq1\). \par\medskip\noindent{The character and the twist.} In the proof of Lemma~2.3 the Teichm\"uller character cannot have target \(\mu_w\subset K\) while satisfying \(\omega(a)\equiv a\pmod{\mathfrak p}\) for every local unit. For \(K=\mathbb Q(i)\), \(w=4\), \(p=13\), the residue of \(2\) has order \(12\), and \(2^4\equiv3\pmod {13}\). Use instead \[ \omega:\mathcal O_{K_{\mathfrak p}}^\times \longrightarrow\mu_{p-1}\subset K_{\mathfrak p}; \qquad \omega^{-(p-1)/w}\text{ takes values in }\mu_w. \] The larger root group need not lie in the global field. For the three displayed coefficient twists, put \(u=d^{1/w}\). The map from the original curve to the twist is \((x,y)\mapsto(u^2x,u^3y)\), and hence \[ \phi^*\frac{dx'}{2y'}=u^{-1}\frac{dx}{2y}, \qquad \Omega_{E'}=d^{-1/w}\Omega_E \] on compatible cycles. The printed positive exponent is reversed. For example, at \(p=5\) the minimal models \(y^2=x^3-25x\) and \(y^2=x^3-x\), with \(w=4\) and \(d=5^{-2}\), have discriminants \(64\cdot5^6\) and \(64\). Their differential factor is \(\sqrt5\), of valuation \(1/2\), whereas the printed factor has valuation \(-1/2\). These tests correct the displayed local statements; they do not by themselves complete the comparison for every ramified Hecke character. \par\medskip\noindent{The height inference.} Theorem~3.2, p.~6, is stated for an arbitrary elliptic curve, but its proof infers that a nonzero Heegner point has nonzero cyclotomic \(p\)-adic height. The complex Gross--Zagier formula gives the first assertion; the \(p\)-adic formula gives a derivative proportional to the \(p\)-adic height. It does not supply that height's nonvanishing. Thus the claimed equivalence of the two nonzero derivatives and the division by the \(p\)-adic regulator require a nondegeneracy input. This is a gap in the printed unrestricted proof, not a counterexample to its proposed equivalence. Restricting to the CM setting with the needed height nonvanishing is the route taken in CrLTYZ2025 (Theorem 8.2 and proof, pp. 18--19). The original proof of that additional height input is a separate source obligation. \par\medskip\noindent{Notation and factors.} In the regulators on p.~2 the index must be \([E(F):\sum_i\mathbb ZP_i]\), since the points form a basis over \(F\); the printed \(E(K)\) need not even contain them. The index includes torsion, as the source's normalization intends. In Lemma~2.3 the coefficients may be zero, so their stated membership is in \(K\), not \(K^\times\). The construction cited as Theorem~4.14 in the proof of Theorem~2.1, p.~3, is not a theorem numbered in this article. The later version identifies the intended locator as de Shalit's Chapter~II, Theorem~4.14 CrLTYZ2025 (Theorem 7.1, p. 14); this identification is based on that later attribution, not a direct reading of de Shalit's proof here. On p.~4 the cyclotomic Galois group is \(\Delta\times\Gamma\); its completed group algebra is \(\mathbb Z_p[[\Delta\times\Gamma]]\), not that group itself. In the proof of Theorem~3.3, p.~7, the comparison just used is Theorem~3.2, not Lemma~4.1. The displayed statement of Lemma~4.1 must include the unit \(u\) that it introduces, and the first character evaluation in its proof has denominator \(8\pi^2(\phi,\phi)\), consistently with the next evaluation and the statement, rather than \(8\pi(\phi,\phi)\). Finally, the converse argument on p.~8 must retain \(p\)-primary finiteness when passing between \(E/\mathbb Q\) and \(E/K\); full finiteness is the later conclusion, not the equivalent starting assumption. The three local counterexamples above have independent checks by two model readers, using GPT-6 Astra (OpenAI), ChatGPT Pro mode. One of them read the complete eight-page version and checked the remaining height and notation issues; those latter checks have not had a second reader. The corrected local tests do not refute the main BSD theorem, and do not certify its complete Iwasawa and height-theoretic proof.
+~~~~
+
+**Scope**  
+Printed as remark C.14 on p. 394 of Paper I (v5).
+
+**Attribution**  
+Check events recorded for this note: connected-argument first reading in an earlier checkpoint of the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 13 December 2026); used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026).
+
+[Source](../../SOURCES.md#src-12e99fab130e68) · IE14 · [Original passage or record](https://openmaths.org/research/papers/s6-i/v5/S6_series_I.pdf#nameddest=tag-IE14)

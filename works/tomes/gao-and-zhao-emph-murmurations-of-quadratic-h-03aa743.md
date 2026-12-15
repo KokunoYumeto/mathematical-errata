@@ -4,7 +4,45 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+7 documented
+
+## T3B-sf-gao-zhao-logarithmic-loss
+
+**Documented** · Gap in a proof (the printed logarithmic strength does not follow from the preceding bound alone).
+
+Equations~(3.4)--(3.5), p.~3
+
+*Version*  
+arXiv:2607.20853v1, 23 July 2026
+
+**Reading or claim**
+
+~~~~text
+The displayed logarithmic strength of (3.5) is presented after (3.4), whose bound retains more logarithmic factors.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Allow the harmless fixed power of logarithms. Absorb it into \(X^\varepsilon\), choosing \(\varepsilon\) below the positive margin supplied by \(\delta>3/4\). The proof requires this weaker estimate only.
+~~~~
+
+**Evidence**
+
+~~~~text
+The recorded source comparison finds that partial summation from the displayed (3.4) alone does not give the sharper logarithmic display. It does not assert that every possible proof of the stronger intermediate estimate is impossible.
+~~~~
+
+**Scope**
+
+~~~~text
+What still holds: The Gaussian-lattice theorem, its averaging measure and endpoint limits are retained with the stated local qualification. The complete current proof is at Corollary~\ref{cor:alp-gaussian-quadratic-murmuration}, p.~\pageref{cor:alp-gaussian-quadratic-murmuration}, with proof on p.~\pageref{cor:alp-gaussian-quadratic-murmuration:proof}. No rational-parameter or infinite-order angular-character conclusion follows.
+~~~~
+
+**Attribution**  
+The per-statement events add no independent proof or status credit. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gao-zhao-logarithmic-loss
 
 ## T3B-sf-gao-zhao-fixed-transform
 
@@ -40,9 +78,123 @@ What still holds: The Gaussian-lattice theorem, its averaging measure and endpoi
 ~~~~
 
 **Attribution**  
-The per-statement events add no independent proof or status credit; a separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The per-statement events add no independent proof or status credit. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gao-zhao-fixed-transform
+
+## T3B-sf-gao-zhao-zeta-growth
+
+**Documented** · Missing hypothesis (the range of the zeta upper bound).
+
+Equation~(3.27), p.~9
+
+*Version*  
+arXiv:2607.20853v1, 23 July 2026
+
+**Reading or claim**
+
+~~~~text
+The exponent \(1-\sigma+\varepsilon\) is asserted for the full half-plane \(\sigma\ge1/2\), away from the pole.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+On a fixed strip away from the pole, use the usual bound with exponent \(\max(1-\sigma,0)+\varepsilon\); equivalently restrict the cited convexity range to \(\sigma\le1\) and use absolute convergence to its right. Only polynomial growth on the fixed contour strip is needed.
+~~~~
+
+**Evidence**
+
+~~~~text
+\begin{counterexample}[The estimate on the line of real part two]\label{ce:source-gao-zhao-zeta-growth} For \(\sigma=2\), absolute convergence of the Euler product gives \[ |\zeta_K(2+it)|\ge\prod_{\mathfrak p}(1+\mathrm N\mathfrak p^{-2})^{-1} =\frac{\zeta_K(4)}{\zeta_K(2)}>0. \] For \(0<\varepsilon<1\), the asserted upper bound with exponent \(-1+\varepsilon\) tends to zero as \(|t|\to\infty\), contradicting this positive lower bound. \end{counterexample} \sourcecredit{The bound being tested is \citet[equation~(3.27), p.~9]{AnalyticGaoZhao2026}; the Euler-product control is the inherited source qualification.}
+~~~~
+
+**Scope**
+
+~~~~text
+What still holds: The Gaussian-lattice theorem, its averaging measure and endpoint limits are retained with the stated local qualification. The complete current proof is at Corollary~\ref{cor:alp-gaussian-quadratic-murmuration}, p.~\pageref{cor:alp-gaussian-quadratic-murmuration}, with proof on p.~\pageref{cor:alp-gaussian-quadratic-murmuration:proof}. No rational-parameter or infinite-order angular-character conclusion follows.
+~~~~
+
+**Attribution**  
+The per-statement events add no independent proof or status credit. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gao-zhao-zeta-growth
+
+## T3B-sf-gao-zhao-pole-neighborhood
+
+**Documented** · Missing hypothesis (exclusion of a fixed pole neighborhood).
+
+Equation~(3.29), p.~9
+
+*Version*  
+arXiv:2607.20853v1, 23 July 2026
+
+**Reading or claim**
+
+~~~~text
+The polynomial bound \(B(s)\ll(1+|s|)^2\) is written without excluding arbitrarily small punctured neighborhoods of the nonzero simple pole at \(s=1\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Take the polynomial estimate away from a fixed neighborhood of the pole. The vertical contours in (3.23) and after its shift are separated from the pole of \(B(s/2)\); the crossed pole is handled by its explicit residue.
+~~~~
+
+**Evidence**
+
+~~~~text
+The residue \(\pi/(6\zeta_K(2))\) is nonzero, so \(B(s)\) is unbounded as \(s\to1\), while \((1+|s|)^2\) remains bounded. A uniform estimate of the displayed form therefore cannot hold on such a punctured neighborhood.
+~~~~
+
+**Scope**
+
+~~~~text
+What still holds: The Gaussian-lattice theorem, its averaging measure and endpoint limits are retained with the stated local qualification. The complete current proof is at Corollary~\ref{cor:alp-gaussian-quadratic-murmuration}, p.~\pageref{cor:alp-gaussian-quadratic-murmuration}, with proof on p.~\pageref{cor:alp-gaussian-quadratic-murmuration:proof}. No rational-parameter or infinite-order angular-character conclusion follows.
+~~~~
+
+**Attribution**  
+The per-statement events add no independent proof or status credit. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gao-zhao-pole-neighborhood
+
+## T3B-sf-gao-zhao-unit-classes
+
+**Documented** · Gap in a proof (the finite unit classes must be retained in the change of representatives).
+
+Sections~3.1--3.2, p.~3; primary squarefree representative in the intermediate bound
+
+*Version*  
+arXiv:2607.20853v1, 23 July 2026
+
+**Reading or claim**
+
+~~~~text
+The intermediate wording takes the residual representative to be primary, whereas the original parameter sum is over all Gaussian elements \(c\), including all unit associates, subject to coprimality with \(1+i\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Keep all four unit classes in the representative decomposition and retain the original all-associate Gaussian measure in the limit formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Rewriting the all-element sum through a primary squarefree representative must retain all four unit classes. The intermediate use is a bound, so including them costs a fixed factor; it does not replace the original lattice measure by a primary-only measure.
+~~~~
+
+**Scope**
+
+~~~~text
+What still holds: The Gaussian-lattice theorem, its averaging measure and endpoint limits are retained with the stated local qualification. The complete current proof is at Corollary~\ref{cor:alp-gaussian-quadratic-murmuration}, p.~\pageref{cor:alp-gaussian-quadratic-murmuration}, with proof on p.~\pageref{cor:alp-gaussian-quadratic-murmuration:proof}. No rational-parameter or infinite-order angular-character conclusion follows.
+~~~~
+
+**Attribution**  
+The per-statement events add no independent proof or status credit. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gao-zhao-unit-classes
 
 ## T3B-sf-gao-zhao-dyadic-conductor
 
@@ -78,7 +230,7 @@ What still holds: The Gaussian-lattice theorem, its averaging measure and endpoi
 ~~~~
 
 **Attribution**  
-The per-statement events add no independent proof or status credit; a separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The per-statement events add no independent proof or status credit. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gao-zhao-dyadic-conductor
 
@@ -116,6 +268,6 @@ What still holds: The Gaussian-lattice theorem, its averaging measure and endpoi
 ~~~~
 
 **Attribution**  
-The per-statement events add no independent proof or status credit; a separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The per-statement events add no independent proof or status credit. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gao-zhao-residue-factor

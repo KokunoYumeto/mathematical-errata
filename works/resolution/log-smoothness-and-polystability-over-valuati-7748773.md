@@ -4,7 +4,7 @@ Karim Adiprasito, Gaku Liu, Igor Pak and Michael Temkin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+6 documented
 
 ## RES-ALV1
 
@@ -76,6 +76,41 @@ Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · ALV2
 
+## RES-ALV5
+
+**Documented** · gap in a proof
+
+Proof of Theorem~5.2.11, p.~37, affine case.
+
+*Version*  
+arXiv:1806.09168v3, 30 April 2019
+
+**Reading or claim**
+
+~~~~text
+The proposed log structure on \(X_i\) uses only \(R_i\to\Gamma(\mathcal O_X)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(P_i\to P\to\Gamma(\mathcal O_X)\), with \(i=j\) as chosen in that proof. The integral pushout of monoids is \(P\), which restores the missing generator. This is the affine chart step.
+~~~~
+
+**Evidence**
+
+~~~~text
+Over the specified height-one base take \(P=R\oplus\mathbb N\) on the affine line with the extra generator sent to its coordinate. The prescribed chart has nontrivial characteristic at the origin of the generic fibre. A chart from \(R_i\) alone has none there, even after pullback to \(S\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c3-vert-delta
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · ALV5
+
 ## RES-ALV6
 
 **Documented** · misprint
@@ -145,3 +180,38 @@ Used in the resolution argument · prop:c3-vert-delta
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · ALV3
+
+## RES-ALV4
+
+**Documented** · false as stated
+
+\\S\\S5.2.1--2, pp.~35--36, condition on the characteristic monoids.
+
+*Version*  
+arXiv:1806.09168v3, 30 April 2019
+
+**Reading or claim**
+
+~~~~text
+Injectivity is required from the fixed \(\bar R\) at every stalk of \(X\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use the source characteristic \(\overline M_{S,f(x)}\) at the image point. It vanishes generically. At a closed image point this is \(\bar R\) as in the printed test. Equivalently impose the fixed-base injection on the special fibre only and retain finite generation at all points.
+~~~~
+
+**Evidence**
+
+~~~~text
+Already for \(X=S\) and \(P=R\), the generic stalk has trivial characteristic, but \(\bar R=V_{\ge0}\) is nontrivial in height one. This contradicts the following chart example.
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c3-vert-delta
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · ALV4

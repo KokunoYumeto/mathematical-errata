@@ -4,7 +4,7 @@ Michael Temkin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 documented
+11 documented
 
 ## RES-TM3
 
@@ -76,6 +76,76 @@ Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · TM7
 
+## RES-SL9
+
+**Documented** · missing hypothesis
+
+Lemma~4.1.8(ii), p.~9, Theorem~4.2.5, p.~12, independence convention. Compare \\S4.1.7, p.~9.
+
+*Version*  
+arXiv:1610.09162v2, 30 March 2018
+
+**Reading or claim**
+
+~~~~text
+The notation uses the subset \(\widehat d(S)\) of the completed differential space, including in the equivalence for residue characteristic zero.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read independence for the family \((\widehat d x)_{x\in S}\), retaining repeated images. Then the two equal differentials are dependent. With this convention the argument of Theorem~4.2.5 on this point works in residue characteristic zero. The positive characteristic counterexample uses only one index.
+~~~~
+
+**Evidence**
+
+~~~~text
+On the literal set reading take \(K=\mathbf Q((u))\) with the \(u\)-adic norm, \(L=\widehat{K(x)}\) at the unit Gauss norm, and \(S=\{x,x+1\}\). These elements generate the same field. Their image set consists of a single nonzero differential because the coefficientwise derivative is bounded by one for the Gauss norm and extends by the quotient rule and continuity.
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c3-d06-thin
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SL9
+
+## RES-SL8
+
+**Documented** · false as stated
+
+Lemma~4.1.8(ii), p.~9, implication and proof. See \\S\\S2.1.4--2.1.6, p.~5, and \\S4.1.5, p.~9.
+
+*Version*  
+arXiv:1610.09162v2, 30 March 2018
+
+**Reading or claim**
+
+~~~~text
+Independence of the completed differentials is claimed to imply topgebraic independence for any extension of analytic fields.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use an indexed family and assume, for \(E=\widehat{K(S\setminus\{x\})}\), that each topgebraic \(E\subset\widehat{E(x)}\) in question has dense relative separable closure. Then continuity and separable differentiation put \(\widehat d x\) in the closed span of the other differentials. In residue characteristic zero the density follows by averaging the conjugates over \(\widehat{E(x)}\) of each nearby element algebraic over \(E\). These conjugates stay equally close to \(x\), their number has norm one and their mean belongs to \(\widehat{E(x)}\) and is separable algebraic over \(E\).
+~~~~
+
+**Evidence**
+
+~~~~text
+Let \(K=\mathbf F_p((u))\), \(L=\mathbf F_p((z))\), \(u=z^p\), \(S=\{z\}\). The \(K\)-derivation \(z\,d/dz\) is nonexpansive on Laurent series and takes \(z\) to \(z\), so \(\widehat d z\ne0\). Its singleton is independent. Yet \(z\) is algebraic over \(K\). The implication from a nonzero differential to positive distance reverses the surviving implication of \S4.1.5.
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c3-d06-thin
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SL8
+
 ## RES-SL12
 
 **Documented** · misprint
@@ -110,6 +180,41 @@ Used in the resolution argument · cor:c3-d06-thin
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · SL12
+
+## RES-SL10
+
+**Documented** · gap in a proof
+
+Lemma~4.1.8(ii), p.~9, numerical consequence. See also \\S4.1.7 on the scalar field.
+
+*Version*  
+arXiv:1610.09162v2, 30 March 2018
+
+**Reading or claim**
+
+~~~~text
+The text gives \(\operatorname{top.tr.deg}(K/k)\le\operatorname{top.dim}_K(\widehat\Omega_{L/K})\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Drop the numerical consequence at this generality. For an indexed family for which the corrected qualitative implication applies, its size is at most \(\operatorname{top.tr.deg}(L/K)\). The stronger equality in Theorem~4.2.5 is stated under the separate assumption of residue characteristic zero.
+~~~~
+
+**Evidence**
+
+~~~~text
+The extension is \(L/K\), and the differential space is over \(L\). Even substituting these fields, let \(L\) be the completed perfection of the unit Gauss field \(K(x)\) over \(K=\mathbf F_p((u))\). Then \(\widehat\Omega_{L/K}=0\), while \(x\) has transcendental residue, hence is at distance one from \(K^{\rm alg}\). Thus the left side is positive.
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c3-d06-thin
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SL10
 
 ## RES-SL11
 
@@ -250,3 +355,38 @@ Used in the resolution argument · prop:research-endpoint-translation
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · TM2
+
+## RES-SL7
+
+**Documented** · false as stated
+
+\\S4.1.5, p.~9, summary of Kedlaya--Temkin, Lemma~2.4.
+
+*Version*  
+arXiv:1610.09162v2, 30 March 2018
+
+**Reading or claim**
+
+~~~~text
+For \(L=\widehat{K(t)}\), vanishing of \(\widehat\Omega_{L/K}\) is claimed equivalent to density of \(K^s\cap L\) in \(L\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+In characteristic \(p\), use \(L=\overline{K L^p}\) for the equivalence as proved above. Vanishing still implies type one, the direction used to exclude positive distance. The opposite implication can fail even in finite degree.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(K=\mathbf F_p((u))\), \(L=\widehat{K^{\rm perf}}\), the generator \(\sum_{i\ge1}u^{i+1/p^i}\) recovers \(u^{1/p^h}\) successively by raising to \(p^m\), subtracting all terms before \(m+h\) and dividing by \(u^{(m+h)p^m}\). The perfect \(L\) has zero differential. The conjugate distance test gives \(K^s\cap L=K\ne L\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · cor:c3-d06-thin
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SL7

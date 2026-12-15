@@ -4,7 +4,7 @@ Kiran S. Kedlaya
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+3 documented
 
 ## RES-KSJ3
 
@@ -40,6 +40,41 @@ Used in the resolution argument · prop:c805-lifted-taylor
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · KSJ3
+
+## RES-KSJ1
+
+**Documented** · missing hypothesis
+
+Hypothesis~2.1.3(b) and Definition~2.1.4, pp.~273--274. Compare arXiv:math/0611835v3, p.~5.
+
+*Version*  
+Algebra \\&amp; Number Theory 1 (2007), no. 3, 269--300
+
+**Reading or claim**
+
+~~~~text
+Discrete valuation, equal value groups and a finite relative residue \(p\)-basis suffice for dual operators on lifts.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Assume separability of the residue extension in option (b), as in the author correction credited to Liang Xiao.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take completions of the inclusions \(\mathbb Q_p(y^p)\subset\mathbb Q_p(y)\) at unit Gauss norm. The residue of \(y\) is a relative \(p\)-basis but \(dy=0\) over the smaller field. No dual operator or free translation of \(y\) is possible.
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c805-lifted-taylor
+
+**Attribution**  
+Liang Xiao, as credited by Kiran S. Kedlaya. Example and proof by Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · KSJ1
 
 ## RES-KSJ2
 

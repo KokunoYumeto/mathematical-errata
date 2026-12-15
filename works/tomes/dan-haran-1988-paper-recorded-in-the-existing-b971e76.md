@@ -8,7 +8,7 @@ Not stated separately in the record
 
 ## T1-C5-SN-HARAN-1.1
 
-**Documented** · INTERNAL\_CROSS\_REFERENCE\_TYPO\_THEOREM\_VALID
+**Documented** · internal cross reference typo theorem valid
 
 Printed page 469, final proof sentence; Lemma 1.1 and Proposition 3.2.
 

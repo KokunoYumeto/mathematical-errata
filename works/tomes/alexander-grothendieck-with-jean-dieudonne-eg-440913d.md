@@ -8,7 +8,7 @@ Not stated separately in the record
 
 ## T1-C5-SF-EGA-1213
 
-**Documented** · SUPPORT\_DIMENSION\_PROOF\_STEP\_FALSE\_THEOREM\_VALID
+**Documented** · support dimension proof step false theorem valid
 
 Corollary12.1.3 proof, printed177; replacement10.8.3 and12.3.4
 

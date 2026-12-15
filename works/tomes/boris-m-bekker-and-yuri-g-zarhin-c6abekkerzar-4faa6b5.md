@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-6 documented
+8 documented
 
 ## T3A-err-bz-base-abscissa
 
@@ -215,3 +215,73 @@ Recorded in checkpoint 10 of the run; not in its later checkpoint (records), and
 No independent whole-paper proof or human review. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-d82047445c3827) · err:bz-part-reference
+
+## T3A-err-bz-collinearity-sign
+
+**Documented** · sign and point-label errors in a proof; repaired collinearity step
+
+p.5, Theorem 2.3 proof, part (iii)
+
+*Version*  
+arXiv:1702.02255v2, 9 February 2017, SHA256 7e9674695454557d58233417151459398bc061b474df57e369eed8f444dff01a
+
+**Reading or claim**
+
+~~~~text
+The proof gives \(y_1=(r_j+r_k)(x_1-\alpha_i)\), then labels the second point \(-Q_i\), although its final collinearity concerns \(-Q,Q_i,W_i\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(-Q\) in the first ordinate equality and \(Q_i\) in the second. Both lie on \(y=(r_j+r_k)(x-\alpha_i)\), as does \(W_i\). Theorem 2.3 and \(Q_i-Q=W_i\) remain valid.
+~~~~
+
+**Evidence**
+
+~~~~text
+The proved formula is \(y_1=-(r_i+r_j)(r_j+r_k)(r_k+r_i)\). Thus \(-y_1=(r_j+r_k)(x_1-\alpha_i)\). For the sign-flipped half, \(y(Q_i)=(r_j+r_k)(r_i-r_j)(r_i-r_k)\).
+~~~~
+
+**Scope**  
+What still holds: Theorem 2.1, the explicit halving formulas and Theorem 2.3 remain valid with the displayed repairs. No whole-paper review is claimed.
+
+**Attribution**  
+No independent whole-paper proof or human review. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-7e282997e10b2a) · err:bz-collinearity-sign
+
+## T3B-E10-err-bz-collinearity-sign
+
+**Documented** · sign and point-label errors in a proof; repaired collinearity step
+
+p.5, Theorem 2.3 proof, part (iii)
+
+*Version*  
+arXiv:1702.02255v2, 9 February 2017, SHA256 7e9674695454557d58233417151459398bc061b474df57e369eed8f444dff01a
+
+**Reading or claim**
+
+~~~~text
+The proof gives \(y_1=(r_j+r_k)(x_1-\alpha_i)\), then labels the second point \(-Q_i\), although its final collinearity concerns \(-Q,Q_i,W_i\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(-Q\) in the first ordinate equality and \(Q_i\) in the second. Both lie on \(y=(r_j+r_k)(x-\alpha_i)\), as does \(W_i\). Theorem 2.3 and \(Q_i-Q=W_i\) remain valid.
+~~~~
+
+**Evidence**
+
+~~~~text
+The proved formula is \(y_1=-(r_i+r_j)(r_j+r_k)(r_k+r_i)\). Thus \(-y_1=(r_j+r_k)(x_1-\alpha_i)\). For the sign-flipped half, \(y(Q_i)=(r_j+r_k)(r_i-r_j)(r_i-r_k)\).
+~~~~
+
+**Scope**  
+Recorded in checkpoint 10 of the run; not in its later checkpoint (records), and the records do not say why
+
+**Attribution**  
+No independent whole-paper proof or human review. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-d82047445c3827) · err:bz-collinearity-sign

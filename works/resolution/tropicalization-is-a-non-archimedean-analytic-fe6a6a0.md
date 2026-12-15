@@ -4,7 +4,42 @@ Martin Ulirsch
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+4 documented
+
+## RES-ULG3
+
+**Documented** · missing hypothesis
+
+Lemma~4.2, p.~17, expansion for the product seminorm.
+
+*Version*  
+arXiv:1410.2216v3, 23 July 2016
+
+**Reading or claim**
+
+~~~~text
+The expansion with coefficients \(a_m\) asserts uniqueness for the functions \(f_m\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Write \(\sum_m\chi^m\otimes g_m\) with unique \(g_m=a_m f_m\). The maximum uses \(|g_m|_x\) and is independent of any factorization.
+~~~~
+
+**Evidence**
+
+~~~~text
+The factors \(a_m,f_m\) may be rescaled reciprocally by a nontrivial scalar. A zero \(a_m\) allows arbitrary \(f_m\). The products are determined.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-gauss-act
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · ULG3
 
 ## RES-ULG4
 

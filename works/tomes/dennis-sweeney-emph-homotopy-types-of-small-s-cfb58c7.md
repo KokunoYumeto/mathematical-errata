@@ -40,7 +40,7 @@ What still holds: The displayed summation map is surjective, and its kernel has 
 ~~~~
 
 **Attribution**  
-No new blind derivation, human review or global source audit is claimed. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+No new blind derivation, human review or global source audit is claimed. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-SWEENEY-V1-003
 
@@ -75,7 +75,7 @@ The rendered page visibly contains two consecutive occurrences of the same prepo
 What still holds: This is a duplicated-word correction in the exposition of the proof of Proposition 3.6. Its displayed matrices, module maps, and homology assertion are unchanged by the deletion. Their mathematical validity is not a new claim of this editorial check.
 
 **Attribution**  
-This is a bounded editorial inspection, not a statement-blind derivation, human check, or global audit of the paper. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+This is a bounded editorial inspection, not a statement-blind derivation, human check, or global audit of the paper. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-SWEENEY-V1-002
 
@@ -110,7 +110,7 @@ The rendered page visibly uses the noun-form spelling in a phrase requiring the 
 What still holds: This is a terminology correction within Remark 2.4. The intended principal-bundle terminology is retained. The classification statement in the surrounding sentence and the paper's other results are not independently re-proved by this editorial check.
 
 **Attribution**  
-This is a bounded editorial inspection, not a statement-blind derivation, human check, or global audit of the paper. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+This is a bounded editorial inspection, not a statement-blind derivation, human check, or global audit of the paper. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-SWEENEY-V1-001
 
@@ -145,7 +145,7 @@ The PDF ink visibly ends the equation with \(1\), and the TeX contains the same 
 What still holds: This restores the standard identity-adjoining definition. The finding is a bounded correction to its multiplication rule; it does not establish a failure of any global result or computation in the paper. Other results are not audited here.
 
 **Attribution**  
-Both directly inspected the specified PDF images and matching TeX. No statement-blind derivation, human-review claim, or global audit of the paper is asserted. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Both directly inspected the specified PDF images and matching TeX. No statement-blind derivation, human-review claim, or global audit of the paper is asserted. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-SWEENEY-001
 
@@ -180,7 +180,7 @@ The ink visibly has \(y,z\in S\), and TeX line 433 agrees. This paragraph is abo
 What still holds: The corrected sentence is the usual definition of the group of units. This is a local ambient-variable misprint, not a counterexample to the adjacent group-of-units facts or to Lemma 2.1. No global result is invalidated by this finding, and no global audit is asserted.
 
 **Attribution**  
-Both directly inspected the specified PDF images and matching TeX. No statement-blind derivation, human-review claim, or global audit of the paper is asserted. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Both directly inspected the specified PDF images and matching TeX. No statement-blind derivation, human-review claim, or global audit of the paper is asserted. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-SWEENEY-003
 
@@ -215,6 +215,6 @@ The PDF ink and TeX both retain subscript \(i\) in the last term of the degree-t
 What still holds: The preceding universal-cover homology formula is unchanged. The remark’s intended degree-two computation follows by its stated Hurewicz argument after this index repair. Proposition 2.2 and Corollaries 2.3 and 2.4 are not modified by the repair; this bounded check does not claim a new verification of their cited external proofs or the paper’s global results.
 
 **Attribution**  
-Both directly inspected the specified PDF images and matching TeX. No statement-blind derivation, human-review claim, or global audit of the paper is asserted. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Both directly inspected the specified PDF images and matching TeX. No statement-blind derivation, human-review claim, or global audit of the paper is asserted. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-SWEENEY-002

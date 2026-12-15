@@ -8,7 +8,7 @@ Not stated separately in the record
 
 ## T1-C5-SF-STACKS-0BFG-ZERO
 
-**Documented** · MISSING\_NONZERO\_PARAMETER\_WITH\_BOUNDARY\_COUNTEREXAMPLE
+**Documented** · missing nonzero parameter with boundary counterexample
 
 Lemma 39.9.8, Tag 0BFG, and surrounding Section 39.9.
 
@@ -43,7 +43,7 @@ Zero multiplication on a positive-dimensional abelian variety is not finite. The
 
 ## T1-C5-SF-STACKS-00UE
 
-**Documented** · LOCAL\_PROOF\_FORMULA\_TYPO\_THEOREM\_VALID
+**Documented** · local proof formula typo theorem valid
 
 Proposition 10.144.4, Tag 00UE, Step 2; Lemma 10.143.3(8), Tag 00U2.
 
@@ -78,7 +78,7 @@ Complete local eleven-step proof and exact descent statement were inspected with
 
 ## T1-C5-SF-STACKS-03RP-ZERO
 
-**Documented** · MISSING\_NONZERO\_HYPOTHESIS\_WITH\_BOUNDARY\_COUNTEREXAMPLE
+**Documented** · missing nonzero hypothesis with boundary counterexample
 
 Proposition 39.9.11, Tag 03RP, part (6); compare Definition 03RO and Lemma 0BFH.
 
@@ -202,7 +202,7 @@ Actually retrieved and read all statements/proofs and six displayed section comm
 
 ## T1-C5-SF-STACKS-0BXT-TARGET
 
-**Documented** · SOURCE\_TARGET\_OPEN\_LOCUS\_TYPO\_THEOREM\_VALID
+**Documented** · source target open locus typo theorem valid
 
 Tag0BXT,Lemma33.27.4,last proof paragraph; live primary line26.
 

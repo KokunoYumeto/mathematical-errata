@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 documented
+9 documented
 
 ## T3B-sf-gatine-mahler-measure
 
@@ -40,9 +40,47 @@ What still holds: The current coefficient argument uses only the elementary calc
 ~~~~
 
 **Attribution**  
-This is a local source-aware check, not certification of the notes or an independent height theorem. A separate effort setting is not recorded. Check recorded: SOURCE\_BOUNDARY\_NOTES\_FINAL.md; SOURCE\_BOUNDARY\_FINAL\_ADDENDUM.json. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+This is a local source-aware check, not certification of the notes or an independent height theorem. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gatine-mahler-measure
+
+## T3B-sf-gatine-integral-unit-ideal
+
+**Documented** · Missing hypothesis (integral coordinates must generate the unit ideal).
+
+Example~2.4 and following coordinate claim, p.~5
+
+*Version*  
+Undated author-hosted PDF; SHA-256 \\nolinkurl{b74ba5556ada0afd0d8849380b3b759c9c3dff7347b71e0534ea0f49214a0afa}. The hosting-directory date is not a verified publication year
+
+**Reading or claim**
+
+~~~~text
+The following claim drops all finite-place contributions on the basis that the coordinates are integral.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To drop all finite-place contributions with this coordinate representation, require the appropriate no-common-ideal condition: the integral coordinates must generate the unit ideal.
+~~~~
+
+**Evidence**
+
+~~~~text
+\begin{counterexample}[Integral coordinates can have a finite-place contribution]\label{ce:source-gatine-integral-unit-ideal} The integral coordinates \([2:2]\) over \(\mathbb Q\) have local maximum \(|2|_2=1/2\), hence local logarithm \(-\log2\) at the prime two. Integrality alone does not make that contribution zero. \end{counterexample} \sourcecredit{The coordinate claim is in \citet[p.~5]{C5GatineNorthcottNotes}; this is the inherited root observation.}
+~~~~
+
+**Scope**
+
+~~~~text
+What still holds: The current coefficient argument uses only the elementary calculation in Gatine\textquotesingle s Theorem~3.10 under the separately fixed absolute-height/Mahler convention; see Lemma~\ref{lem:alp-height-box}, p.~\pageref{lem:alp-height-box}, and its proof on p.~\pageref{lem:alp-height-box:proof}. It does not import the uncorrected preceding formula.
+~~~~
+
+**Attribution**  
+No whole-source certification or new independent-proof credit is claimed. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gatine-integral-unit-ideal
 
 ## T3B-sf-gatine-primitive-local-logarithm
 
@@ -78,7 +116,7 @@ What still holds: The current coefficient argument uses only the elementary calc
 ~~~~
 
 **Attribution**  
-No whole-source certification or new independent-proof credit is claimed; a separate effort setting is not recorded. Check recorded: SOURCE\_BOUNDARY\_NOTES\_FINAL.md; SOURCE\_BOUNDARY\_FINAL\_ADDENDUM.json. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+No whole-source certification or new independent-proof credit is claimed. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gatine-primitive-local-logarithm
 
@@ -116,7 +154,7 @@ What still holds: The current coefficient argument uses only the elementary calc
 ~~~~
 
 **Attribution**  
-This is a local source-aware check, not certification of the notes or an independent height theorem. A separate effort setting is not recorded. Check recorded: SOURCE\_BOUNDARY\_NOTES\_FINAL.md; SOURCE\_BOUNDARY\_FINAL\_ADDENDUM.json. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+This is a local source-aware check, not certification of the notes or an independent height theorem. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gatine-logarithmic-factor
 
@@ -154,7 +192,7 @@ What still holds: The current coefficient argument uses only the elementary calc
 ~~~~
 
 **Attribution**  
-No whole-source certification or new independent-proof credit is claimed; a separate effort setting is not recorded. Check recorded: SOURCE\_BOUNDARY\_NOTES\_FINAL.md; SOURCE\_BOUNDARY\_FINAL\_ADDENDUM.json. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+No whole-source certification or new independent-proof credit is claimed. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gatine-norm-degree-product
 
@@ -192,7 +230,7 @@ What still holds: The current coefficient argument uses only the elementary calc
 ~~~~
 
 **Attribution**  
-This is a local source-aware check, not certification of the notes or an independent height theorem. A separate effort setting is not recorded. Check recorded: SOURCE\_BOUNDARY\_NOTES\_FINAL.md; SOURCE\_BOUNDARY\_FINAL\_ADDENDUM.json. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+This is a local source-aware check, not certification of the notes or an independent height theorem. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gatine-inversion
 
@@ -230,7 +268,7 @@ What still holds: The current coefficient argument uses only the elementary calc
 ~~~~
 
 **Attribution**  
-This is a local source-aware check, not certification of the notes or an independent height theorem. A separate effort setting is not recorded. Check recorded: SOURCE\_BOUNDARY\_NOTES\_FINAL.md; SOURCE\_BOUNDARY\_FINAL\_ADDENDUM.json. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+This is a local source-aware check, not certification of the notes or an independent height theorem. No independent certification of every normalization elsewhere in the notes is claimed. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gatine-nonarchimedean-sign
 
@@ -268,7 +306,7 @@ What still holds: The current coefficient argument uses only the elementary calc
 ~~~~
 
 **Attribution**  
-This is a local source-aware check, not certification of the notes or an independent height theorem. A separate effort setting is not recorded. Check recorded: SOURCE\_BOUNDARY\_NOTES\_FINAL.md; SOURCE\_BOUNDARY\_FINAL\_ADDENDUM.json. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+This is a local source-aware check, not certification of the notes or an independent height theorem. The final addendum explicitly preserves the withdrawal of the extraction-only harmonic-function allegation. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gatine-excluded-conjugate-point
 
@@ -306,6 +344,6 @@ What still holds: The current coefficient argument uses only the elementary calc
 ~~~~
 
 **Attribution**  
-This is a local source-aware check, not certification of the notes or an independent height theorem. A separate effort setting is not recorded. Check recorded: SOURCE\_BOUNDARY\_NOTES\_FINAL.md; SOURCE\_BOUNDARY\_FINAL\_ADDENDUM.json. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+This is a local source-aware check, not certification of the notes or an independent height theorem. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:gatine-unit-circle-factor

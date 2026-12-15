@@ -202,7 +202,7 @@ Specialized parity rule for the polar determinant
 **Correction or proposal**
 
 ~~~~text
-The parity-divided polar determinant is an integral primitive prime polynomial. Exact coefficient/localizationan agent of the run maps and both inverse composites hold; the tridiagonal/enlarged/ternary comparisons were separately checked after the cold main theorem.
+The parity-divided polar determinant is an integral primitive prime polynomial. Exact coefficient/localization/root maps and both inverse composites hold; the tridiagonal/enlarged/ternary comparisons were separately checked after the cold main theorem.
 ~~~~
 
 **Evidence**
@@ -253,7 +253,7 @@ There is no additional sign in these formulas.
 ~~~~
 
 **Scope**  
-What still holds: The parity-divided polar determinant is an integral primitive prime polynomial. Exact coefficient/localizationan agent of the run maps and both inverse composites hold; the tridiagonal/enlarged/ternary comparisons were separately checked after the cold main theorem.
+What still holds: The parity-divided polar determinant is an integral primitive prime polynomial. Exact coefficient/localization/root maps and both inverse composites hold; the tridiagonal/enlarged/ternary comparisons were separately checked after the cold main theorem.
 
 **Attribution**  
 Original images actually viewed; exact equal-characteristic residue and characteristic-class inputs retain their named scopes. Check events recorded: independent re-proof; targeted proof check; used and rechecked in this run. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.

@@ -37,6 +37,6 @@ The morphism induces \(\kappa(f(x))\hookrightarrow\kappa(x)\). The intended exte
 What still holds: The lemma conclusion and the relative-point interfaces used in the reconstruction argument are unchanged.
 
 **Attribution**  
-No full-source certification or new independent proof is claimed; a separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+No full-source certification or new independent proof is claimed. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:carlson-haine-wolf-residue-inclusion

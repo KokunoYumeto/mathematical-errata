@@ -37,6 +37,6 @@ N=P=M={1}, X={x}, T={t}, U={u0,u1,...}, tx=u0. The explicit middle retraction gi
 What still holds: Every original bounded assertion and dual remain proved, and the new theorem removes boundedness and kills every degree-two product.
 
 **Attribution**  
-Standalone retained indexed statements and proofs, plus the displayed actual witness and repair. Check recorded: See CHECK\_EVENTS.tsv and c9\_projective\_initial\_singleton\_comparison.md. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Standalone retained indexed statements and proofs, plus the displayed actual witness and repair. Check recorded: See a record of the run and c9\_projective\_initial\_singleton\_comparison.md. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C9-SF-FINMON-002

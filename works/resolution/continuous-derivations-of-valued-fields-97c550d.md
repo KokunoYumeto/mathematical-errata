@@ -4,7 +4,42 @@ Marius van der Put
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+3 documented
+
+## RES-SL17
+
+**Documented** · missing hypothesis
+
+Definitions preceding Proposition~7.3, p.~107, with the convention on p.~73.
+
+*Version*  
+Bull.\\ Soc.\\ Math.\\ France 101 (1973), 71--112, Numdam
+
+**Reading or claim**
+
+~~~~text
+The set of monomials \(M\) allows \(i_1,\ldots,i_n\in I\), with each exponent less than \(p\), without stating the convention on repetitions.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use the family indexed by finitely supported exponent vectors with a single digit in \(\{0,\ldots,p-1\}\) per coordinate, including the zero vector, and require nonzero coordinates. This resolves the convention. The separate issue with constants in Proposition~7.3 remains.
+~~~~
+
+**Evidence**
+
+~~~~text
+On a literal reading, for \(K=\mathbf F_p\), \(L=\mathbf F_p((x))\) and \(A=\{x\}\), repetition puts \(x^p\) and \(1\) in \(M\), dependent over \(L^p\). Conversely if one forgets indices and retains only the image set, \(A=\{1\}\) yields \(M=\{1\}\) despite the vanishing logarithmic differential.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d05-pbasis
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SL17
 
 ## RES-VP1
 

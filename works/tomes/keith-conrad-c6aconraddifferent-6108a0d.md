@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+4 documented
 
 ## T3A-err-conrad-discriminant-factor
 
@@ -75,3 +75,73 @@ Recorded in checkpoint 10 of the run; not in its later checkpoint (records), and
 No human expert review and no whole-source reading claimed. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-d82047445c3827) · err:conrad-discriminant-factor
+
+## T3A-err-conrad-determinant-sign
+
+**Documented** · omitted absolute value on determinant
+
+Theorem 4.8, p. 11, final determinant sentence
+
+*Version*  
+The Different Ideal, undated official PDF retrieved 13 December 2026
+
+**Reading or claim**
+
+~~~~text
+The determinant of the trace matrix is identified with \(|\operatorname{disc}(K)|\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Write \(\det(\operatorname{Tr}(e_i e_j))=\operatorname{disc}(K)\); its absolute value is \(|\operatorname{disc}(K)|\).
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(K=\mathbb Q(i)\), basis \(1,i\) has trace matrix \(\operatorname{diag}(2,-2)\), whose determinant is \(-4\), whereas \(|\operatorname{disc}(K)|=4\).
+~~~~
+
+**Scope**  
+What still holds: The ideal index already uses the absolute determinant, so the theorem and its proof with this corrected sentence remain valid.
+
+**Attribution**  
+No human expert review and no whole-source reading claimed. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-7e282997e10b2a) · err:conrad-determinant-sign
+
+## T3B-E10-err-conrad-determinant-sign
+
+**Documented** · omitted absolute value on determinant
+
+Theorem 4.8, p. 11, final determinant sentence
+
+*Version*  
+The Different Ideal, undated official PDF retrieved 13 December 2026
+
+**Reading or claim**
+
+~~~~text
+The determinant of the trace matrix is identified with \(|\operatorname{disc}(K)|\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Write \(\det(\operatorname{Tr}(e_i e_j))=\operatorname{disc}(K)\); its absolute value is \(|\operatorname{disc}(K)|\).
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(K=\mathbb Q(i)\), basis \(1,i\) has trace matrix \(\operatorname{diag}(2,-2)\), whose determinant is \(-4\), whereas \(|\operatorname{disc}(K)|=4\).
+~~~~
+
+**Scope**  
+Recorded in checkpoint 10 of the run; not in its later checkpoint (records), and the records do not say why
+
+**Attribution**  
+No human expert review and no whole-source reading claimed. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-d82047445c3827) · err:conrad-determinant-sign

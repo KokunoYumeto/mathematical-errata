@@ -13,7 +13,7 @@ Not stated separately in the record
 B-00879; Results Library 592.397; proper-minimal-ideal proof invoking C:constant-action-quotient-H2 and C:constant-minimal-act-compression. The index locates the proof in C\_three\_row\_forced\_profiles.tex, lines 148-167; the physical producer file was not opened.
 
 *Version*  
-Supplied the run index/LIBRARY\_UNITS.jsonl, complete record 415, dated 25 November 2026; all four retained check records and cleanup metadata read after both complete first proofs were saved.
+Supplied the run a record of the run, complete record 415, dated 25 November 2026; all four retained check records and cleanup metadata read after both complete first proofs were saved.
 
 **Reading or claim**
 

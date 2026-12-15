@@ -4,7 +4,7 @@ Siegfried Bosch, Ulrich G\\"untzer and Reinhold Remmert
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+3 documented
 
 ## RES-BGR2
 
@@ -40,6 +40,41 @@ Used in the resolution argument · lem:c2-residue-root-count
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · BGR2
+
+## RES-SL16
+
+**Documented** · missing hypothesis
+
+\\S3.4.1, Proposition~6, p.~148. Compare \\S1.5.1, Definitions~1--2, p.~41, the introduction of \\S2.3, p.~89, and the conventions on pp.~134, 141 and~145.
+
+*Version*  
+Springer, 1984, Arizona scan
+
+**Reading or claim**
+
+~~~~text
+For a complete valued field \(K\), the separable closure is dense in the algebraic closure, even with the stated degree bound.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Carry the nontrivial valuation convention on p.~89 into this proposition explicitly. In this scope discriminant avoidance holds in every open coefficient box and the proof applies. With the trivial absolute value the assertion holds precisely for perfect fields. Our use assumes nontriviality.
+~~~~
+
+**Evidence**
+
+~~~~text
+If trivial absolute values are admitted as in \S1.5.1, take the complete discrete field \(\mathbf F_p(u)\) with trivial absolute value. Its algebraic closure also has trivial absolute value, and \(u^{1/p}\) is at distance one from every separable element. The discriminant argument needs nondiscrete field topology.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d06-finite
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SL16
 
 ## RES-BGR1
 

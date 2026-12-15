@@ -4,7 +4,7 @@ Walter Gubler
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+3 documented
 
 ## RES-GUB2
 
@@ -75,3 +75,38 @@ Used in the resolution argument · prop:c6-components
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · GUB3
+
+## RES-GUB1
+
+**Documented** · missing hypothesis
+
+\\S2.7 p.~5 and \\S2.10 p.~6 with Proposition~2.11(c), pp.~6--7. Compare \\S2.1 p.~3 and \\S2.6 p.~4.
+
+*Version*  
+arXiv:math/0609383v2, 6 February 2007, compared with the author copy dated 18 April 2007
+
+**Reading or claim**
+
+~~~~text
+The allowed \(\pi\in K^{\circ\circ}\) includes zero. It is used both for the topology of completion and for a strictly semistable equation whose branch functions are generic units.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(0<|\pi|<1\) in both places. The chapter already requires this.
+~~~~
+
+**Evidence**
+
+~~~~text
+Over a complete algebraically closed nontrivially valued field, the zero-adic completion of \(K^\circ[X]\) is discrete and does not give \(K^\circ\langle X\rangle\) with its adic topology. For \(\pi=0\), the identity chart of \(\operatorname{Spf} K^\circ\langle X_0,X_1\rangle/(X_0X_1)\) is admissible, with both components passing through the origin. Yet \(X_1\) vanishes on part of the generic fibre.
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c6-components
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · GUB1

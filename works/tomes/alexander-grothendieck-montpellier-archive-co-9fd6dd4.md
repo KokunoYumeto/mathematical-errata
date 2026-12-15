@@ -8,7 +8,7 @@ Not stated separately in the record
 
 ## T1-C5-SF-GROTH68-VECTORWISE
 
-**Documented** · UNIFORM\_COEFFICIENT\_STEP\_TOO\_STRONG\_FOR\_ARBITRARY\_MODULES
+**Documented** · uniform coefficient step too strong for arbitrary modules
 
 PDF image39, footer38; compare image40 footer39 and image44 footer43.
 

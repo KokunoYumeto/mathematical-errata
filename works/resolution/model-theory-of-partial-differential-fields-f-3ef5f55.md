@@ -4,7 +4,77 @@ Michael F. Singer
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-6 documented
+8 documented
+
+## RES-SNG2
+
+**Documented** · missing hypothesis
+
+Lemma~2.2, proof, pp.~2--3, indexing the transcendence basis and the sums of coordinate derivations.
+
+*Version*  
+arXiv:math/0602034v1, 2 February 2006
+
+**Reading or claim**
+
+~~~~text
+An arbitrary basis indexed by \(I\) is used as if its elements could be exhausted by the first \(N\) indices.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For each input use its own finite subset of the basis. Read the sums on p.~3 pointwise, or evaluate on the finite set of coordinates where the chosen minor is invertible.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(A=\mathbf Q(x_{s,j}:s\in S,\ j\ge0)\) with \(S\) uncountable and \(D x_{s,j}=x_{s,j+1}\). The constants are \(\mathbf Q\), by taking the highest index occurring in a rational function and differentiating. A fixed countable list of basis variables cannot account for all these variables. The sum expressing \(D\) has infinitely many nonzero coefficients.
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c8-domain
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SNG2
+
+## RES-SNG1
+
+**Documented** · false as stated
+
+\\S2, Lemma~2.2, pp.~2--3. Domain convention on p.~2.
+
+*Version*  
+arXiv:math/0602034v1, 2 February 2006
+
+**Reading or claim**
+
+~~~~text
+Two independent derivations with prescribed bracket on a domain admit independent commuting combinations over that domain.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use the field case proved in the source, or invert a nonzero evaluation minor. The subsequent applications on p.~5 use fraction fields.
+~~~~
+
+**Evidence**
+
+~~~~text
+On \(A=\mathbf Q[x_{ij}:i,j\ge0]\) use \(D_1x_{ij}=x_{i+1,j}+jx_{ij},\ D_2x_{ij}=x_{i,j+1}\). Their bracket is \(D_2\). As proved in the domain obstruction proposition, the inverse of any polynomial change to independent commuting fields would be affine in the highest variables and have determinant constant in them. Its shifted coefficient rows then force that inverse to be constant, which is impossible.
+~~~~
+
+**Scope**  
+Used in the resolution argument · prop:c8-domain
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · SNG1
 
 ## RES-SNG3
 

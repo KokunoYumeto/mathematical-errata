@@ -8,7 +8,7 @@ Not stated separately in the record
 
 ## T1-C5-SF-STACKS-07P2
 
-**Documented** · SOURCE\_PROOF\_FORMULA\_TYPO\_THEOREM\_VALID
+**Documented** · source proof formula typo theorem valid
 
 Lemma 15.47.2, maximality paragraph, live primary page line 41 in web retrieval turn167026255view0
 

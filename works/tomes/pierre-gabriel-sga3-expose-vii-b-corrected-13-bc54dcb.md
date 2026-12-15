@@ -8,7 +8,7 @@ Not stated separately in the record
 
 ## T1-C5-SN-SGA3-VIIB-2024-27-RIGHT-ORDER
 
-**Documented** · LEFT\_TENSOR\_ORDER\_REPEATED\_IN\_RIGHT\_INVERSE\_DISPLAY\_THEOREM\_VALID
+**Documented** · left tensor order repeated in right inverse display theorem valid
 
 2024 edition, printed565, concluding right-inverse sentence; physical63
 
@@ -43,7 +43,7 @@ The source finding is the repeated left-inverse display in the inspected editori
 
 ## T1-C5-SN-SGA3-VIIB-2024-27-TYPING
 
-**Documented** · GLOBAL\_FINITE\_STAGE\_MAP\_AND\_INPUT\_VARIABLE\_MISMATCH\_THEOREM\_VALID
+**Documented** · global finite stage map and input variable mismatch theorem valid
 
 2024 edition, printed565, display(\*); physical63
 
@@ -78,7 +78,7 @@ Bounded notation/domain correction in the inspected2024 editorial witness; no or
 
 ## T1-C5-SN-SGA3-VIIB-2024-512-BIDEGREE
 
-**Documented** · WRONG\_TOTAL\_DEGREE\_INDEX\_IN\_MIDDLE\_DIAGRAM\_TERM\_THEOREM\_VALID
+**Documented** · wrong total degree index in middle diagram term theorem valid
 
 2024 edition, printed587, middle lower diagram term; physical85
 
@@ -113,7 +113,7 @@ The inspected2024 expanded proof, not an asserted diagram in the original field-
 
 ## T1-C5-SN-SGA3-VIIB-2024-512-ENDPOINT
 
-**Documented** · MISSING\_N\_PLUS\_ONE\_ENDPOINT\_IN\_SHIFTED\_KERNEL\_SUM\_THEOREM\_VALID
+**Documented** · missing n plus one endpoint in shifted kernel sum theorem valid
 
 2024 edition, printed587, shifted-kernel sum after the diagram; physical85
 

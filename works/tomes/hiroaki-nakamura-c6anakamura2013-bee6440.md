@@ -4,7 +4,42 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+2 documented
+
+## T3B-E10-C6-A-NAKAMURA-2013-ENDPOINT
+
+**Documented** · Unbound endpoint subscript
+
+Printed452/PDF40, braid presentation paragraph immediately before(5.4.2)
+
+*Version*  
+Published PRIMS49(3),2013,413–496;84-pagePDF932434bytes;SHA2562ae24c88f26b7b5d25da1c754e8060458dc6673a6a6363b4d01101cc99dbe658
+
+**Reading or claim**
+
+~~~~text
+The standard adjacent half-twist tau_i interchanges v_i and v_j positively.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Replace v_j by v_{i+1}, for1≤i≤n−1.
+~~~~
+
+**Evidence**
+
+~~~~text
+The tangential marking gives consecutive interval generators, whose permutation is(i i+1). The j in the preceding distant relation is bound only there. At n5,tau1 exchangesv1/v2, notv1/v3, although j3 satisfiesi+1<j.
+~~~~
+
+**Scope**  
+Recorded in checkpoint 10 of the run; not in its later checkpoint (records), and the records do not say why
+
+**Attribution**  
+Two source-aware same-model bounded checks; both actual full-page images451–453. No whole-paper review or independent-discovery/human-expert claim. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-d82047445c3827) · C6-A-NAKAMURA-2013-ENDPOINT
 
 ## T3B-E10-C6-A-NAKAMURA-2013-RANGES
 

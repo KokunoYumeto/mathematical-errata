@@ -37,7 +37,7 @@ The matrix orbit has coefficient condition \(aR+bR=R\). For \(R=\mathbb Z\subset
 What still holds: Grothendieck's full fixed-vector statement is true at its stated nonzero-ring scope. The repair reaches the entire ambient target; its human ownership is unchanged.
 
 **Attribution**  
-Actual images and actor-specific earlier times are bound in SOURCE\_READ\_CANDIDATES.tsv and SOURCE\_READING\_BINDINGS.json. This packet prepares metadata only; no new source view, proof check, computation or cold reconstruction is claimed. Check events recorded: independent re-proof; targeted proof check. The record names 3 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Actual images and actor-specific earlier times are bound in a record of the run and a record of the run. This packet prepares metadata only; no new source view, proof check, computation or cold reconstruction is claimed. Check events recorded: independent re-proof; targeted proof check. The record names 3 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV100-SF-GROTH-ORBIT-EXTENSION
 
@@ -72,7 +72,7 @@ Each displayed generator has determinant \(-1\). The exact elementary words give
 What still holds: The special-linear reduction surjectivity and the primitive coefficient orbit remain true. Grothendieck's full fixed-vector conclusion is established by \[bt:lem-groth-prime-image-fixed\].
 
 **Attribution**  
-Actual images and actor-specific earlier times are bound in SOURCE\_READ\_CANDIDATES.tsv and SOURCE\_READING\_BINDINGS.json. This packet prepares metadata only; no new source view, proof check, computation or cold reconstruction is claimed. Check events recorded: independent re-proof; targeted proof check. The record names 3 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Actual images and actor-specific earlier times are bound in a record of the run and a record of the run. This packet prepares metadata only; no new source view, proof check, computation or cold reconstruction is claimed. Check events recorded: independent re-proof; targeted proof check. The record names 3 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV100-SF-GROTH-GENERATED-GROUP
 
@@ -107,6 +107,6 @@ For \(\Lambda=\mathbb Z\), \(a=0,b=1\), the unit-ideal condition holds. The corr
 What still holds: The determinant completion equivalence and the full fixed-vector statement stand with the corrected formula.
 
 **Attribution**  
-Actual images and actor-specific earlier times are bound in SOURCE\_READ\_CANDIDATES.tsv and SOURCE\_READING\_BINDINGS.json. This packet prepares metadata only; no new source view, proof check, computation or cold reconstruction is claimed. Check events recorded: targeted proof check. The record names 3 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Actual images and actor-specific earlier times are bound in a record of the run and a record of the run. This packet prepares metadata only; no new source view, proof check, computation or cold reconstruction is claimed. Check events recorded: targeted proof check. The record names 3 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV100-SF-GROTH-DETERMINANT

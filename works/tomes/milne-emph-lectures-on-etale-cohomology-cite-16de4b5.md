@@ -40,6 +40,6 @@ What still holds: The proposition statement is unchanged. The current geometric 
 ~~~~
 
 **Attribution**  
-This is a local source correction and disposition, not another independent proof; a separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+This is a local source correction and disposition, not another independent proof. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:milne-etale-rank

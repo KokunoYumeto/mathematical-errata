@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+2 documented
 
 ## T4-C7-SF-CHENEVIER-MATRIX-INDICES
 
@@ -282,3 +282,240 @@ What still holds: The displayed matrix algebra of Theorem 2.22(i) and rank of Co
 Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C7-SF-CHENEVIER-MATRIX-INDICES
+
+## T4-C7-SF-CHENEVIER-INFINITESIMAL-BASE-CHANGE
+
+**Documented** · Base-change type error in the 2013 preprint
+
+Section 2.24, printed/PDF page 35 (zero-based PDF 34), lifting condition and the following projection/fiber description; supplied main.tex around lines 1688--1695.
+
+*Version*  
+arXiv:0809.0415v2, 18 July 2013; supplied LaTeX agrees at the bounded locators. Published 2014 typesetting not checked for these glyphs.
+
+**Reading or claim**
+
+~~~~text
+\subsubsection*{The specialization defining an infinitesimal lift}
+\label{chd:sf-infinitesimal-specialization}
+In Section~2.24 of Chenevier's arXiv:0809.0415v2, dated
+18 July 2013, printed page~35, the determinant
+\(D:R[\epsilon]\to A[\epsilon]\) is said to lift
+\(D_0:R\to A\), followed by the printed condition
+\(D\otimes_A A[\epsilon]=D_0\)
+\citep{ChenevierDeterminants2014C7}.  Here
+\(A[\epsilon]=A[T]/(T^2)\), with \(\epsilon\) the class
+of \(T\), and \(R[\epsilon]=R\otimes_A A[\epsilon]\).
+The base change defining a lift uses the quotient
+\[
+ \pi:A[\epsilon]\longrightarrow A,
+      \qquad a+\epsilon b\longmapsto a.
+\]
+The typed condition is
+\[
+ D\otimes_{A[\epsilon],\pi}A=D_0.
+\]
+This agrees with the projection and inverse-image description
+given in the immediately following sentences of the source.
+The correction is confined to this displayed lifting condition
+in the 2013 version; the corresponding published 2014 glyphs
+have not been inspected.
+
+The target identification in this specialization has the
+explicit inverse pair
+\[
+ A[\epsilon]\otimes_{A[\epsilon],\pi}A
+   \longrightarrow A,
+       \qquad(a+\epsilon b)\otimes c\longmapsto ac,
+       \qquad c\longmapsto1\otimes c.
+\]
+Balancedness follows from
+\(\pi(xy)=\pi(x)\pi(y)\).  In the tensor product,
+\(x\otimes c=1\otimes\pi(x)c\), proving both inverse
+identities.  The corresponding domain identification and
+inverse are
+\[
+\begin{gathered}
+ (R\otimes_A A[\epsilon])
+       \otimes_{A[\epsilon],\pi}A\longrightarrow R,\\
+ (r\otimes(a+\epsilon b))\otimes c\longmapsto ac\,r,\\
+ R\longrightarrow
+ (R\otimes_A A[\epsilon])
+       \otimes_{A[\epsilon],\pi}A,\\
+ r\longmapsto(r\otimes1)\otimes1.
+\end{gathered}
+\]
+Moving coefficients across the two tensor relations proves
+the two composites are identities.  These maps are compatible
+with multiplication and with every further base change.
+
+The determinant assertion is an equality of polynomial laws,
+so this specialization is applied after every test algebra.
+In the equivalent \(A\)-polynomial-law description
+\(\widetilde D:R\to A[\epsilon]\) used by the source,
+the condition is precisely
+\[
+ \begin{gathered}
+ \pi_S\circ\widetilde D_S=(D_0)_S
+       \quad\text{for every commutative }A\text{-algebra }S,\\
+ \pi_S:S[\epsilon]\to S,\qquad s+\epsilon t\mapsto s.
+ \end{gathered}
+\]
+The section \(S\to S[\epsilon]\), \(s\mapsto s\),
+is inverse to \(\pi_S\) on the constant subring; the kernel
+of \(\pi_S\) is the copy \(\epsilon S\), with inverse
+\(\epsilon t\mapsto t\) as an \(S\)-module map.
+Consequently the expression
+\(\widetilde D_S=(D_0)_S+\epsilon\Delta_S\) is exactly
+equivalent to the reduction condition, and its coefficient
+\(\Delta_S\) is unique.  All these coefficient maps commute
+with homomorphisms of test algebras.  This verifies the actual
+projection used in the source's fiber description
+\((\pi^*)^{-1}(D_0)\).
+
+For a direct type check, take \(A=R=\mathbb Z\), degree
+\(d=1\), \(D_0=\operatorname{id}_{\mathbb Z}\) and
+\(D=\operatorname{id}_{\mathbb Z[\epsilon]}\).
+The corrected specialization is the identity law on
+\(\mathbb Z\), under the inverse maps above.
+Base changing this law over \(\mathbb Z\) to a second
+dual-number ring instead gives the identity law over
+\[
+ \mathbb Z[\epsilon]\otimes_{\mathbb Z}\mathbb Z[\eta]
+    \simeq\mathbb Z[\epsilon,\eta]/(\epsilon^2,\eta^2).
+\]
+The isomorphism sends \(x\otimes y\) to \(xy\), and
+its inverse sends \(1,\epsilon,\eta,\epsilon\eta\)
+respectively to \(1\otimes1,\epsilon\otimes1,
+1\otimes\eta,\epsilon\otimes\eta\), extended linearly.
+It is a free \(\mathbb Z\)-module of rank four, while
+the target of \(D_0\) has rank one.  Thus the two written
+base changes have different explicitly identified targets;
+the projection \(\pi\) is the one defining the lift.
+
+The original page and the supplied source text were read
+before this calculation.  The type correction and inverse
+maps are a bounded source-exposed verification by GPT-6 Astra
+(OpenAI), ChatGPT Pro mode; the determinant deformation theory
+is retained as Chenevier's human result.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\subsubsection*{The specialization defining an infinitesimal lift}
+\label{chd:sf-infinitesimal-specialization}
+In Section~2.24 of Chenevier's arXiv:0809.0415v2, dated
+18 July 2013, printed page~35, the determinant
+\(D:R[\epsilon]\to A[\epsilon]\) is said to lift
+\(D_0:R\to A\), followed by the printed condition
+\(D\otimes_A A[\epsilon]=D_0\)
+\citep{ChenevierDeterminants2014C7}.  Here
+\(A[\epsilon]=A[T]/(T^2)\), with \(\epsilon\) the class
+of \(T\), and \(R[\epsilon]=R\otimes_A A[\epsilon]\).
+The base change defining a lift uses the quotient
+\[
+ \pi:A[\epsilon]\longrightarrow A,
+      \qquad a+\epsilon b\longmapsto a.
+\]
+The typed condition is
+\[
+ D\otimes_{A[\epsilon],\pi}A=D_0.
+\]
+This agrees with the projection and inverse-image description
+given in the immediately following sentences of the source.
+The correction is confined to this displayed lifting condition
+in the 2013 version; the corresponding published 2014 glyphs
+have not been inspected.
+
+The target identification in this specialization has the
+explicit inverse pair
+\[
+ A[\epsilon]\otimes_{A[\epsilon],\pi}A
+   \longrightarrow A,
+       \qquad(a+\epsilon b)\otimes c\longmapsto ac,
+       \qquad c\longmapsto1\otimes c.
+\]
+Balancedness follows from
+\(\pi(xy)=\pi(x)\pi(y)\).  In the tensor product,
+\(x\otimes c=1\otimes\pi(x)c\), proving both inverse
+identities.  The corresponding domain identification and
+inverse are
+\[
+\begin{gathered}
+ (R\otimes_A A[\epsilon])
+       \otimes_{A[\epsilon],\pi}A\longrightarrow R,\\
+ (r\otimes(a+\epsilon b))\otimes c\longmapsto ac\,r,\\
+ R\longrightarrow
+ (R\otimes_A A[\epsilon])
+       \otimes_{A[\epsilon],\pi}A,\\
+ r\longmapsto(r\otimes1)\otimes1.
+\end{gathered}
+\]
+Moving coefficients across the two tensor relations proves
+the two composites are identities.  These maps are compatible
+with multiplication and with every further base change.
+
+The determinant assertion is an equality of polynomial laws,
+so this specialization is applied after every test algebra.
+In the equivalent \(A\)-polynomial-law description
+\(\widetilde D:R\to A[\epsilon]\) used by the source,
+the condition is precisely
+\[
+ \begin{gathered}
+ \pi_S\circ\widetilde D_S=(D_0)_S
+       \quad\text{for every commutative }A\text{-algebra }S,\\
+ \pi_S:S[\epsilon]\to S,\qquad s+\epsilon t\mapsto s.
+ \end{gathered}
+\]
+The section \(S\to S[\epsilon]\), \(s\mapsto s\),
+is inverse to \(\pi_S\) on the constant subring; the kernel
+of \(\pi_S\) is the copy \(\epsilon S\), with inverse
+\(\epsilon t\mapsto t\) as an \(S\)-module map.
+Consequently the expression
+\(\widetilde D_S=(D_0)_S+\epsilon\Delta_S\) is exactly
+equivalent to the reduction condition, and its coefficient
+\(\Delta_S\) is unique.  All these coefficient maps commute
+with homomorphisms of test algebras.  This verifies the actual
+projection used in the source's fiber description
+\((\pi^*)^{-1}(D_0)\).
+
+For a direct type check, take \(A=R=\mathbb Z\), degree
+\(d=1\), \(D_0=\operatorname{id}_{\mathbb Z}\) and
+\(D=\operatorname{id}_{\mathbb Z[\epsilon]}\).
+The corrected specialization is the identity law on
+\(\mathbb Z\), under the inverse maps above.
+Base changing this law over \(\mathbb Z\) to a second
+dual-number ring instead gives the identity law over
+\[
+ \mathbb Z[\epsilon]\otimes_{\mathbb Z}\mathbb Z[\eta]
+    \simeq\mathbb Z[\epsilon,\eta]/(\epsilon^2,\eta^2).
+\]
+The isomorphism sends \(x\otimes y\) to \(xy\), and
+its inverse sends \(1,\epsilon,\eta,\epsilon\eta\)
+respectively to \(1\otimes1,\epsilon\otimes1,
+1\otimes\eta,\epsilon\otimes\eta\), extended linearly.
+It is a free \(\mathbb Z\)-module of rank four, while
+the target of \(D_0\) has rank one.  Thus the two written
+base changes have different explicitly identified targets;
+the projection \(\pi\) is the one defining the lift.
+
+The original page and the supplied source text were read
+before this calculation.  The type correction and inverse
+maps are a bounded source-exposed verification by GPT-6 Astra
+(OpenAI), ChatGPT Pro mode; the determinant deformation theory
+is retained as Chenevier's human result.
+~~~~
+
+**Evidence**
+
+~~~~text
+The subsequent source sentences explicitly define \(\pi:A[\epsilon]\to A\), \(\epsilon\mapsto0\), and the fiber \((\pi^*)^{-1}(D_0)\). The printed scalar extension has a second dual-number target, whereas specialization has target \(A\).
+~~~~
+
+**Scope**  
+What still holds: The immediately following projection/fiber description and coefficient expansion are preserved. No new proof of the complete deformation theorem is claimed.
+
+**Attribution**  
+Observation and repair made after actually reading the same original page 35 already inspected for the matrix findings. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C7-SF-CHENEVIER-INFINITESIMAL-BASE-CHANGE

@@ -37,6 +37,6 @@ Actual PDF leaf94 rendered and viewed at2026-12-12T14:08UTC. Bounded image \path
 What still holds: Purely editorial correction; no formula, hypothesis, theorem or proof inference changes.
 
 **Attribution**  
-Only this repeated-word misprint; the complete Lemma1.15 proof is not newly claimed checked by this editorial addendum. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Only this repeated-word misprint; the complete Lemma1.15 proof is not newly claimed checked by this editorial addendum. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-GJ-II179-REPEATED-TO

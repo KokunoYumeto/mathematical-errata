@@ -8,7 +8,7 @@ Not stated separately in the record
 
 ## T1-C5-SN-MILNE2022-LOG
 
-**Documented** · BOUNDED\_LOGARITHM\_ARGUMENT\_NOTATION\_CORRECTION\_THEOREM\_VALID
+**Documented** · bounded logarithm argument notation correction theorem valid
 
 Printed287,14.28–14.30; exact local raster physical298.
 

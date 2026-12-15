@@ -10,10 +10,10 @@ Not stated separately in the record
 
 **Documented** · Historical specification gap, already identified in November/December metadata; resolved for current printing by the exact indexed antecedent and a complete proof at the explicit trivial-middle scope. No new false-theorem or priority claim.
 
-B-00943; own Results Library number 592.391. ENTRIES\_TOME.tsv places its statement in C\_singleton\_long\_trivial\_middle.tex, lines 133-137, and proof at 138-142. The same inventory places C:singleton-long-trivial-middle-suspension at statement 4-11 and C:singleton-long-acyclic-corners at statement 49-57. B941 is separately numbered 592.372 and is not merged with B943.
+B-00943; own Results Library number 592.391. a record of the run places its statement in C\_singleton\_long\_trivial\_middle.tex, lines 133-137, and proof at 138-142. The same inventory places C:singleton-long-trivial-middle-suspension at statement 4-11 and C:singleton-long-acyclic-corners at statement 49-57. B941 is separately numbered 592.372 and is not merged with B943.
 
 *Version*  
-Current supplied the run index/LIBRARY\_UNITS.jsonl, complete record 409, dated 25 November 2026, including all five check records and its December 3 cleanup finding. Exact antecedent records 144 and 266 and current ENTRIES\_TOME.tsv positions were subsequently read. The physical producer body was not opened.
+Current supplied the run a record of the run, complete record 409, dated 25 November 2026, including all five check records and its December 3 cleanup finding. Exact antecedent records 144 and 266 and current a record of the run positions were subsequently read. The physical producer body was not opened.
 
 **Reading or claim**
 

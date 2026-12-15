@@ -40,7 +40,7 @@ What still holds: The terminal-cone quotient formula, the principal-support cove
 ~~~~
 
 **Attribution**  
-Both read the retained glyph against the supplied transcript. The fresh statement-only cover proof and later mathematical comparison separately verify the finite crown, not the glyph or its history. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Both read the retained glyph against the supplied transcript. The fresh statement-only cover proof and later mathematical comparison separately verify the finite crown, not the glyph or its history. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-158-TAIL-001
 
@@ -78,6 +78,6 @@ What still holds: The tagged congruence \((\lambda v)_0\sim(\lambda'v)_1=(\mu'w)
 ~~~~
 
 **Attribution**  
-No independent human review and no statement-blind derivation of this source finding. The acknowledged proof gap is not classified as a new source error. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+No independent human review and no statement-blind derivation of this source finding. The acknowledged proof gap is not classified as a new source error. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-158-FINAL-001

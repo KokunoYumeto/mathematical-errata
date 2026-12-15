@@ -4,7 +4,7 @@ David Marker
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-14 documented
+16 documented
 
 ## RES-MK5
 
@@ -110,6 +110,41 @@ Used in the resolution argument · lem:hahn-spherical
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode), OpenAI GPT-6.2 Astra at reasoning effort ultra, OpenAI GPT-6.3 Astra at reasoning effort max.
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · MK6
+
+## RES-MK11
+
+**Documented** · false as stated
+
+Definition~3.20, p.~32.
+
+*Version*  
+Fall 2018, full author PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+For every irreducible \(f\in K[X]\) with a zero in \(L\), the condition is that \(L\) be a splitting field for \(f\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Require each such \(f\) to split over \(L\), equivalently require \(L\) to contain a splitting field of each such \(f\). This is the property used for conjugacy. The localization assertion does not require normality of the extension.
+~~~~
+
+**Evidence**
+
+~~~~text
+Under the usual minimality convention for a splitting field, \(f=X\) would force \(L=K\). For example \(\mathbf Q(\sqrt2)/\mathbf Q\) is normal, while the splitting field of \(X\) over \(\mathbf Q\) is \(\mathbf Q\).
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d16-level
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK11
 
 ## RES-MK15
 
@@ -425,6 +460,41 @@ Used in the resolution argument · thm:c7-frobenius-basis
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · MK4
+
+## RES-MK13
+
+**Documented** · false as stated
+
+Theorem~3.24, p.~34, first assertion. See the strict inclusion convention on p.~2 and Example~1 on p.~5.
+
+*Version*  
+Fall 2018, full author PDF of 26 June 2019
+
+**Reading or claim**
+
+~~~~text
+The target consists of valuation rings \(O\subset L\), a proper inclusion under the stated convention, with \(\mathfrak m_O\cap A=\mathfrak m_A\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(O\subseteq L\), also in the extending-ring test on this page. The localization and corrected conjugacy conclusions then include the trivial case. For a nontrivial base valuation the issue is absent.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(A=K=\mathbf Q\) with trivial valuation and \(L=\mathbf Q(\sqrt2)\). The notes explicitly allow this valuation ring. The integral closure is \(B=L\), with unique maximal ideal zero and \(B_{(0)}=L\), which the displayed target excludes.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c3-d16-level
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · MK13
 
 ## RES-MK14
 

@@ -4,7 +4,45 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+2 documented
+
+## T6-C3-SF-DK-001
+
+**Documented** · Verified direction/exponent mismatch in an example proof. The final conclusion is preserved by the repair below.
+
+Printed p.~355, PDF leaf~370 (one-based), example immediately after Proposition~11.36: the initial congruence and the two cases. Compare Theorem~11.35, printed p.~350, PDF leaf~365, and Proposition~11.36(1)--(2) on p.~355.
+
+*Version*  
+The cited online text with its appended errata, retrieved 12 December 2026; 392 PDF leaves. Receipt DK-BOOK records the exact SHA-256, which matches the inherited digest. This finding concerns the body text of this version.
+
+**Reading or claim**
+
+~~~~text
+With \(L=L(7,1)\) and \(L'=L(7,2)\), the example uses \(a^2\equiv\pm2\pmod7\), hence \(a=3,4\), while retaining \(r=1,r'=4\) and the squared source factor of the forward torsion formula.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Keep the forward direction and use \(a=2,5\). For \(\zeta=\exp(2\pi i/7)\), simplicity would imply \(|\zeta^a-1|^2=|\zeta-1||\zeta^4-1|\). Put \(x=\pi/7\). The left side minus the right side is \(4(\sin^2(2x)-\sin x\sin(3x))=4\sin^2x>0\). The identity follows from \(\sin(3x)\sin x=\sin^2(2x)-\sin^2x\); its Laurent-polynomial expansion is checked exactly by the accompanying script.
+~~~~
+
+**Evidence**
+
+~~~~text
+For a map \(L(7,1)\to L(7,2)\), the source's own convention is \(a^2q'\equiv\pm q\pmod7\). Thus \(2a^2\equiv\pm1\pmod7\), with precisely \(a=2,5\), both of positive degree. The printed \(a=3,4\) belong to the reverse direction, whose inverses of \(q,q'\) are instead \(r=4,r'=1\). Hence the example mixes the two directions. This deduction was recomputed from the cited proposition and checked by exact finite enumeration.
+~~~~
+
+**Scope**
+
+~~~~text
+What still holds: The source's conclusion for this pair survives: \(L(7,1)\) and \(L(7,2)\) are homotopy equivalent, have different simple-homotopy types, and are not homeomorphic. Existence uses the sufficiency clause in Theorem~11.35; the last assertion uses Chapman's Theorem~11.32, printed p.~345, PDF leaf~360. No full reproof of these cited theorems is claimed.
+~~~~
+
+**Attribution**  
+The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-DK-001
 
 ## T6-C3-SF-DK-002
 
@@ -37,6 +75,6 @@ For \(\zeta=\exp(2\pi i/p)\), the exact identity is \(|\zeta^b-1|^2=2-2\cos(2\pi
 What still holds: The corrected chord identity and the final conclusion of the lens-space example remain valid. The direction mismatch in C3-SF-DK-001 is a separate issue, so substituting sine alone does not supply the complete repaired proof.
 
 **Attribution**  
-The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-DK-002

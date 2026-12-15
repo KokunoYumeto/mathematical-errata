@@ -4,7 +4,7 @@ Dan Abramovich, Andr\\'e Belotto da Silva, Michael Temkin and Jaros\\l aw W\\l o
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+5 documented
 
 ## RES-ABX1
 
@@ -145,3 +145,38 @@ Used in the resolution argument · lem:c5-fol-contacts
 Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-e4b6e1a477a148) · ABX2
+
+## RES-ABX5
+
+**Documented** · missing hypothesis
+
+\\S5.2.4, p.~35, formula on \\(H\\).
+
+*Version*  
+arXiv:2503.00926v2, 21 March 2025
+
+**Reading or claim**
+
+~~~~text
+The coefficient comparison using the chosen order \(a\) at the original point is applied on the entire contact hypersurface.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use the fixed coefficient comparison on the equal-order locus of \(H\). Shrink to exclude larger orders. At points with smaller first entry the lexicographic inequality is already strict. For functoriality, make the construction afresh at the point being compared.
+~~~~
+
+**Evidence**
+
+~~~~text
+On the plane with the full tangent sheaf take \(\mathcal R=\mathcal O[x^2t,xy t]\) at the origin with contact \(x\). The order is two there but one at the generic point of \(H=(x=0)\). With \(a=2\), differentiating \(xy\) in \(x\) gives \(y t^{1/2}\), a unit coefficient at that point. Its residual order is zero. Recomputing with \(a=1\) instead restricts both original generators to zero and gives infinite residual order.
+~~~~
+
+**Scope**  
+Used in the resolution argument · lem:c5-fol-contacts
+
+**Attribution**  
+Reported or compared by OpenAI GPT-6 Astra (ChatGPT Pro mode). Review attributed to OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+[Source](../../SOURCES.md#src-e4b6e1a477a148) · ABX5

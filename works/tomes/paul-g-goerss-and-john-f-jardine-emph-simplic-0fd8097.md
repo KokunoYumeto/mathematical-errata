@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+2 documented
 
 ## T6-C3-SF-VII-GJ-001
 
@@ -40,3 +40,41 @@ What still holds: SM7 and the fibrant-target consequence I.5.3(2) remain valid; 
 The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-VII-GJ-001
+
+## T6-C3-SF-VII-GJ-002
+
+**Documented** · Verified adjunction terminology reversal.
+
+Chapter III, proof of Lemma~4.7, printed p.~188, PDF leaf~203, opening sentence.
+
+*Version*  
+2009 reprint of the 1999 book, 520 PDF leaves, receipt VII-GJ; printed page equals PDF leaf minus fifteen. The file hash matches the inherited receipt.
+
+**Reading or claim**
+
+~~~~text
+The map \(\widetilde\eta:K\to\operatorname{Ex}\operatorname{sd}K\) is called the counit.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Replace the name counit by unit; leave the formula unchanged.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(\operatorname{sd}\dashv\operatorname{Ex}\), a map \(K\to\operatorname{Ex}\operatorname{sd}K\) is the unit; the counit has direction \(\operatorname{sd}\operatorname{Ex}K\to K\). The displayed simplex-level definition is that of the unit.
+~~~~
+
+**Scope**
+
+~~~~text
+What still holds: Lemma~4.7 and Theorem~4.8, including Kan fibrancy and the weak equivalence \(K\to\operatorname{Ex}^{\infty}K\), are unaffected.
+~~~~
+
+**Attribution**  
+The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-a1281ed5952076) · C3-SF-VII-GJ-002

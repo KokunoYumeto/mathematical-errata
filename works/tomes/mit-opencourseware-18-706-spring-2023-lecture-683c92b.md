@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+4 documented
 
 ## T6-C6-MIT-FITTING-VECTOR-DOMAIN
 
@@ -37,7 +37,7 @@ The decomposition being established is a decomposition of vectors of \(M\). An e
 What still holds: Lemma 4.16 and the stated Fitting decomposition remain valid. This is a domain correction, not a counterexample to the lemma.
 
 **Attribution**  
-The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C6-MIT-FITTING-VECTOR-DOMAIN
 
@@ -72,9 +72,44 @@ The proof varies \(x,y\in\operatorname{End}_R(M)\) and tests the invertibility o
 What still holds: The conclusion that the endomorphism ring of an indecomposable finite-length module is local remains unchanged.
 
 **Attribution**  
-The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C6-MIT-ENDOMORPHISM-RADICAL-NAME
+
+## T6-C6-MIT-RADICAL-ANNIHILATOR-GAP
+
+**Documented** · Confirmed missing argument; the equivalence is true and the repair is elementary.
+
+Section 4.2, proof of Lemma 3.21, implication \\((b)\\Rightarrow(a)\\), printed p.~12.
+
+*Version*  
+The official five-page PDF read 13 December 2026, SHA256 \\path{0a3c192091246bd4a7a7580efb086cf727a7d593607c8a4da4ca7fafcd14e15f}; printed pages 11--15.
+
+**Reading or claim**
+
+~~~~text
+The displayed proof offers only the fact that the annihilator of a simple module is a proper ideal contained in a maximal left ideal.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For each simple module \(S\) and nonzero \(s\in S\), the surjection \(R\to S\), \(r\mapsto rs\), has a maximal left-ideal kernel. An element in every maximal left ideal lies in each of these kernels, hence kills every \(s\) and every simple module. This argument also appears in Webb, Proposition 4.1.2(1), p.~37, whose proof was read.
+~~~~
+
+**Evidence**
+
+~~~~text
+Containment of an annihilator in a maximal left ideal does not infer that an element in the latter annihilates the module. For instance, for the usual simple \(M_2(\mathbb Q)\)-module, its annihilator is zero, whereas maximal left ideals are nonzero. The displayed sentence therefore does not establish the needed implication from membership in every maximal left ideal.
+~~~~
+
+**Scope**  
+What still holds: The equivalence of the radical with the annihilator of all simple modules, and the remaining uses of Lemma 3.21, retain their statements.
+
+**Attribution**  
+The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-a1281ed5952076) · C6-MIT-RADICAL-ANNIHILATOR-GAP
 
 ## T6-C6-MIT-RADICAL-QUANTIFIER
 
@@ -110,6 +145,6 @@ What still holds: With this quantifier, the printed implication works: if \(a\) 
 ~~~~
 
 **Attribution**  
-The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C6-MIT-RADICAL-QUANTIFIER

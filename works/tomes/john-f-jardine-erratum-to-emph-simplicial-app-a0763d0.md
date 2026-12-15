@@ -37,6 +37,6 @@ Actual page ink says Kan at the conclusion about a realized map of topological s
 What still holds: The true realization theorem and the unaffected Corollary 4.8 remain valid; no global result is invalidated.
 
 **Attribution**  
-Both read the specified primary text and actual images and checked the bounded argument or repair. No statement-blind derivation, human review, priority claim, or exhaustive errata search is asserted. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Both read the specified primary text and actual images and checked the bounded argument or repair. No statement-blind derivation, human review, priority claim, or exhaustive errata search is asserted. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C3-FINMON05-JARDINE-ERRATUM-TYPE

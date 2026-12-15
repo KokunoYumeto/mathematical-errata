@@ -37,6 +37,6 @@ Expanding the preceding definition places \(H\), rather than \(N_0\), inside the
 What still holds: The normal-core lemma and its coset-action method remain valid. The profinite application still supplies its separate compactness, finite-index, and openness arguments.
 
 **Attribution**  
-A separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record does not say how the finding was checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:milne-normal-core-expansion

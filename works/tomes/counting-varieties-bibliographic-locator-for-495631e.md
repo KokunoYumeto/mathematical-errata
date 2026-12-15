@@ -13,7 +13,7 @@ Not stated separately in the record
 CV-ST-BILINEAR-HARD, first Schaefer1978SAT locator
 
 *Version*  
-Supplied STACKS\_INTEGRATION.jsonl, physical original928, first Schaefer1978SAT literature locator
+Supplied a record of the run, physical original928, first Schaefer1978SAT literature locator
 
 **Reading or claim**
 

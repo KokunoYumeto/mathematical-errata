@@ -8,7 +8,7 @@ Not stated separately in the record
 
 ## T1-C5-SN-FGA35-PUBLISHED-ERRATUM
 
-**Documented** · EXISTING\_PUBLISHED\_ERRATUM\_RECONCILIATION\_NO\_NEW\_SOURCE\_ERROR\_CREDIT
+**Documented** · existing published erratum reconciliation no new source error credit
 
 Original printed263; published erratum printed302
 

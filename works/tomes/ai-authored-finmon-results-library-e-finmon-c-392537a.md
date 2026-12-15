@@ -13,7 +13,7 @@ Not stated separately in the record
 B-00799; Results Library592.139; original statement, proof and clean.fault metadata.
 
 *Version*  
-Supplied the run index/LIBRARY\_UNITS.jsonl, complete record151; the record includes the December3 clean.fault notice.
+Supplied the run a record of the run, complete record151; the record includes the December3 clean.fault notice.
 
 **Reading or claim**
 
@@ -37,6 +37,6 @@ For the empty graph the positive homology is that of BM. The parity quotient Z t
 What still holds: The complete corrected nonempty lemma is valid integrally and over every field for arbitrary monoids and graphs. The component-eigenvalue and cycle-kernel quotient lemmas are separately proved at their full original scopes.
 
 **Attribution**  
-Full original record read; exact boundary examples and corrected proof checked. No historical computation replay. Check recorded: CHECK\_EVENTS.tsv entries for lem:finmon-graph-action-image-low-homology; a file of the run. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Full original record read; exact boundary examples and corrected proof checked. No historical computation replay. Check recorded: a record of the run entries for lem:finmon-graph-action-image-low-homology; a file of the run. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C7-SF-FINMON-001

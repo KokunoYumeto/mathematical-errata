@@ -13,7 +13,7 @@ Not stated separately in the record
 B-00899; Results Library592.351; final bijective-composition deletion sentence.
 
 *Version*  
-Supplied the run index/LIBRARY\_UNITS.jsonl record369; complete original snapshot a file of the run
+Supplied the run a record of the run record369; complete original snapshot a file of the run
 
 **Reading or claim**
 
@@ -37,6 +37,6 @@ The b-to-a fold has crossing domain S=C(b,v) and therefore uses phi:S->T. The in
 What still holds: The complete original four-object17-arrow large-corner proposition remains proved by both full arguments. No global19 source claim is used.
 
 **Attribution**  
-No new control execution or original producer replay. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+No new control execution or original producer replay. The record names 2 model readers of the run, the finder among them. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C7-SF-FINMON-002

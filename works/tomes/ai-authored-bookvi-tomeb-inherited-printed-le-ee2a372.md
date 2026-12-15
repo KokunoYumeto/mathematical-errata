@@ -37,6 +37,6 @@ On{0,1,2}, U={id,t0,t1}, V={id,c0,c1}, t_i fixes0,1 and sends2 to i, and c_i is 
 What still holds: The exhaustive five-case classification, its existing finite verification and all applications handling the residual pair. No new original inventory decision.
 
 **Attribution**  
-No new census or human expert review. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+No new census or human expert review. The record points to check records of the run that this catalogue does not reproduce. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 [Source](../../SOURCES.md#src-a1281ed5952076) · C9-SF-FINMON-001

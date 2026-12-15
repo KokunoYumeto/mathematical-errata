@@ -288,7 +288,7 @@ At \(p=3,r=1\), \(F_3(T)=T+1\) has degree one, whereas \((T-2)^2\) has degree tw
 What still holds: The ordinary cyclotomic reduction and the following-page half-exponent calculation stand. The correction is Grothendieck’s own; the exact endpoint and multiplicity proof supplies its complete domain.
 
 **Attribution**  
-The complete V5 text was read again in this stage. No human review, whole-manuscript read, or global entry admission is claimed. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+See a record of the run and a record of the run. The complete V5 text was read again in this stage. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV99-SF-GROTH-PRIME-POWER-EXPONENT
 
@@ -323,7 +323,7 @@ For \(p=3\), \(\Phi_6(X)=X^2-X+1\) and \(F_3(-X)=1-X\), hence \(\Phi_6(X)-F_3(-X
 What still holds: The ordinary and trace formulas both stand with their stated monic factors and exact substitution. The manuscript’s overwritten-letter qualification remains; no settled diplomatic emendation is supplied.
 
 **Attribution**  
-The complete V5 text was read again in this stage. No human review, whole-manuscript read, or global entry admission is claimed. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+See a record of the run and a record of the run. The complete V5 text was read again in this stage. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV99-SF-GROTH-DOUBLING-SUBSTITUTION
 
@@ -358,6 +358,6 @@ At \(p=3\), the source’s own preceding examples are \(F_3=T+1\) and \(F_6=T-1\
 What still holds: The trace definitions, the degree statements and the half-exponent repair stand; the complete multiplicities are proved with the corrected centers.
 
 **Attribution**  
-The complete V5 text was read again in this stage. No human review, whole-manuscript read, or global entry admission is claimed. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+See a record of the run and a record of the run. The complete V5 text was read again in this stage. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · IV99-SF-GROTH-PRIME-CENTERS

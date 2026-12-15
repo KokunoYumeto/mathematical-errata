@@ -39,7 +39,7 @@ What still holds: The point-separation arguments use Definition~2.6, Remark~2.8(
 **Attribution**
 
 ~~~~text
-GPT-6 Astra (OpenAI), ChatGPT Pro mode, the inherited \texttt{reconstruction\_finish} reader, compared the actual v1 introduction, definition, and remark line by line. A separate effort setting is not recorded. Check recorded: CHARP-CURRENT-rem-charp-density;. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, the inherited \texttt{reconstruction\_finish} reader, compared the actual v1 introduction, definition, and remark line by line. Check recorded: CHARP-CURRENT-rem-charp-density;. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 ~~~~
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:saidi-tamagawa-density
@@ -78,6 +78,6 @@ What still holds: The current support argument, Lemma~\ref{lem-charp-support}, p
 ~~~~
 
 **Attribution**  
-The record calls this a proposed source-reading qualification, not a theorem refutation or new independent proof. A separate effort setting is not recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The record calls this a proposed source-reading qualification, not a theorem refutation or new independent proof. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-b177ec7b6f52ee) · sf:saidi-tamagawa-complementary-field

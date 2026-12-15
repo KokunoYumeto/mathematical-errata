@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+2 documented
 
 ## S6A-I-SA-002
 
@@ -37,3 +37,35 @@ The printed a2=2174420,a4=0 model does not have the required j=-2625374126407680
 Rejected discovery lead; corrected model is already used in 0011. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-cc65527329b3e8) · I-SA-002
+
+## S6A-I-SA-001
+
+**Documented** · missing isomorphism-field qualification
+
+opening paragraph
+
+*Version*  
+retrieved 2026-12-12
+
+**Reading or claim**
+
+~~~~text
+13 non-isomorphic genus-one curves over Q have CM
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+13 geometric CM j-classes admit rational elliptic models; not 13 Q-isomorphism classes.
+~~~~
+
+**Evidence**
+
+~~~~text
+For distinct positive squarefree d, y²=x³-d²x give infinitely many Q-isomorphism classes with j=1728; all are geometrically isomorphic.
+~~~~
+
+**Attribution**  
+Rejected discovery lead; does not affect the paper constants; original intended convention may have been geometric. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-cc65527329b3e8) · I-SA-001
