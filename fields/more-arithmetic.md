@@ -19,6 +19,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - Le corps des normes de certaines extensions infinies de corps locaux. Applications: one statement false as stated; two statements used without a needed hypothesis.  
   [Jean-Pierre Wintenberger, Remark 4.3.6](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj4) · [Jean-Pierre Wintenberger, passage 2](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj5) · [Jean-Pierre Wintenberger, Lemma 4.2.2.1](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj7)
 
+### Abelian varieties: de Rham cycles and lifts
+
+- Theorem 3.4 gives a fully faithful functor, but in dimension two and more it is not essentially surjective onto all lifts of the Hodge filtration: a lift must be isotropic for some polarization. For elliptic curves, the case the paper uses, the equivalence holds.  
+  [L. Panny, D. Robert, A. Sferlazza, Theorem 3.4](../works/papers/hensel-lifting-black-box-algorithms-and-fast-d2c2573.md#art-51)
+
 ## Proof steps and calculations
 
 ### Trace formulas
@@ -43,6 +48,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 - Le corps des normes de certaines extensions infinies de corps locaux. Applications: two gaps in proofs.  
   [Jean-Pierre Wintenberger, Remark 4.3.9.1](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj1) · [Jean-Pierre Wintenberger, §3.4.2.3](../works/resolution/le-corps-des-normes-de-certaines-extensions-i-ad0e528.md#res-wnj8)
+
+### Abelian varieties: de Rham cycles and lifts
+
+- The proof of Corollary 5.2.3 reduces it to a claim that fails for a CM elliptic curve over Q(i), and a later step needs an extra vanishing on the first Hodge filtration step. The example has density 1/2, below the corollary's threshold, so the corollary and Theorem 5.3.1 are left unproved rather than refuted.  
+  [Y. Tang, Corollary 5.2.3](../works/papers/cycles-in-the-de-rham-cohomology-of-abelian-v-d0f5f6d.md#art-47)
 
 ## Related accounts and versions
 

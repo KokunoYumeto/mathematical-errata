@@ -14,6 +14,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - For a pair of tori in apposition the first Borel subgroup need not be adapted. Allowing both Borels to vary changes the conjugacy assertion.  
   [M. Hua, p. 1](../works/papers/hexagon-2611-01016-0a6ae78.md#art-39)
 
+### Invariants of elementary abelian groups
+
+- The lifting claim of Proposition 27 fails over Z/p², although its rank inequality holds, with equality. The cofactor vectors of Proposition 20 form a basis over Q but not always over Z, and Theorem 1 needs a faithful action. Theorem 7 bounds the number of minimal generators by the group order, which fails for −1 acting on C[x,y]; Noether's bound concerns their degrees.  
+  [S. Arasha, M. Cassell, M. Dolorfino, F. Gandini, G. Novak, D. Qin, S. Strom, Proposition 27](../works/papers/an-algorithm-for-invariants-of-elementary-abe-0f6f87f.md#art-48)
+
 ## Proof steps and calculations
 
 ### Stabilizers, flags and symmetric functions

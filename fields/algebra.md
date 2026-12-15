@@ -191,7 +191,7 @@ The square of (x,y) has two different irredundant irreducible decompositions if 
 
 ## Further passages
 
-[More on these topics](more-algebra.md) · Integral closure and valuation tests, Modules, completions and graded rings, Field extensions, forms and group schemes, Localizations, monoids and topological modules, Further passages used in the resolution proof.
+[More on these topics](more-algebra.md) · Integral closure and valuation tests, Modules, completions and graded rings, Field extensions, forms and group schemes, Localizations, monoids and topological modules, Further passages used in the resolution proof, Matlis reflexive modules.
 
 ---
 

@@ -67,7 +67,7 @@ Remark 4.6 in the same paper points out the real-place obstruction.
 
 ## Further passages
 
-[More on these topics](more-groups.md) · Stabilizers, flags and symmetric functions.
+[More on these topics](more-groups.md) · Stabilizers, flags and symmetric functions, Invariants of elementary abelian groups.
 
 ---
 

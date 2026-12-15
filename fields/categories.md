@@ -28,6 +28,10 @@ The free symmetric algebra on a simplicial diagram gives weight-two degree-zero 
 **[Horel, Propositions 3.6 and 3.9](https://arxiv.org/abs/2211.02349)**  
 [Argument and source](../works/papers/binomial-rings-and-homotopy-theory-c8e119e.md#art-2f4628435d7) · [Prior notice search](notices.md#art-2f4628435d7)
 
+## Further passages
+
+[More on these topics](more-categories.md) · Cosimplicial rings and geometric realization.
+
 ---
 
 Use `python find.py --catalogue --field categories` for the wider catalogue in this field. It includes readings whose mathematical effect or prior publication has yet to be established.

@@ -121,7 +121,7 @@ A question about the proof, with no counterexample to the comparison theorem.
 
 ## Further passages
 
-[More on these topics](more-derived.md) · Actions and filtrations on divided powers, Homotopy limits and differential operators, Further passages used in the resolution proof.
+[More on these topics](more-derived.md) · Actions and filtrations on divided powers, Homotopy limits and differential operators, Further passages used in the resolution proof, Cotangent complexes of quotients.
 
 ---
 

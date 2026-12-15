@@ -4,7 +4,7 @@ Adrian Ioana
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+3 documented
 
 ## OA7-C6-2018-03
 
@@ -101,35 +101,3 @@ The sequences \(0111\ldots\) and \(1000\ldots\) sum to the same number. A single
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2018-02
-
-## OA7-C6-2018-04
-
-**Documented** · agreement and negation in the PDF text
-
-§3.2, p. 8, proof of Theorem 3.7, first two paragraphs, live author PDF text layer.
-
-*Version*  
-Adrian Ioana, Von Neumann Algebras, UC San Diego Winter 2019, author PDF · Winter 2019
-
-**Reading or claim**
-
-~~~~text
-The chain of Borel isomorphisms is introduced by “space are” and continuity by “has not atoms” in the available PDF text.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read “spaces are” and “has no atoms”. The continuity calculation uses exactly the absence of atoms.
-~~~~
-
-**Evidence**
-
-~~~~text
-There are several spaces in the displayed chain. Theorem 3.7 assumes zero mass for every singleton. An indexed transcription normalizes the two phrases, so the observation concerns the direct PDF text only.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2018-04

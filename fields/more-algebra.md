@@ -73,6 +73,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - The trace of the canonical module: two statements used without a needed hypothesis.  
   [Jürgen Herzog, Takayuki Hibi and Dumitru I. Stamate, §1](../works/resolution/the-trace-of-the-canonical-module-d1f5868.md#res-hhs1) · [Jürgen Herzog, Takayuki Hibi and Dumitru I. Stamate, Remark 1.2](../works/resolution/the-trace-of-the-canonical-module-d1f5868.md#res-hhs5)
 
+### Matlis reflexive modules
+
+- The characterization of Matlis reflexive modules in Proposition 2.15 is false as stated, and Example 2.7 contradicts Example 2.8. Krause's theorem, quoted as Theorem 2.1, stands; one step of its proof as given reads finite support as ordinary support.  
+  [B. Sadeqi, Proposition 2.15](../works/papers/on-the-matlis-reflexive-modules-d40929e.md#art-53)
+
 ## Proof steps and calculations
 
 ### Integral closure and valuation tests

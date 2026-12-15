@@ -9,6 +9,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [A Prime-Generated Formalization of Nagata’s Factoriality Theorem in Lean4](a-prime-generated-formalization-of-nagatas-fa-d51e7ca.md) | Ramos, de Queiroz and de Oliveira | [1](a-prime-generated-formalization-of-nagatas-fa-d51e7ca.md) |
 | [A note on the first nonzero Fitting ideal of a module](a-note-on-the-first-nonzero-fitting-ideal-of-7b3f92c.md) | Somayeh Hadjirezaei | [1](a-note-on-the-first-nonzero-fitting-ideal-of-7b3f92c.md) |
 | [A stabilizer interpretation of the Grothendieck-Teichmüller group $\\mathsf{GRT}\_1(\\mathbf k)$](a-stabilizer-interpretation-of-the-grothendie-5450fe5.md) | B. Enriquez, H. Furusho | [1](a-stabilizer-interpretation-of-the-grothendie-5450fe5.md) |
+| [An algorithm for invariants of elementary abelian groups](an-algorithm-for-invariants-of-elementary-abe-0f6f87f.md) | S. Arasha, M. Cassell, M. Dolorfino, F. Gandini, G. Novak, D. Qin, S. Strom | [1](an-algorithm-for-invariants-of-elementary-abe-0f6f87f.md) |
 | [An orthogonal perspective on Gauss composition](an-orthogonal-perspective-on-gauss-compositio-daa5b9d.md) | John Voight and Haochen Wu | [1](an-orthogonal-perspective-on-gauss-compositio-daa5b9d.md) |
 | [Approximation types describing extensions of valuations to rational function fields](approximation-types-describing-extensions-of-d8d7eed.md) | F.-V. Kuhlmann | [1](approximation-types-describing-extensions-of-d8d7eed.md) |
 | [Arithmetic BF theory and the Cassels-Tate pairing](arithmetic-bf-theory-and-the-cassels-tate-pai-474593f.md) | Jeehoon Park, Junyeong Park | [1](arithmetic-bf-theory-and-the-cassels-tate-pai-474593f.md) |
@@ -16,14 +17,17 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Arithmetic dynamics · Yasufuku (2025) MPCPS 178(1)](arithmetic-dynamics-yasufuku-2025-mpcps-178-1-1e1857e.md) | Y. Yasufuku | [1](arithmetic-dynamics-yasufuku-2025-mpcps-178-1-1e1857e.md) |
 | [Artin-Schreier-Witt lifts of purely inseparable extensions](artin-schreier-witt-lifts-of-purely-inseparab-2ad9242.md) | Srinivasan Srimathy | [1](artin-schreier-witt-lifts-of-purely-inseparab-2ad9242.md) |
 | [Average 5-torsion](average-5-torsion-5f62958.md) | C. Pagano | [1](average-5-torsion-5f62958.md) |
+| [Binomial rings and homotopy theory](binomial-rings-and-homotopy-theory-35b8d12.md) | G. Horel | [1](binomial-rings-and-homotopy-theory-35b8d12.md) |
 | [Binomial rings and homotopy theory](binomial-rings-and-homotopy-theory-c8e119e.md) | Geoffroy Horel | [1](binomial-rings-and-homotopy-theory-c8e119e.md) |
 | [Bost-Connes-Marcolli system for the Siegel modular variety](bost-connes-marcolli-system-for-the-siegel-mo-c09500e.md) | I. Abouamal | [1](bost-connes-marcolli-system-for-the-siegel-mo-c09500e.md) |
 | [Bounds for the residue of Dedekind zeta functions under GRH and applications](bounds-for-the-residue-of-dedekind-zeta-funct-d0ef024.md) | S. R. Garcia, L. Grenie, E. S. Lee, G. Molteni | [1](bounds-for-the-residue-of-dedekind-zeta-funct-d0ef024.md) |
 | [Cech cohomology over $\\mathbb{F}\_{1^2}$](cech-cohomology-over-mathbb-f-1-2-0ac771e.md) | J. Flores, O. Lorscheid, M. Szczesny | [1](cech-cohomology-over-mathbb-f-1-2-0ac771e.md) |
+| [Characterization of positive superharmonic functions in a half-space](characterization-of-positive-superharmonic-fu-8794813.md) | L. D'Ambrosio, E. Mitidieri | [1](characterization-of-positive-superharmonic-fu-8794813.md) |
 | [Classifying binary quadratic forms using Clifford invariants](classifying-binary-quadratic-forms-using-clif-61586b4.md) | Soham Mondal and T. E. Venkata Balaji | [1](classifying-binary-quadratic-forms-using-clif-61586b4.md) |
 | [Closed exact categories of modules over generalized adic rings. Part 1 · The bounded case](closed-exact-categories-of-modules-over-gener-c404875.md) | Francesco Baldassarri | [1](closed-exact-categories-of-modules-over-gener-c404875.md) |
 | [Combinatorial fiber bundles and fragmentation of a fiberwise PL-homeomorphism](combinatorial-fiber-bundles-and-fragmentation-5e3e2fa.md) | N. Mnev | [1](combinatorial-fiber-bundles-and-fragmentation-5e3e2fa.md) |
 | [Crystalline cohomology over general bases](crystalline-cohomology-over-general-bases-ef82b52.md) | Masullo, A. M. | [3](crystalline-cohomology-over-general-bases-ef82b52.md) |
+| [Cycles in the de Rham cohomology of abelian varieties over number fields](cycles-in-the-de-rham-cohomology-of-abelian-v-d0f5f6d.md) | Y. Tang | [1](cycles-in-the-de-rham-cohomology-of-abelian-v-d0f5f6d.md) |
 | [Differential graded algebras with divided powers and homotopy Lie algebras](differential-graded-algebras-with-divided-pow-16f8090.md) | Antoine Caradot and Zongzhu Lin | [1](differential-graded-algebras-with-divided-pow-16f8090.md) |
 | [Effective Congruences for Mock Theta Functions](effective-congruences-for-mock-theta-function-1052557.md) | N. Andersen, H. Friedlander, J. Fuller, H. Goodson | [1](effective-congruences-for-mock-theta-function-1052557.md) |
 | [Embedding theorem · Part I](embedding-theorem-part-i-90d0f81.md) | J. Adamek, V. Koubek, J. Reiterman | [1](embedding-theorem-part-i-90d0f81.md) |
@@ -33,6 +37,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Fürnsinn and Pannier · 2510.00892v3](furnsinn-and-pannier-2510-00892v3-f237fcc.md) | Fürnsinn and Pannier | [2](furnsinn-and-pannier-2510-00892v3-f237fcc.md) |
 | [Generalized Fermat equations · Freitas, Naskręcki and Stoll](generalized-fermat-equations-freitas-naskreck-6c9b89d.md) | N. Freitas, M. Stoll (and B. Naskrecki) | [1](generalized-fermat-equations-freitas-naskreck-6c9b89d.md) |
 | [Gross-Zagier Type CM Value Formulas on $X\_{0}^{\*}(p)$](gross-zagier-type-cm-value-formulas-on-x-0-p-bca9f8c.md) | D. Ye | [1](gross-zagier-type-cm-value-formulas-on-x-0-p-bca9f8c.md) |
+| [Hensel-lifting black-box algorithms and fast trace computation for elliptic-curve endomorphisms](hensel-lifting-black-box-algorithms-and-fast-d2c2573.md) | L. Panny, D. Robert, A. Sferlazza | [1](hensel-lifting-black-box-algorithms-and-fast-d2c2573.md) |
 | [Hexagon 2611.01016](hexagon-2611-01016-0a6ae78.md) | M. Hua | [1](hexagon-2611-01016-0a6ae78.md) |
 | [Homotopy limits of complexes](homotopy-limits-of-complexes-0638408.md) | Leovigildo Alonso Tarrío, Raúl Alvite Pazó and Ana Jeremías López | [1](homotopy-limits-of-complexes-0638408.md) |
 | [Integral Closure of Ideals, Rings, and Modules](integral-closure-of-ideals-rings-and-modules-6aaf6cd.md) | I. Swanson, C. Huneke | [1](integral-closure-of-ideals-rings-and-modules-6aaf6cd.md) |
@@ -44,6 +49,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [McMullen · Bergman norm](mcmullen-bergman-norm-70d43c9.md) | McMullen | [1](mcmullen-bergman-norm-70d43c9.md) |
 | [Model Theory of Valued Fields](model-theory-of-valued-fields-73480f5.md) | D. Marker | [1](model-theory-of-valued-fields-73480f5.md) |
 | [Modules over Dedekind rings and valuation rings](modules-over-dedekind-rings-and-valuation-rin-4d79ea0.md) | Irving Kaplansky | [1](modules-over-dedekind-rings-and-valuation-rin-4d79ea0.md) |
+| [Multi-centered dilatations, congruent isomorphisms and Rost double deformation space](multi-centered-dilatations-congruent-isomorph-683063f.md) | A. Mayeux | [1](multi-centered-dilatations-congruent-isomorph-683063f.md) |
 | [Nonarchimedean integral geometry](nonarchimedean-integral-geometry-8a42a72.md) | P. Bürgisser, A. Kulkarni and A. Lerario | [1](nonarchimedean-integral-geometry-8a42a72.md) |
 | [Notes on Mitsui's Prime Number Theorem with Siegel zeros](notes-on-mitsui-s-prime-number-theorem-with-s-f0677c1.md) | W. Kai | [1](notes-on-mitsui-s-prime-number-theorem-with-s-f0677c1.md) |
 | [Notes on unique continuation properties for Partial Differential Equations – Introduction to the stability estimates for inverse problems](notes-on-unique-continuation-properties-for-p-06170b7.md) | Vessella, Sergio | [1](notes-on-unique-continuation-properties-for-p-06170b7.md) |
@@ -51,6 +57,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [On existence questions for the functional equations $f^8+g^8+h^8=1$ and $f^6+g^6+h^6=1$](on-existence-questions-for-the-functional-equ-93fac2c.md) | Xiao-Min Li, Hong-Xun Yi, Risto Korhonen | [1](on-existence-questions-for-the-functional-equ-93fac2c.md) |
 | [On logarithmic derivatives](on-logarithmic-derivatives-0dbe750.md) | Shuen Yuan | [1](on-logarithmic-derivatives-0dbe750.md) |
 | [On p-adic modularity of abelian threefolds with imaginary multiplication and rational p-isogeny](on-p-adic-modularity-of-abelian-threefolds-wi-8fe3376.md) | Tobias Berger and Krzysztof Klosin | [1](on-p-adic-modularity-of-abelian-threefolds-wi-8fe3376.md) |
+| [On the Matlis Reflexive Modules](on-the-matlis-reflexive-modules-d40929e.md) | B. Sadeqi | [1](on-the-matlis-reflexive-modules-d40929e.md) |
 | [On the Matlis Reflexive Modules](on-the-matlis-reflexive-modules-a2e8fc9.md) | Behruz Sadeqi | [4](on-the-matlis-reflexive-modules-a2e8fc9.md) |
 | [On the divisibility of odd perfect numbers, quasiperfect numbers and amicable numbers by a high power of a prime](on-the-divisibility-of-odd-perfect-numbers-qu-979f625.md) | T. Yamada | [1](on-the-divisibility-of-odd-perfect-numbers-qu-979f625.md) |
 | [Operator-Valued Kirchberg Theory](operator-valued-kirchberg-theory-31ee01c.md) | J. Liang, S. Rezvani | [1](operator-valued-kirchberg-theory-31ee01c.md) |
@@ -59,8 +66,10 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Primary decompositions via exponent matrices](primary-decompositions-via-exponent-matrices-cc2e846.md) | Jacob Miller | [1](primary-decompositions-via-exponent-matrices-cc2e846.md) |
 | [Pseudo-isotopy versus isotopy for homeomorphisms of 4-manifolds](pseudo-isotopy-versus-isotopy-for-homeomorphi-32c3267.md) | D. Galvin &amp; I. Nonino | [1](pseudo-isotopy-versus-isotopy-for-homeomorphi-32c3267.md) |
 | [Realisations of elliptic operators on compact manifolds with boundary](realisations-of-elliptic-operators-on-compact-5ebb12d.md) | Bandara, Lashi; Goffeng, Magnus; Saratchandran, Hemanth | [2](realisations-of-elliptic-operators-on-compact-5ebb12d.md) |
+| [Revisiting derived crystalline cohomology](revisiting-derived-crystalline-cohomology-f1107f3.md) | Z. Mao | [1](revisiting-derived-crystalline-cohomology-f1107f3.md) |
 | [Réarrangements de fonctions et inégalités de convexité dans les algèbres de von Neumann munies d’une trace](rearrangements-de-fonctions-et-inegalites-de-9003597.md) | Alexander Grothendieck | [3](rearrangements-de-fonctions-et-inegalites-de-9003597.md) |
 | [Schatten-von Neumann classes of tensors of invariant operators](schatten-von-neumann-classes-of-tensors-of-in-9bb593a.md) | Delgado, Posada and Ruzhansky | [1](schatten-von-neumann-classes-of-tensors-of-in-9bb593a.md) |
+| [Some operators on finite-dimensional non-Archimedean normed spaces](some-operators-on-finite-dimensional-non-arch-9139919.md) | M. Babahmed | [1](some-operators-on-finite-dimensional-non-arch-9139919.md) |
 | [Splitting fields of $X^n-X-1$ (particularly for $n=5$), prime decomposition and modular forms](splitting-fields-of-x-n-x-1-particularly-for-287b686.md) | C. B. Khare, A. F. La Rosa, G. Wiese | [1](splitting-fields-of-x-n-x-1-particularly-for-287b686.md) |
 | [Squarefree Doubly Primitive Divisors in Dynamical Sequences](squarefree-doubly-primitive-divisors-in-dynam-8e8e4a8.md) | D. Ghioca, K. D. Nguyen, T. J. Tucker | [1](squarefree-doubly-primitive-divisors-in-dynam-8e8e4a8.md) |
 | [Stability of plethysm coefficients and modified polynomial induction](stability-of-plethysm-coefficients-and-modifi-13c3332.md) | S. Sarkar | [1](stability-of-plethysm-coefficients-and-modifi-13c3332.md) |

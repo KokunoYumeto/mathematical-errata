@@ -4,7 +4,7 @@ Gilles Pisier
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+3 documented
 
 ## OA7-C6-2111-03
 
@@ -37,38 +37,6 @@ Let \(X=Y\) be an infinite-dimensional Hilbert space with a Hamel basis indexed 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2111-03
-
-## OA7-C6-2111-04
-
-**Documented** · spelling and rendered variant
-
-§3 p. 12 before (3.6), TeX line 645, arXiv line 1126, author edition plain line 1129 and mathematical line 399.
-
-*Version*  
-Gilles Pisier, arXiv:1101.4195v3, 4 June 2011. Supplied TeX grothendieck.bams-june3.tex and PDF pp. 13–14. Compare the expanded author edition of 21 August 2013 at https://webusers.imj-prg.fr/~gilles.pisier/grothendieck.UNCUT.pdf . · 2012 · Bulletin of the American Mathematical Society 49, 237–323; expanded author version · arXiv:1101.4195
-
-**Reading or claim**
-
-~~~~text
-The word for representations loses the letters at in the supplied source.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use representations, as in the mathematical rendering.
-~~~~
-
-**Evidence**
-
-~~~~text
-The reference is to the finite representations in (3.1). The expanded text retains the omission in the plain reading. The mathematical rendering restores the spelling.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2111-04
 
 ## OA7-C6-2111-06
 

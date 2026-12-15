@@ -28,7 +28,7 @@ For boundary value one on the unit ball use the lift 2−‖x‖². One sign giv
 
 ## Further passages
 
-[More on these topics](more-pde.md) · Boundary projections and resolvents.
+[More on these topics](more-pde.md) · Boundary projections and resolvents, Green functions on half-spaces.
 
 ---
 

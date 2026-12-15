@@ -9,7 +9,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [A Commutativity Theorem for Normal Operators](a-commutativity-theorem-for-normal-operators-b7338c5.md) | Bent Fuglede | [1](a-commutativity-theorem-for-normal-operators-b7338c5.md) |
 | [A Compact Homogeneous S-space](a-compact-homogeneous-s-space-4f10000.md) | Ramiro de la Vega and Kenneth Kunen | [4](a-compact-homogeneous-s-space-4f10000.md) |
 | [A Course in Abstract Harmonic Analysis, second edition](a-course-in-abstract-harmonic-analysis-second-901e3ae.md) | Gerald B. Folland | [5](a-course-in-abstract-harmonic-analysis-second-901e3ae.md) |
-| [A Course on Borel Sets](a-course-on-borel-sets-585bcdc.md) | S. M. Srivastava | [75](a-course-on-borel-sets-585bcdc.md) |
+| [A Course on Borel Sets](a-course-on-borel-sets-585bcdc.md) | S. M. Srivastava | [73](a-course-on-borel-sets-585bcdc.md) |
 | [A Geometric Approach to the Projective Tensor Norm](a-geometric-approach-to-the-projective-tensor-427717c.md) | Sandra Lang | [7](a-geometric-approach-to-the-projective-tensor-427717c.md) |
 | [A Mathematical Introduction to Causality](a-mathematical-introduction-to-causality-3d87fca.md) | Patrick Forré and Joris M. Mooij | [16](a-mathematical-introduction-to-causality-3d87fca.md) |
 | [A Proof of L²-Boundedness for Magnetic Pseudodifferential Super Operators via Matrix Representations With Respect to Parseval Frames](a-proof-of-l2-boundedness-for-magnetic-pseudo-b9b7d86.md) | Gihyun Lee and Max Lein | [4](a-proof-of-l2-boundedness-for-magnetic-pseudo-b9b7d86.md) |
@@ -37,7 +37,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Borel fields and measured fields of Polish spaces, Banach spaces, von Neumann algebras and C\*-algebras](borel-fields-and-measured-fields-of-polish-sp-2ff31fd.md) | Stefaan Vaes and Lise Wouters | [12](borel-fields-and-measured-fields-of-polish-sp-2ff31fd.md) |
 | [Borel selectors for separated quotients](borel-selectors-for-separated-quotients-386e7a9.md) | Douglas E. Miller | [1](borel-selectors-for-separated-quotients-386e7a9.md) |
 | [Building Effective Models for Correlated Electron Systems](building-effective-models-for-correlated-elec-9909dab.md) | Qian Zhang | [2](building-effective-models-for-correlated-elec-9909dab.md) |
-| [Charge Deficiency, Charge Transport and Comparison of Dimensions](charge-deficiency-charge-transport-and-compar-6bc1889.md) | Joseph E. Avron, Ruedi Seiler and Barry Simon | [2](charge-deficiency-charge-transport-and-compar-6bc1889.md) |
+| [Charge Deficiency, Charge Transport and Comparison of Dimensions](charge-deficiency-charge-transport-and-compar-6bc1889.md) | Joseph E. Avron, Ruedi Seiler and Barry Simon | [1](charge-deficiency-charge-transport-and-compar-6bc1889.md) |
 | [Classical Descriptive Set Theory](classical-descriptive-set-theory-b74040b.md) | Alexander S. Kechris | [6](classical-descriptive-set-theory-b74040b.md) |
 | [Commutative semantics for probabilistic programming](commutative-semantics-for-probabilistic-progr-6499270.md) | Sam Staton | [7](commutative-semantics-for-probabilistic-progr-6499270.md) |
 | [Companion to Functional Analysis](companion-to-functional-analysis-713778a.md) | John M. Erdman | [2](companion-to-functional-analysis-713778a.md) |
@@ -56,13 +56,13 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Descriptive Set Theory](descriptive-set-theory-ff68b47.md) | David Marker | [71](descriptive-set-theory-ff68b47.md) |
 | [Descriptive Set Theory, second edition, UCLA author text](descriptive-set-theory-second-edition-ucla-au-e575826.md) | Yiannis N. Moschovakis | [2](descriptive-set-theory-second-edition-ucla-au-e575826.md) |
 | [Descriptive set theory and the Becker–Kechris Theorem](descriptive-set-theory-and-the-beckerkechris-d400c1a.md) | Fabien Hoareau | [2](descriptive-set-theory-and-the-beckerkechris-d400c1a.md) |
-| [Descriptive set theory, Paris course notes](descriptive-set-theory-paris-course-notes-f2f0685.md) | François Le Maître | [46](descriptive-set-theory-paris-course-notes-f2f0685.md) |
+| [Descriptive set theory, Paris course notes](descriptive-set-theory-paris-course-notes-f2f0685.md) | François Le Maître | [45](descriptive-set-theory-paris-course-notes-f2f0685.md) |
 | [Diameter 2 Properties](diameter-2-properties-ff3bb52.md) | Johann Langemets | [1](diameter-2-properties-ff3bb52.md) |
 | [Dualizability and index of subfactors](dualizability-and-index-of-subfactors-86f58ef.md) | Arthur Bartels, Christopher L. Douglas and André Henriques | [2](dualizability-and-index-of-subfactors-86f58ef.md) |
 | [Entanglement of Formation of an Arbitrary State of Two Rebits](entanglement-of-formation-of-an-arbitrary-sta-c04d06d.md) | Carlton M. Caves, Christopher A. Fuchs and Pranaw Rungta | [5](entanglement-of-formation-of-an-arbitrary-sta-c04d06d.md) |
-| [Equivariant measurable liftings](equivariant-measurable-liftings-7b2812f.md) | Nicolas Monod | [11](equivariant-measurable-liftings-7b2812f.md) |
+| [Equivariant measurable liftings](equivariant-measurable-liftings-7b2812f.md) | Nicolas Monod | [10](equivariant-measurable-liftings-7b2812f.md) |
 | [Ergodic Decomposition of Dirichlet Forms via Direct Integrals and Applications](ergodic-decomposition-of-dirichlet-forms-via-299ea06.md) | Lorenzo Dello Schiavo | [3](ergodic-decomposition-of-dirichlet-forms-via-299ea06.md) |
-| [Ergodic decompositions of Dirichlet forms under order isomorphisms](ergodic-decompositions-of-dirichlet-forms-und-7114c9e.md) | Lorenzo Dello Schiavo and Melchior Wirth | [2](ergodic-decompositions-of-dirichlet-forms-und-7114c9e.md) |
+| [Ergodic decompositions of Dirichlet forms under order isomorphisms](ergodic-decompositions-of-dirichlet-forms-und-7114c9e.md) | Lorenzo Dello Schiavo and Melchior Wirth | [1](ergodic-decompositions-of-dirichlet-forms-und-7114c9e.md) |
 | [Ergodic equivalence relations, cohomology, and von Neumann algebras. I](ergodic-equivalence-relations-cohomology-and-69f5e70.md) | Jacob Feldman and Calvin C. Moore | [1](ergodic-equivalence-relations-cohomology-and-69f5e70.md) |
 | [Eventual Positivity, 29th Internet Seminar, notes through Chapter 6](eventual-positivity-29th-internet-seminar-not-68f455c.md) | Sahiba Arora, Jochen Glück and Jonathan Mui | [2](eventual-positivity-29th-internet-seminar-not-68f455c.md) |
 | [Foundations of Modern Probability, second edition](foundations-of-modern-probability-second-edit-878cbdf.md) | Olav Kallenberg | [4](foundations-of-modern-probability-second-edit-878cbdf.md) |
@@ -77,7 +77,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Gentle Measurement of Quantum States and Differential Privacy](gentle-measurement-of-quantum-states-and-diff-641786e.md) | Scott Aaronson and Guy N. Rothblum | [2](gentle-measurement-of-quantum-states-and-diff-641786e.md) |
 | [Grothendieck inequality, random matrices and quantum expanders](grothendieck-inequality-random-matrices-and-q-1ec96bd.md) | Gilles Pisier; recorded by Kei Hasegawa | [3](grothendieck-inequality-random-matrices-and-q-1ec96bd.md) |
 | [Grothendieck1955\_1966 (the run cites the work by this key; the record gives no title)](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) | Not stated separately in the record | [1](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) |
-| [Grothendieck’s theorem, past and present, expanded version](grothendiecks-theorem-past-and-present-expand-6dd6492.md) | Gilles Pisier | [4](grothendiecks-theorem-past-and-present-expand-6dd6492.md) |
+| [Grothendieck’s theorem, past and present, expanded version](grothendiecks-theorem-past-and-present-expand-6dd6492.md) | Gilles Pisier | [3](grothendiecks-theorem-past-and-present-expand-6dd6492.md) |
 | [Grundzüge der Mengenlehre](grundzuge-der-mengenlehre-9885167.md) | Felix Hausdorff | [1](grundzuge-der-mengenlehre-9885167.md) |
 | [Hahn–Banach Theorem](hahnbanach-theorem-1c47bc8.md) | Stefano Bianchini | [13](hahnbanach-theorem-1c47bc8.md) |
 | [Higher moments of Banach space valued random variables](higher-moments-of-banach-space-valued-random-0fc0ef4.md) | Svante Janson and Sten Kaijser | [1](higher-moments-of-banach-space-valued-random-0fc0ef4.md) |
@@ -102,7 +102,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Lectures on Banach Algebras](lectures-on-banach-algebras-0dfbf3c.md) | Michael E. Taylor | [2](lectures-on-banach-algebras-0dfbf3c.md) |
 | [Lectures on Functional Calculus](lectures-on-functional-calculus-f3cfc38.md) | Markus Haase | [3](lectures-on-functional-calculus-f3cfc38.md) |
 | [Lectures on Graphical Models, third edition, second printing](lectures-on-graphical-models-third-edition-se-2901566.md) | Steffen L. Lauritzen | [1](lectures-on-graphical-models-third-edition-se-2901566.md) |
-| [Lectures on the Poisson Process](lectures-on-the-poisson-process-80dab53.md) | Günter Last and Mathew Penrose | [2](lectures-on-the-poisson-process-80dab53.md) |
+| [Lectures on the Poisson Process](lectures-on-the-poisson-process-80dab53.md) | Günter Last and Mathew Penrose | [1](lectures-on-the-poisson-process-80dab53.md) |
 | [Les ponts entre la cohomologie et la stabilité des équations fonctionnelles](les-ponts-entre-la-cohomologie-et-la-stabilit-45fd007.md) | Denis Poulin | [5](les-ponts-entre-la-cohomologie-et-la-stabilit-45fd007.md) |
 | [Local vector measures](local-vector-measures-52ab766.md) | Camillo Brena and Nicola Gigli | [5](local-vector-measures-52ab766.md) |
 | [MA3B8: Complex Analysis](ma3b8-complex-analysis-202044f.md) | Peter M. Topping | [1](ma3b8-complex-analysis-202044f.md) |
@@ -121,11 +121,11 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Measurable functions and almost continuous functions](measurable-functions-and-almost-continuous-fu-88bbc7a.md) | D. H. Fremlin | [2](measurable-functions-and-almost-continuous-fu-88bbc7a.md) |
 | [Measure Theory, Vol. 3, Chapter 33, Maharam’s theorem](measure-theory-vol-3-chapter-33-maharams-theo-58fc546.md) | D. H. Fremlin | [2](measure-theory-vol-3-chapter-33-maharams-theo-58fc546.md) |
 | [Measure Theory, Vol. 4, Chapter 47, Geometric measure theory](measure-theory-vol-4-chapter-47-geometric-mea-747a3d5.md) | D. H. Fremlin | [3](measure-theory-vol-4-chapter-47-geometric-mea-747a3d5.md) |
-| [Measure Theory, Volume 2: Broad Foundations](measure-theory-volume-2-broad-foundations-67ad6a2.md) | D. H. Fremlin | [11](measure-theory-volume-2-broad-foundations-67ad6a2.md) |
+| [Measure Theory, Volume 2: Broad Foundations](measure-theory-volume-2-broad-foundations-67ad6a2.md) | D. H. Fremlin | [9](measure-theory-volume-2-broad-foundations-67ad6a2.md) |
 | [Measure Theory, Volume 3, Measure Algebras, Chapter 34](measure-theory-volume-3-measure-algebras-chap-5afea5e.md) | D. H. Fremlin | [4](measure-theory-volume-3-measure-algebras-chap-5afea5e.md) |
 | [Measure Theory, Volume 3: Measure Algebras](measure-theory-volume-3-measure-algebras-89cbcdd.md) | D. H. Fremlin | [17](measure-theory-volume-3-measure-algebras-89cbcdd.md) |
 | [Measure Theory, Volume 4: Topological Measure Spaces](measure-theory-volume-4-topological-measure-s-a0e43f3.md) | D. H. Fremlin | [1](measure-theory-volume-4-topological-measure-s-a0e43f3.md) |
-| [Measure Theory, Volume II](measure-theory-volume-ii-e6e0d70.md) | Vladimir I. Bogachev | [7](measure-theory-volume-ii-e6e0d70.md) |
+| [Measure Theory, Volume II](measure-theory-volume-ii-e6e0d70.md) | Vladimir I. Bogachev | [6](measure-theory-volume-ii-e6e0d70.md) |
 | [Measure Theory, Volume4, Appendix4A](measure-theory-volume4-appendix4a-0f25232.md) | D. H. Fremlin | [3](measure-theory-volume4-appendix4a-0f25232.md) |
 | [Measure Theory, Volume4, Chapter42: Descriptive set theory](measure-theory-volume4-chapter42-descriptive-b7fb80f.md) | D. H. Fremlin | [10](measure-theory-volume4-chapter42-descriptive-b7fb80f.md) |
 | [Measure Theory, vol. 3, Chapter 31, Boolean algebras](measure-theory-vol-3-chapter-31-boolean-algeb-4a3e402.md) | D. H. Fremlin | [3](measure-theory-vol-3-chapter-31-boolean-algeb-4a3e402.md) |
@@ -155,7 +155,6 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [On the existence of lower densities in noncomplete measure spaces](on-the-existence-of-lower-densities-in-noncom-af52c4c.md) | Siegfried Graf and Heinrich von Weizsäcker | [2](on-the-existence-of-lower-densities-in-noncom-af52c4c.md) |
 | [On the existence of strong liftings in second countable topological spaces](on-the-existence-of-strong-liftings-in-second-73f2a80.md) | Siegfried Graf | [2](on-the-existence-of-strong-liftings-in-second-73f2a80.md) |
 | [On the lifting property](on-the-lifting-property-49d9ade.md) | William F. Donoghue, Jr. | [1](on-the-lifting-property-49d9ade.md) |
-| [On the lifting property (IV). Disintegration of measures](on-the-lifting-property-iv-disintegration-of-1114388.md) | A. Ionescu Tulcea and C. Ionescu Tulcea | [1](on-the-lifting-property-iv-disintegration-of-1114388.md) |
 | [On the spectral properties of Dirac operators with electrostatic δ-shell interactions](on-the-spectral-properties-of-dirac-operators-7fddcdc.md) | Jussi Behrndt, Pavel Exner, Markus Holzmann and Vladimir Lotoreichik | [1](on-the-spectral-properties-of-dirac-operators-7fddcdc.md) |
 | [On the theorem of Gelfand–Mazur](on-the-theorem-of-gelfandmazur-21dea40.md) | Antoine Chambert-Loir | [1](on-the-theorem-of-gelfandmazur-21dea40.md) |
 | [One-parameter isometry groups and inclusions between operator algebras](one-parameter-isometry-groups-and-inclusions-28f979f.md) | Matthew Daws | [1](one-parameter-isometry-groups-and-inclusions-28f979f.md) |
@@ -240,7 +239,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Uniform crossnorms](uniform-crossnorms-03f9ead.md) | Barry Simon | [5](uniform-crossnorms-03f9ead.md) |
 | [Unitary representations of groups, duals, and characters](unitary-representations-of-groups-duals-and-c-79447ad.md) | Bachir Bekka and Pierre de la Harpe | [1](unitary-representations-of-groups-duals-and-c-79447ad.md) |
 | [Vector Measures](vector-measures-20e9600.md) | Joseph Diestel; J. J. Uhl, Jr. | [3](vector-measures-20e9600.md) |
-| [Von Neumann Algebras, UC San Diego lecture notes](von-neumann-algebras-uc-san-diego-lecture-not-4e90cb8.md) | Adrian Ioana | [4](von-neumann-algebras-uc-san-diego-lecture-not-4e90cb8.md) |
+| [Von Neumann Algebras, UC San Diego lecture notes](von-neumann-algebras-uc-san-diego-lecture-not-4e90cb8.md) | Adrian Ioana | [3](von-neumann-algebras-uc-san-diego-lecture-not-4e90cb8.md) |
 | [W\*-algebras and noncommutative integration](w-algebras-and-noncommutative-integration-6e57889.md) | Ryszard Paweł Kostecki | [23](w-algebras-and-noncommutative-integration-6e57889.md) |
 | [Wiener’s Tauberian theorem in classical and quantum harmonic analysis](wieners-tauberian-theorem-in-classical-and-qu-039f62a.md) | Robert Fulsche, Franz Luef and Reinhard F. Werner | [3](wieners-tauberian-theorem-in-classical-and-qu-039f62a.md) |
 | [Éléments aléatoires dans un espace de Banach](elements-aleatoires-dans-un-espace-de-banach-4c26916.md) | Édith Mourier | [1](elements-aleatoires-dans-un-espace-de-banach-4c26916.md) |

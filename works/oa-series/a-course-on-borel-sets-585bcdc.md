@@ -4,7 +4,7 @@ S. M. Srivastava
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-72 documented · 3 editorial
+70 documented · 3 editorial
 
 ## OA7-C6-2001-05
 
@@ -1670,38 +1670,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-1996-05
 
-## OA7-C6-1997-03
-
-**Documented** · comparison glyph in the supplied PDF
-
-§1.10, p. 29, definition immediately preceding Exercise 1.10.9. End of the sentence line before the minimum of the lengths.
-
-*Version*  
-A Course on Borel Sets (1998), supplied PDF rendering · 1998 · Graduate Texts in Mathematics 180, Springer · DOI:10.1007/b98956
-
-**Reading or claim**
-
-~~~~text
-The index bound is rendered \(i\) followed by an inverted exclamation mark, then \(\min(m,n)\) on the next line.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read \(i<\min(m,n)\), or \(1\le i\le\min(m,n)\) with indexing from one. This restores the indicated comparison and leaves Proposition 1.10.10 unchanged. No inference is made about other printings.
-~~~~
-
-**Evidence**
-
-~~~~text
-I inspected the enlarged original page and its glyph runs. The sign after \(i\) is rendered by CMR10 as the inverted exclamation mark. The subsequent comparisons \(j<i\) and \(a_i<b_i\) use the CMMI10 less-than symbol. The zero-based shared indices stop strictly before the minimum of the two lengths.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-1997-03
-
 ## OA7-C6-2024-05
 
 **Documented** · empty-space exception if the empty metric space is admitted
@@ -1733,38 +1701,6 @@ The empty metric space is complete and is itself nowhere dense, hence meagre. Th
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2024-05
-
-## OA7-C6-2024-07
-
-**Documented** · inequality glyph in the supplied PDF
-
-§2.5, Theorem 2.5.5 p. 70, proof selecting the first open ball.
-
-*Version*  
-A Course on Borel Sets (1998), supplied part 13 PDF · 1998 · Graduate Texts in Mathematics 180, Springer · DOI:10.1007/b98956
-
-**Reading or claim**
-
-~~~~text
-The rendered diameter bound for the first ball has an inverted exclamation mark between the word diameter and 1.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Read \(\operatorname{diam}(B_0)<1\). The theorem is unchanged.
-~~~~
-
-**Evidence**
-
-~~~~text
-Both the rendered line and extracted text show the malformed character. The next bound uses \(<1/2\), and clause (i) of the same proof gives \(\operatorname{diam}(B_n)<1/2^n\). Its instance at \(n=0\) fixes the intended relation.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2024-07
 
 ## OA7-C6-2008-07
 

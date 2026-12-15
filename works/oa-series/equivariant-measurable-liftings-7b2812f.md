@@ -4,7 +4,7 @@ Nicolas Monod
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-10 documented · 1 editorial
+9 documented · 1 editorial
 
 ## OA7-C6-2090-14
 
@@ -101,38 +101,6 @@ Maharam’s theorem on p. 992 explicitly requires sigma-finiteness. A counting m
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2090-16
-
-## OA7-C6-2094-04
-
-**Documented** · net index set
-
-§2 p. 155 (a), indexed 169, arXiv 238 and EPFL 268 against alternate 122.
-
-*Version*  
-Fundamenta Mathematicae indexed article and comparison with the author versions. No inference about a printed glyph. · Fundamenta Mathematicae 230 (2015), pp. 149–165, DOI 10.4064/fm230-2-2
-
-**Reading or claim**
-
-~~~~text
-The index is printed in the readings as \(i\in X\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(i\in I\), as in the alternate extraction.
-~~~~
-
-**Evidence**
-
-~~~~text
-The net is indexed by the directed set \(I\), unrelated to the manifold \(X\).
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2094-04
 
 ## OA7-C6-2094-05
 

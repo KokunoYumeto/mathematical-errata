@@ -4,7 +4,7 @@ D. H. Fremlin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-11 documented
+9 documented
 
 ## OA7-C6-2080-03
 
@@ -134,38 +134,6 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2085-02
 
-## OA7-C6-2085-04
-
-**Documented** · loss of distinction in the text layers
-
-243I(a)–(c) p. 26, mathematical lines 1280–1282 and plain 3096–3104.
-
-*Version*  
-Author Chapter 24, Essex plain and mathematical indexed versions. No inference about print. · 2001 · Torres Fremlin; author online chapter25 · https://www1.essex.ac.uk/maths/people/fremlin/chap25.pdf
-
-**Reading or claim**
-
-~~~~text
-The two readings render both the space of functions and its image in the quotient as \(S\).
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Write \(\mathcal S\) for the actual functions and \(S=\{s^\bullet:s\in\mathcal S\}\) for the dense subspace.
-~~~~
-
-**Evidence**
-
-~~~~text
-Even a nonzero null singleton indicator goes to the zero class. A definition of \(S\) in terms of itself with different types obscures this quotient.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2085-04
-
 ## OA7-C6-2086-22
 
 **Documented** · scope of the real-part comparison
@@ -293,38 +261,6 @@ The input to \(h\) is an element of \(L^1\). Values of \(h\) on equivalent indic
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2104-02
-
-## OA7-C6-2104-03
-
-**Documented** · direction of the limit
-
-§243G(b)(ii) p. 24, mathematical 1154–1155 and plain 2898–2906.
-
-*Version*  
-Fremlin chapter 24, Essex author text. Compare the plain reading with the mathematical reading of the same URL at #page=26. The discrepancies refer to the electronic renderings. · 2001 · Torres Fremlin; author online chapter25 · https://www1.essex.ac.uk/maths/people/fremlin/chap25.pdf
-
-**Reading or claim**
-
-~~~~text
-The alternate rendering excludes \(\varnothing\) from the limit index.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use the increasing net of finite unions ordered by inclusion, including the empty union, as indicated by the upward arrow in the plain text.
-~~~~
-
-**Evidence**
-
-~~~~text
-For the empty initial family the family of finite unions consists solely of \(\varnothing\). The exclusion would give no directed index set at all.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2104-03
 
 ## OA7-C6-2104-05
 

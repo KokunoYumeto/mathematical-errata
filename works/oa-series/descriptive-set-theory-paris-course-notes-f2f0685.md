@@ -4,7 +4,7 @@ François Le Maître
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-44 documented · 2 editorial
+43 documented · 2 editorial
 
 ## OA7-C6-2023-41
 
@@ -421,38 +421,6 @@ Let \(X=\{0\}\), \(Y_i=\{1\}\), and take the unique map. For \(U=X=f_i^{-1}(Y_i)
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-08
-
-## OA7-C6-2035-10
-
-**Documented** · strict and weak inequalities in different renderings
-
-Proposition 2.14 p. 53, R 2788–2792 and M 1693–1694.
-
-*Version*  
-2017–2018 unfinished course notes, indexed PDF. R denotes the 5850-line text layer and M the 3367-line mathematical rendering. Differences below concern electronic versions only. · 2017–2018
-
-**Reading or claim**
-
-~~~~text
-The R proof takes \(d(x_n,x_m)<1\) for \(n,m>N\) and includes \(x_N\) in the resulting common component.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(n,m\ge N\) as in M, or start at \(N+1\). The proof and the disjoint-sum assertion stand.
-~~~~
-
-**Evidence**
-
-~~~~text
-For two one-point summands take \(x_N\) in the first and all later terms in the second. The strict-index bound is true while the proposed component may be wrong.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-10
 
 ## OA7-C6-2035-18
 

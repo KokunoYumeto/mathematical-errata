@@ -4,39 +4,7 @@ Vladimir I. Bogachev
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 documented
-
-## OA7-C6-2041-02
-
-**Documented** · singleton braces needed in this rendering
-
-Example 6.1.19 p. 9, last equality, indexed line 394. Compare Example 6.10.1 p. 44.
-
-*Version*  
-Measure Theory, Volume II (2007), indexed electronic text only · 2007 · Springer, Berlin Heidelberg · doi:10.1007/978-3-540-34514-5; ISBN978-3-540-34513-8
-
-**Reading or claim**
-
-~~~~text
-The indexed equality has \((x,-x)\) on the left and the intersection of the antidiagonal with a rectangle on the right.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Use \(\{(x,-x)\}\) on the left. Example 6.10.1 gives the correct isolation in words. No print defect is inferred.
-~~~~
-
-**Evidence**
-
-~~~~text
-The right side is a set of ordered pairs. Its only point is \((x,-x)\), because \(t\ge x\) and \(-t\ge -x\) force equality.
-~~~~
-
-**Attribution**  
-The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
-
-[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2041-02
+6 documented
 
 ## OA7-C6-2041-06
 

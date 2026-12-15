@@ -101,7 +101,7 @@ In a six-chart affine localization atlas the primitive degree-two cocycle has a 
 
 ## Further passages
 
-[More on these topics](more-geometry.md) · Pulling back modifications, Limits of schemes, Inertia and étale neighbourhoods, Further passages used in the resolution proof.
+[More on these topics](more-geometry.md) · Pulling back modifications, Limits of schemes, Inertia and étale neighbourhoods, Further passages used in the resolution proof, Dilatations of modules.
 
 ---
 

@@ -22,6 +22,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - Multi-centered Dilatations, Congruent Isomorphisms and Rost Double Deformation Space: two statements false as stated.  
   [Arnaud Mayeux, p. 1823](../works/resolution/multi-centered-dilatations-congruent-isomorph-1758756.md#res-mayx2) · [Arnaud Mayeux, Proposition 2.49](../works/resolution/multi-centered-dilatations-congruent-isomorph-1758756.md#res-mayx3)
 
+### Dilatations of modules
+
+- The universal property of dilatations of modules in Proposition 2.49 fails as stated. The right criterion is that F maps L^ν M into a^ν M′ for every ν, and the construction needs its numerators in L^ν M. The results on rings (2.16, 2.29, 2.31) are unaffected.  
+  [A. Mayeux, Proposition 2.49](../works/papers/multi-centered-dilatations-congruent-isomorph-683063f.md#art-49)
+
 ## Proof steps and calculations
 
 ### Pulling back modifications

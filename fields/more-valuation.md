@@ -107,6 +107,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - Valued fields: one statement false as stated; two statements used without a needed hypothesis.  
   [Michael Temkin, §1.2.10](../works/resolution/valued-fields-f1dc855.md#res-tvj4) · [Michael Temkin, passage 2](../works/resolution/valued-fields-f1dc855.md#res-tvj5) · [Michael Temkin, §1.2.12](../works/resolution/valued-fields-f1dc855.md#res-tvj6)
 
+### Orthogonality in non-Archimedean normed spaces
+
+- Theorem 2.2 on t-orthogonal families fails for t < 1, and pairwise orthogonality does not give orthogonality of the family even for t = 1. Theorems 2.5 and 5.3 survive with the constant t^(1/(n−1)); Theorem 5.4 is unaffected.  
+  [M. Babahmed, Theorem 2.2](../works/papers/some-operators-on-finite-dimensional-non-arch-9139919.md#art-54)
+
 ## Proof steps and calculations
 
 ### Defect, elementary equivalence and relative closure

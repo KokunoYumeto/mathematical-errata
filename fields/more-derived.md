@@ -4,6 +4,13 @@
 
 Each link gives the edition, passage and supporting argument or observation. The notes here concern the specified uses. Prior publication has not been systematically checked for this list.
 
+## Statements, constructions and hypotheses
+
+### Cotangent complexes of quotients
+
+- Lemma 3.55 asserts a functorial section (I/I²)[1] → L_{(A/I)/A} of the truncation for every pair. For A = Z/8 and I = (4) there is no section at all. Corollary 3.58 stands.  
+  [Z. Mao, Lemma 3.55](../works/papers/revisiting-derived-crystalline-cohomology-f1107f3.md#art-50)
+
 ## Proof steps and calculations
 
 ### Actions and filtrations on divided powers

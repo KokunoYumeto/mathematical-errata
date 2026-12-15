@@ -43,7 +43,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 1009.2331	1009.2331v1	Maltsiniotis arXiv:1009.2331v1	AIR-f312-mal, AIR-f312-mfac	no ID match	https://arxiv.org/abs/1009.2331	
 1010.2431	1010.2431v3	Proving the Birch and Swinnerton-Dyer conjecture for specific elliptic curves of analytic rank zero and one	S6-IE17, S6A-I-SA-026	no ID match	https://arxiv.org/abs/1010.2431	
 1010.4220	1010.4220v3	Klyachko and Lurye 1010.4220v3	AIR-f256-powered	no ID match	https://arxiv.org/abs/1010.4220	
-1101.4195	1101.4195, 1101.4195v3	Grothendieck’s theorem, past and present, expanded version	OA7-C6-2111-03, OA7-C6-2111-04, OA7-C6-2111-05, OA7-C6-2111-06	no ID match	https://arxiv.org/abs/1101.4195	
+1101.4195	1101.4195, 1101.4195v3	Grothendieck’s theorem, past and present, expanded version	OA7-C6-2111-03, OA7-C6-2111-05, OA7-C6-2111-06	no ID match	https://arxiv.org/abs/1101.4195	
 1105.0142	1105.0142v1	Jesse Elliott, Integer-valued polynomial rings, t-closure, and associated primes	T1-C6-SF-ELLIOTT-2-10, T1-C6-SF-ELLIOTT-2-15, T1-C6-SF-ELLIOTT-2-17	no ID match	https://arxiv.org/abs/1105.0142	
 1107.0348	1107.0348v1	Antezana, Larotonda and Varela 1107.0348v1	AIR-f256-hermitian, AIR-f256-second	no ID match	https://arxiv.org/abs/1107.0348	
 1109.1658	1109.1658v1	Boris Ischi, Orthocomplemented weak tensor products	T5-BV-SF-0044	no ID match	https://arxiv.org/abs/1109.1658	
@@ -103,7 +103,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 1509.01376	1509.01376v2	Klyachko and Thom 1509.01376v2	AIR-f256-levin, AIR-f256-short	no ID match	https://arxiv.org/abs/1509.01376	
 1509.03362	1509.03362v1	On reduction theory and Brown measure for closed unbounded operators	OA7-C6-2060-07, OA7-C6-2060-08, OA7-C6-2060-09, OA7-C6-2060-10, OA7-C6-2060-11, OA7-C6-2060-12, OA7-C6-2060-13, OA7-C6-2060-14, OA7-C6-2060-15	no ID match	https://arxiv.org/abs/1509.03362	
 1509.04993	1509.04993v1	Zheng	T1-C6-SF-ZHENG-GENUS, T1-C6-SF-ZHENG-SUM	no ID match	https://arxiv.org/abs/1509.04993	
-1510.01357	1510.01357v3	Yunqing Tang, Cycles in the de Rham cohomology of abelian varieties over number fields	T5-BV-SF-0110	no ID match	https://arxiv.org/abs/1510.01357	
+1510.01357	1510.01357v3	Cycles in the de Rham cohomology of abelian varieties over number fields	ART-47, T5-BV-SF-0110	no ID match	https://arxiv.org/abs/1510.01357	
 1510.05549	1510.05549v1	On the derivation representation of the fundamental Lie algebra of mixed elliptic motives	T3B-E10-sf-baumard-schneps-equation11, T3B-E10-sf-baumard-schneps-weight	no ID match	https://arxiv.org/abs/1510.05549	
 1511.06875	1511.06875v1	Cech cohomology over $\mathbb{F}_{1^2}$	ART-01	no ID match	https://arxiv.org/abs/1511.06875	
 1512.05607	1512.05607v1	Miroslav Chlebík, arXiv:1512.05607v1	AIR-f084-chcost, AIR-f084-chrect, AIR-f084-chunion	listed in Google’s catalogue; this update did not compare the passages	https://arxiv.org/abs/1512.05607	
@@ -204,6 +204,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2105.10386	2105.10386v1	Ryan O’Donnell, Analysis of Boolean Functions	VP-SF-OA-ODONNELL-ZERO, VPO-SF-OA-ODONNELL-ZERO	no ID match	https://arxiv.org/abs/2105.10386	
 2106.01996	2106.01996v2	A Jacobian criterion for nonsingularity in mixed characteristic	RES-HJ1, RES-HJ2	no ID match	https://arxiv.org/abs/2106.01996	
 2106.08090	2106.08090, 2106.08090v1	Tensors in computations	OA7-C6-2116-06, OA7-C6-2116-07, OA7-C6-2116-08, OA7-C6-2116-09, OA7-C6-2116-10, OA7-C6-2116-11, OA7-C6-2116-12, OA7-C6-2116-13	no ID match	https://arxiv.org/abs/2106.08090	
+2107.02921	2107.02921v2	Revisiting derived crystalline cohomology	ART-50	no ID match	https://arxiv.org/abs/2107.02921	
 2107.03125	2107.03125v2	Adrian Langer, 2107.03125v2	AIR-f195-semistability, AIR-f195-spelling	no ID match	https://arxiv.org/abs/2107.03125	
 2107.08320	2107.08320v8	Moduli Spaces of Morphisms Into Solvable Algebraic Groups	RES-ZR1	no ID match	https://arxiv.org/abs/2107.08320	
 2109.06917	2109.06917v1	Aaronson 2109.06917v1	AIR-f283-haar	no ID match	https://arxiv.org/abs/2109.06917	
@@ -226,7 +227,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2208.11082	2208.11082v2	The Collatz Conjecture & Non-Archimedean Spectral Theory -- Part II -- (p,q)-Adic Fourier Analysis and Wiener's Tauberian Theorem	COL-CLM-0011, COL-CLM-0012, COL-CLM-0013, COL-CLM-0014, COL-CLM-0015, COL-CLM-0115, COL-CLM-0116, COL-CLM-0117, COL-CLM-0118, COL-CLM-0119, COL-CLM-0120, COL-CLM-0121, COL-CLM-0122, COL-CLM-0123, COL-CLM-0124, COL-CLM-0125, COL-CLM-0126, COL-CLM-0127, COL-CLM-0128, COL-CLM-0129, COL-CLM-0130, COL-CLM-0131, COL-CLM-0132, COL-CLM-0133, COL-CLM-0135	no ID match	https://arxiv.org/abs/2208.11082	
 2208.14438	2208.14438v2	Bugár--Vrana, Interpolating between Rényi entanglement entropies for arbitrary bipartitions via operator geometric means	VP-SF-BV-ASYMPTOTIC-POWER, VP-SF-BV-COEFFICIENT-PRODUCT, VP-SF-BV-CONSTANT-INVERSE, VP-SF-BV-INCREASING-NET, VP-SF-BV-SCALAR-IDENTITY, VP-SF-BV-SUBRANK-ORDER, VP-SF-BV-ZERO-CONTEXT, VP-SF-BV-ZEROTH-CONTEXT	no ID match	https://arxiv.org/abs/2208.14438	
 2209.11816	2209.11816v3	Notes on Mitsui's Prime Number Theorem with Siegel zeros	ART-33	no ID match	https://arxiv.org/abs/2209.11816	
-2211.02349	2211.02349	Binomial rings and homotopy theory	ART-2f4628435d7	no ID match	https://arxiv.org/abs/2211.02349	
+2211.02349	2211.02349, 2211.02349v2	Binomial rings and homotopy theory	ART-2f4628435d7, ART-52	no ID match	https://arxiv.org/abs/2211.02349	
 2211.07140	2211.07140v1	Meyerovitch, Sanadhya and Solomon arXiv:2211.07140v1	AIR-f155-ambient, AIR-f155-arrow, AIR-f155-color, AIR-f155-compact, AIR-f155-neighbor, AIR-f155-scale, AIR-f155-shell	listed in Google’s catalogue; this update did not compare the passages	https://arxiv.org/abs/2211.07140	
 2211.07691	2211.07691v1	Amireddy et al., arXiv:2211.07691v1	AIR-f135-agg1, AIR-f135-agg2, AIR-f135-agg3	listed in Google’s catalogue; this update did not compare the passages	https://arxiv.org/abs/2211.07691	
 2211.07778	2211.07778v2	Bost-Connes-Marcolli system for the Siegel modular variety	ART-14-1	no ID match	https://arxiv.org/abs/2211.07778	
@@ -235,6 +236,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2301.02063	2301.02063v4	Odul Tetik, Linked spaces and exit paths	T5-BV-SF-0001	no ID match	https://arxiv.org/abs/2301.02063	
 2301.13784	2301.13784v2	Harman and Snowden, Pre-Galois categories and Fraisse theorem	T1-C6-SF-HARMAN-SNOWDEN-FINAL-VARIABLE	no ID match	https://arxiv.org/abs/2301.13784	
 2302.00568	2302.00568v1	Lorenz Halbeisen and Norbert Hungerbühler; C6AHalbeisenHungerbuhler2023	T3A-err-hh-cardano-branch, T3A-err-hh-coefficient, T3A-err-hh-curve-variable, T3A-err-hh-doubled-point, T3A-err-hh-example-family, T3A-err-hh-half-index, T3A-err-hh-half-relation, T3A-err-hh-ordinate, T3A-err-hh-torsion, T3B-E10-err-hh-cardano-branch, T3B-E10-err-hh-coefficient, T3B-E10-err-hh-curve-variable, T3B-E10-err-hh-doubled-point, T3B-E10-err-hh-example-family, T3B-E10-err-hh-half-index, T3B-E10-err-hh-half-relation, T3B-E10-err-hh-ordinate, T3B-E10-err-hh-torsion	no ID match	https://arxiv.org/abs/2302.00568	
+2303.07712	2303.07712v5	Multi-centered dilatations, congruent isomorphisms and Rost double deformation space	ART-49	no ID match	https://arxiv.org/abs/2303.07712	
 2303.10764	2303.10764v1	Complex surfaces with many algebraic structures	S6-IE02, S6-IE03, S6B-AD2023-AUT, S6B-AD2023-SIGN	no ID match	https://arxiv.org/abs/2303.10764	
 2303.13728	2303.13728v4	Kawauchi 2303.13728v4 and journal 2024	AIR-f256-cone	no ID match	https://arxiv.org/abs/2303.13728	
 2304.09806	2304.09806v2	$p$-adic Waldspurger formula for non-split primes and converse of Gross–Zagier and Kolyvagin theorem	S6-IE18, S6A-I-SA-027, S6A-I-SA-028, S6A-I-SA-029, S6A-I-SA-030, S6A-I-SA-031, S6A-I-SA-032, S6A-I-SA-033, S6A-I-SA-041, S6A-I-SA-042, S6A-I-SA-043, S6A-I-SA-044	no ID match	https://arxiv.org/abs/2304.09806	
@@ -284,7 +286,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2504.20950	2504.20950v2	Yakov Shalunov, Improved Bounds on the Space Complexity of Circuit Evaluation, arXiv:2504.20950v2	AIR-f137-cable, AIR-f137-layers, AIR-f137-spine	no ID match	https://arxiv.org/abs/2504.20950	
 2505.00505	2505.00505v1	Generically trivial torsors under constant groups	RES-BCS1	no ID match	https://arxiv.org/abs/2505.00505	
 2505.14952	2505.14952v2	Pierre Albin, Markus Banagl and Paolo Piazza, Smooth atlas stratified spaces, K-homology orientations, and Gysin maps. Part 1	T5-BV-SF-0004	no ID match	https://arxiv.org/abs/2505.14952	
-2506.02305	2506.02305, 2506.02305v1	D’Ambrosio, L., & Mitidieri, E. (2025). Characterization of positive superharmonic functions in a half-space (arXiv:2506.02305v1; submitted June 2, 2025; inspected PDF title dated August 15, 2025). arXiv. https://arxiv.org/abs/2506.02305	PDE10-S10_FX230_DAMBROSIO_GRADIENT_LOWER_BOUND_01	no ID match	https://arxiv.org/abs/2506.02305	
+2506.02305	2506.02305, 2506.02305v1	Characterization of positive superharmonic functions in a half-space	ART-46, PDE10-S10_FX230_DAMBROSIO_GRADIENT_LOWER_BOUND_01	no ID match	https://arxiv.org/abs/2506.02305	
 2506.10667	2506.10667v1	The Generalized Fermat Equation $x^2 + y^3 = z^{25}$	ART-09	no ID match	https://arxiv.org/abs/2506.10667	
 2506.11905	2506.11905v1	Pseudo-isotopy versus isotopy for homeomorphisms of 4-manifolds	ART-25	no ID match	https://arxiv.org/abs/2506.11905	
 2507.02722	2507.02722v1	Coulembier and Flake arXiv:2507.02722v1	AIR-f208-coordinates, AIR-f208-periodic	no ID match	https://arxiv.org/abs/2507.02722	
@@ -319,7 +321,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2604.20054	2604.20054v1	Non-Abelian p-Curvature and a Non-Abelian Katz's Formula	NOTE-ACTION, NOTE-BAND	no ID match	https://arxiv.org/abs/2604.20054	
 2605.04646	2605.04646v2	The geometry of wreath and semi-direct products	NOTE-BOREL	no ID match	https://arxiv.org/abs/2605.04646	
 2605.07853	2605.07853v1	Leary and Petrosyan, arXiv:2605.07853v1	AIR-f249-green	no ID match	https://arxiv.org/abs/2605.07853	
-2605.19158	2605.19158v1	An algorithm for invariants of elementary abelian groups	RES-ARG1, RES-ARG10, RES-ARG11, RES-ARG12, RES-ARG13, RES-ARG2, RES-ARG3, RES-ARG4, RES-ARG5, RES-ARG6, RES-ARG7, RES-ARG8, RES-ARG9	no ID match	https://arxiv.org/abs/2605.19158	
+2605.19158	2605.19158v1	An algorithm for invariants of elementary abelian groups	ART-48, RES-ARG1, RES-ARG10, RES-ARG11, RES-ARG12, RES-ARG13, RES-ARG2, RES-ARG3, RES-ARG4, RES-ARG5, RES-ARG6, RES-ARG7, RES-ARG8, RES-ARG9	no ID match	https://arxiv.org/abs/2605.19158	
 2606.06604	2606.06604v1	On the Absolute Geometry of Spec $ Z$ and the Fargues--Fontaine Curve	T1-C7-SF-DENSE-PLACE-CYCLIC-EXCEPTION	no ID match	https://arxiv.org/abs/2606.06604	
 2606.10573	2606.10573v1	The convergent stack	NOTE-LEVEL	no ID match	https://arxiv.org/abs/2606.10573	
 2606.14020	2606.14020v1	On $U_p$-congruences for meromorphic modular forms with supersingularity	NOTE-HASSE, NOTE-SLOPE	no ID match	https://arxiv.org/abs/2606.14020	
@@ -333,7 +335,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2608.24035	2608.24035v2	Sieve dimension and search depth for the Erdős-Straus conjecture, $n \equiv 1 \pmod{24}$	ART-24	no ID match	https://arxiv.org/abs/2608.24035	
 2608.28045	2608.28045v2	Klyachko, Mikheenko and Olshanskii 2608.28045v2	AIR-f256-depths, AIR-f256-plural	no ID match	https://arxiv.org/abs/2608.28045	
 2609.00974	2609.00974v1	On Algebraic Integrability of Vector Fields with Rational Function Coefficients that Separate Variables	NOTE-NORM, NOTE-SAT	no ID match	https://arxiv.org/abs/2609.00974	
-2609.06297	2609.06297v1	On the Matlis Reflexive Modules	ART-1086b801eed, ART-6152af2070d, ART-75c5f92fece, ART-e6ba22b22f5	no ID match	https://arxiv.org/abs/2609.06297	
+2609.06297	2609.06297v1	On the Matlis Reflexive Modules	ART-1086b801eed, ART-53, ART-6152af2070d, ART-75c5f92fece, ART-e6ba22b22f5	no ID match	https://arxiv.org/abs/2609.06297	
 2609.17795	2609.17795v1	Arno van den Essen, arXiv:2609.17795v1	AIR-f047-vde, AIR-f047-vdespell1, AIR-f047-vdespell2	no ID match	https://arxiv.org/abs/2609.17795	
 2609.19053	2609.19053v1	Belyi's theorem: coverings, dessins, and fields of definition	NOTE-DESSIN	no ID match	https://arxiv.org/abs/2609.19053	
 2609.25409	2609.25409v1	Primary decompositions via exponent matrices	ART-E11	same passage	https://arxiv.org/abs/2609.25409	https://github.com/google-deepmind/formal-papers-2026/blob/704d409a167f1834d9c4b31e8c03bba27373ed83/arxiv/2609.25409/README.md

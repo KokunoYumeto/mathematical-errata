@@ -4,6 +4,13 @@
 
 Each link gives the edition, passage and supporting argument or observation. The notes here concern the specified uses. Prior publication has not been systematically checked for this list.
 
+## Statements, constructions and hypotheses
+
+### Green functions on half-spaces
+
+- The lower gradient bound (89) of Proposition A.1 fails near the pole, so it cannot serve as a global bound. The upper bounds (87), (88) and (90) still hold, and point D of Theorem 4.1 stands, since the annuli in its proof avoid the pole for large R.  
+  [L. D'Ambrosio, E. Mitidieri, Proposition A.1](../works/papers/characterization-of-positive-superharmonic-fu-8794813.md#art-46)
+
 ## Proof steps and calculations
 
 ### Boundary projections and resolvents
