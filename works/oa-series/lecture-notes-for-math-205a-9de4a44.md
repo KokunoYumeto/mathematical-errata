@@ -4,7 +4,103 @@ Lenya Ryzhik
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+9 documented
+
+## OA7-C7-2183-06
+
+**Documented** · missing input in a function-norm expression
+
+Corollary9.8, statement at the end of p.76 and proof on p.77, left side of the displayed L1 estimate.
+
+*Version*  
+Ryzhik, L. (2008, December 4). Lecture notes for Math205A. Author lecture notes. https://math.stanford.edu/~ryzhik/STANFORD/205-STANF/notes-205.pdf · 2008 · Author lecture notes,4December2008 · https://math.stanford.edu/~ryzhik/STANFORD/205-STANF/notes-205.pdf
+
+**Reading or claim**
+
+~~~~text
+The left side is printed as \(\|A(x,\varepsilon D)\|_{L^1}\), while the following integral and final factor \(C_2(a)\|f\|_{L^1}\) bound the output on the particular input \(f\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Write \(\|A(x,\varepsilon D)f\|_{L^1}\) on the left. The printed integral calculation then gives \(\|A(x,\varepsilon D)f\|_{L^1}\le C_2(a)\|f\|_{L^1}\); taking the supremum over inputs of norm at most one yields the intended operator bound. This local repair leaves the stated Corollary9.8 conclusion and its interpolation step unchanged.
+~~~~
+
+**Evidence**
+
+~~~~text
+The definition on p.76 and the first proof display on p.77 are for \(A(x,\varepsilon D)f\). The succeeding integral contains \(|f(x+\varepsilon y)|\), and its bound depends on \(f\). If the left side were an operator norm independent of \(f\), choosing the zero input in the printed inequality would force that operator norm to be zero. The expression is the output function norm, with the input omitted locally.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2183-06
+
+## OA7-C7-2183-08
+
+**Documented** · interchanged endpoint factors in the Hölder bound
+
+Section9.3, p.75, introductory paragraph and its unnumbered Hölder display, before the Riesz–Thorin heading.
+
+*Version*  
+Ryzhik, L. (2008, December 4). Lecture notes for Math 205A. Author lecture notes. · 2008 · Author lecture notes,4December2008 · https://math.stanford.edu/~ryzhik/STANFORD/205-STANF/notes-205.pdf
+
+**Reading or claim**
+
+~~~~text
+After defining \(p=\alpha p_0+(1-\alpha)p_1\), the display bounds \(\int |f|^{\alpha p_0+(1-\alpha)p_1}\,d\mu\) by \((\int|f|^{p_1}\,d\mu)^\alpha(\int|f|^{p_0}\,d\mu)^{1-\alpha}\). The endpoint exponents in the right-hand factors are interchanged.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For the finite exponents of this display, write \(\int |f|^{\alpha p_0+(1-\alpha)p_1}\,d\mu\le(\int|f|^{p_0}\,d\mu)^\alpha(\int|f|^{p_1}\,d\mu)^{1-\alpha}\). This follows by applying Hölder with exponents \(1/\alpha\) and \(1/(1-\alpha)\) to the two factors. It preserves the given definition of \(p\) and proves the intended intermediate integrability. This is a local displayed-inequality correction, not a full audit of Theorem9.5.
+~~~~
+
+**Evidence**
+
+~~~~text
+Use the actual stated type of measure space \((\mathbb R,\delta_0)\), and let \(f\equiv2\), \(p_0=1\), \(p_1=3\), \(\alpha=1/4\). The function lies in both endpoint spaces. The left side is \(2^{5/2}\), while the printed right side is \(2^{3/2}\), so the inequality fails.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2183-08
+
+## OA7-C7-2183-01
+
+**Documented** · missing Gaussian denominator and opening modulus delimiter
+
+Theorem9.9 proof, p77, last displayed bound for the right vertical boundary ofG\_n.
+
+*Version*  
+Ryzhik, L. (2008, December4). Lecture notes for Math205A. Author lecture notes. · 2008 · Author lecture notes,4December2008 · https://math.stanford.edu/~ryzhik/STANFORD/205-STANF/notes-205.pdf
+
+**Reading or claim**
+
+~~~~text
+The definition is \(G_n(z)=F_1(z)e^{(z^2-1)/n}\), but the last boundary display has \(|G_n(1+iy)|\le F_1(1+iy)|e^{-y^2}\le1\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Write \(|G_n(1+iy)|=|F_1(1+iy)|e^{-y^2/n}\le1\). This restores the exact equality and the desired boundary bound for every positive integern. The following p78 Gaussian-decay argument already retains the denominatorn.
+~~~~
+
+**Evidence**
+
+~~~~text
+The real part of \(((1+iy)^2-1)/n\) is \(-y^2/n\). With the admissible normalized function \(F_1\equiv1\), \(n=2\) and \(y=1\), the actual left side is \(e^{-1/2}\), larger than the printed intermediate \(e^{-1}\). The source image also lacks the opening modulus bar beforeF_1.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2183-01
 
 ## OA7-C7-2183-02
 
@@ -133,3 +229,67 @@ The preceding paragraph applies the Riesz–Thorin interpolation theorem, and th
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2183-03
+
+## OA7-C7-2183-04
+
+**Documented** · overlapping cutoff pieces
+
+p78, opening decomposition inThe proof of the Riesz–Thorin interpolation theorem.
+
+*Version*  
+Ryzhik, L. (2008, December4). Lecture notes for Math205A. Author lecture notes. · 2008 · Author lecture notes,4December2008 · https://math.stanford.edu/~ryzhik/STANFORD/205-STANF/notes-205.pdf
+
+**Reading or claim**
+
+~~~~text
+The displayed identity \(f=f_1+f_2\) defines \(f_1=f\mathbf1_{\{|f|\le1\}}\) and \(f_2=f\mathbf1_{\{|f|\ge1\}}\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Keep \(f_1=f\mathbf1_{\{|f|\le1\}}\) and replace the second set by \(\{|f|>1\}\), including in its following integrals. These two measurable sets partition the domain. The elementary endpoint integrability estimates survive. This corrects the local decomposition only; no full verification of the following Riesz–Thorin proof is asserted.
+~~~~
+
+**Evidence**
+
+~~~~text
+On the one-point probability space, take \(f=1\). Both pieces equal1, so their sum is2 and the asserted decomposition fails. This witness belongs to every relevantL^p.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2183-04
+
+## OA7-C7-2183-05
+
+**Documented** · wrong exponent in the equality for the cutoff piece
+
+p78, second integrability chain, first equality afterthe textas p\_0&lt;=p\_t.
+
+*Version*  
+Ryzhik, L. (2008, December4). Lecture notes for Math205A. Author lecture notes. · 2008 · Author lecture notes,4December2008 · https://math.stanford.edu/~ryzhik/STANFORD/205-STANF/notes-205.pdf
+
+**Reading or claim**
+
+~~~~text
+The first equality identifies \(\int|f_2|^{p_0}\,d\mu\) with \(\int|f|^{p_t}\mathbf1_{\{|f|\ge1\}}\,d\mu\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The first integrand must have exponentp_0: \(\int|f_2|^{p_0}=\int|f|^{p_0}\mathbf1_E\le\int|f|^{p_t}\mathbf1_E\le\int|f|^{p_t}\), withE the second cutoff set. UseE={|f|>1} together withC7-2183-04. The inequality follows fromp_0<=p_t and|f|>1, and proves the intended endpoint membership. This is a local equality correction, not an audit of the entire interpolation proof.
+~~~~
+
+**Evidence**
+
+~~~~text
+On a one-point probability space take \(f=2\), \(p_0=1\), \(p_t=2\), \(p_1=4\). The first quantity is2 and the printed second quantity is4, so the equality fails. These exponents obey the stated ordering and arise from the interpolation parameter2/3.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2183-05

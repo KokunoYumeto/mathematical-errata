@@ -4,7 +4,39 @@ Patrick Forré and Joris M. Mooij
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-9 documented
+20 documented
+
+## OA7-C6-2049-05
+
+**Documented** · representation-dependent undefined difference
+
+Construction A.5.1(2)–(4), pp. 351–352, plain lines 18120–18154, as referred to by §2.2.3.
+
+*Version*  
+A Mathematical Introduction to Causality, author notes dated 18 July 2025, indexed readings · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+The simple-function step takes real coefficients and arbitrary measurable sets, then sums each coefficient times the measure of its set.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+First work with nonnegative coefficients and the convention \(0\cdot\infty=0\). Pass to a common disjoint refinement to see independence. Use these nonnegative simple functions in step (3). Treat signed functions by step (4) whenever the two parts are not both infinite.
+~~~~
+
+**Evidence**
+
+~~~~text
+On the positive integers with counting measure write the zero function as \(\mathbf1_X-\mathbf1_X\). The expression is infinity minus infinity although the function is integrable. Nonnegativity of the function alone does not restrict the chosen representation.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-05
 
 ## OA7-C6-2043-07
 
@@ -70,6 +102,70 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-06
 
+## OA7-C6-2049-02
+
+**Documented** · two sigma-algebras with different underlying sets
+
+Definition 2.2.10 p. 17, last display. Plain lines 527–544, formula lines 503–508. Compare Definition A.3.10 p. 350.
+
+*Version*  
+A Mathematical Introduction to Causality, author notes dated 18 July 2025, indexed readings · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+The displayed generating collection uses \(B\in\mathcal B\) immediately after assigning \(\mathcal B\) to the sigma-algebra of measures.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(B\in\mathcal B_{\mathcal W}\) in the final generator, as in the initial definition of the maps and in A.3.10. This is the reading in Remark 2.2.11.
+~~~~
+
+**Evidence**
+
+~~~~text
+A set of measures cannot in general be evaluated by a measure on the original space. For a one-point target, the set of measures with mass above one is a subset of its measure space, not an event on the target.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-02
+
+## OA7-C6-2049-01
+
+**Documented** · abbreviation for the domain algebra
+
+Definition 2.2.9(3), pp. 16–17. Plain lines 520–525 and formula lines 491,500.
+
+*Version*  
+A Mathematical Introduction to Causality, author notes dated 18 July 2025, indexed readings · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+The sigma-finiteness clause uses \(D_n\in\mathcal B\) after specifying the space as \((\mathcal W,\mathcal B_{\mathcal W})\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read \(D_n\in\mathcal B_{\mathcal W}\). The conclusion about probabilities follows with the single set \(\mathcal W\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The preceding measure definition uses a plain letter for the sigma-algebra. Every \(D_n\) tested by the given measure must belong to its own domain.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-01
+
 ## OA7-C6-2043-04
 
 **Documented** · case and measurable-space notation in the index
@@ -102,6 +198,70 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-04
 
+## OA7-C6-2043-05
+
+**Documented** · adverb in the English terminology
+
+Definition 2.3.11, Remark 2.3.12, Lemma 2.3.14 and Theorem 2.3.17(1), pp. 22–24. The wording is repeated in Corollary 2.3.19.
+
+*Version*  
+A Mathematical Introduction to Causality, 18 July 2025, indexed Amsterdam author PDF. Page numbers by printed footers. Electronic readings only. · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+The property is called “absolute continuous”.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read “absolutely continuous”. The test of every measurable set at every parameter is the intended one.
+~~~~
+
+**Evidence**
+
+~~~~text
+The adjective continuous requires an adverb in the phrase describing the two measures.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-05
+
+## OA7-C6-2043-01
+
+**Documented** · parameter measurability must be specified
+
+Example 2.3.2(1), p. 18, line 574, with Definition 2.3.3 and Lemma 2.3.5.
+
+*Version*  
+A Mathematical Introduction to Causality, 18 July 2025, indexed Amsterdam author PDF. Page numbers by printed footers. Electronic readings only. · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+An arbitrary statistical family \(\{p_\theta\}\) is described as a Markov kernel.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+On a fixed measurable parameter space require measurable evaluations. If one can choose that structure, the one generated by evaluations suffices.
+~~~~
+
+**Evidence**
+
+~~~~text
+On a two-point parameter set with the trivial sigma-algebra, the family of two different Dirac masses on a discrete two-point space has a nonmeasurable evaluation.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-01
+
 ## OA7-C6-2043-02
 
 **Documented** · version convention in an informal example
@@ -133,6 +293,38 @@ If this means separately chosen conditional probabilities, even the constant con
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-02
+
+## OA7-C6-2049-04
+
+**Documented** · condition from the appendix needed
+
+Notation 2.2.13 p. 17, comparison with Construction A.5.1(4), p. 352.
+
+*Version*  
+A Mathematical Introduction to Causality, author notes dated 18 July 2025, indexed readings · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+Only measurability into the reals is repeated in the integral and sum notation.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read the formulas under the convention of A.5.1(4) that at least one part has finite integral. For the finite real-valued identity assume integrability. This restriction is automatic for all the evaluation indicators.
+~~~~
+
+**Evidence**
+
+~~~~text
+Put probability \(2^{-n}\) at the positive integer \(n\) and assign it value \((-2)^n\). The sum has infinite positive and negative parts.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-04
 
 ## OA7-C6-2049-03
 
@@ -198,6 +390,38 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-12
 
+## OA7-C6-2043-03
+
+**Documented** · informal identification of two different types
+
+Notation 2.3.4(4), p. 19, lines 625–628. Compare (3).
+
+*Version*  
+A Mathematical Introduction to Causality, 18 July 2025, indexed Amsterdam author PDF. Page numbers by printed footers. Electronic readings only. · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+A dashed arrow with source \(T\) and target \(W\) is followed by \((D,t)\mapsto K(W\in D\mid T=t)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read the dashed arrow as a kernel symbol. Its associated evaluation has domain \(\mathcal B_W\times T\) and codomain \([0,1]\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The output of the displayed evaluation is a real number, not in general a point of \(W\), and its arguments include a measurable test set.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-03
+
 ## OA7-C6-2043-10
 
 **Documented** · extended-real version convention
@@ -230,6 +454,102 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-10
 
+## OA7-C6-2043-08
+
+**Documented** · scope of the model
+
+Theorem 2.3.22 p. 28, opening paragraph of proof, line 1011.
+
+*Version*  
+A Mathematical Introduction to Causality, 18 July 2025, indexed Amsterdam author PDF. Page numbers by printed footers. Electronic readings only. · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+The interval \([0,1]\) is suggested as a model without loss of generality.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Work directly with a countable generator, as guaranteed by Remark 2.3.18(1). The interval is just an example. For a standard Borel target one could alternatively use a Borel subset.
+~~~~
+
+**Evidence**
+
+~~~~text
+A singleton standard Borel space cannot be bijective with the entire interval, and a two-point indiscrete measurable space has a countably generated sigma-algebra but cannot embed measurably with measurable inverse into the Borel interval.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-08
+
+## OA7-C6-2043-11
+
+**Documented** · implicit reverse inequality
+
+Theorem 2.3.22 p. 29, display at line 1079 and conclusion at line 1103.
+
+*Version*  
+A Mathematical Introduction to Causality, 18 July 2025, indexed Amsterdam author PDF. Page numbers by printed footers. Electronic readings only. · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+The displayed martingale argument contains an inequality where it goes from the positive-numerator tests to positive-denominator tests and then concludes equality.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The displayed inequality is an equality. Alternatively check the defining integral on each partition atom and use uniqueness of conditional expectations.
+~~~~
+
+**Evidence**
+
+~~~~text
+If the numerator is positive then the denominator is positive. On any extra term with positive denominator and zero numerator the quotient vanishes. Thus the extra terms contribute zero.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-11
+
+## OA7-C6-2043-13
+
+**Documented** · implicit uniqueness argument for the generating family
+
+Theorem 2.3.22 p. 30, lines 1118–1125.
+
+*Version*  
+A Mathematical Introduction to Causality, 18 July 2025, indexed Amsterdam author PDF. Page numbers by printed footers. Electronic readings only. · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+Equality on all cells at all levels is extended immediately to the generated sigma-algebra.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Take finite unions of cells at any one level. These form an increasing sequence of finite algebras whose union is an algebra. Equality on it extends by finite measure uniqueness, or use scalar conditional expectation convergence directly.
+~~~~
+
+**Evidence**
+
+~~~~text
+An arbitrary generating family need not determine a finite measure. Here any two cells are nested or disjoint since the partitions refine each other. The total space is covered at every level.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-13
+
 ## OA7-C6-2043-09
 
 **Documented** · zero denominator convention for the expanded computation
@@ -261,6 +581,38 @@ When both kernels vanish, each quotient before multiplication has the undefined 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-09
+
+## OA7-C6-2043-12
+
+**Documented** · detail of the stated proof sketch for varying masses
+
+Theorem 2.3.22 pp. 29–30, uniformly integrable martingale step at line 1104.
+
+*Version*  
+A Mathematical Introduction to Causality, 18 July 2025, indexed Amsterdam author PDF. Page numbers by printed footers. Electronic readings only. · 18 July 2025
+
+**Reading or claim**
+
+~~~~text
+Uniform integrability is referred to an exercise without spelling out its use for each finite transition measure.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For fixed \(t\), finite absolute continuity sends the latter small masses to uniformly small numerator masses. Alternatively identify the averages as conditional expectations of a fixed scalar density and apply the upward theorem. A zero denominator measure gives zero numerator and zero averages.
+~~~~
+
+**Evidence**
+
+~~~~text
+Integral boundedness alone would not suffice. In this calculation \(\int_{\{G_n^t>M\}}G_n^t\,dK_t=Q_t(G_n^t>M)\) and \(K_t(G_n^t>M)\le Q_t(W)/M\).
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2043-12
 
 ## OA7-C6-2049-06
 

@@ -4,7 +4,39 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+6 documented
+
+## AIR-f283-flip
+
+**Documented** · wrong sign
+
+Proposition 3.1 p. 8, TeX 299–308
+
+*Version*  
+Ravichandran 1609.04187v2
+
+**Reading or claim**
+
+~~~~text
+The barrier log-derivative difference is bounded above by \(\Phi_p^\prime/\Phi_p\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For \(h=1/\Phi_p\), use \(h(b)-h(b-\delta)\le\delta h^\prime(b-\delta)\) and reverse the claimed comparison. The conclusion follows.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(p=x(x-1),b=2\) this requires \(-9/4\le-51/20\).
+~~~~
+
+**Attribution**  
+Check recorded: Section writer and second reader checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-2746780359373b) · f283:flip
 
 ## AIR-f283-weights
 
@@ -37,6 +69,38 @@ For the cycle \(Ue_i=e_{i+1}\) on three coordinates and distinct diagonal entrie
 Check recorded: Section writer and second reader checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-2746780359373b) · f283:weights
+
+## AIR-f283-branch
+
+**Documented** · proof gap
+
+Proposition 3.3 pp. 9–10, TeX 342–355
+
+*Version*  
+Ravichandran 1609.04187v2
+
+**Reading or claim**
+
+~~~~text
+Clear the two denominators and invert the logarithmic derivative at the derivative barrier.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use the signed sums of \(q_i^\prime-\phi q_i\) and monotonicity of \(q_i/g\) proved in the appendix. The theorem survives.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(A=\operatorname{diag}(1,0),\phi=4\) the point \(3/4\) is to the left of the retained root one. The logarithmic derivative is \(-4\) but the barrier point is \(5/4\).
+~~~~
+
+**Attribution**  
+Check recorded: Section writer and second reader checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-2746780359373b) · f283:branch
 
 ## AIR-f283-roots
 

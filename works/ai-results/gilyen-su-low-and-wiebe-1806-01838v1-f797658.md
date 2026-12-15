@@ -4,7 +4,39 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+4 documented
+
+## AIR-f283-scale
+
+**Documented** · false estimate
+
+Definition 43 p. 41, Lemma 52 p. 46, TeX 1671–1674, 1843–1854
+
+*Version*  
+Gilyén, Su, Low and Wiebe 1806.01838v1
+
+**Reading or claim**
+
+~~~~text
+The error is at most \(\alpha\varepsilon_1+\alpha\beta\varepsilon_2\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(\alpha\varepsilon_1+\beta\varepsilon_2\), taking absolute values of coefficients and keeping \(\alpha\) inside each block difference. Our implementation sums errors directly.
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(\alpha=1/2,\beta=1,\varepsilon_1=1/16,\varepsilon_2=1/4\) a bit-flip preparation selecting \(3I/4\) from identity encodings cannot yield error \(5/32\). Every scaled block misses by at least \(1/4\).
+~~~~
+
+**Attribution**  
+Check recorded: Section writer and second reader checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-2746780359373b) · f283:scale
 
 ## AIR-f283-range
 

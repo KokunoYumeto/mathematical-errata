@@ -4,7 +4,39 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented · 2 editorial
+2 documented · 2 editorial
+
+## AIR-f197-density
+
+**Documented** · Domain of a definition
+
+Definition 2.10 and Example 2.11 pp. 8–9, TeX 1028–1048
+
+*Version*  
+Lück, arXiv:2102.04549v2
+
+**Reading or claim**
+
+~~~~text
+The formula with spectral cutoff \(\lambda^2\) on all of \(\mathbb R\) is nondecreasing and right-continuous.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use this cutoff for \(\lambda\ge0\) and set \(F(\lambda)=0\) for negative arguments, agreeing with the description by \(|f|\). The determinant integral is unaffected.
+~~~~
+
+**Evidence**
+
+~~~~text
+The identity over the trivial group in one dimension gives \(F(-1)=1\) but \(F(\lambda)=0\) on \((-1,0]\).
+~~~~
+
+**Attribution**  
+Check recorded: 197 and 252 checked the formulas and example. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-2746780359373b) · f197:density
 
 ## AIR-f197-zeromap
 

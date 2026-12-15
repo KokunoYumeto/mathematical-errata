@@ -4,7 +4,7 @@ Jochen Glück
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-11 documented
+12 documented
 
 ## OA7-C7-2236-05
 
@@ -197,6 +197,38 @@ At the explicitly included index \(n=0\), the displayed number \(1-1/n\) is unde
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2236-03
+
+## OA7-C7-2236-04
+
+**Documented** · omitted degenerate proof case
+
+Lemma6.1.16, first proof paragraph defining3 epsilon, printed p.99; full proof pp.99–100.
+
+*Version*  
+Glück, J. (2026, August23 version). Functional Analysis1: Advanced Spectral Theory and Functional Calculus. University of Wuppertal, winter2022/23 lecture notes. · 2026, version of 23 August · University of Wuppertal lecture notes, winter semester 2022/23
+
+**Reading or claim**
+
+~~~~text
+The proof sets \(3\varepsilon=\inf\{\|\widetilde T\widetilde x\|:\widetilde x\in\widetilde X,\ \|\widetilde x\|=1\}>0\) after choosing a closed complement \(\widetilde X\) to \(\ker T\), without separating \(\widetilde X=\{0\}\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Handle \(\widetilde X=\{0\}\) first. Then \(X=\ker T\) is finite dimensional and \(T=0\). For every bounded \(S:X\to Y\), the range is finite dimensional and closed, and \(\dim\ker S\le\dim X=\dim\ker T\). If \(Y\) is finite dimensional, rank-nullity gives \(\operatorname{ind}S=\dim X-\dim Y=\operatorname{ind}T\). If \(Y\) is infinite dimensional, quotienting it by the finite-dimensional range of \(S\) leaves infinite dimension, so both indices are \(-\infty\). Any positive finite radius works. For a nonzero complement the printed infimum is finite and positive, and the rest of the proof applies.
+~~~~
+
+**Evidence**
+
+~~~~text
+The allowed operator \(T=0:\mathbb C\to\mathbb C\) is upper semi-Fredholm and has complement \(\widetilde X=\{0\}\). The defining set is empty. Its infimum is not a finite positive real number (under the extended-real convention it is \(+\infty\)), so it does not define the finite perturbation radius used in the proof. The theorem nevertheless holds.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2236-04
 
 ## OA7-C7-2236-09
 

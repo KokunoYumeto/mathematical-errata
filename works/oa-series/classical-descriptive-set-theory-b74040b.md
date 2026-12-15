@@ -4,7 +4,39 @@ Alexander S. Kechris
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-10 documented
+16 documented
+
+## OA7-C6-2024-06
+
+**Documented** · omitted separation hypothesis corrected by author
+
+Exercise 8.39 p. 53, line 4 and the first page of the corrections.
+
+*Version*  
+Classical Descriptive Set Theory (1995), indexed book and author Corrections and Updates, 1 October 2018 · 1995 · Graduate Texts in Mathematics 156, Springer · 10.1007/978-1-4612-4190-4
+
+**Reading or claim**
+
+~~~~text
+The exercise asks for a copy of the Cantor space inside the image of a Baire measurable injection from a nonempty perfect Polish space to a second countable space.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Kechris, Corrections and Updates, 1 October 2018, p. 1, https://pma.caltech.edu/documents/5656/CDST-corrections.pdf#page=1, adds the Hausdorff hypothesis on the target. Theorem 8.38 gives a dense G-delta subspace of continuity. This subspace is Polish and has no isolated points by density in a perfect metric space. A binary construction of nested disjoint closed neighborhoods of shrinking diameters gives a Cantor copy in it. The continuous injection restricted to this compact copy is an embedding into a Hausdorff target. The correction does not change 8.38.
+~~~~
+
+**Evidence**
+
+~~~~text
+The identity from Cantor space onto its underlying set with the indiscrete topology is continuous and injective. The target is second countable but each of its subspaces with at least two points is indiscrete and fails to be Hausdorff. Thus it contains no homeomorphic copy of Cantor space.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2024-06
 
 ## OA7-C6-2006-01
 
@@ -102,6 +134,38 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-1992-01
 
+## OA7-C6-2049-13
+
+**Documented** · finite support approximation and comparison in electronic renderings
+
+Theorem 17.19, p. 111. Lines 5055–5069 and 5658–5677.
+
+*Version*  
+Classical Descriptive Set Theory, 1995. Comparison of Studylib texts 29049935 and 27411718. · 1995 · Graduate Texts in Mathematics 156, Springer · 10.1007/978-1-4612-4190-4
+
+**Reading or claim**
+
+~~~~text
+Some signs in the density argument are unclear in the two renderings. The first gives strict inequality against the supremum of the cell oscillations and the second obscures the coefficient set in the truncation.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use a finite or countable partition, and bound the error by \(\le\epsilon^{(n)}\). Truncate nonnegative real coefficients after a positive partial sum, normalize and approximate the finitely many weights by a rational probability vector. Rounding all but one down and putting the remainder in the last coordinate gives convergence. No print defect is claimed.
+~~~~
+
+**Evidence**
+
+~~~~text
+A constant test has oscillation and error both zero. Moreover the cell masses used in the approximation can be irrational, even on a two-point space. Finite truncation and normalization alone preserve such a weight once all support points are included.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-13
+
 ## OA7-C6-2049-14
 
 **Documented** · loss of compactification notation in indexed text
@@ -133,6 +197,38 @@ Take \(X=(0,1)\) and its compactification \(K=[0,1]\). The point mass at zero is
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2049-14
+
+## OA7-C6-2009-09
+
+**Documented** · author-supplied clarification
+
+p. 122, Theorem 18.6, second paragraph of proof, compared with the author’s Corrections and Updates, p. 2.
+
+*Version*  
+Classical Descriptive Set Theory (1995), indexed text compared with the 1 October 2018 author update · 1995 · Graduate Texts in Mathematics 156, Springer · 10.1007/978-1-4612-4190-4
+
+**Reading or claim**
+
+~~~~text
+The Borel test for \(f\) starts on \(A=\operatorname{proj}_X P\) without first specifying why \(A\) is Borel.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+As the author adds, \(x\in A\) exactly when \(P_x\notin I_x\), since every nonempty section is outside the ideal and the empty section belongs to it. The Borel-on-Borel hypothesis thus gives the Borel domain. The theorem is unchanged.
+~~~~
+
+**Evidence**
+
+~~~~text
+Relative measurability on an arbitrary subset alone does not make that subset Borel. A constant function on a non-Borel subset is relatively measurable.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2009-09
 
 ## OA7-C6-2028-13
 
@@ -197,6 +293,38 @@ If the empty space is Polish, take \(Y=\varnothing\) and \(X\) a measurable sing
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2012-07
+
+## OA7-C6-2035-20
+
+**Documented** · electronic symbol discrepancy
+
+§13.A Lemma 13.2 p. 82, catalogue rendering lines 3898–3900, alternate rendering 4331–4333.
+
+*Version*  
+1995, two indexed reproductions. · 1995 · Graduate Texts in Mathematics 156, Springer · 10.1007/978-1-4612-4190-4
+
+**Reading or claim**
+
+~~~~text
+The catalogue rendering appears to require \(U\in F\) in the basic intersections with a closed set \(F\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(U\in\mathcal T\) in \(U\cap F\). This concerns the electronic text only.
+~~~~
+
+**Evidence**
+
+~~~~text
+The intended variable is an open subset of the space. Elements of \(F\) would be points. The alternate index reads the topology in this position.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2035-20
 
 ## OA7-C6-2049-09
 
@@ -325,3 +453,67 @@ On a singleton base with a two-point section the empty subrelation would satisfy
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2016-07
+
+## OA7-C6-2037-08
+
+**Documented** · implicit finite-target case in an otherwise valid reduction
+
+§18.C, Theorem 18.10 p. 124, first paragraph of the enumeration argument.
+
+*Version*  
+Classical Descriptive Set Theory (1995), indexed book · 1995 · Graduate Texts in Mathematics 156, Springer · 10.1007/978-1-4612-4190-4
+
+**Reading or claim**
+
+~~~~text
+The reduction to countably infinite sections by enlarging \(P\) needs room in the target.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For finite \(Y\), use one Borel partial graph for each possible value. For infinite \(Y\), adjoin the product with a fixed countably infinite subset of the target and intersect the resulting graphs with the original relation. Alternatively enlarge the target first by a countable discrete summand.
+~~~~
+
+**Evidence**
+
+~~~~text
+With \(X=Y=\{0\}\) and \(P=X\times Y\), no subset of the same product can have an infinite section over zero.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2037-08
+
+## OA7-C6-1996-06
+
+**Documented** · implicit truncation at the root
+
+§2.G, Proposition 2.12 p. 12, beginning of the converse argument
+
+*Version*  
+Classical Descriptive Set Theory, 1995, indexed book text · 1995 · Graduate Texts in Mathematics 156, Springer · 10.1007/978-1-4612-4190-4
+
+**Reading or claim**
+
+~~~~text
+The first-coordinate comparison begins at \(s_0(0)\) for an arbitrary infinite descending chain.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Drop a possible initial empty word before comparing first letters. The next comparison already uses the strict tail in this proof. This does not affect the proposition or the prefix-chain criterion in §2.E.
+~~~~
+
+**Evidence**
+
+~~~~text
+In the full unary tree the chain beginning at the root and continuing through words of each successive length is strictly decreasing for the Kleene–Brouwer order. The root has no zeroth coordinate.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-1996-06

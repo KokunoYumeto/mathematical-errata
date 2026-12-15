@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+2 documented
 
 ## AIR-f283-dims
 
@@ -37,3 +37,35 @@ An invertible linear map between finite-dimensional spaces requires equal input 
 Check recorded: Section writer and second reader checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-2746780359373b) · f283:dims
+
+## AIR-f283-internal
+
+**Documented** · type and endpoint errors
+
+Theorem 3.5 pp. 16–17, TeX 1233–1294
+
+*Version*  
+Fritzsche, Katsnelson and Kirstein 0805.4732v2
+
+**Reading or claim**
+
+~~~~text
+Both state resolvents use \(A\), and quotient identities are applied on the boundary.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(D\) twice, the input space on the right, cross-multiplied identities at the boundary and continuity at zero. Read theorem for lemma. The transfer statement stands.
+~~~~
+
+**Evidence**
+
+~~~~text
+If the external dimension is one and the state dimension two then \(A\) does not act on \(C\varphi\). The divisor at \(z=\zeta\) on the circle vanishes.
+~~~~
+
+**Attribution**  
+Check recorded: Section writer and second reader checked. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-2746780359373b) · f283:internal

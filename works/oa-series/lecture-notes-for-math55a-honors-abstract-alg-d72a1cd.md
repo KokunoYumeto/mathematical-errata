@@ -4,7 +4,71 @@ Noam D. Elkies
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+4 documented
+
+## OA7-C6-2137-04
+
+**Documented** · scalar versus operator scope
+
+First paragraph about Chapter 8, HTML lines 955–959.
+
+*Version*  
+N. D. Elkies, Math 55a Fall 2016, Harvard course HTML as supplied. · 2016 · Harvard University author course page · https://abel.math.harvard.edu/~elkies/M55a.16/index.html
+
+**Reading or claim**
+
+~~~~text
+The exception about extracting square roots in characteristic two immediately follows a restriction to algebraically closed fields.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+If extraction refers to the matrix construction, say so explicitly. The obstruction there is real, even over an algebraically closed field. It does not apply to scalar existence.
+~~~~
+
+**Evidence**
+
+~~~~text
+In an algebraically closed field \(t^2-a\) always has a root. In characteristic two the two scalar roots coincide. At operator level, a nonscalar size-two Jordan block with nonzero eigenvalue has no square root of that size in characteristic two. Any square root would commute with it and hence have the form \(bI+cN\) with \(N^2=0\), whose square is scalar.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2137-04
+
+## OA7-C6-2137-03
+
+**Documented** · direction of change
+
+Gram matrix, HTML lines 947–949.
+
+*Version*  
+N. D. Elkies, Math 55a Fall 2016, Harvard course HTML as supplied. · 2016 · Harvard University author course page · https://abel.math.harvard.edu/~elkies/M55a.16/index.html
+
+**Reading or claim**
+
+~~~~text
+The determinant is described as increasing by the squared distance factor.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The determinant is multiplied by the squared distance. For independent original columns subtract the orthogonal projection of the new vector onto their span, a determinant-preserving column operation with its adjoint on the rows. For dependent original columns both determinants are zero.
+~~~~
+
+**Evidence**
+
+~~~~text
+Append \((\sqrt{3}/2,1/2)\) to \((1,0)\). The determinant drops from one to \(1/4\) even for unit vectors.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2137-03
 
 ## OA7-C6-2137-02
 

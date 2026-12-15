@@ -21,7 +21,7 @@ Göttingen p. 147, \(aa'\) non \(>\surd{\frac43 D}\)
 **Correction or proposal**
 
 ~~~~text
-\(aa'\) non \(>\frac43 D\). Preserve visible primary reading. See SOURCE_SLIPS.tsv.
+\(aa'\) non \(>\frac43 D\). Preserve visible primary reading. See a record of the run.
 ~~~~
 
 **Evidence**

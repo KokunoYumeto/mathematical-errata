@@ -4,7 +4,39 @@ Gerald B. Folland
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-6 documented
+10 documented
+
+## OA7-C6-2104-06
+
+**Documented** · closure bars in the separation quotient
+
+Corollary 2.3 and following paragraph, p. 37, lines 2608–2617.
+
+*Version*  
+Folland, A Course in Abstract Harmonic Analysis, second edition (2015), indexed StudyLib text, checked against the author errata of 24 July 2023. These are electronic observations only. · 2015 (second edition; some electronic catalogue records dated 2016) · CRC Press / Taylor &amp; Francis · ISBN 9781498727150
+
+**Reading or claim**
+
+~~~~text
+The text layer calls the identity singleton closed for a group which need not be \(T_1\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read the subgroup as \(\overline{\{1\}}\) wherever the smallest closed subgroup is meant. The quotient by it is Hausdorff. All groups at issue in the Haar theorem are already Hausdorff.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take any nontrivial group with the indiscrete topology. Its identity singleton is not closed, and the quotient by that singleton remains indiscrete.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2104-06
 
 ## OA7-C6-1976-02
 
@@ -37,6 +69,38 @@ Take a unit atom, \(f=1\), and \(E=E_j=U_j=\varnothing\). Both strict inequaliti
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-1976-02
+
+## OA7-C6-2104-07
+
+**Documented** · subgroup name and displaced integral
+
+Propositions 2.4 and 2.22 pp. 37 and 48, lines 2620–2629, 3181–3197. Compare §2.3 p. 51, lines 3328–3337.
+
+*Version*  
+Folland, A Course in Abstract Harmonic Analysis, second edition (2015), indexed StudyLib text, checked against the author errata of 24 July 2023. These are electronic observations only. · 2015 (second edition; some electronic catalogue records dated 2016) · CRC Press / Taylor &amp; Francis · ISBN 9781498727150
+
+**Reading or claim**
+
+~~~~text
+The final duality argument uses \(H\) in place of the earlier \(G_0\), and the integral sign appears on the preceding line in the text extraction.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Set \(H=G_0\) and read \(\Phi(g)=\int_G fg\,d\lambda\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The representatives \(Y\) index the given cosets of \(G_0\). Changing the group without changing \(Y\) could destroy disjointness or coverage. The value of a scalar functional cannot in general be the product function itself.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2104-07
 
 ## OA7-C6-2063-14
 
@@ -102,6 +166,38 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2063-15
 
+## OA7-C6-2054-04
+
+**Documented** · compatibility of the fibre metrics implicit
+
+§7.4, Example 3 p. 238, indexed lines 12957–12962.
+
+*Version*  
+A Course in Abstract Harmonic Analysis, second edition (2015), indexed Web transcription compared with the author’s 2023 errata. No attribution of possible extraction defects to printed characters. · 2015 (second edition; some electronic catalogue records dated 2016) · CRC Press / Taylor &amp; Francis · ISBN 9781498727150
+
+**Reading or claim**
+
+~~~~text
+Local triviality and a continuous generating family are used to obtain a measurable Hilbert field.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use nonzero separable fibres as in the opening convention and Hilbert bundle charts with Borel inner products on continuous local sections. A continuous Hermitian metric suffices. The asserted example holds in that setting.
+~~~~
+
+**Evidence**
+
+~~~~text
+If the topology is only that of a vector bundle, take the trivial complex line over the real line with fibre norm \((1+1_N(x))|z|\) for a non-Borel \(N\). The constant unit section is continuous but its squared norm is not Borel. In fact a continuous generating family would cover the line by countably many open sets on which the weight could be recovered by division.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2054-04
+
 ## OA7-C6-2054-05
 
 **Documented** · interchanged arguments in indexed formula
@@ -165,6 +261,38 @@ On two points with fibre \(\mathbb C^2\) let \(e_1,e_2\) be the standard vectors
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2054-06
+
+## OA7-C6-2054-07
+
+**Documented** · infinite stratum implicit
+
+§7.4, Proposition 7.19 proof p. 240, indexed lines 13030–13032.
+
+*Version*  
+A Course in Abstract Harmonic Analysis, second edition (2015), indexed Web transcription compared with the author’s 2023 errata. No attribution of possible extraction defects to printed characters. · 2015 (second edition; some electronic catalogue records dated 2016) · CRC Press / Taylor &amp; Francis · ISBN 9781498727150
+
+**Reading or claim**
+
+~~~~text
+The formula for dimension \(m\) uses \(f_m,f_{m+1}\) for a claim including \(m=\infty\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use the formula for finite \(m\). The infinite stratum is the complement of the union of the finite strata, or the intersection of all nonvanishing tests.
+~~~~
+
+**Evidence**
+
+~~~~text
+An infinite orthonormal sequence in its closed span gives a nonzero vector at each finite index, with no final index.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2054-07
 
 ## OA7-C6-2054-08
 

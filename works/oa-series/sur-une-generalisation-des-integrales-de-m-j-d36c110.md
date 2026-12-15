@@ -4,7 +4,7 @@ Otton Nikodym
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented · 1 editorial
+5 documented · 1 editorial
 
 ## OA7-C6-2066-06
 
@@ -101,6 +101,70 @@ The first member of a decreasing sequence can differ from the intersection. The 
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2066-05
+
+## OA7-C6-2066-08
+
+**Documented** · reversed inequality
+
+§2 Théor. c p. 139, proof, display (1) after choosing summable positive tolerances.
+
+*Version*  
+Sur une généralisation des intégrales de M. J. Radon, 1930. IMPAN scan, part 11. · 1930 · Fundamenta Mathematicae 15, 131–179 · doi:10.4064/fm-15-1-131-179
+
+**Reading or claim**
+
+~~~~text
+The distances for all sufficiently large \(n,m\) are displayed as greater than \(\sigma_k\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \(d(E_n,E_m)<\sigma_k\) for \(n,m\ge\nu_k\), choosing the cutoffs strictly increasing. Outside the tail union of successive symmetric differences membership stabilizes. Its measure is bounded by the corresponding summable tail. This proves subsequence convergence to (2), then the Cauchy condition gives convergence of the original sequence.
+~~~~
+
+**Evidence**
+
+~~~~text
+Taking \(n=m\) gives zero. The following tail estimates require upper bounds.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2066-08
+
+## OA7-C6-2066-07
+
+**Documented** · scope of the limit variable
+
+§2 Théor. c, reformulation p. 139.
+
+*Version*  
+Sur une généralisation des intégrales de M. J. Radon, 1930. IMPAN scan, part 11. · 1930 · Fundamenta Mathematicae 15, 131–179 · doi:10.4064/fm-15-1-131-179
+
+**Reading or claim**
+
+~~~~text
+The Cauchy test in the reformulation with a limit letter \(F\) must be read as asserting existence of a limit.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Quantify the limit existentially. It is unique modulo zero distance by the triangle inequality. The construction in the proof chooses it.
+~~~~
+
+**Evidence**
+
+~~~~text
+The constant empty sequence is Cauchy but fails to converge to a prescribed whole space of measure one.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2066-07
 
 ## OA7-C6-2066-03
 

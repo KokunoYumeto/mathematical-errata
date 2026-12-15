@@ -4,7 +4,7 @@ Joseph Diestel; J. J. Uhl, Jr.
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+7 documented
 
 ## OA7-C6-2064-05
 
@@ -38,6 +38,38 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2064-05
 
+## OA7-C6-2064-07
+
+**Documented** · electronic formula extraction
+
+Adjacent Example 6, p. 43, indexed lines 3755–3756 and 3780–3786.
+
+*Version*  
+J. Diestel and J. J. Uhl, Jr., Vector Measures (1977), II §1. Indexed DjVu text (the address of the copy read is not printed) only. Character-level observations refer to that reading alone. · 1977 · American Mathematical Society, Mathematical Surveys, vol. 15 · doi:10.1090/surv/015
+
+**Reading or claim**
+
+~~~~text
+The indexed formula for the Rademacher functions loses the exponent, pi and delimiting characters. The last equation after the reflection argument reads k=t.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read \(r_n(t)=\operatorname{sign}(\sin(2^n\pi t))\) for \(n\ge1\) off the endpoints. Solve \(k=1-k\) to give \(k=1/2\), which contradicts the dichotomy off the dyadic set.
+~~~~
+
+**Evidence**
+
+~~~~text
+Binary subdivision requires the sign on successive intervals of length two to the power minus n to alternate. Reflection forces the almost everywhere constant to equal its complement.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2064-07
+
 ## OA7-C6-2064-06
 
 **Documented** · implicit endpoint convention
@@ -70,6 +102,38 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2064-06
 
+## OA7-C6-2064-03
+
+**Documented** · implicit nonzero denominator
+
+Corollary 4, p. 43, indexed lines 3741–3746.
+
+*Version*  
+J. Diestel and J. J. Uhl, Jr., Vector Measures (1977), II §1. Indexed DjVu text (the address of the copy read is not printed) only. Character-level observations refer to that reading alone. · 1977 · American Mathematical Society, Mathematical Surveys, vol. 15 · doi:10.1090/surv/015
+
+**Reading or claim**
+
+~~~~text
+The definition by supremum divides by the norm of a functional in the norming set without an explicit exclusion of the zero functional.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use the nonzero members in the quotient, or state the definition with a norming family of unit functionals in the nonzero space. Handle the zero space directly.
+~~~~
+
+**Evidence**
+
+~~~~text
+The closed dual unit ball in the real line is norming in the usual sense and contains zero. At that entry the quotient reads zero divided by zero.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2064-03
+
 ## OA7-C6-2064-04
 
 **Documented** · electronic transcription
@@ -101,6 +165,38 @@ The space has an orthonormal basis indexed by the continuum. The definition assi
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2064-04
+
+## OA7-C6-2064-01
+
+**Documented** · degenerate cases implicit in the proof
+
+Theorem 2, converse p. 42, indexed lines 3683–3691.
+
+*Version*  
+J. Diestel and J. J. Uhl, Jr., Vector Measures (1977), II §1. Indexed DjVu text (the address of the copy read is not printed) only. Character-level observations refer to that reading alone. · 1977 · American Mathematical Society, Mathematical Surveys, vol. 15 · doi:10.1090/surv/015
+
+**Reading or claim**
+
+~~~~text
+The indexed proof chooses a sequence dense in the range off a null set and norm-one functionals for its members.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The zero space gives the zero function. On a null domain the zero simple function already agrees almost everywhere with every map. Treat these cases first. In a nonzero space any one norm-one functional works at a zero member of the dense sequence.
+~~~~
+
+**Evidence**
+
+~~~~text
+For the zero Banach space the dual has no unit vector. If the whole domain is null and discarded, the remaining range is empty and has no sequence in it.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2064-01
 
 ## OA7-C6-2064-02
 

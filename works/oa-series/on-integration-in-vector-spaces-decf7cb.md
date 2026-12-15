@@ -4,7 +4,39 @@ B. J. Pettis
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented
+5 documented
+
+## OA7-C6-2062-10
+
+**Documented** · repetition in electronic text
+
+p. 277, introduction, acknowledgement footnote, indexed lines 32–33.
+
+*Version*  
+On integration in vector spaces, 1938, SciSpace indexed scan text · 1938 · Transactions of the American Mathematical Society 44, 277–304 · doi:10.1090/S0002-9947-1938-1501970-8
+
+**Reading or claim**
+
+~~~~text
+The preposition “for” occurs at the end of one line and the beginning of the next.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Keep only one occurrence. This observation does not establish whether the repetition is in print.
+~~~~
+
+**Evidence**
+
+~~~~text
+The sentence thanking McShane requires a single preposition before the object of thanks. The duplicated word occurs across the line break in the indexed reading.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2062-10
 
 ## OA7-C6-2062-06
 

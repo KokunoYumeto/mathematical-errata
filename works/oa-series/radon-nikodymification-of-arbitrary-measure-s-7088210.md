@@ -4,7 +4,7 @@ P. Bouafia and T. De Pauw
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented · 2 editorial
+3 documented · 2 editorial
 
 ## OA7-C6-2003-02
 
@@ -37,6 +37,70 @@ For a singleton or the empty space the separating family can be empty and no map
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2003-02
+
+## OA7-C6-2003-03
+
+**Documented** · variable name
+
+Proof of Proposition 6.7, p. 40, line following the displayed tail estimate.
+
+*Version*  
+Radon-Nikodýmification of arbitrary measure spaces, 19 July 2023 in-press version · 19 July 2023 in-press version
+
+**Reading or claim**
+
+~~~~text
+The text concludes that \(f\) is injective.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read \(h\). The estimate proves precisely this.
+~~~~
+
+**Evidence**
+
+~~~~text
+The series and both sides of the estimate use \(h\). No \(f\) is introduced in the implication.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2003-03
+
+## OA7-C6-2003-05
+
+**Documented** · empty summands in the necessity claim
+
+Remark 6.9, p. 41, necessity of the restriction in Proposition 6.8.
+
+*Version*  
+Radon-Nikodýmification of arbitrary measure spaces, 19 July 2023 in-press version · 19 July 2023 in-press version
+
+**Reading or claim**
+
+~~~~text
+The bound on the cardinality of the index set \(I\) is said to be necessary.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Count nonempty summands, or assume each summand is nonempty. The unrestricted bound is necessary as a uniform guarantee for all families, as singleton summands show. The sufficient condition stands.
+~~~~
+
+**Evidence**
+
+~~~~text
+Under the convention permitting empty measurable spaces, take \(|I|>\mathfrak c\), one singleton summand and all others empty. The coproduct is a singleton, hence countably separated, independently of \(|I|\).
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2003-05
 
 ## OA7-C6-2003-01
 

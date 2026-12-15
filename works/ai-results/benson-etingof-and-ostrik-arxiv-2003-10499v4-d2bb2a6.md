@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+4 documented
 
 ## AIR-f208-cover
 
@@ -69,6 +69,38 @@ At \(i=1\) the ratio is one, realized by the unit, and every conjugate has the s
 Check recorded: Reviewer 031 checked TeX and PDF, algebraic conjugation and first-level endpoint. No human review recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-2746780359373b) · f208:small
+
+## AIR-f208-lower
+
+**Documented** · false lower bound at height two
+
+Lemma 4.73(ii) proof p.52, TeX lines 3241–3242
+
+*Version*  
+Benson, Etingof and Ostrik, arXiv 2003.10499v4
+
+**Reading or claim**
+
+~~~~text
+For \(p=3\) the dimension of \(T_1\otimes T_1^{[n-1]}\) minus that of \(T_{p-1}\) lies strictly between zero and one.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+A negative difference excludes the same monomorphism. It is positive and less than one for \(n\ge3\). The proof of incompressibility retains the conclusion.
+~~~~
+
+**Evidence**
+
+~~~~text
+At \(p=3,n=2\) it is \(2\cos(4\pi/9)-1<0\).
+~~~~
+
+**Attribution**  
+Check recorded: Reviewer 031 verified via the double-angle formula and both sides of the height transition. No human review recorded. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-2746780359373b) · f208:lower
 
 ## AIR-f208-range
 

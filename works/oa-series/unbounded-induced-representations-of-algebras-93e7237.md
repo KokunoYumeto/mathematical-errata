@@ -4,7 +4,71 @@ Yurii Savchuk and Konrad Schmüdgen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+5 documented
+
+## OA7-C6-2038-05
+
+**Documented** · transposed initial letter in the electronic text
+
+Beginning of section 9, p. 44, introductory paragraph.
+
+*Version*  
+arXiv:0806.2428v4, indexed PDF text of 4 February 2011 · 2011, arXiv:0806.2428v4, 4 February
+
+**Reading or claim**
+
+~~~~text
+The indexed text has “Is is” before the word easily.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read “It is”. No use of that test is made for atoms.
+~~~~
+
+**Evidence**
+
+~~~~text
+The intended sentence introduces a test of condition (18).
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2038-05
+
+## OA7-C6-2038-03
+
+**Documented** · missing verb in the electronic text
+
+Lemma 19 p. 43, first proof sentence, PDF text line 3747.
+
+*Version*  
+arXiv:0806.2428v4, indexed PDF text of 4 February 2011 · 2011, arXiv:0806.2428v4, 4 February
+
+**Reading or claim**
+
+~~~~text
+The relative clause runs from “which” directly to “invariant”.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read “which is invariant”.
+~~~~
+
+**Evidence**
+
+~~~~text
+The proof tests the spectral projection of an invariant set. The intended hypothesis is clear from Definition 14.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2038-03
 
 ## OA7-C6-2038-02
 
@@ -69,3 +133,35 @@ The proof has introduced only \(B_{k_n}\) for the selected sets. No second subse
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2038-01
+
+## OA7-C6-2038-04
+
+**Documented** · distinctness understood
+
+Paragraph before Lemma 20 p. 43, PDF text line 3752.
+
+*Version*  
+arXiv:0806.2428v4, indexed PDF text of 4 February 2011 · 2011, arXiv:0806.2428v4, 4 February
+
+**Reading or claim**
+
+~~~~text
+The separating condition is expressed for any two points.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Interpret the condition only for distinct points, as the proof itself does.
+~~~~
+
+**Evidence**
+
+~~~~text
+No set can contain one occurrence of a repeated point and exclude the other.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2038-04

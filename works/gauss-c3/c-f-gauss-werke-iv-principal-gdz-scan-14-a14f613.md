@@ -23,13 +23,13 @@ repo/original-language/volume-IV/sections/theoria\_prior\_012\_015.tex 40
 **Correction or proposal**
 
 ~~~~text
-\(\sqrt{\frac23}-\frac16\approx0{,}6498299\). Preserve visible primary reading. See SOURCE_SLIPS.tsv.
+\(\sqrt{\frac23}-\frac16\approx0{,}6498299\). Preserve visible primary reading. See a record of the run.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The preceding interval-probability formula and direct integration give the two-thirds radicand. The later primary-scan display visibly has three over two, so the transcription is correct and the printed mathematical slip is preserved. The line field is the LaTeX line, not a count of printed lines. G008; statistics_COMPUTATION.tsv; targeted two-formula inspection only
+The preceding interval-probability formula and direct integration give the two-thirds radicand. The later primary-scan display visibly has three over two, so the transcription is correct and the printed mathematical slip is preserved. The line field is the LaTeX line, not a count of printed lines. G008; a record of the run; targeted two-formula inspection only
 ~~~~
 
 **Attribution**  

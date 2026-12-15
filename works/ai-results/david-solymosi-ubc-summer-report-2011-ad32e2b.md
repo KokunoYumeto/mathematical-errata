@@ -4,7 +4,71 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+3 documented
+
+## AIR-f084-solcell
+
+**Documented** · Endpoint ambiguity
+
+§3.1 p. 2
+
+*Version*  
+David Solymosi, UBC Summer Report 2011
+
+**Reading or claim**
+
+~~~~text
+Closed-cell sum equals the indicator of the enlarged set.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use half-open cells. The measure computation is unchanged.
+~~~~
+
+**Evidence**
+
+~~~~text
+Two retained neighbors give value two on their common endpoint.
+~~~~
+
+**Attribution**  
+Check recorded: Writer checked the formulas and shared endpoint. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-2746780359373b) · f084:solcell
+
+## AIR-f084-solscale
+
+**Documented** · Variable and strict bound
+
+§3.2 p. 2 after the inclusion
+
+*Version*  
+David Solymosi, UBC Summer Report 2011
+
+**Reading or claim**
+
+~~~~text
+Choose the first grid scale above \(x\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Round \(t\) upwards, including equality, to keep the error strictly below the margin. The finite reduction stands.
+~~~~
+
+**Evidence**
+
+~~~~text
+The center can be far from the witnessing dilation, so its rounding does not bound the shift.
+~~~~
+
+**Attribution**  
+Check recorded: Writer checked the shrunken cell's right endpoint. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-2746780359373b) · f084:solscale
 
 ## AIR-f084-solindex
 

@@ -4,7 +4,7 @@ Not stated separately in the record
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+4 documented
 
 ## AIR-f330-kai
 
@@ -37,6 +37,38 @@ Text after sequence-space conclusion.
 Check recorded: PDF, 330, 196 and 256. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-2746780359373b) · f330:kai
+
+## AIR-f330-kal
+
+**Documented** · Qualification
+
+Proof of Proposition 4.4 p. 185
+
+*Version*  
+Kalton, Collect. Math. 55 (2004)
+
+**Reading or claim**
+
+~~~~text
+\(\mathcal F(M_k)\) is isomorphic to \(\ell_1\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Allow \(\ell_1(M_k\setminus\{0\})\), including finite dimensions. The proof still applies.
+~~~~
+
+**Evidence**
+
+~~~~text
+When the ball is a singleton this is the zero space.
+~~~~
+
+**Attribution**  
+Check recorded: PDF, 330 and 196. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-2746780359373b) · f330:kal
 
 ## AIR-f330-kax
 

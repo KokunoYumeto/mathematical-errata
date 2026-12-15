@@ -4,7 +4,7 @@ Sherwood Hachtman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-12 documented · 1 editorial
+14 documented · 1 editorial
 
 ## OA7-C6-2050-19
 
@@ -294,6 +294,38 @@ The record names 2 model readers of the run, the finder among them. Recorded by 
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-20
 
+## OA7-C6-2050-28
+
+**Documented** · gap as transcribed
+
+Theorem 3.5 p. 6, forward direction, line 208.
+
+*Version*  
+Notes for Math 512, UIC Fall 2016. Indexed electronic version only. In particular the relation signs and delimiters may be extraction artefacts. · UIC Fall 2016
+
+**Reading or claim**
+
+~~~~text
+The immediate successor cylinders of \(s\) are said to cover \(K\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Add the open complement of \(N_s\). Each listed child cylinder meets the body by prunedness, and no other member of this augmented cover contains its witness. There can be no finite subcover. Equivalently apply compactness of \(K\cap N_s\).
+~~~~
+
+**Evidence**
+
+~~~~text
+Take \(K=\omega^\omega\) and a one-digit \(s\). The successor cylinders together form just \(N_s\). The inference about coverage from the successor list would already require \(K\subseteq N_s\).
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-28
+
 ## OA7-C6-2050-27
 
 **Documented** · word missing in transcription
@@ -357,6 +389,38 @@ The open sets consist of infinite sequences, whereas the tree consists of finite
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-29
+
+## OA7-C6-2050-23
+
+**Documented** · word form in electronic text
+
+§3 p. 5, line 168.
+
+*Version*  
+Notes for Math 512, UIC Fall 2016. Indexed electronic version only. In particular the relation signs and delimiters may be extraction artefacts. · UIC Fall 2016
+
+**Reading or claim**
+
+~~~~text
+The product topology is called the usually product topology.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read usual product topology.
+~~~~
+
+**Evidence**
+
+~~~~text
+The phrase modifies a noun and the intended topology has prefix cylinders for its basis.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2050-23
 
 ## OA7-C6-2050-24
 

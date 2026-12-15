@@ -4,7 +4,7 @@ Sam Staton
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-5 documented · 1 editorial
+6 documented · 1 editorial
 
 ## OA7-C6-2046-01
 
@@ -101,6 +101,38 @@ Take singleton spaces, \(l_j\) of mass one, \(k_1\) zero, \(k_2\) of mass two an
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2045-10
+
+## OA7-C6-2045-03
+
+**Documented** · zero outer measure case
+
+§3.2, Lemma 3, bound for the composed finite kernels, PDF p. 11.
+
+*Version*  
+Commutative semantics for probabilistic programming, 2017, supplied author copy · 2017, ESOP, LNCS 10201, 855–879, author copy · ESOP 2017, LNCS 10201, 855–879 · 10.1007/978-3-662-54434-1\_32
+
+**Reading or claim**
+
+~~~~text
+The first comparison of the integral of \(k(x,y,Z)\), intended as \(k_i(x,y,Z)\), with the integral of its bound \(r\) is strict.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use \((k_i\star l_j)(x,Z)\leq r l_j(x,Y)<rs\). The second inequality remains strict since \(r>0\) and \(l_j(x,Y)<s\).
+~~~~
+
+**Evidence**
+
+~~~~text
+Take the zero kernel \(l_j\). Both integrals then vanish, including on one-point spaces, so the first strict inequality fails.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2045-03
 
 ## OA7-C6-2045-02
 

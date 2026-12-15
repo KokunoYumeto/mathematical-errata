@@ -4,7 +4,7 @@ Konrad Schmüdgen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented
+4 documented
 
 ## OA7-C7-2259-04
 
@@ -69,6 +69,38 @@ The next line correctly identifies \(D(V_T)=\mathcal R(T-\bar\lambda I)\) and \(
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2259-03
+
+## OA7-C7-2259-02
+
+**Documented** · typed scalar/subspace mismatch in two neighboring displayed definitions
+
+§13.1, equations(13.1) and(13.2), printed p284.
+
+*Version*  
+Schmüdgen, K. (2012). Unbounded Self-adjoint Operators on Hilbert Space. Springer, GTM265. · 2012 · Springer, Graduate Texts in Mathematics265 · doi:10.1007/978-94-007-4753-1
+
+**Reading or claim**
+
+~~~~text
+The two displayed cardinal-number definitions equate \(d^i(V)=d_\mu(V)\) and \(d^e(V)=d_\mu(V)\) directly to the subspace \(\mathcal R(V-\mu I)^\perp\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Insert \(\dim\) before \(\mathcal R(V-\mu I)^\perp\) in both(13.1) and(13.2). Lemma13.1 and the subsequent deficiency-index discussion then have exactly their intended scalar meanings.
+~~~~
+
+**Evidence**
+
+~~~~text
+A deficiency index is a cardinal dimension. The very next Lemma13.1 states \(d^i(V)=\dim\mathcal R(V)^\perp\) and \(d^e(V)=\dim D(V)^\perp\), and its entire proof uses dimensions. A Hilbert subspace and its dimension have different types. For a unitary \(V\), the source would literally identify the cardinal zero with the zero subspace even when all defect spaces vanish.
+~~~~
+
+**Attribution**  
+The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+
+[Source](../../SOURCES.md#src-333b8b348ef11c) · C7-2259-02
 
 ## OA7-C7-2259-01
 
