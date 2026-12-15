@@ -30,7 +30,7 @@ The free symmetric algebra on a simplicial diagram gives weight-two degree-zero 
 
 ## Further passages
 
-[More on these topics](more-categories.md) · Cosimplicial rings and geometric realization.
+[More on these topics](more-categories.md) · Cosimplicial rings and geometric realization, Exit paths of linked spaces.
 
 ---
 

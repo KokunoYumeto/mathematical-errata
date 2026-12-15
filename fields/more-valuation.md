@@ -112,6 +112,22 @@ Each link gives the edition, passage and supporting argument or observation. The
 - Theorem 2.2 on t-orthogonal families fails for t < 1, and pairwise orthogonality does not give orthogonality of the family even for t = 1. Theorems 2.5 and 5.3 survive with the constant t^(1/(n−1)); Theorem 5.4 is unaffected.  
   [M. Babahmed, Theorem 2.2](../works/papers/some-operators-on-finite-dimensional-non-arch-9139919.md#art-54)
 
+### Derivations, differentials and inseparability
+
+- Lemma 4.1.8(ii) fails in characteristic p: for u = z^p, the bounded derivation z d/dz of F_p((z)) over F_p((u)) does not vanish on z, although z is algebraic over F_p((u)).  
+  [M. Temkin, Lemma 4.1.8](../works/papers/topological-transcendence-degree-79b62cd.md#art-56-2)
+
+- One direction of Lemma 2.4(b) fails in characteristic p: the completed perfection of F_p((u)) has vanishing completed differentials over F_p((u)), but the separable closure of F_p((u)) in it is not dense. The direction used for Theorem 1.2, that vanishing implies type 1, holds.  
+  [K. S. Kedlaya, M. Temkin, Lemma 2.4](../works/papers/endomorphisms-of-power-series-fields-and-resi-50018a7.md#art-56-3)
+
+- Lemma 10.2 and Corollary 10.3 fail when [F:F^p] > p, by an example of Kuhlmann after Delon. Every use in the paper has [F:F^p] = p, where both hold.  
+  [K. S. Kedlaya, Lemma 10.2](../works/papers/on-the-algebraicity-of-generalized-power-seri-f69e816.md#art-58-1)
+
+### Witt vectors and quotient seminorms
+
+- Lemma 5.10 and the inequality (5.11.1) fail for a power-multiplicative norm that is not multiplicative, already for F_p × F_p with the trivial norm, and the 2015 errata do not cover this case. Parts (a) and (b) of Theorem 5.11 appear to survive.  
+  [K. S. Kedlaya, Lemma 5.10](../works/papers/nonarchimedean-geometry-of-witt-vectors-b021c65.md#art-58-2)
+
 ## Proof steps and calculations
 
 ### Defect, elementary equivalence and relative closure

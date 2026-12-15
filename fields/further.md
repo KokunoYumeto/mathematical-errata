@@ -7,10 +7,10 @@ These notes point to questions about individual arguments and calculations. They
 | Field | Applications |
 | --- | --- |
 | [Algebraic algorithms and finite fields](more-computation.md) | Further passages used in the resolution proof |
-| [Algebraic geometry and group actions](more-geometry.md) | Pulling back modifications · Limits of schemes · Inertia and étale neighbourhoods · Further passages used in the resolution proof · Dilatations of modules |
+| [Algebraic geometry and group actions](more-geometry.md) | Pulling back modifications · Limits of schemes · Inertia and étale neighbourhoods · Further passages used in the resolution proof · Dilatations of modules · Torification and toroidal quotients |
 | [Arithmetic dynamics and Collatz maps](more-dynamics.md) | Local heights and counting orbits · Further passages used in the resolution proof |
-| [Arithmetic geometry and Galois representations](more-arithmetic.md) | Trace formulas · Modularity, Galois representations and local solubility · Class field theory and special values · Further passages used in the resolution proof · Abelian varieties: de Rham cycles and lifts |
-| [Category theory and homotopy theory](more-categories.md) | Cosimplicial rings and geometric realization |
+| [Arithmetic geometry and Galois representations](more-arithmetic.md) | Trace formulas · Modularity, Galois representations and local solubility · Class field theory and special values · Further passages used in the resolution proof · Abelian varieties: de Rham cycles and lifts · Generalized matrix algebras and signs of anti-involutions |
+| [Category theory and homotopy theory](more-categories.md) | Cosimplicial rings and geometric realization · Exit paths of linked spaces |
 | [Combinatorics, graphs and discrete geometry](more-discrete.md) | Carrying out the prime-power calculation · Constructing a regular refinement · Order and orthogonality · Farey maps and modular subgroups · Further passages used in the resolution proof |
 | [Commutative algebra and modules](more-algebra.md) | Integral closure and valuation tests · Modules, completions and graded rings · Field extensions, forms and group schemes · Localizations, monoids and topological modules · Further passages used in the resolution proof · Matlis reflexive modules |
 | [Connections, foliations and monodromy](more-connections.md) | Curvature, brackets and changes of trivialization · Monodromy and differential equations · Further passages used in the resolution proof |
@@ -23,6 +23,6 @@ These notes point to questions about individual arguments and calculations. They
 | [Partial differential equations and microlocal analysis](more-pde.md) | Boundary projections and resolvents · Green functions on half-spaces |
 | [Real and complex analysis](more-analysis.md) | Complex functions |
 | [Topology and geometry of manifolds](more-topology.md) | Transformation groups and manifolds |
-| [Valuations and nonarchimedean analysis](more-valuation.md) | Defect, elementary equivalence and relative closure · Extensions, approximation and spherical completeness · Key polynomials and monomialization · Norm estimates, perturbations and tensor products · Power series, Tate algebras and Gauss seminorms · Frobenius, additive polynomials and field norms · Approximation by functions · Further passages used in the resolution proof · Orthogonality in non-Archimedean normed spaces |
+| [Valuations and nonarchimedean analysis](more-valuation.md) | Defect, elementary equivalence and relative closure · Extensions, approximation and spherical completeness · Key polynomials and monomialization · Norm estimates, perturbations and tensor products · Power series, Tate algebras and Gauss seminorms · Frobenius, additive polynomials and field norms · Approximation by functions · Further passages used in the resolution proof · Orthogonality in non-Archimedean normed spaces · Derivations, differentials and inseparability · Witt vectors and quotient seminorms |
 
-The [table of topics](further.tsv) links 200 notes to 367 passage records. The shorter notes can refer to several related passages.
+The [table of topics](further.tsv) links 207 notes to 374 passage records. The shorter notes can refer to several related passages.

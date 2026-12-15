@@ -281,7 +281,7 @@ Ostrowski gives the correction in Mathematische Zeitschrift 39 (1934), p. 283, f
 
 ## Further passages
 
-[More on these topics](more-valuation.md) · Defect, elementary equivalence and relative closure, Extensions, approximation and spherical completeness, Key polynomials and monomialization, Norm estimates, perturbations and tensor products, Power series, Tate algebras and Gauss seminorms, Frobenius, additive polynomials and field norms, Approximation by functions, Further passages used in the resolution proof, Orthogonality in non-Archimedean normed spaces.
+[More on these topics](more-valuation.md) · Defect, elementary equivalence and relative closure, Extensions, approximation and spherical completeness, Key polynomials and monomialization, Norm estimates, perturbations and tensor products, Power series, Tate algebras and Gauss seminorms, Frobenius, additive polynomials and field norms, Approximation by functions, Further passages used in the resolution proof, Orthogonality in non-Archimedean normed spaces, Derivations, differentials and inseparability, Witt vectors and quotient seminorms.
 
 ---
 

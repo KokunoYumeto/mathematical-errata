@@ -27,6 +27,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - The universal property of dilatations of modules in Proposition 2.49 fails as stated. The right criterion is that F maps L^ν M into a^ν M′ for every ν, and the construction needs its numerators in L^ν M. The results on rings (2.16, 2.29, 2.31) are unaffected.  
   [A. Mayeux, Proposition 2.49](../works/papers/multi-centered-dilatations-congruent-isomorph-683063f.md#art-49)
 
+### Torification and toroidal quotients
+
+- In the Zariski convention of the paper, Theorem 3.3.12(i) fails when the group exchanges boundary components: a free μ₂-action exchanging the two components of xy = 0 has a quotient that is not toroidal without self-intersections. The same example, and a μ₃-action on a triangle, refute statements about local actions that are not strictly local (Lemma 3.2.8(ii), Proposition 3.2.10, Corollary 3.2.16(iii), Theorem 3.6.11); all hold in the strictly local case and for tori.  
+  [D. Abramovich, M. Temkin, Theorem 3.3.12](../works/papers/torification-of-diagonalizable-group-actions-76a77a3.md#art-56-1)
+
 ## Proof steps and calculations
 
 ### Pulling back modifications

@@ -17,12 +17,6 @@
     "title": "Studies of mathematical statements and proofs · 02e1336b",
     "url": ""
   },
-  "src-04cf9e11f5e794": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "04cf9e11f5e79409648a381eb7581e58d944e8a0faf4695758f01d2668db5f55",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
-  },
   "src-04f53cde2f1a3d": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",
     "sha256": "04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771",
@@ -484,6 +478,12 @@
     "sha256": "732b029137e6a921fa23af21a81a0bcd99e42e040e700fcad41aa1ad76132686",
     "title": "Stacks Project · correction proposals 25",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl"
+  },
+  "src-745a18dc6315b2": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "745a18dc6315b23b0326a940bb724a36b1b85f5da32b29beca4be2c736979043",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
   },
   "src-75270bded9626b": {
     "attribution": "AI-translated edition and AI-produced editorial annotations. The original authors retain credit for the works. Consult the linked edition for contributors, source versions and terms.",

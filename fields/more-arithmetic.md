@@ -54,6 +54,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - The proof of Corollary 5.2.3 reduces it to a claim that fails for a CM elliptic curve over Q(i), and a later step needs an extra vanishing on the first Hodge filtration step. The example has density 1/2, below the corollary's threshold, so the corollary and Theorem 5.3.1 are left unproved rather than refuted.  
   [Y. Tang, Corollary 5.2.3](../works/papers/cycles-in-the-de-rham-cohomology-of-abelian-v-d0f5f6d.md#art-47)
 
+### Generalized matrix algebras and signs of anti-involutions
+
+- In case 3 of the proof of Lemma 6.8, involutivity fixes the matrix B only up to a sign, and the other sign gives an anti-involution acting as −1 on two off-diagonal entries; the hypotheses do not exclude it, so Proposition 6.7, and with it the bound used in the proof of Theorem 10.2, are not proved in that case. A sign on p. 51 is taken from a result whose hypotheses fail there; equation (9.3) has a smaller slip that leaves its conclusion intact.  
+  [T. Berger, K. Klosin, Lemma 6.8](../works/papers/on-p-adic-modularity-of-abelian-threefolds-wi-73d4271.md#art-57)
+
 ## Related accounts and versions
 
 ### Class field theory and special values
