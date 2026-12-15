@@ -2,7 +2,7 @@
 
 [Specialist field guide](README.md) · [Further passages](fields/further.md) · [Guide to the data](fields/README.md) · [Sources](SOURCES.md) · [Supplementary registers](registers/README.md) · [External comparisons](comparisons/README.md)
 
-The catalogue has 23,189 entries across 36 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
+The catalogue has 25,151 entries across 45 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
 
 Register 7 of the earlier Stacks series is missing. The [French translation register](registers/README.md) covers those chapters separately. It cannot establish that all the same observations were recorded.
 
@@ -12,45 +12,45 @@ The field questions below link to 138 catalogue entries. The next column counts 
 
 | Subject | Field questions | Other catalogue entries | Supplementary lines |
 | --- | ---: | ---: | ---: |
-| [Algebraic algorithms and finite fields](fields/computation.md) | 2 | 2 | 0 |
-| [Algebraic geometry and group actions](fields/geometry.md) | 7 | 10,102 | 10,010 |
-| [Arithmetic dynamics and Collatz maps](fields/dynamics.md) | 3 | 156 | 0 |
-| [Arithmetic geometry and Galois representations](fields/arithmetic.md) | 9 | 29 | 0 |
+| [Algebraic algorithms and finite fields](fields/computation.md) | 2 | 13 | 0 |
+| [Algebraic geometry and group actions](fields/geometry.md) | 7 | 10,671 | 10,010 |
+| [Arithmetic dynamics and Collatz maps](fields/dynamics.md) | 3 | 159 | 0 |
+| [Arithmetic geometry and Galois representations](fields/arithmetic.md) | 9 | 66 | 0 |
 | [Calculus, numerical analysis and modelling](fields/teaching.md) | 2 | 1,381 | 304 |
-| [Category theory and homotopy theory](fields/categories.md) | 2 | 2,404 | 1,836 |
-| [Combinatorics, graphs and discrete geometry](fields/discrete.md) | 8 | 58 | 0 |
-| [Commutative algebra and modules](fields/algebra.md) | 15 | 1,286 | 3,885 |
-| [Connections, foliations and monodromy](fields/connections.md) | 9 | 7 | 0 |
-| [Derived algebra and crystalline cohomology](fields/derived.md) | 9 | 1,274 | 2,749 |
-| [Group cohomology and representation theory](fields/groups.md) | 5 | 17 | 0 |
-| [Log geometry and resolution of singularities](fields/log.md) | 5 | 87 | 0 |
-| [Logic and foundations](fields/logic.md) | 2 | 1,301 | 4,302 |
+| [Category theory and homotopy theory](fields/categories.md) | 2 | 2,424 | 1,836 |
+| [Combinatorics, graphs and discrete geometry](fields/discrete.md) | 8 | 94 | 0 |
+| [Commutative algebra and modules](fields/algebra.md) | 15 | 1,551 | 3,885 |
+| [Connections, foliations and monodromy](fields/connections.md) | 9 | 15 | 0 |
+| [Derived algebra and crystalline cohomology](fields/derived.md) | 9 | 1,281 | 2,749 |
+| [Group cohomology and representation theory](fields/groups.md) | 5 | 63 | 0 |
+| [Log geometry and resolution of singularities](fields/log.md) | 5 | 182 | 0 |
+| [Logic and foundations](fields/logic.md) | 2 | 1,409 | 4,302 |
 | [Modular forms and analytic number theory](fields/modular.md) | 2 | 7 | 0 |
-| [Operator theory and functional analysis](fields/operators.md) | 3 | 361 | 0 |
-| [Partial differential equations and microlocal analysis](fields/pde.md) | 2 | 526 | 0 |
-| [Probability and measure theory](fields/probability.md) | 2 | 861 | 0 |
+| [Operator theory and functional analysis](fields/operators.md) | 3 | 747 | 0 |
+| [Partial differential equations and microlocal analysis](fields/pde.md) | 2 | 726 | 0 |
+| [Probability and measure theory](fields/probability.md) | 2 | 960 | 0 |
 | [Real and complex analysis](fields/analysis.md) | 3 | 284 | 0 |
 | Seminar records across fields | 0 | 2,415 | 0 |
-| [Topology and geometry of manifolds](fields/topology.md) | 3 | 371 | 151 |
-| [Valuations and nonarchimedean analysis](fields/valuation.md) | 22 | 122 | 0 |
+| [Topology and geometry of manifolds](fields/topology.md) | 3 | 395 | 151 |
+| [Valuations and nonarchimedean analysis](fields/valuation.md) | 22 | 170 | 0 |
 
 ## Reading a record
 
 Start with the edition and locator. Each entry gives the source wording or a summary, followed by any proposed correction and available evidence. A blank field means the report supplied no separate value. The original classification of a record is separate from the notice search and the question of mathematical consequence.
 
-- **Documented** (537)  
+- **Documented** (2,373)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
-- **Reported** (13,219)  
+- **Reported** (13,221)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
 - **Proposed** (3,815)  
   A proposed change to a specific text. It may concern exposition or typography.
 - **Historical** (292)  
   An erratum already recorded in the source tradition, including authors’ own lists.
-- **Editorial** (2,298)  
+- **Editorial** (2,398)  
   Style, notation, interpretation or clarification. Kept apart from claims of mathematical error.
-- **Unresolved** (2,938)  
+- **Unresolved** (2,956)  
   An ambiguity, uncertain reading or open question.
-- **Rejected** (90)  
+- **Rejected** (96)  
   The review discarded the allegation. Any proposed replacement is recorded for identification only.
 
 ## Search
@@ -87,21 +87,27 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [French printings · Grothendieck, Illusie, Serre and Verdier](works/printing/README.md) | 835 | 0 | 269 | 2 |
 | [Further observations on mathematical statements and proofs](works/studies/README.md) | 51 | 0 | 0 | 0 |
 | [Galois · Œuvres mathématiques](works/galois/README.md) | 36 | 0 | 0 | 0 |
+| [Gauss, Werke · source findings of the commentary run (2026)](works/gauss-c3/README.md) | 12 | 0 | 0 | 0 |
 | [Gelʹfand seminar · Russian records and companion readings](works/gelfand/README.md) | 1,493 | 293 | 630 | 0 |
 | [Grothendieck and Dieudonné · Éléments de géométrie algébrique](works/ega/README.md) | 221 | 0 | 0 | 0 |
 | [Grothendieck and Dieudonné · Éléments de géométrie algébrique I and II, printed readings](works/ega-i/README.md) | 18 | 0 | 34 | 0 |
+| [Grothendieck archive series · source findings in the tomes (2026)](works/tomes/README.md) | 586 | 0 | 18 | 6 |
 | [Grothendieck · Pursuing Stacks, First Episode](works/pursuing/README.md) | 665 | 0 | 1,076 | 0 |
 | [Illusie · Complexe cotangent et déformations](works/illusie/README.md) | 1 | 0 | 0 | 0 |
-| [Individual articles and lecture notes](works/papers/README.md) | 73 | 0 | 6 | 0 |
+| [Individual articles and lecture notes](works/papers/README.md) | 75 | 0 | 6 | 0 |
 | [Lebl · Analysis](works/lebl/README.md) | 110 | 148 | 0 | 3 |
 | [Lega · Introduction to Mathematical Modeling](works/lega/README.md) | 88 | 67 | 0 | 5 |
 | [Levin · Discrete Mathematics](works/levin/README.md) | 43 | 0 | 0 | 0 |
 | [Li · Methods of Algebra](works/li/README.md) | 125 | 15 | 0 | 2 |
+| [Linear PDE and microlocal analysis · source findings of the 2026 PDE series](works/pde-series/README.md) | 248 | 0 | 0 | 0 |
 | [Nonliftable surfaces · manuscript corrections](works/surfaces/README.md) | 37 | 5 | 0 | 0 |
 | [Open Logic Project · English text](works/logic/README.md) | 1,297 | 0 | 0 | 0 |
+| [Operator algebras and analysis · source findings of the 2026 operator algebras series](works/oa-series/README.md) | 522 | 66 | 0 | 0 |
 | [Operator algebras and related literature](works/operators/README.md) | 158 | 0 | 0 | 2 |
 | [Partial differential equations · source notes](works/pde/README.md) | 474 | 25 | 1 | 0 |
-| [Resolution of singularities and related literature](works/resolution/README.md) | 319 | 0 | 0 | 0 |
+| [Readable papers on AI-produced results · source findings (2026)](works/ai-results/README.md) | 184 | 34 | 0 | 0 |
+| [Resolution of singularities and related literature](works/resolution/README.md) | 559 | 0 | 0 | 0 |
+| [Resolution of singularities, the human proof · source findings in Codex (2026)](works/human-proof/README.md) | 2 | 0 | 0 | 0 |
 | [Schlicker · Topology, An Inquiry-Based Approach](works/schlicker/README.md) | 234 | 36 | 2 | 0 |
 | [SGA 4–6 · comparisons with the printed volumes](works/french/README.md) | 3,944 | 0 | 403 | 52 |
 | [SGA 7 · Groupes de monodromie en géométrie algébrique](works/sga7/README.md) | 2,096 | 0 | 185 | 0 |
@@ -110,8 +116,11 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Stacks Project · proposed source changes](works/stacks/README.md) | 1,520 | 784 | 0 | 0 |
 | [Séminaire de géométrie algébrique 5](works/sga5/README.md) | 79 | 11 | 24 | 3 |
 | [Séminaire de géométrie algébrique 6](works/sga6/README.md) | 39 | 4 | 35 | 0 |
+| [The (3,4,∞) family of complex six-spheres · source findings of the proof-and-provenance run (2026)](works/s6-runs/README.md) | 24 | 0 | 0 | 0 |
+| [The exotic four-sphere construction, the readable monograph · source findings (2026)](works/s4/README.md) | 4 | 0 | 0 | 0 |
+| [VP versus VNP, the readable proof · source findings (2026)](works/vpvnp/README.md) | 14 | 0 | 0 | 0 |
 | [Éléments de géométrie algébrique · readings of the printed volumes](works/ega-readings/README.md) | 1,211 | 0 | 17 | 5 |
 
 ## Attribution and scope
 
-This index was assembled by OpenAI GPT-6.3 Astra at reasoning effort max from earlier AI-produced reviews, published errata and human contributions. Where earlier reporters are identified, the entries retain their credit. Authors of the cited works are not presumed to have endorsed the changes. A record is evidence about the stated edition and carries no implication about later editions. The cited works and quoted passages retain their own rights.
+This index was assembled by OpenAI GPT-6.3 Astra at reasoning effort max from earlier AI-produced reviews, published errata and human contributions. The update of 15 December 2026, which adds the newer source findings of the 2026 research runs and the source notes of the S6 papers, was assembled by Anthropic Claude Opus 5.5 at effort max, by script from the records named for each entry. Where earlier reporters are identified, the entries retain their credit. Authors of the cited works are not presumed to have endorsed the changes. A record is evidence about the stated edition and carries no implication about later editions. The cited works and quoted passages retain their own rights.
