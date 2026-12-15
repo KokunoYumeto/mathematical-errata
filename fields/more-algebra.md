@@ -8,6 +8,9 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 ### Integral closure and valuation tests
 
+- For the converse of the finiteness criterion require the rings to be finite over the base. Several other statements need a reduced ring or a domain, and one construction in the published errata fails at its fifth step.  
+  [I. Swanson, C. Huneke, Prop. 5.2.5](../works/papers/integral-closure-of-ideals-rings-and-modules-6aaf6cd.md#art-45)
+
 - Check field components directly when the criterion only admits discrete rank-one valuations. In a field the maximal ideal is zero.  
   [Irena Swanson and Craig Huneke, Proposition 6.8.2](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-sw3) · [Irena Swanson and Craig Huneke, Theorem 6.8.3](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-sw4) · [Irena Swanson and Craig Huneke, Proposition 6.8.4](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-sw5) · [Irena Swanson and Craig Huneke, Corollary 6.8.5](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-sw6)
 
@@ -58,6 +61,9 @@ Each link gives the edition, passage and supporting argument or observation. The
   [Irena Swanson and Craig Huneke, Theorem 10.2.2](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-sw13) · [Irena Swanson and Craig Huneke, passage 2](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-sw14) · [Irena Swanson and Craig Huneke, passage 3](../works/resolution/integral-closure-of-ideals-rings-and-modules-e09fad0.md#res-sw16)
 
 ### Modules, completions and graded rings
+
+- Treat the zero element first. For a nonzero generator, Nakayama’s lemma shows that some coefficient in a generating set of the principal ideal is a unit.  
+  [The Stacks Project Authors, Lemma 15.8.9](../works/resolution/the-stacks-project-3c191a7.md#res-tw3)
 
 - An excellent local domain can have a completion with several branches. Bound the number of roots on each minimal component of the reduced completion.  
   [Guillaume Rond, Lemma 2.29](../works/resolution/artin-approximation-3c668d1.md#res-ron1)

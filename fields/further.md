@@ -6,7 +6,7 @@ These notes point to questions about individual arguments and calculations. They
 
 | Field | Applications |
 | --- | --- |
-| [Algebraic geometry and group actions](more-geometry.md) | Pulling back modifications · Inertia and étale neighbourhoods |
+| [Algebraic geometry and group actions](more-geometry.md) | Pulling back modifications · Limits of schemes · Inertia and étale neighbourhoods |
 | [Arithmetic dynamics and Collatz maps](more-dynamics.md) | Local heights and counting orbits |
 | [Arithmetic geometry and Galois representations](more-arithmetic.md) | Trace formulas · Modularity, Galois representations and local solubility · Class field theory and special values |
 | [Combinatorics, graphs and discrete geometry](more-discrete.md) | Carrying out the prime-power calculation · Constructing a regular refinement · Order and orthogonality · Farey maps and modular subgroups |
@@ -22,4 +22,4 @@ These notes point to questions about individual arguments and calculations. They
 | [Topology and geometry of manifolds](more-topology.md) | Transformation groups and manifolds |
 | [Valuations and nonarchimedean analysis](more-valuation.md) | Defect, elementary equivalence and relative closure · Extensions, approximation and spherical completeness · Key polynomials and monomialization · Norm estimates, perturbations and tensor products · Power series, Tate algebras and Gauss seminorms · Frobenius, additive polynomials and field norms · Approximation by functions |
 
-The [table of topics](further.tsv) links 115 notes to 165 passage records. The shorter notes can refer to several related passages.
+The [table of topics](further.tsv) links 119 notes to 170 passage records. The shorter notes can refer to several related passages.

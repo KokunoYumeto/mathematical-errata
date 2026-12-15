@@ -78,6 +78,9 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 ### Extensions, approximation and spherical completeness
 
+- In the Zorn argument for embeddings into maximally complete fields keep only the pairs that induce the given inclusion of residue fields. Otherwise a maximal pair need not be defined on the whole field.  
+  [B. Poonen, Theorem 2](../works/papers/maximally-complete-fields-7edbd20.md#art-43)
+
 - When extending an embedding first pair lifts of a transcendence basis of the residue extension with lifts of their images.  
   [Bjorn Poonen, Theorem 2](../works/resolution/maximally-complete-fields-aac3e83.md#res-po2)
 

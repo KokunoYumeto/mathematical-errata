@@ -5,6 +5,12 @@
     "title": "Wen-Wei Li · 代数学方法 · Methods of Algebra · Volume 1 · review of 4 December 2026",
     "url": ""
   },
+  "src-02bba2d765d177": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.",
+    "sha256": "02bba2d765d1779563b0d41925ebbc3f78dd026093efaf4ea88f95c48a626b70",
+    "title": "The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 10, review of Paper II (conductor) · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-02e1336bf0c3b0": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "02e1336bf0c3b0a3b80139f3dc5adbbfb8a816d908d73bd9e7377dcafedcce1e",
@@ -53,6 +59,12 @@
     "title": "Discrete Mathematics · author’s errata for edition 2",
     "url": "https://github.com/KokunoYumeto/discrete-mathematics-open-introduction-id/blob/47497b6f257972eb99f6095fba2577c65b460015/errata2.md"
   },
+  "src-0c46881ad7d19f": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the Gauss commentary run. Each entry states its check level.",
+    "sha256": "0c46881ad7d19f3308d0ee7ee0185c4e5102d800b7cbf8ca2e9eb196214902cf",
+    "title": "Gauss, Werke · the Gauss commentary run, checkpoint 9 of 14 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-124b6f5bb0cdc1": {
     "attribution": "OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.",
     "sha256": "124b6f5bb0cdc13f4d792e53033f7ef50621df9d37563210419c8b0cdbe0f505",
@@ -64,6 +76,12 @@
     "sha256": "124f626fe9e86719512b8214ca4dce19e6c5f15e69c446aca984eee0c2923a53",
     "title": "CLP-4 · Vector Calculus · Indonesian edition",
     "url": ""
+  },
+  "src-12e99fab130e68": {
+    "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
+    "sha256": "12e99fab130e684808e35d76062ae806fa5f3c7143383c124368c9b0de00398f",
+    "title": "The (3,4,∞) family of complex six-spheres · Paper I, v5, TeX as released on 15 December 2026",
+    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/I/v5"
   },
   "src-14dbc76345807f": {
     "attribution": "",
@@ -119,6 +137,18 @@
     "title": "Schlicker · Topology, An Inquiry-Based Approach · source readings and Indonesian edition",
     "url": "https://github.com/KokunoYumeto/program-matematika-indonesia/blob/43222b97d817628a37d5d1f81f12ef6e7d143b74/backend/course-capsule-v1/adapters/topology-capability-v1/input/00_control/SOURCE_CORRECTIONS.csv"
   },
+  "src-24ab0b39c9048b": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable monograph on the four-sphere construction. Each entry states its check level.",
+    "sha256": "24ab0b39c9048bb886e6c9fe5444023a5bf86a22feac433dc1d2e5e425e91607",
+    "title": "The exotic four-sphere construction, the readable monograph · the run writing the readable monograph on the four-sphere construction, checkpoint 1 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
+  "src-24f6fa9c4e54bd": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome V. Each entry states its check level.",
+    "sha256": "24f6fa9c4e54bd2fa9bc278005a1c8c7fa567a36706edcf2ed7b471d928dbdd2",
+    "title": "Grothendieck archive series · the run on tome V, checkpoint 6 of 14 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-251f2ec01b2379": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "251f2ec01b2379fe1679c33ef462e787408d2b11701b3593c49457a2f3581ac1",
@@ -130,6 +160,12 @@
     "sha256": "26311cbfbdecafe00910a64312e6cd5f88f771e8f329f2c97d105bbb2fd1f4a2",
     "title": "Stacks Project · correction proposals 49",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r49/source-map.jsonl"
+  },
+  "src-2746780359373b": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing readable papers on AI-produced results. Each entry states its check level.",
+    "sha256": "2746780359373b0f33a41894e35248bf06166678ce7a0d0f58881c27867433ec",
+    "title": "Readable papers on AI-produced results · the run writing readable papers on AI-produced results, checkpoint 34 · SOURCE_FINDINGS.tsv",
+    "url": ""
   },
   "src-2bda7679d04a15": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -161,17 +197,17 @@
     "title": "Stacks Project · correction proposals 59",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/source-map.jsonl"
   },
-  "src-2fca5dc20e4167": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "2fca5dc20e41674c6508ec4431c7b132e2eec6c8348b334793e3dafdd36cabf5",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
-  },
   "src-32685e7c19764e": {
     "attribution": "",
     "sha256": "32685e7c19764e633b1fb37cfe3825dbb98a60b50611cf8b220fcb527931b468",
     "title": "Stratifications · literature errata",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/extensions/stratifications/LITERATURE_ERRATA.tsv"
+  },
+  "src-333b8b348ef11c": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the operator algebras series run. Each entry states its check level.",
+    "sha256": "333b8b348ef11cba830f1bb42488924dd978b17564d95165b9c334af4269d642",
+    "title": "Operator algebras and analysis · the operator algebras series run, checkpoint 12 of 14 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
   },
   "src-33a91f0d0dff2f": {
     "attribution": "Alexander Grothendieck, with Jean Dieudonné. The historical corrections predate this index.",
@@ -281,6 +317,12 @@
     "title": "SGA 4½ · Cohomologie étale",
     "url": "https://github.com/KokunoYumeto/sga-en/blob/041058173def352e0291171648d550ecafffe01e/raw/pro_returns/SGA4HALF_READERS_20261113/RECORDS/work/records/MISPRINTS_45.tsv"
   },
+  "src-4a8b5a6a4383da": {
+    "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
+    "sha256": "4a8b5a6a4383dac77b83e0458e408ec05c8c3e9f05418ed96dd8cbedcf48aabd",
+    "title": "The (3,4,∞) family of complex six-spheres · Paper IV, v2, TeX as released on 15 December 2026",
+    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/IV/v2"
+  },
   "src-4aef705a3ea0a8": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "4aef705a3ea0a84037b25d46e2b47fe0ce6f40ee9919a262d4f43aeaa9093ed2",
@@ -293,10 +335,28 @@
     "title": "Gelʹfand seminar · readings, corrected edition and unresolved passages",
     "url": ""
   },
+  "src-4c3f29914f5977": {
+    "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
+    "sha256": "4c3f29914f597762f4c035071ba84699bb6ea1b780ae52aec323abcd03cd6749",
+    "title": "The (3,4,∞) family of complex six-spheres · Paper V, v7, TeX as released on 15 December 2026",
+    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/V/v7"
+  },
+  "src-4f695d1d65f71c": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.",
+    "sha256": "4f695d1d65f71cc66fea62d92668ea84297291de9e69d4db325393ef15a5c88b",
+    "title": "VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7, reading of the OpenAI argument · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-50ad7c49ba92ed": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "50ad7c49ba92ed8b56b13eb7d3b8bf1c49c59ea54aa67e04ee385d7b88e47d97",
     "title": "Studies of mathematical statements and proofs · 50ad7c49",
+    "url": ""
+  },
+  "src-541305553f18f6": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "541305553f18f6cebf9b9294299041b8919e51590fbe01e84a2d3e65cd844b84",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
     "url": ""
   },
   "src-548f4ef136d322": {
@@ -305,17 +365,17 @@
     "title": "Wen-Wei Li · 代数学方法 · Methods of Algebra · Volume 2 · review of 4 December 2026",
     "url": ""
   },
+  "src-565563751114e0": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.",
+    "sha256": "565563751114e043adc31771c7026ef5e195668bd42883cb359ca76de963b058",
+    "title": "The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 10, review of Paper I (boundary) · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-56d95f6050cccf": {
     "attribution": "Alexander Grothendieck, with Michel Raynaud and Dock Sang Rim. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
     "sha256": "56d95f6050cccf199843c3d41d5f7ce56f296a2bbbe4cbb25ccefa9fbb7a4497",
     "title": "SGA 7I · Groupes de monodromie en géométrie algébrique I · MISPRINTS 7I",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7i/MISPRINTS_7I.json"
-  },
-  "src-57ce984312b429": {
-    "attribution": "The individual records distinguish original reporters from readers. Two readings can be by the same model.",
-    "sha256": "57ce984312b429d1696d635262fc46f820d2f2aaa60a3800ff9c2a1b35fff580",
-    "title": "Resolution of singularities · source findings and Appendix B, 12 December 2026",
-    "url": ""
   },
   "src-5a72997da51983": {
     "attribution": "Alexander Grothendieck, with Jean Dieudonné. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
@@ -449,6 +509,12 @@
     "title": "Arithmetic dynamics · source comparisons and local repairs",
     "url": ""
   },
+  "src-787ec4489ea377": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.",
+    "sha256": "787ec4489ea37730ca825ec8f18c027c14c5c7f8392d40ebfad2e3c818f9668c",
+    "title": "VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7, reading of the Anthropic argument · OPERATIONAL_SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-7b902be604ee28": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "7b902be604ee288032f5625046175211c06c157cf302a0895d94828d203cc81f",
@@ -466,6 +532,12 @@
     "sha256": "7d878bb15eebb6bac417026613b719a5bcdbbdc9fe299654a9e7faa7df74198b",
     "title": "Stacks Project · correction proposals 28",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r28/source-map.jsonl"
+  },
+  "src-7e282997e10b2a": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the first run on tome III. Each entry states its check level.",
+    "sha256": "7e282997e10b2a13f9c5822e5a74bbaa826dc126298abdcc950ed47285ace3f0",
+    "title": "Grothendieck archive series · the first run on tome III, checkpoint 10 of 13 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
   },
   "src-7e516d3fae7fb8": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
@@ -485,6 +557,12 @@
     "title": "SGA 6 · Théorie des intersections et théorème de Riemann–Roch · discrepancies in print",
     "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/26900f2c7436639b229a69380e3c4f9ba436eefe/sources/sga/sga6-french-source-rescribe-idx684-20260718/ERRATA_SGA6.md"
   },
+  "src-809024026f5d50": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome II. Each entry states its check level.",
+    "sha256": "809024026f5d502aa14ed506eb9f6d2791a26de8611d9acd9787050bf045cc8e",
+    "title": "Grothendieck archive series · the run on tome II, checkpoint 9 of 14 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-8131878cc0ed12": {
     "attribution": "Pierre Berthelot, Alexander Grothendieck, Luc Illusie and collaborators. AI-produced comparison. Earlier proposals may have been rejected on inspection of the original pages.",
     "sha256": "8131878cc0ed12b0ec6bf759be0ab6ceda877d0696824b7cba058b87c212fd71",
@@ -503,6 +581,12 @@
     "title": "Stacks Project · correction proposals 48",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r48/source-map.jsonl"
   },
+  "src-837023bf3d6060": {
+    "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
+    "sha256": "837023bf3d6060cf2aa204b6302af467f8f79cfa55524002192fbd74fa10266c",
+    "title": "The (3,4,∞) family of complex six-spheres · Paper II, v3, TeX as released on 15 December 2026",
+    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/II/v3"
+  },
   "src-839946b7810ace": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Unverified leads are marked individually.",
     "sha256": "839946b7810ace1496395742b264bfa005db110b8903a9718654910c4a7c8295",
@@ -520,6 +604,12 @@
     "sha256": "889242fb816eb167ae0c7ec1b06abeec0e0e6b7510b866c96abdf66677d4c861",
     "title": "Stacks Project · correction proposals 19",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r19/source-map.jsonl"
+  },
+  "src-88dc6fa88727aa": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.",
+    "sha256": "88dc6fa88727aaf836a9852b1f7633de61ac18ecdd366cd59995016d6b7584fd",
+    "title": "VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7, inventory of its own material · GRAY_ADDITIONAL_SOURCE_FINDINGS.tsv",
+    "url": ""
   },
   "src-8918133bccf7e5": {
     "attribution": "",
@@ -575,6 +665,12 @@
     "title": "Stacks Project · correction proposals 31",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r31/source-map.jsonl"
   },
+  "src-98b746e770df16": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). Each entry states its check level.",
+    "sha256": "98b746e770df1636b1b843708914c283d1c6f7ea987a67d1a00f25d1eca42e53",
+    "title": "Grothendieck archive series · the run on tome II, checkpoint 09 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-9b2dd65725c422": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "9b2dd65725c4221a641555a09d5a765918e9c1000f21d16d5062b073b47cae91",
@@ -623,11 +719,29 @@
     "title": "Studies of mathematical statements and proofs · 9fcbc05b",
     "url": ""
   },
+  "src-9fce00ce299d14": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the PDE series run 9. Each entry states its check level.",
+    "sha256": "9fce00ce299d140fce2b0a41292dbea34001b559e989e7db631b0810f0a46e49",
+    "title": "Linear PDE and microlocal analysis · the PDE series run 9, checkpoint 27 of 13 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
+  "src-a1281ed5952076": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome VI. Each entry states its check level.",
+    "sha256": "a1281ed5952076843d634075890ce139f5c67e14f769a217bfab4d271d676b3f",
+    "title": "Grothendieck archive series · the run on tome VI, checkpoint 7 of 14 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-a152fcbd39b6d8": {
     "attribution": "Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
     "sha256": "a152fcbd39b6d8888939193fd165d6c63d26d28399ea45c93c8697f275894470",
     "title": "SGA 4 · Théorie des topos et cohomologie étale des schémas · MISPRINTS 4",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json"
+  },
+  "src-a4cd945fb28c12": {
+    "attribution": "Source findings recorded by OpenAI GPT-6.2 Astra in Codex at reasoning effort ultra in Codex thread on the human proof of resolution. Each entry states its check level.",
+    "sha256": "a4cd945fb28c12e1982b259c499f93eec79925cfcb60e0d19b701182275cb0c1",
+    "title": "Resolution of singularities, the human proof · Codex thread on the human proof of resolution, round 617 (12 December 2026) · source_findings.tsv",
+    "url": ""
   },
   "src-aac2329bf2e8ae": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -639,6 +753,12 @@
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "aace7d95e4e0b4a196cc2e2b76f9bd64d7bd03fef1d331911eb1c25b48f6ae5f",
     "title": "Studies of mathematical statements and proofs · aace7d95",
+    "url": ""
+  },
+  "src-b177ec7b6f52ee": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the second run on tome III. Each entry states its check level.",
+    "sha256": "b177ec7b6f52eec0c2fd9a35bd422cb675be9f2af8753f9437c69988a50c4ae4",
+    "title": "Grothendieck archive series · the second run on tome III, checkpoint 10 of 14 December 2026 · SOURCE_FINDINGS.tsv",
     "url": ""
   },
   "src-b277fa4c328c5b": {
@@ -689,6 +809,12 @@
     "title": "Le superficie algebriche · 1949 print and transcription",
     "url": ""
   },
+  "src-b9468ec00d6d6d": {
+    "attribution": "Source findings recorded by OpenAI GPT-6.2 Astra in Codex at reasoning effort ultra in Codex thread on the human proof of resolution. Each entry states its check level.",
+    "sha256": "b9468ec00d6d6d66c1f0a33d9d4d2b63484d10f892f02cce2975866521546e7b",
+    "title": "Resolution of singularities, the human proof · Codex thread on the human proof of resolution, part seven (12 December 2026) · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-b98af80ad91df3": {
     "attribution": "Jean-Louis Verdier. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
     "sha256": "b98af80ad91df32e274e5634a8d24a2248b657e25791ff76ee2d9dc6abc3c79f",
@@ -719,11 +845,23 @@
     "title": "Stacks Project · correction proposals 61",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl"
   },
+  "src-bf356494a08028": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.",
+    "sha256": "bf356494a08028443bd44eb59e68d9f3181ace710bb710023fae102b53b07f87",
+    "title": "The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 10, review of Paper III (baseline reading) · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-c15f3261ab7167": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "c15f3261ab716721364c8cb359213b6c14137ef090f25abcdc3eddec82cab2ea",
     "title": "Stacks Project · correction proposals 17",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r17/source-map.jsonl"
+  },
+  "src-c311a6b5b61ce0": {
+    "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
+    "sha256": "c311a6b5b61ce0b80180ef64dd8ed50da4c43b0695382836aacbeaa4edb4d256",
+    "title": "The (3,4,∞) family of complex six-spheres · Paper III, v2, TeX as released on 15 December 2026",
+    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/III/v2"
   },
   "src-c3f08d65103c47": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -761,6 +899,12 @@
     "title": "Éléments de géométrie algébrique · MISPRINTS",
     "url": "https://github.com/KokunoYumeto/ega-fr/blob/1b47ea7d87fe/raw/scan_check_20261101/MISPRINTS.json"
   },
+  "src-cc65527329b3e8": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.",
+    "sha256": "cc65527329b3e8aba2f895f6808756d1bfd8584d543d1867abdec51b63930c5f",
+    "title": "The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 13, review of Paper I (arithmetic) · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-cdf5d7d3d4ddf5": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "cdf5d7d3d4ddf58f9388f7697ac971cc7189f015dcf637c74b50cff42f8fd86e",
@@ -779,10 +923,22 @@
     "title": "Source and proof comparisons · algebraic geometry · brauer-additions",
     "url": ""
   },
+  "src-d1a3eb302a2295": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome I. Each entry states its check level.",
+    "sha256": "d1a3eb302a229570a3032b1eab3b1144c54ff45bcd633d3880ae79a2f51a973a",
+    "title": "Grothendieck archive series · the run on tome I, checkpoint 7 of 14 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-d77c273a32c361": {
     "attribution": "",
     "sha256": "d77c273a32c3619a98696e157f19ab8ce9260b62520a715115e7c6ccc6162fc4",
     "title": "Stacks Project · algebraic geometry comparisons by tag",
+    "url": ""
+  },
+  "src-d82047445c3827": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). Each entry states its check level.",
+    "sha256": "d82047445c3827ed2c334c5813624ee32be17195f1afa8a8f6cc8992458895f6",
+    "title": "Grothendieck archive series · the second run on tome III, checkpoint 10 · SOURCE_FINDINGS.tsv",
     "url": ""
   },
   "src-da0cce36ba49b1": {
@@ -790,6 +946,12 @@
     "sha256": "da0cce36ba49b14f95715bec1bb29eab831eb096f0088e0afeb7921479971f5e",
     "title": "Stacks Project · correction proposals 5",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r5/source-map.jsonl"
+  },
+  "src-db814d0daa6edc": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the PDE series run 10. Each entry states its check level.",
+    "sha256": "db814d0daa6edcb0430e1785afff18fbd602b6d734bbf1d535bfe85a6d881722",
+    "title": "Linear PDE and microlocal analysis · the PDE series run 10, checkpoint 14 of 13 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
   },
   "src-df54477bde55ca": {
     "attribution": "Alexander Grothendieck. English transcription, annotations and preface by “the scrivener”. The source archive includes a CC0 1.0 notice. AI-produced observations from the Chinese, Japanese and Korean editions distinguish suggestions from corrections in the source itself.",
@@ -820,6 +982,12 @@
     "sha256": "e3ef042873e7ab6eff7c4450985b2fe3ebbbda3f3603f834eb5876d0eb198bb3",
     "title": "Stacks Project · correction proposals 54",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r54/source-map.jsonl"
+  },
+  "src-e4b6e1a477a148": {
+    "attribution": "The individual records distinguish original reporters from readers. Two readings can be by the same model.",
+    "sha256": "e4b6e1a477a1485415715cbda9319d1eac92d67bc5e0ca64722033815b9482e9",
+    "title": "Resolution of singularities · source findings and Appendix B, the C8 edition of 12 December 2026 (747 notes)",
+    "url": ""
   },
   "src-e804a72b9b6095": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",
@@ -899,6 +1067,18 @@
     "title": "Partial differential equations · course notes and Indonesian text",
     "url": ""
   },
+  "src-f3b1b688b2e5d2": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome IV. Each entry states its check level.",
+    "sha256": "f3b1b688b2e5d2f93100d97367e6a5a31408f0865dcbea0f08ed7b0ed0fc0f75",
+    "title": "Grothendieck archive series · the run on tome IV, checkpoint 9 of 15 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
+  "src-f4a87a99e72353": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the PDE series run. Each entry states its check level.",
+    "sha256": "f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493",
+    "title": "Linear PDE and microlocal analysis · the PDE series run, final return of 7 December 2026 (literature audit) · SER_PDE_MICROLOCAL_source_findings.tsv",
+    "url": ""
+  },
   "src-f52f9962519fcf": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "f52f9962519fcfa47c5e10fbcdc44b7a6f9227d23ce6d55be77fa3f11e7ee453",
@@ -947,10 +1127,22 @@
     "title": "Jiří Lebl · Basic Analysis and Guide to Cultivating Complex Analysis · review of 4 December 2026",
     "url": ""
   },
+  "src-fe72787302e650": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.",
+    "sha256": "fe72787302e650e5f21e57748dd33326f22025f131e3f14d4df630d9921e8d22",
+    "title": "The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 10, review of Paper I (later sources) · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
   "src-fe751470051e55": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.",
     "sha256": "fe751470051e55acaa711b1be3c73c8e55f77e9c9b0bc5ec8cdc11fa8366f517",
     "title": "Crystalline cohomology and binomial rings · observations on the literature",
+    "url": ""
+  },
+  "src-ff5ee0242c1c82": {
+    "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.",
+    "sha256": "ff5ee0242c1c82a241d15f3fa779886db6dd8878e63c09ef79ba7ec64b9972be",
+    "title": "VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7 · SOURCE_FINDINGS.tsv",
     "url": ""
   }
 }

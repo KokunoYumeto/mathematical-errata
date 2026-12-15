@@ -194,6 +194,14 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produ
 
 04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771
 
+## src-0c46881ad7d19f
+
+Gauss, Werke · the Gauss commentary run, checkpoint 9 of 14 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the Gauss commentary run. Each entry states its check level.
+
+0c46881ad7d19f3308d0ee7ee0185c4e5102d800b7cbf8ca2e9eb196214902cf
+
 ## src-4bef34007cee75
 
 Gelʹfand seminar · readings, corrected edition and unresolved passages
@@ -201,6 +209,78 @@ Gelʹfand seminar · readings, corrected edition and unresolved passages
 Seminar of I. M. Gelʹfand. The speakers and writers of the individual seminar records are credited in the underlying edition. AI-produced comparison and commentary.
 
 4bef34007cee75584d6c94d5e45034579accff39d55e890a9bd9f071c8a82569
+
+## src-7e282997e10b2a
+
+Grothendieck archive series · the first run on tome III, checkpoint 10 of 13 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the first run on tome III. Each entry states its check level.
+
+7e282997e10b2a13f9c5822e5a74bbaa826dc126298abdcc950ed47285ace3f0
+
+## src-d1a3eb302a2295
+
+Grothendieck archive series · the run on tome I, checkpoint 7 of 14 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome I. Each entry states its check level.
+
+d1a3eb302a229570a3032b1eab3b1144c54ff45bcd633d3880ae79a2f51a973a
+
+## src-98b746e770df16
+
+Grothendieck archive series · the run on tome II, checkpoint 09 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). Each entry states its check level.
+
+98b746e770df1636b1b843708914c283d1c6f7ea987a67d1a00f25d1eca42e53
+
+## src-809024026f5d50
+
+Grothendieck archive series · the run on tome II, checkpoint 9 of 14 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome II. Each entry states its check level.
+
+809024026f5d502aa14ed506eb9f6d2791a26de8611d9acd9787050bf045cc8e
+
+## src-f3b1b688b2e5d2
+
+Grothendieck archive series · the run on tome IV, checkpoint 9 of 15 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome IV. Each entry states its check level.
+
+f3b1b688b2e5d2f93100d97367e6a5a31408f0865dcbea0f08ed7b0ed0fc0f75
+
+## src-24f6fa9c4e54bd
+
+Grothendieck archive series · the run on tome V, checkpoint 6 of 14 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome V. Each entry states its check level.
+
+24f6fa9c4e54bd2fa9bc278005a1c8c7fa567a36706edcf2ed7b471d928dbdd2
+
+## src-a1281ed5952076
+
+Grothendieck archive series · the run on tome VI, checkpoint 7 of 14 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome VI. Each entry states its check level.
+
+a1281ed5952076843d634075890ce139f5c67e14f769a217bfab4d271d676b3f
+
+## src-b177ec7b6f52ee
+
+Grothendieck archive series · the second run on tome III, checkpoint 10 of 14 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the second run on tome III. Each entry states its check level.
+
+b177ec7b6f52eec0c2fd9a35bd422cb675be9f2af8753f9437c69988a50c4ae4
+
+## src-d82047445c3827
+
+Grothendieck archive series · the second run on tome III, checkpoint 10 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). Each entry states its check level.
+
+d82047445c3827ed2c334c5813624ee32be17195f1afa8a8f6cc8992458895f6
 
 ## src-419dcc496216b2
 
@@ -250,19 +330,43 @@ OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s
 
 6ad5b7ea73f9e83a7617973bc31994e8d445dfd663a4c26835a571c8ee5219bb
 
+## src-db814d0daa6edc
+
+Linear PDE and microlocal analysis · the PDE series run 10, checkpoint 14 of 13 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the PDE series run 10. Each entry states its check level.
+
+db814d0daa6edcb0430e1785afff18fbd602b6d734bbf1d535bfe85a6d881722
+
+## src-9fce00ce299d14
+
+Linear PDE and microlocal analysis · the PDE series run 9, checkpoint 27 of 13 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the PDE series run 9. Each entry states its check level.
+
+9fce00ce299d140fce2b0a41292dbea34001b559e989e7db631b0810f0a46e49
+
+## src-f4a87a99e72353
+
+Linear PDE and microlocal analysis · the PDE series run, final return of 7 December 2026 (literature audit) · SER\_PDE\_MICROLOCAL\_source\_findings.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the PDE series run. Each entry states its check level.
+
+f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
+
 ## src-9d799071101e39
 
 [Luc Illusie · volume I, printed erratum](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/illusie_volume_I/erratum-p005.json)
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-2fca5dc20e4167
+## src-541305553f18f6
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-2fca5dc20e41674c6508ec4431c7b132e2eec6c8348b334793e3dafdd36cabf5
+541305553f18f6cebf9b9294299041b8919e51590fbe01e84a2d3e65cd844b84
 
 ## src-34af52516347a1
 
@@ -295,6 +399,14 @@ Open Logic Project · English findings across the translated editions
 Open Logic Project authors and contributors. Finding identifiers preserve the edition reports.
 
 fd2ccbff594cccf5981f97e82804ce1ffeed22d76bdb935e0f6a6faecc068999
+
+## src-333b8b348ef11c
+
+Operator algebras and analysis · the operator algebras series run, checkpoint 12 of 14 December 2026 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the operator algebras series run. Each entry states its check level.
+
+333b8b348ef11cba830f1bb42488924dd978b17564d95165b9c334af4269d642
 
 ## src-fcc664601eec95
 
@@ -368,13 +480,37 @@ Alexander Grothendieck. English transcription, annotations and preface by “the
 
 df54477bde55ca4246955c7afcc48114e9a8b6ac639906e3b9f42c207f026a1e
 
-## src-57ce984312b429
+## src-2746780359373b
 
-Resolution of singularities · source findings and Appendix B, 12 December 2026
+Readable papers on AI-produced results · the run writing readable papers on AI-produced results, checkpoint 34 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing readable papers on AI-produced results. Each entry states its check level.
+
+2746780359373b0f33a41894e35248bf06166678ce7a0d0f58881c27867433ec
+
+## src-e4b6e1a477a148
+
+Resolution of singularities · source findings and Appendix B, the C8 edition of 12 December 2026 (747 notes)
 
 The individual records distinguish original reporters from readers. Two readings can be by the same model.
 
-57ce984312b429d1696d635262fc46f820d2f2aaa60a3800ff9c2a1b35fff580
+e4b6e1a477a1485415715cbda9319d1eac92d67bc5e0ca64722033815b9482e9
+
+## src-b9468ec00d6d6d
+
+Resolution of singularities, the human proof · Codex thread on the human proof of resolution, part seven (12 December 2026) · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6.2 Astra in Codex at reasoning effort ultra in Codex thread on the human proof of resolution. Each entry states its check level.
+
+b9468ec00d6d6d66c1f0a33d9d4d2b63484d10f892f02cce2975866521546e7b
+
+## src-a4cd945fb28c12
+
+Resolution of singularities, the human proof · Codex thread on the human proof of resolution, round 617 (12 December 2026) · source\_findings.tsv
+
+Source findings recorded by OpenAI GPT-6.2 Astra in Codex at reasoning effort ultra in Codex thread on the human proof of resolution. Each entry states its check level.
+
+a4cd945fb28c12e1982b259c499f93eec79925cfcb60e0d19b701182275cb0c1
 
 ## src-23c3fc8eea576a
 
@@ -1196,6 +1332,86 @@ Alexander Grothendieck. AI-produced readings from the French and English edition
 
 94e02f79955e558df521da6f65fed48cb2b64558b6be2ca1ea48c4aa15ea69b2
 
+## src-12e99fab130e68
+
+[The (3,4,∞) family of complex six-spheres · Paper I, v5, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/I/v5)
+
+Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
+
+12e99fab130e684808e35d76062ae806fa5f3c7143383c124368c9b0de00398f
+
+## src-837023bf3d6060
+
+[The (3,4,∞) family of complex six-spheres · Paper II, v3, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/II/v3)
+
+Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
+
+837023bf3d6060cf2aa204b6302af467f8f79cfa55524002192fbd74fa10266c
+
+## src-c311a6b5b61ce0
+
+[The (3,4,∞) family of complex six-spheres · Paper III, v2, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/III/v2)
+
+Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
+
+c311a6b5b61ce0b80180ef64dd8ed50da4c43b0695382836aacbeaa4edb4d256
+
+## src-4a8b5a6a4383da
+
+[The (3,4,∞) family of complex six-spheres · Paper IV, v2, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/IV/v2)
+
+Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
+
+4a8b5a6a4383dac77b83e0458e408ec05c8c3e9f05418ed96dd8cbedcf48aabd
+
+## src-4c3f29914f5977
+
+[The (3,4,∞) family of complex six-spheres · Paper V, v7, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/main/papers/V/v7)
+
+Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
+
+4c3f29914f597762f4c035071ba84699bb6ea1b780ae52aec323abcd03cd6749
+
+## src-565563751114e0
+
+The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 10, review of Paper I (boundary) · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.
+
+565563751114e043adc31771c7026ef5e195668bd42883cb359ca76de963b058
+
+## src-fe72787302e650
+
+The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 10, review of Paper I (later sources) · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.
+
+fe72787302e650e5f21e57748dd33326f22025f131e3f14d4df630d9921e8d22
+
+## src-02bba2d765d177
+
+The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 10, review of Paper II (conductor) · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.
+
+02bba2d765d1779563b0d41925ebbc3f78dd026093efaf4ea88f95c48a626b70
+
+## src-bf356494a08028
+
+The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 10, review of Paper III (baseline reading) · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.
+
+bf356494a08028443bd44eb59e68d9f3181ace710bb710023fae102b53b07f87
+
+## src-cc65527329b3e8
+
+The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 13, review of Paper I (arithmetic) · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the S6 proof-and-provenance run. Each entry states its check level.
+
+cc65527329b3e8aba2f895f6808756d1bfd8584d543d1867abdec51b63930c5f
+
 ## src-9f7e66adc435a4
 
 The Elekes-Szabó Problem and the Uniformity Conjecture · mathematical argument
@@ -1203,6 +1419,46 @@ The Elekes-Szabó Problem and the Uniformity Conjecture · mathematical argument
 AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.
 
 9f7e66adc435a49c0901f64907cb50219b415495bf17737a5e02693006153d31
+
+## src-24ab0b39c9048b
+
+The exotic four-sphere construction, the readable monograph · the run writing the readable monograph on the four-sphere construction, checkpoint 1 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable monograph on the four-sphere construction. Each entry states its check level.
+
+24ab0b39c9048bb886e6c9fe5444023a5bf86a22feac433dc1d2e5e425e91607
+
+## src-ff5ee0242c1c82
+
+VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7 · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.
+
+ff5ee0242c1c82a241d15f3fa779886db6dd8878e63c09ef79ba7ec64b9972be
+
+## src-88dc6fa88727aa
+
+VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7, inventory of its own material · GRAY\_ADDITIONAL\_SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.
+
+88dc6fa88727aaf836a9852b1f7633de61ac18ecdd366cd59995016d6b7584fd
+
+## src-787ec4489ea377
+
+VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7, reading of the Anthropic argument · OPERATIONAL\_SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.
+
+787ec4489ea37730ca825ec8f18c027c14c5c7f8392d40ebfad2e3c818f9668c
+
+## src-4f695d1d65f71c
+
+VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7, reading of the OpenAI argument · SOURCE\_FINDINGS.tsv
+
+Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.
+
+4f695d1d65f71cc66fea62d92668ea84297291de9e69d4db325393ef15a5c88b
 
 ## src-00d5d07b2384a7
 
