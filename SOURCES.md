@@ -226,6 +226,22 @@ Seminar of I. M. Gelʹfand. The speakers and writers of the individual seminar r
 
 4bef34007cee75584d6c94d5e45034579accff39d55e890a9bd9f071c8a82569
 
+## src-f16b5b429cd5ca
+
+Grothendieck archive series · Book II, Tome B · findings in published sources, set aside from the version for Hexagon (16 December 2026)
+
+Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book II, Tome B. Each entry states its check level.
+
+f16b5b429cd5ca07e350696963b662d0a4e45270be0e6a0987abb844a3339b25
+
+## src-241d3ed56cd02d
+
+Grothendieck archive series · Book III, Tome B · findings in published sources, set aside from the version for Hexagon (16 December 2026)
+
+Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book III, Tome B. Each entry states its check level.
+
+241d3ed56cd02d96698ac1dd3ce2d06cf4711bdef445bc89a0ec06f7291089cc
+
 ## src-7e282997e10b2a
 
 Grothendieck archive series · the first run on tome III, checkpoint 10 of 13 December 2026 · SOURCE\_FINDINGS.tsv
@@ -306,6 +322,14 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 2bffba3e248dc7fd635087aa6216a5aa49c6cab9b32d1a6ba405f06aaf02eee6
 
+## src-f3601eb708aef2
+
+[Grothendieck’s positive-power question for quasi-unipotent sections of group schemes · hexagon:2612.02944v1, as posted on 16 December 2026](https://hexagonmath.org/pdf/2612.02944v1)
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode) found the results and wrote the text; Anthropic Claude Opus 5.5 at effort max prepared the posted version. No human has checked it.
+
+f3601eb708aef2b747a1d93f5c9b7e5d78695cc38510881ad739e52b3c027af2
+
 ## src-419dcc496216b2
 
 Géométrie algébrique et géométrie analytique · review of the printed original
@@ -384,13 +408,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-deb606380eba97
+## src-70ab2fa84393ce
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-deb606380eba971a42f5977f3046b1f7c0782a042472f6c95e27303748bf90a0
+70ab2fa84393ce10744c4ccdf49c23b7efc236806502e4d6550ae3c328e4bab0
 
 ## src-34af52516347a1
 

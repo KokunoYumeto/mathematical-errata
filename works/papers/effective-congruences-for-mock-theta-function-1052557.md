@@ -21,4 +21,4 @@ Mathematics 1(3) (2013), 100-110; DOI 10.3390/math1030100
 Fixed-weight refutation via theta(z)-theta(25z) + prime-3 eta multiplier & modulus-dependent cusp-weight repair.
 ~~~~
 
-[Source](../../SOURCES.md#src-deb606380eba97) · ERR-06 · [Original passage or record](https://doi.org/10.3390/math1030100)
+[Source](../../SOURCES.md#src-70ab2fa84393ce) · ERR-06 · [Original passage or record](https://doi.org/10.3390/math1030100)

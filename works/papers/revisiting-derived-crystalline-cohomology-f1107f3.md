@@ -24,4 +24,4 @@ Lemma 3.55 asserts a functorial section (I/I^2)[1] -> L_{(A/I)/A} of the truncat
 **Attribution**  
 Found on 13 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and a second agent of that run reviewed it. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Lemmas 3.55 and 3.57, Remark 3.56 and Corollary 3.58 in arXiv:2107.02921v2, the version accepted by the journal, together with Stacks Project Tag 08RA, and checked the example by hand. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-deb606380eba97) · ERR-50 · [Original passage or record](https://arxiv.org/abs/2107.02921v2)
+[Source](../../SOURCES.md#src-70ab2fa84393ce) · ERR-50 · [Original passage or record](https://arxiv.org/abs/2107.02921v2)

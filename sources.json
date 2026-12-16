@@ -137,6 +137,12 @@
     "title": "Schlicker · Topology, An Inquiry-Based Approach · source readings and Indonesian edition",
     "url": "https://github.com/KokunoYumeto/program-matematika-indonesia/blob/43222b97d817628a37d5d1f81f12ef6e7d143b74/backend/course-capsule-v1/adapters/topology-capability-v1/input/00_control/SOURCE_CORRECTIONS.csv"
   },
+  "src-241d3ed56cd02d": {
+    "attribution": "Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book III, Tome B. Each entry states its check level.",
+    "sha256": "241d3ed56cd02d96698ac1dd3ce2d06cf4711bdef445bc89a0ec06f7291089cc",
+    "title": "Grothendieck archive series · Book III, Tome B · findings in published sources, set aside from the version for Hexagon (16 December 2026)",
+    "url": ""
+  },
   "src-24ab0b39c9048b": {
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable monograph on the four-sphere construction. Each entry states its check level.",
     "sha256": "24ab0b39c9048bb886e6c9fe5444023a5bf86a22feac433dc1d2e5e425e91607",
@@ -472,6 +478,12 @@
     "sha256": "6f3551f77f369b356ded348022b7b675135e9111f8f23f88577b8cb864665d29",
     "title": "Stacks Project · correction proposals 42",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl"
+  },
+  "src-70ab2fa84393ce": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "70ab2fa84393ce10744c4ccdf49c23b7efc236806502e4d6550ae3c328e4bab0",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
   },
   "src-7130ce5c55ac84": {
     "attribution": "Kyle Siegrist, Random, and QuantEcon contributors. AI-produced adaptations and corrections.",
@@ -965,12 +977,6 @@
     "title": "Linear PDE and microlocal analysis · the PDE series run 10, checkpoint 14 of 13 December 2026 · SOURCE_FINDINGS.tsv",
     "url": ""
   },
-  "src-deb606380eba97": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "deb606380eba971a42f5977f3046b1f7c0782a042472f6c95e27303748bf90a0",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
-  },
   "src-df54477bde55ca": {
     "attribution": "Alexander Grothendieck. English transcription, annotations and preface by “the scrivener”. The source archive includes a CC0 1.0 notice. AI-produced observations from the Chinese, Japanese and Korean editions distinguish suggestions from corrections in the source itself.",
     "sha256": "df54477bde55ca4246955c7afcc48114e9a8b6ac639906e3b9f42c207f026a1e",
@@ -1073,6 +1079,12 @@
     "title": "Stacks Project · correction proposals 35",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r35/source-map.jsonl"
   },
+  "src-f16b5b429cd5ca": {
+    "attribution": "Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book II, Tome B. Each entry states its check level.",
+    "sha256": "f16b5b429cd5ca07e350696963b662d0a4e45270be0e6a0987abb844a3339b25",
+    "title": "Grothendieck archive series · Book II, Tome B · findings in published sources, set aside from the version for Hexagon (16 December 2026)",
+    "url": ""
+  },
   "src-f2197c496b2fa2": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "f2197c496b2fa2b27584ee975290e7feb410055ac5db04866f34fa74344fb2f9",
@@ -1084,6 +1096,12 @@
     "sha256": "f263fa90d8e903c8084ef7abdb3146cc65c901086a2970e5ee5e10c63f1d46d1",
     "title": "Partial differential equations · course notes and Indonesian text",
     "url": ""
+  },
+  "src-f3601eb708aef2": {
+    "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode) found the results and wrote the text; Anthropic Claude Opus 5.5 at effort max prepared the posted version. No human has checked it.",
+    "sha256": "f3601eb708aef2b747a1d93f5c9b7e5d78695cc38510881ad739e52b3c027af2",
+    "title": "Grothendieck’s positive-power question for quasi-unipotent sections of group schemes · hexagon:2612.02944v1, as posted on 16 December 2026",
+    "url": "https://hexagonmath.org/pdf/2612.02944v1"
   },
   "src-f3b1b688b2e5d2": {
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome IV. Each entry states its check level.",

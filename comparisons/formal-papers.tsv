@@ -29,6 +29,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 0909.4509	0909.4509v1	Lectures on Non-Archimedean Function Theory	RES-FRT17, RES-FRT18, RES-FRT19, RES-FRT20, RES-FRT21, RES-FRT22	no ID match	https://arxiv.org/abs/0909.4509	
 0910.4305	0910.4305v5	Boggi; IVBoggi2014 (the run cites the work by this key; the record gives no title)	T3A-C5-A-BOGGI-EXPONENT-IDEALS, T3B-E10-C5-A-BOGGI-EXPONENT-IDEALS	no ID match	https://arxiv.org/abs/0910.4305	
 0912.2877	0912.2877v2	The orientation-preserving diffeomorphism group of \(S^2\) deforms to \(SO(3)\) smoothly	S6-IVE14	no ID match	https://arxiv.org/abs/0912.2877	
+1003.5222	1003.5222v3	The probability that a complete intersection is smooth	TT-IN16-BUCUR-KEDLAYA2012-JET-DENOMINATOR, TT-IN16-BUCUR-KEDLAYA2012-LEMMA-2.5	no ID match	https://arxiv.org/abs/1003.5222	
 1003.5639	1003.5639v1	A classification of Artin-Schreier defect extensions and a characterization of defectless fields	RES-FKT12, RES-FKT20, RES-FKT21, RES-FKT22, RES-FKT23, RES-FKT24, RES-KUP2	no ID match	https://arxiv.org/abs/1003.5639	
 1003.5677	1003.5677v1	Maps on ultrametric spaces, Hensel's Lemma, and differential equations over valued fields	RES-FKT31, RES-FKT32, RES-FKT33, RES-FKT34, RES-FKT35	no ID match	https://arxiv.org/abs/1003.5677	
 1003.5683	1003.5683v1	Additive Polynomials and Their Role in the Model Theory of Valued Fields	RES-FKT4, RES-KU1, RES-KU2, RES-KUB2	no ID match	https://arxiv.org/abs/1003.5683	
@@ -369,7 +370,7 @@ math/0108068	math/0108068v5	Keeler, Ample filters of invertible sheaves	TT-C7-SF
 math/0110324	math/0110324v1	Shpilrain and Yu, math/0110324v1	AIR-f047-change, AIR-f047-sydefect	no ID match	https://arxiv.org/abs/math/0110324	
 math/0205062	math/0205062v1	Monodromies of rational elliptic surfaces and extremal elliptic K3 surfaces	S6-IIIE08	no ID match	https://arxiv.org/abs/math/0205062	
 math/0205186	math/0205186v1	Stephen Doty and Anne Henke, arXiv:math/0205186v1	AIR-f208-expansion, AIR-f208-exponent, AIR-f208-socle, AIR-f208-truncation	no ID match	https://arxiv.org/abs/math/0205186	
-math/0206203	math/0206203v2	SGA 1, Expose XIII	TT-C7-SF-SGA1-KUNNETH-PROJECTIONS	no ID match	https://arxiv.org/abs/math/0206203	
+math/0206203	math/0206203, math/0206203v2	Revêtements étales et groupe fondamental (SGA 1)	T3B-IN16-SGA1-V-6.13-MARKED-FIBER, TT-C7-SF-SGA1-KUNNETH-PROJECTIONS	no ID match	https://arxiv.org/abs/math/0206203	
 math/0209375	math/0209375v1	Constructive characterization of the reduction numbers	RES-NVT1, RES-NVT10, RES-NVT11, RES-NVT12, RES-NVT13, RES-NVT2, RES-NVT3, RES-NVT4, RES-NVT5, RES-NVT6, RES-NVT7, RES-NVT8, RES-NVT9	no ID match	https://arxiv.org/abs/math/0209375	
 math/0303239	math/0303239, math/0303239v1	A Compact Homogeneous S-space	OA7-C6-2040-01, OA7-C6-2040-02, OA7-C6-2040-03, OA7-C6-2040-04	no ID match	https://arxiv.org/abs/math/0303239	
 math/0303327	math/0303327v1	Justin Mauger, On the cohomology of the Lie algebra arising from the lower central series of a p-group	T1-C6-SF-MAUGER-BIDEGREE	no ID match	https://arxiv.org/abs/math/0303327	
