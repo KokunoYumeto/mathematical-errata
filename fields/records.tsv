@@ -21352,6 +21352,7 @@ stacks-fr-w	15	FR-ST-FC934106B9DC2D	geometry	register	-	-
 -	0	GA3-C3-I64-AB	arithmetic	reading	-	-
 -	0	GA3-C3-II327-DECIDENT	arithmetic	reading	-	-
 -	0	GA3-C3-III383-AGM	arithmetic	reading	-	-
+-	0	M05-LM-140-4-POSITIVE-POWER	arithmetic	reading	-	-
 -	0	OA7-C6-2054-11	arithmetic	reading	-	-
 -	0	OA7-C6-2054-12	arithmetic	reading	-	-
 -	0	OA7-C6-2054-13	arithmetic	reading	-	-
@@ -21470,6 +21471,7 @@ stacks-fr-w	15	FR-ST-FC934106B9DC2D	geometry	register	-	-
 -	0	TT-C7-SF-MILNE-P-TORSION	arithmetic	reading	-	-
 -	0	TT-C7-SF-MILNE-POINCARE	arithmetic	reading	-	-
 -	0	TT-C7-SF-MOONEN-GROWTH-EXPONENT	arithmetic	reading	-	-
+-	0	TT-IN16-MILNE-HTS-V3-PRIMITIVE-SIGN	arithmetic	reading	-	-
 -	0	AIR-f047-derivativeand	arithmetic	editorial	-	-
 -	0	AIR-f047-separablesubject	arithmetic	editorial	-	-
 -	0	AIR-f047-splitletter	arithmetic	editorial	-	-
@@ -37727,6 +37729,7 @@ stacks-fr-s	189	FR-ST-FF9D7CDC002ED7	derived	register	-	-
 -	0	T1-C6-SF-VEB-SUBSET-TARGET	groups	editorial	-	-
 -	0	T3B-E10-sf-hochschild-serre-type-b-shuffle	groups	editorial	-	-
 -	0	T3B-E10-sf-milne-coconnected-locator	groups	editorial	-	-
+-	0	T3B-IN16-SGA1-V-6.13-MARKED-FIBER	groups	editorial	-	-
 -	0	RES-NZ1	log	statement	statement	RES-NZ1
 -	0	RES-NZ14	log	statement	statement	RES-NZ14
 -	0	RES-KOL1	log	statement	statement	RES-KOL1
@@ -47131,6 +47134,8 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	PDE10-S10_FZ232_PENGO_ENDPOINT_04	probability	reading	-	-
 -	0	PDE10-S10_GC235_CRAINIC_MESTRE_SQUARE_SCOPE_01	probability	reading	-	-
 -	0	PDE10-S10_GC235_FREMLIN_SELECTOR_COMPOSITION_01	probability	reading	-	-
+-	0	TT-IN16-BUCUR-KEDLAYA2012-JET-DENOMINATOR	probability	reading	-	-
+-	0	TT-IN16-BUCUR-KEDLAYA2012-LEMMA-2.5	probability	reading	-	-
 -	0	VP-SF-OA-GRAY-01	probability	reading	-	-
 -	0	VP-SF-OA-GRAY-02	probability	reading	-	-
 -	0	VP-SF-OA-GRAY-ERRATA-02	probability	reading	-	-
