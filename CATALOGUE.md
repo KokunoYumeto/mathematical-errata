@@ -2,7 +2,7 @@
 
 [Specialist field guide](README.md) · [Further passages](fields/further.md) · [Guide to the data](fields/README.md) · [Sources](SOURCES.md) · [Supplementary registers](registers/README.md) · [External comparisons](comparisons/README.md)
 
-The catalogue has 27,948 entries across 46 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
+The catalogue has 27,949 entries across 46 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
 
 Register 7 of the earlier Stacks series is missing. The [French translation register](registers/README.md) covers those chapters separately. It cannot establish that all the same observations were recorded.
 
@@ -28,7 +28,7 @@ The field questions below link to 138 catalogue entries. The next column counts 
 | [Modular forms and analytic number theory](fields/modular.md) | 2 | 7 | 0 |
 | [Operator theory and functional analysis](fields/operators.md) | 3 | 1,599 | 0 |
 | [Partial differential equations and microlocal analysis](fields/pde.md) | 2 | 1,155 | 0 |
-| [Probability and measure theory](fields/probability.md) | 2 | 1,076 | 0 |
+| [Probability and measure theory](fields/probability.md) | 2 | 1,077 | 0 |
 | [Real and complex analysis](fields/analysis.md) | 3 | 284 | 0 |
 | Seminar records across fields | 0 | 2,415 | 0 |
 | [Topology and geometry of manifolds](fields/topology.md) | 3 | 460 | 151 |
@@ -38,7 +38,7 @@ The field questions below link to 138 catalogue entries. The next column counts 
 
 Start with the edition and locator. Each entry gives the source wording or a summary, followed by any proposed correction and available evidence. A blank field means the report supplied no separate value. The original classification of a record is separate from the notice search and the question of mathematical consequence.
 
-- **Documented** (5,148)  
+- **Documented** (5,149)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
 - **Reported** (13,237)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
@@ -91,7 +91,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Gelʹfand seminar · Russian records and companion readings](works/gelfand/README.md) | 1,493 | 293 | 630 | 0 |
 | [Grothendieck and Dieudonné · Éléments de géométrie algébrique](works/ega/README.md) | 221 | 0 | 0 | 0 |
 | [Grothendieck and Dieudonné · Éléments de géométrie algébrique I and II, printed readings](works/ega-i/README.md) | 18 | 0 | 34 | 0 |
-| [Grothendieck archive series · source findings in the tomes (2026)](works/tomes/README.md) | 1,020 | 0 | 22 | 6 |
+| [Grothendieck archive series · source findings in the tomes (2026)](works/tomes/README.md) | 1,021 | 0 | 22 | 6 |
 | [Grothendieck · Pursuing Stacks, First Episode](works/pursuing/README.md) | 665 | 0 | 1,076 | 0 |
 | [Illusie · Complexe cotangent et déformations](works/illusie/README.md) | 1 | 0 | 0 | 0 |
 | [Individual articles and lecture notes](works/papers/README.md) | 95 | 0 | 6 | 0 |
