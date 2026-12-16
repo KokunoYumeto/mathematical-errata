@@ -68,6 +68,14 @@ Maxwell C. Siegel and the authors named in each reference. The Collatz workbench
 
 e9ba4255f50c99b1763c136d6307b27ee554146eccfa283e3bd711e5577a2b8c
 
+## src-81d74a001493a7
+
+Combinatorial geometry · records of a run on Grothendieck’s notes on three-nets, December 2026
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+81d74a001493a7121f470a280949fb2c4348b31fff830e3764e73297bc307095
+
 ## src-449491eff2efc7
 
 Complexe cotangent et déformations I · review of the printed original
@@ -360,13 +368,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-745a18dc6315b2
+## src-6d6a65fc16be5a
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-745a18dc6315b23b0326a940bb724a36b1b85f5da32b29beca4be2c736979043
+6d6a65fc16be5aa37c205451b5de384763bedbfeb5ac5d0c65749fdaff90a47e
 
 ## src-34af52516347a1
 

@@ -24,4 +24,4 @@ Lemma 10.2 and Corollary 10.3 fail when [F:F^p] > p: for F = F_p(a,b), A^p = a, 
 **Attribution**  
 Found by 12 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and other agents of the same runs checked it. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Section 10 and the proof of Theorem 12.4 and checked the example by hand. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-58 · [Original passage or record](https://arxiv.org/abs/1508.01836v3)
+[Source](../../SOURCES.md#src-6d6a65fc16be5a) · ERR-58 · [Original passage or record](https://arxiv.org/abs/1508.01836v3)

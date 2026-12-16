@@ -19,6 +19,11 @@ Each link gives the edition, passage and supporting argument or observation. The
 - The lifting claim of Proposition 27 fails over Z/p², although its rank inequality holds, with equality. The cofactor vectors of Proposition 20 form a basis over Q but not always over Z, and Theorem 1 needs a faithful action. Theorem 7 bounds the number of minimal generators by the group order, which fails for −1 acting on C[x,y]; Noether's bound concerns their degrees.  
   [S. Arasha, M. Cassell, M. Dolorfino, F. Gandini, G. Novak, D. Qin, S. Strom, Proposition 27](../works/papers/an-algorithm-for-invariants-of-elementary-abe-0f6f87f.md#art-48)
 
+### Loops: the hexagonal closure condition and power associativity
+
+- After the hexagonal closure condition (2.1), the paper states power associativity as x·y^(n+m) = (x·y^n)·y^m for all x and y. For arbitrary x this does not follow from (2.1): a commutative loop of order 8 satisfying (2.1) fails x·y² = (x·y)·y. The case x = e, ordinary power associativity, is the sense of Theorem 2.1.  
+  [Pl. Kannappan, Section 2](../works/papers/on-steiner-loops-and-power-associativity-b8256f3.md#art-kannappan-2007)
+
 ## Proof steps and calculations
 
 ### Stabilizers, flags and symmetric functions

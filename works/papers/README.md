@@ -56,6 +56,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Nonarchimedean integral geometry](nonarchimedean-integral-geometry-8a42a72.md) | P. Bürgisser, A. Kulkarni and A. Lerario | [1](nonarchimedean-integral-geometry-8a42a72.md) |
 | [Notes on Mitsui's Prime Number Theorem with Siegel zeros](notes-on-mitsui-s-prime-number-theorem-with-s-f0677c1.md) | W. Kai | [1](notes-on-mitsui-s-prime-number-theorem-with-s-f0677c1.md) |
 | [Notes on unique continuation properties for Partial Differential Equations – Introduction to the stability estimates for inverse problems](notes-on-unique-continuation-properties-for-p-06170b7.md) | Vessella, Sergio | [1](notes-on-unique-continuation-properties-for-p-06170b7.md) |
+| [On Steiner loops and power associativity](on-steiner-loops-and-power-associativity-b8256f3.md) | Pl. Kannappan | [1](on-steiner-loops-and-power-associativity-b8256f3.md) |
 | [On a relation between Deninger's foliated dynamical systems and Connes-Consani's adelic spaces](on-a-relation-between-deninger-s-foliated-dyn-c0afecb.md) | M. Morishita | [1](on-a-relation-between-deninger-s-foliated-dyn-c0afecb.md) |
 | [On existence questions for the functional equations $f^8+g^8+h^8=1$ and $f^6+g^6+h^6=1$](on-existence-questions-for-the-functional-equ-93fac2c.md) | Xiao-Min Li, Hong-Xun Yi, Risto Korhonen | [1](on-existence-questions-for-the-functional-equ-93fac2c.md) |
 | [On logarithmic derivatives](on-logarithmic-derivatives-0dbe750.md) | Shuen Yuan | [1](on-logarithmic-derivatives-0dbe750.md) |

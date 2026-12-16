@@ -27,4 +27,4 @@ The same point is part of ERR-58.
 **Attribution**  
 Found by 12 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and other agents of the same runs checked it. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Section 2 and the proof of Theorem 1.2 and checked the example by hand. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-56; ERR-58 · [Original passage or record](https://arxiv.org/abs/1506.00742v7)
+[Source](../../SOURCES.md#src-6d6a65fc16be5a) · ERR-56; ERR-58 · [Original passage or record](https://arxiv.org/abs/1506.00742v7)

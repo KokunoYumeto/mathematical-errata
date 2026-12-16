@@ -24,4 +24,4 @@ Zorn's Lemma is applied to pairs (E', phi) not required to induce the given incl
 **Attribution**  
 Found by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the resolution run. Anthropic Claude Opus 5.5 at effort max read the whole proof of Theorem 2 and checked the example and the repair. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-43
+[Source](../../SOURCES.md#src-6d6a65fc16be5a) · ERR-43

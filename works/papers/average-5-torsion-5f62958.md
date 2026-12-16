@@ -21,4 +21,4 @@ Pagano (3 Dec 2026) DeepMind preprint github.com/google-deepmind/superhuman/blob
 Section 6.6 allows a set of at least three auxiliary primes. The invoked theorem requires exactly 511. The count comes from twice the number of nonempty subsets of the eight roots of Sp₄, plus one.
 ~~~~
 
-[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-14 · [Original passage or record](https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/average_5_torsion.pdf)
+[Source](../../SOURCES.md#src-6d6a65fc16be5a) · ERR-14 · [Original passage or record](https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/average_5_torsion.pdf)

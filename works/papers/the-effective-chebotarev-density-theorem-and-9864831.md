@@ -21,4 +21,4 @@ Proc. Amer. Math. Soc. 136(10) (2008), 3419-3428; DOI 10.1090/S0002-9939-08-0933
 Weight-24 ell=144169 counterexample to denominator Lemma 2.1 + Sturm maximal-minor / cyclotomic repair.
 ~~~~
 
-[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-07 · [Original passage or record](https://doi.org/10.1090/S0002-9939-08-09333-7)
+[Source](../../SOURCES.md#src-6d6a65fc16be5a) · ERR-07 · [Original passage or record](https://doi.org/10.1090/S0002-9939-08-09333-7)

@@ -33,6 +33,6 @@ Keep the actual exceptional count in the proof. Require distinct pins in Corolla
 Let P(X) be the product of X−j for 1≤j≤8, and h=X⁴−18X³+111X²−270X+204. Then h²−P=64X²−576X+1296. Set q=hY+Z and p=PY²+1. The polynomial q²−p has total degree six, yet p loses its Y-degree at eight distinct rational inputs. In the introductory Corollary 5, h(X)=X and g(X,Y)=XY with A={0} give an image of size one for arbitrarily large B.
 ~~~~
 
-[Source](../../SOURCES.md#src-745a18dc6315b2) · ERR-03 · [Original passage or record](https://arxiv.org/abs/2009.13258v2)
+[Source](../../SOURCES.md#src-6d6a65fc16be5a) · ERR-03 · [Original passage or record](https://arxiv.org/abs/2009.13258v2)
 
 [Source of the argument](../../SOURCES.md#src-9f7e66adc435a4) · lines 358–402

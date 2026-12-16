@@ -449,6 +449,12 @@
     "title": "Stacks Project · correction proposals 8",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl"
   },
+  "src-6d6a65fc16be5a": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "6d6a65fc16be5aa37c205451b5de384763bedbfeb5ac5d0c65749fdaff90a47e",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
+  },
   "src-6d8a6939ee91d6": {
     "attribution": "Alexander Grothendieck, with Michel Raynaud and Dock Sang Rim. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
     "sha256": "6d8a6939ee91d69f3e78631740a4d0e4ddf3a5f308a26a4e0810c074a809f7c2",
@@ -478,12 +484,6 @@
     "sha256": "732b029137e6a921fa23af21a81a0bcd99e42e040e700fcad41aa1ad76132686",
     "title": "Stacks Project · correction proposals 25",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r25/source-map.jsonl"
-  },
-  "src-745a18dc6315b2": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "745a18dc6315b23b0326a940bb724a36b1b85f5da32b29beca4be2c736979043",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
   },
   "src-75270bded9626b": {
     "attribution": "AI-translated edition and AI-produced editorial annotations. The original authors retain credit for the works. Consult the linked edition for contributors, source versions and terms.",
@@ -567,6 +567,12 @@
     "attribution": "Pierre Berthelot, Alexander Grothendieck, Luc Illusie and collaborators. AI-produced comparison. Earlier proposals may have been rejected on inspection of the original pages.",
     "sha256": "8131878cc0ed12b0ec6bf759be0ab6ceda877d0696824b7cba058b87c212fd71",
     "title": "SGA 6 · Théorie des intersections et théorème de Riemann–Roch · edition decisions",
+    "url": ""
+  },
+  "src-81d74a001493a7": {
+    "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode).",
+    "sha256": "81d74a001493a7121f470a280949fb2c4348b31fff830e3764e73297bc307095",
+    "title": "Combinatorial geometry · records of a run on Grothendieck’s notes on three-nets, December 2026",
     "url": ""
   },
   "src-826082cecc2819": {
