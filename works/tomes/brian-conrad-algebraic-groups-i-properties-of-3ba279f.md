@@ -36,13 +36,13 @@ The punctured cone is \(H_0^\times=\{q=0\}\setminus\{0\}\). Over an algebraicall
 **Scope**
 
 ~~~~text
-What still holds: The even-rank connectedness statement survives; the later odd-rank \(q=1\) orbit based at \(e_0\) on p. 8 is unchanged.
+What still holds: The even-rank connectedness statement survives; the later odd-rank \(q=1\) orbit based at \(e_0\) on p. 8 is unchanged. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: the proof of Proposition C.3.1 (pp. 318–319) takes the orbit through e_1 + e_2, a point of {q = 1}. Read on the page images (16 December 2026), the handout’s step is an error in its proof; the conclusion holds.
 ~~~~
 
 **Attribution**
 
 ~~~~text
-Stabilizer and inverse maps over arbitrary commutative rings; transitivity/connectedness over algebraically closed fields, even \(n\ge4\). Numerical and scheme-smoothness dependencies are stated. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Stabilizer and inverse maps over arbitrary commutative rings; transitivity/connectedness over algebraically closed fields, even \(n\ge4\). Numerical and scheme-smoothness dependencies are stated. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
 ~~~~
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-ISOTROPIC-ORBIT
@@ -77,11 +77,11 @@ For bivector coordinates \((a,b,c,d,e,f)\), the primitive form \(Q=af-be+cd\) ha
 **Scope**
 
 ~~~~text
-What still holds: The local orthogonal representations, ordinary rank-five form, and \(\mu_2\) kernel calculations survive. The source’s global quotient-isomorphism conclusions continue to use explicitly named representability, smoothness and fiber-to-global dependencies.
+What still holds: The local orthogonal representations, ordinary rank-five form, and \(\mu_2\) kernel calculations survive. The source’s global quotient-isomorphism conclusions continue to use explicitly named representability, smoothness and fiber-to-global dependencies. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: Example C.6.5 (p. 363) takes q(ω) = ½(ω ∧ ω), over bases that are Z_(2)-flat at the points of residue characteristic 2.
 ~~~~
 
 **Attribution**  
-Integral naturality/polarization, explicit rank-six and rank-five coordinate maps, characteristic-two value control, and both exterior-action kernels over all commutative rings. No new proof of all the global group-scheme quotient criteria is claimed. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Integral naturality/polarization, explicit rank-six and rank-five coordinate maps, characteristic-two value control, and both exterior-action kernels over all commutative rings. No new proof of all the global group-scheme quotient criteria is claimed. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-EXTERIOR-SQUARE
 
@@ -113,10 +113,10 @@ For \(K=\mathbf F_2(t)\) and \(q_t=tx^2\), fixed-value-line isometries from \(x^
 ~~~~
 
 **Scope**  
-What still holds: The all-rank fppf normal form, the even-rank étale form, and the odd-rank form retaining a unit agree with the source proof. The line-varying interpretation is qualified explicitly rather than refuted.
+What still holds: The all-rank fppf normal form, the even-rank étale form, and the odd-rank form retaining a unit agree with the source proof. The line-varying interpretation is qualified explicitly rather than refuted. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: Lemma C.2.1 (p. 309) gives the étale form when n is even or 2 is a unit. Read on the page images (16 December 2026), the handout’s clause is a slip: as printed it is false, since t·x² over F\_2(t) needs a square root of t, which no étale extension supplies.
 
 **Attribution**  
-Fixed-line counterexample, line-varying parameter schemes and inverse maps, hyperbolic splitting, and typed even-Clifford rescaling were checked. The supplied French Deligne XII §§1.1–1.5 was read; no new inspection of an original SGA scan is claimed. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Fixed-line counterexample, line-varying parameter schemes and inverse maps, hyperbolic splitting, and typed even-Clifford rescaling were checked. The supplied French Deligne XII §§1.1–1.5 was read; no new inspection of an original SGA scan is claimed. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-NORMAL-FORM
 
@@ -148,10 +148,10 @@ The exterior derivation characterized by \(\iota_\lambda(w)=\lambda(w)\) is \(\i
 ~~~~
 
 **Scope**  
-What still holds: The split Clifford action and its even parity-block center calculation survive with the corrected contraction. Global local-form/descent dependencies remain explicit.
+What still holds: The split Clifford action and its even parity-block center calculation survive with the corrected contraction. Global local-form/descent dependencies remain explicit. Read on the page images (16 December 2026), this is a misprint.
 
 **Attribution**  
-All commutative rings; the full local algebra-generation argument is written, including characteristic two. No separate proof of every global Clifford-center assertion is claimed. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+All commutative rings; the full local algebra-generation argument is written, including characteristic two. No separate proof of every global Clifford-center assertion is claimed. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-CONTRACTION
 
@@ -183,10 +183,10 @@ The conormal sequence is \(I/I^2\to\Omega_{G/S}|_{G{}^{\prime}}\to\Omega_{G{}^{\
 ~~~~
 
 **Scope**  
-What still holds: Lemma 2.1’s conclusion survives under its stated hypotheses, with the ambient cotangent space repaired.
+What still holds: Lemma 2.1’s conclusion survives under its stated hypotheses, with the ambient cotangent space repaired. Read on the page images (16 December 2026), this is a misprint.
 
 **Attribution**  
-Conormal map, elementary counterexample, and the exact location of the smoothness criterion checked; no new general proof of the referenced Jacobian theorem. Retained dependencies: BLR §2.2 Proposition 7 or the corresponding Jacobian smoothness criterion, and the source’s tangent-dimension hypotheses. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Conormal map, elementary counterexample, and the exact location of the smoothness criterion checked; no new general proof of the referenced Jacobian theorem. Retained dependencies: BLR §2.2 Proposition 7 or the corresponding Jacobian smoothness criterion, and the source’s tangent-dimension hypotheses. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-AMBIENT-DIFFERENTIALS
 
@@ -218,12 +218,12 @@ The permutation \(z_{2i-1}\mapsto x_i\), \(z_{2i}\mapsto y_i\), with its inverse
 ~~~~
 
 **Scope**  
-What still holds: The dimension and smoothness calculation survives. The inherited report’s phrase “stated count” is clarified: plus counts equations, minus counts free tangent parameters. This creates no additional source-error finding.
+What still holds: The dimension and smoothness calculation survives. The inherited report’s phrase “stated count” is clarified: plus counts equations, minus counts free tangent parameters. This creates no additional source-error finding. Read on the page images (16 December 2026), this is a misprint.
 
 **Attribution**
 
 ~~~~text
-Polynomial-coordinate maps and split free-module calculation over Z and every base ring; exact small \(m=1,\ldots,4\) ranks corroborate the general proof. Retained dependencies: The corrected ambient smoothness criterion from the preceding source finding. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Polynomial-coordinate maps and split free-module calculation over Z and every base ring; exact small \(m=1,\ldots,4\) ranks corroborate the general proof. Retained dependencies: The corrected ambient smoothness criterion from the preceding source finding. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017).
 ~~~~
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-COORDINATE-INDEX
@@ -256,10 +256,10 @@ The polar matrix of \(x_0^2+\sum x_i y_i\) is \(\operatorname{diag}(2,H,\ldots,H
 ~~~~
 
 **Scope**  
-What still holds: The subsequent characteristic-two branch and the odd orthogonal-to-symplectic construction survive.
+What still holds: The subsequent characteristic-two branch and the odd orthogonal-to-symplectic construction survive. Read on the page images (16 December 2026), this is a misprint.
 
 **Attribution**  
-Polar matrices and the exact quotient identification over characteristic-two rings; the source’s opposite branch is not rewritten. Retained dependencies: The preceding odd-rank smoothness argument and subsequent quotient construction, at their recorded scopes. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Polar matrices and the exact quotient identification over characteristic-two rings; the source’s opposite branch is not rewritten. Retained dependencies: The preceding odd-rank smoothness argument and subsequent quotient construction, at their recorded scopes. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-CHARACTERISTIC2
 
@@ -291,12 +291,12 @@ For \(T=\left(\begin{smallmatrix}\zeta&\alpha&\beta\\0&A&B\\0&C&D\end{smallmatri
 ~~~~
 
 **Scope**  
-What still holds: The scheme-theoretic finite flat orthogonal-to-symplectic map survives; its stated all-base scope does not imply surjectivity on arbitrary field-valued points.
+What still holds: The scheme-theoretic finite flat orthogonal-to-symplectic map survives; its stated all-base scope does not imply surjectivity on arbitrary field-valued points. Read on the page images (16 December 2026), this is a misprint of notation: B\_q stands for the dot product, and y for x′.
 
 **Attribution**
 
 ~~~~text
-All commutative \(\mathbf F_2\)-algebras in split coordinates; exact coordinate embeddings, coefficient equations and field-point obstruction. The general integral Pfaffian determinant identity is proved in the draft. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+All commutative \(\mathbf F_2\)-algebras in split coordinates; exact coordinate embeddings, coefficient equations and field-point obstruction. The general integral Pfaffian determinant identity is proved in the draft. Check events recorded: targeted proof check. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017).
 ~~~~
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-QUADRATIC-EXPANSION
@@ -335,7 +335,7 @@ What still holds: The even-rank scalar-center conclusion for \(n\ge4\) survives 
 ~~~~
 
 **Attribution**  
-Universal Laurent parameters and all commutative coefficient rings; full specified maps, inverse involutions, Clifford parity action and centralizer equations. Retained dependencies: The split Clifford representation proved earlier; ordinary local-form conjugation and faithful-flat descent for general forms. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Universal Laurent parameters and all commutative coefficient rings; full specified maps, inverse involutions, Clifford parity action and centralizer equations. Retained dependencies: The split Clifford representation proved earlier; ordinary local-form conjugation and faithful-flat descent for general forms. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-PAIR-SWAP
 
@@ -367,10 +367,10 @@ The exact maps are \(\alpha(t)=\operatorname{diag}(1,t,\ldots,t)\), \(\beta(t)=t
 ~~~~
 
 **Scope**  
-What still holds: The source’s odd-center conclusion survives with this added equation and its specified group maps.
+What still holds: The source’s odd-center conclusion survives with this added equation and its specified group maps. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has the missing equation: the proof of Proposition C.3.8 (p. 324) places the center in the μ\_2 embedded by ζ ↦ (1, ζ, …, ζ) and uses an automorphism coming from SO(x\_0² + x\_1x\_2) to force ζ = 1. Read on the page images (16 December 2026), the handout’s step is an error in its proof; the conclusion holds.
 
 **Attribution**  
-Integral polynomial and Laurent identities; characteristic-two dual-number control; full split all-ring center proof and exact local conjugation transport. Retained dependencies: Normal-form availability and equality descent for general forms; no accidental-isomorphism proof is needed for the rank-three calculation. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Integral polynomial and Laurent identities; characteristic-two dual-number control; full split all-ring center proof and exact local conjugation transport. Retained dependencies: Normal-form availability and equality descent for general forms; no accidental-isomorphism proof is needed for the rank-three calculation. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-ODD-CENTER
 
@@ -402,12 +402,12 @@ For \(K=\{\left(\begin{smallmatrix}\zeta&r\\0&I\end{smallmatrix}\right):\zeta^2=
 ~~~~
 
 **Scope**  
-What still holds: The split scheme-theoretic kernel description and the odd orthogonal isogeny remain. The source \[CP,A.3\] reference is unchanged; root separately verified Conrad’s appendix in that primary paper.
+What still holds: The split scheme-theoretic kernel description and the odd orthogonal isogeny remain. The source \[CP,A.3\] reference is unchanged; root separately verified Conrad’s appendix in that primary paper. Read on the page images (16 December 2026), this is a misprint of notation: the order of the factors of the semidirect product.
 
 **Attribution**
 
 ~~~~text
-All commutative characteristic-two rings for the split formula; square-zero nilpotent control; exact comparison with the scalar \(\mu_2\). No assertion excluding every possible abstract decomposition is made. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+All commutative characteristic-two rings for the split formula; square-zero nilpotent control; exact comparison with the scalar \(\mu_2\). No assertion excluding every possible abstract decomposition is made. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017).
 ~~~~
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-KERNEL-ORDER
@@ -442,11 +442,11 @@ Under the explicit scheme parametrization \((u,\epsilon)\mapsto D(u)J^\epsilon\)
 **Scope**
 
 ~~~~text
-What still holds: The explicit rank-two torus description of \(\mathrm{SO}(q)\), its source-defined Dickson kernel, and the subsequent \(n\ge3\) discussion survive.
+What still holds: The explicit rank-two torus description of \(\mathrm{SO}(q)\), its source-defined Dickson kernel, and the subsequent \(n\ge3\) discussion survive. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, does not repeat it: Section C.3 (p. 323) determines the center only for n ≥ 3 and leaves the case n ≤ 2 to direct analysis. Read on the page images (16 December 2026), the handout’s sentence is a slip.
 ~~~~
 
 **Attribution**  
-Functorial split group law and center over every commutative ring; explicit rational noncommuting points; the precise map between the product scheme and the semidirect group is recorded. Retained dependencies: Normal-form descent for general forms; no claim that product schemes lack group structures or that unrelated abstract identifications are impossible. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Functorial split group law and center over every commutative ring; explicit rational noncommuting points; the precise map between the product scheme and the semidirect group is recorded. Retained dependencies: Normal-form descent for general forms; no claim that product schemes lack group structures or that unrelated abstract identifications are impossible. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-RANK2-COMMUTATIVITY
 
@@ -480,11 +480,11 @@ The six invertible two-by-two matrices over \(\mathbf F_2\) act faithfully on th
 **Scope**
 
 ~~~~text
-What still holds: The neighboring \(\mathfrak S_4\) and \(\mathfrak S_5\) examples retain the separate C4 exact-action proofs and their historical scopes. The current targeted recheck does not claim to re-prove those two neighboring identifications.
+What still holds: The neighboring \(\mathfrak S_4\) and \(\mathfrak S_5\) examples retain the separate C4 exact-action proofs and their historical scopes. The current targeted recheck does not claim to re-prove those two neighboring identifications. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: the list of Section C.6 (p. 356) begins with S_3 ≃ SL_2(F_2). Read on the page images (16 December 2026), the handout’s entry is a slip.
 ~~~~
 
 **Attribution**  
-Exhaustive exact enumeration of all six matrices and their projective-line action; explicit maps and inverse, with subgroup inclusion. No whole-handout proof verdict or human expert review is recorded. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Exhaustive exact enumeration of all six matrices and their projective-line action; explicit maps and inverse, with subgroup inclusion. No whole-handout proof verdict or human expert review is recorded. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-FINITE-GROUP
 
@@ -518,10 +518,10 @@ For \(q=xy\), the preservation equations are \(ac=bd=0\), \(ad+bc=1\). Inverse c
 **Scope**
 
 ~~~~text
-What still holds: The theorem’s smoothness, connectedness and quotient assertions are unchanged. The later \(n\ge3\) proposition already excludes rank two.
+What still holds: The theorem’s smoothness, connectedness and quotient assertions are unchanged. The later \(n\ge3\) proposition already excludes rank two. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: Theorem C.2.11 (p. 318) gives the central μ_2 for even n > 2, and Section C.3 (p. 323) leaves the case n ≤ 2 to direct analysis. Read on the page images (16 December 2026), the missing exception is a slip.
 ~~~~
 
 **Attribution**  
-Arbitrary commutative rings for the split maps, Clifford action and center; ordinary rank-two forms by the specified local transport and descent. Retained dependencies: Étale normal form in rank two and descent of equality of the commutator with the constant unit morphism. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+Arbitrary commutative rings for the split maps, Clifford action and center; ordinary rank-two forms by the specified local transport and descent. Retained dependencies: Étale normal form in rank two and descent of equality of the commutator with the constant unit morphism. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-RANK2-CENTER

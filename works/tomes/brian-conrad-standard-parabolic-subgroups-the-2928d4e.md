@@ -34,10 +34,10 @@ For \(Q(z)=\sum a_i z_i^2+\sum_{i<j}b_{ij}z_iz_j\) in characteristic \(2\), pola
 ~~~~
 
 **Scope**  
-What still holds: The definition using quadratic restriction remains valid; the polar equivalence requires the indicated additional scope.
+What still holds: The definition using quadratic restriction remains valid; the polar equivalence requires the indicated additional scope. Read on the page images (16 December 2026), the parenthetical is false in characteristic 2 in every dimension: there B\_q is alternating, so for q = x\_1x\_2 + x\_3x\_4 the line through e\_1 + e\_2 is isotropic for B\_q although q(e\_1 + e\_2) = 1. The definition itself, by q\|\_W = 0, is right.
 
 **Attribution**  
-Complete displayed local proof and exact maps, with bounded symbolic and negative controls. No human expert review recorded. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Complete displayed local proof and exact maps, with bounded symbolic and negative controls. No human expert review recorded. Check events recorded: targeted proof check. The record names one model reader of the run. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (19 pp., the file the run read).
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-STDPAR-POLARIZATION
 
