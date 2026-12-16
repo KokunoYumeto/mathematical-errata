@@ -21,4 +21,4 @@ GNT (2018) MPCPS 164(3), 551-572, DOI 10.1017/S0305004117000500, arXiv:1608.0136
 The review flags the theorem. Its exact scope needs to be reconstructed before proposing an amendment.
 ~~~~
 
-[Source](../../SOURCES.md#src-6d6a65fc16be5a) · ERR-11 · [Original passage or record](https://arxiv.org/abs/1608.01361v1)
+[Source](../../SOURCES.md#src-deb606380eba97) · ERR-11 · [Original passage or record](https://arxiv.org/abs/1608.01361v1)

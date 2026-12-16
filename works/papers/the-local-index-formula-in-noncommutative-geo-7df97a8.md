@@ -21,4 +21,4 @@ Connes-Moscovici (1995) Geom. Funct. Anal. 5(2), 174-243, DOI 10.1007/BF01895667
 The comparison flags both displayed formulas. The list alone does not establish a replacement for either formula.
 ~~~~
 
-[Source](../../SOURCES.md#src-6d6a65fc16be5a) · ERR-14 · [Original passage or record](https://doi.org/10.1007/BF01895667)
+[Source](../../SOURCES.md#src-deb606380eba97) · ERR-14 · [Original passage or record](https://doi.org/10.1007/BF01895667)

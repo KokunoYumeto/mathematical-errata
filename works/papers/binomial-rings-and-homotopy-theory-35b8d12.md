@@ -24,4 +24,4 @@ Prop 3.6 (cRing -> cAb preserves geometric realizations) and the Delta^op part o
 **Attribution**  
 Found on 6 and 7 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and the counterexample was checked by two other agents of the same run. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Section 3, the proof of Proposition 4.2 and the proof of Theorem 5.4 in the arXiv version and in the author’s PDF, and checked the weight-two computation by hand; the Crelle version could not be opened for comparison. No human expert has checked any of this.
 
-[Source](../../SOURCES.md#src-6d6a65fc16be5a) · ERR-52 · [Original passage or record](https://arxiv.org/abs/2211.02349v2)
+[Source](../../SOURCES.md#src-deb606380eba97) · ERR-52 · [Original passage or record](https://arxiv.org/abs/2211.02349v2)

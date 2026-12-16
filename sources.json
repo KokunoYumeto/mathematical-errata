@@ -173,6 +173,12 @@
     "title": "Stacks Project · correction proposals 20",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r20/source-map.jsonl"
   },
+  "src-2bffba3e248dc7": {
+    "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode).",
+    "sha256": "2bffba3e248dc7fd635087aa6216a5aa49c6cab9b32d1a6ba405f06aaf02eee6",
+    "title": "Grothendieck-Teichmüller group · records of a run on its arithmetic quotient, December 2026",
+    "url": ""
+  },
   "src-2c37cf2793840e": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "2c37cf2793840e224303bed8defc11c7d86407b153278f4924ac558f239e8a10",
@@ -213,6 +219,12 @@
     "attribution": "Alexander Grothendieck, with Jean Dieudonné. The historical corrections predate this index.",
     "sha256": "33a91f0d0dff2f7a132fdb93c4064c9638ec367176aa5adcdc7c386d558de5af",
     "title": "Éléments de géométrie algébrique · French errata lists, indexed in the Portuguese edition",
+    "url": ""
+  },
+  "src-347158880ff7a9": {
+    "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode).",
+    "sha256": "347158880ff7a9d5c839764dcfc0bd753959a59928c2e6d0755e073a346d5e88",
+    "title": "Anderson and Ihara’s question · records of a run on its CM elliptic analogue, December 2026",
     "url": ""
   },
   "src-34af52516347a1": {
@@ -448,12 +460,6 @@
     "sha256": "6cf46a64569961d983805ad20672f66bc2245a71e46cc05e1908fbf5a25c65d6",
     "title": "Stacks Project · correction proposals 8",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl"
-  },
-  "src-6d6a65fc16be5a": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "6d6a65fc16be5aa37c205451b5de384763bedbfeb5ac5d0c65749fdaff90a47e",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
   },
   "src-6d8a6939ee91d6": {
     "attribution": "Alexander Grothendieck, with Michel Raynaud and Dock Sang Rim. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
@@ -957,6 +963,12 @@
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the PDE series run 10. Each entry states its check level.",
     "sha256": "db814d0daa6edcb0430e1785afff18fbd602b6d734bbf1d535bfe85a6d881722",
     "title": "Linear PDE and microlocal analysis · the PDE series run 10, checkpoint 14 of 13 December 2026 · SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
+  "src-deb606380eba97": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "deb606380eba971a42f5977f3046b1f7c0782a042472f6c95e27303748bf90a0",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
     "url": ""
   },
   "src-df54477bde55ca": {

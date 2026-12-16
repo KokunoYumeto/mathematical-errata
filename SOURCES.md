@@ -12,6 +12,14 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode). Unverified leads are marked individually.
 
 839946b7810ace1496395742b264bfa005db110b8903a9718654910c4a7c8295
 
+## src-347158880ff7a9
+
+Anderson and Ihara’s question · records of a run on its CM elliptic analogue, December 2026
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+347158880ff7a9d5c839764dcfc0bd753959a59928c2e6d0755e073a346d5e88
+
 ## src-f64fa0fb6a5390
 
 Arithmetic BF theory and the Cassels–Tate pairing · mathematical argument
@@ -290,6 +298,14 @@ Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). Each entry st
 
 d82047445c3827ed2c334c5813624ee32be17195f1afa8a8f6cc8992458895f6
 
+## src-2bffba3e248dc7
+
+Grothendieck-Teichmüller group · records of a run on its arithmetic quotient, December 2026
+
+OpenAI GPT-6 Astra (ChatGPT Pro mode).
+
+2bffba3e248dc7fd635087aa6216a5aa49c6cab9b32d1a6ba405f06aaf02eee6
+
 ## src-419dcc496216b2
 
 Géométrie algébrique et géométrie analytique · review of the printed original
@@ -368,13 +384,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-6d6a65fc16be5a
+## src-deb606380eba97
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-6d6a65fc16be5aa37c205451b5de384763bedbfeb5ac5d0c65749fdaff90a47e
+deb606380eba971a42f5977f3046b1f7c0782a042472f6c95e27303748bf90a0
 
 ## src-34af52516347a1
 

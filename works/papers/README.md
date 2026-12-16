@@ -38,6 +38,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Fürnsinn and Pannier · 2510.00892v3](furnsinn-and-pannier-2510-00892v3-f237fcc.md) | Fürnsinn and Pannier | [2](furnsinn-and-pannier-2510-00892v3-f237fcc.md) |
 | [Generalized Fermat equations · Freitas, Naskręcki and Stoll](generalized-fermat-equations-freitas-naskreck-6c9b89d.md) | N. Freitas, M. Stoll (and B. Naskrecki) | [1](generalized-fermat-equations-freitas-naskreck-6c9b89d.md) |
 | [Gross-Zagier Type CM Value Formulas on $X\_{0}^{\*}(p)$](gross-zagier-type-cm-value-formulas-on-x-0-p-bca9f8c.md) | D. Ye | [1](gross-zagier-type-cm-value-formulas-on-x-0-p-bca9f8c.md) |
+| [Harmonic and equianharmonic equations in the Grothendieck-Teichmüller group, II](harmonic-and-equianharmonic-equations-in-the-d83e1aa.md) | H. Nakamura, H. Tsunogai | [1](harmonic-and-equianharmonic-equations-in-the-d83e1aa.md) |
 | [Hensel-lifting black-box algorithms and fast trace computation for elliptic-curve endomorphisms](hensel-lifting-black-box-algorithms-and-fast-d2c2573.md) | L. Panny, D. Robert, A. Sferlazza | [1](hensel-lifting-black-box-algorithms-and-fast-d2c2573.md) |
 | [Hexagon 2611.01016](hexagon-2611-01016-0a6ae78.md) | M. Hua | [1](hexagon-2611-01016-0a6ae78.md) |
 | [Homotopy limits of complexes](homotopy-limits-of-complexes-0638408.md) | Leovigildo Alonso Tarrío, Raúl Alvite Pazó and Ana Jeremías López | [1](homotopy-limits-of-complexes-0638408.md) |
@@ -66,6 +67,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [On the Matlis Reflexive Modules](on-the-matlis-reflexive-modules-a2e8fc9.md) | Behruz Sadeqi | [4](on-the-matlis-reflexive-modules-a2e8fc9.md) |
 | [On the algebraicity of generalized power series](on-the-algebraicity-of-generalized-power-seri-f69e816.md) | K. S. Kedlaya | [1](on-the-algebraicity-of-generalized-power-seri-f69e816.md) |
 | [On the divisibility of odd perfect numbers, quasiperfect numbers and amicable numbers by a high power of a prime](on-the-divisibility-of-odd-perfect-numbers-qu-979f625.md) | T. Yamada | [1](on-the-divisibility-of-odd-perfect-numbers-qu-979f625.md) |
+| [On the kernels of the pro-p outer Galois representations associated to once-punctured CM elliptic curves](on-the-kernels-of-the-pro-p-outer-galois-repr-12c1dc0.md) | S. Ishii | [2](on-the-kernels-of-the-pro-p-outer-galois-repr-12c1dc0.md) |
 | [Operator-Valued Kirchberg Theory](operator-valued-kirchberg-theory-31ee01c.md) | J. Liang, S. Rezvani | [1](operator-valued-kirchberg-theory-31ee01c.md) |
 | [Orientability of metric manifolds and metric spaces with curvature bounds](orientability-of-metric-manifolds-and-metric-13abe62.md) | Nicola Cavallucci, Denis Marti, Andrea Mondino and Raquel Perales | [1](orientability-of-metric-manifolds-and-metric-13abe62.md) |
 | [Orthogonality spaces associated with posets](orthogonality-spaces-associated-with-posets-0d574aa.md) | Gejza Jenča | [1](orthogonality-spaces-associated-with-posets-0d574aa.md) |

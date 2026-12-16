@@ -24,6 +24,19 @@ Each link gives the edition, passage and supporting argument or observation. The
 - Theorem 3.4 gives a fully faithful functor, but in dimension two and more it is not essentially surjective onto all lifts of the Hodge filtration: a lift must be isotropic for some polarization. For elliptic curves, the case the paper uses, the equivalence holds.  
   [L. Panny, D. Robert, A. Sferlazza, Theorem 3.4](../works/papers/hensel-lifting-black-box-algorithms-and-fast-d2c2573.md#art-51)
 
+### The Grothendieck-Teichmüller group: the multiplication formula of the hyperadelic gamma function
+
+- The n-multiplication formula (Γ_n) is printed with exponent nρ_n(σ); the paper’s own (B2), (BA), (BΓ) and the definition of ρ_n give −nρ_n(σ), by a comparison modulo (x − 1)². Lemma 2.4, the only use, holds with either sign.  
+  [H. Nakamura, H. Tsunogai, §2.3](../works/papers/harmonic-and-equianharmonic-equations-in-the-d83e1aa.md#art-nakamura-tsunogai-2006)
+
+### Pro-p outer Galois representations of once-punctured CM elliptic curves
+
+- Version 3 states Proposition 2.11 as an equivalence with Conjecture 2.3, but proves only the implication from the conjecture; the converse would include the freeness that the paper leaves open. Version 4 states only the implication.  
+  [S. Ishii, Proposition 2.11](../works/papers/on-the-kernels-of-the-pro-p-outer-galois-repr-12c1dc0.md#art-ishii-2312-04196-1)
+
+- In the proof of Theorem A.1 (Appendix A of version 3) the real p-units modulo p-th powers have dimension p − 1, not p, so a trivial component of the kernel is not excluded. Version 4 no longer contains Appendix A.  
+  [S. Ishii, Theorem A.1](../works/papers/on-the-kernels-of-the-pro-p-outer-galois-repr-12c1dc0.md#art-ishii-2312-04196-2)
+
 ## Proof steps and calculations
 
 ### Trace formulas

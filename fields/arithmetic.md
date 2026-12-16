@@ -125,7 +125,7 @@ The [published Appendix A](https://doi.org/10.1007/s00209-026-04105-5) has diffe
 
 ## Further passages
 
-[More on these topics](more-arithmetic.md) · Trace formulas, Modularity, Galois representations and local solubility, Class field theory and special values, Further passages used in the resolution proof, Abelian varieties: de Rham cycles and lifts, Generalized matrix algebras and signs of anti-involutions.
+[More on these topics](more-arithmetic.md) · Trace formulas, Modularity, Galois representations and local solubility, Class field theory and special values, Further passages used in the resolution proof, Abelian varieties: de Rham cycles and lifts, Generalized matrix algebras and signs of anti-involutions, The Grothendieck-Teichmüller group: the multiplication formula of the hyperadelic gamma function, Pro-p outer Galois representations of once-punctured CM elliptic curves.
 
 ---
 
