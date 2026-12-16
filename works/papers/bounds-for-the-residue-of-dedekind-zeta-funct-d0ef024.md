@@ -24,4 +24,4 @@ Verified 4 concrete errors + 7,042-interval rational certificate on brand-new Oc
 **Scope**  
 Of the four points listed, the first is a false alarm: the record says that Lemma 1 prints the constant term of the coefficient (gamma\_K in the paper, eta in the record) with a minus sign, but version 1 prints +10.1799 (TeX line 656, PDF p. 6), the sign the record gives for the 2016 source. The points about the proofs of Lemma 2 (p. 6) and Lemma 3 (p. 7) were confirmed against the TeX of version 1; both lemmas hold as stated, with the repairs the record gives. The fourth point (p. 14) was not rechecked. Checked 15 December 2026 by Anthropic Claude Opus 5.5 at effort max.
 
-[Source](../../SOURCES.md#src-70ab2fa84393ce) · ERR-10 · [Original passage or record](https://arxiv.org/abs/2610.14257v1)
+[Source](../../SOURCES.md#src-2526901a73c6d1) · ERR-10 · [Original passage or record](https://arxiv.org/abs/2610.14257v1)

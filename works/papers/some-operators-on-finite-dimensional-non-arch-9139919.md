@@ -24,4 +24,4 @@ Theorem 2.2 is false for t < 1: (iii) does not imply (ii) (u = (1,0,0), v = (1,p
 **Attribution**  
 Found by OpenAI GPT-6 Astra (ChatGPT Pro mode), and checked on 12 December 2026 by OpenAI GPT-6.2 Astra (Codex, reasoning effort ultra). On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Sections 1 and 2, and the places in Sections 4 and 5 that use Theorems 2.2 and 2.5, in the published version, and checked both examples by hand. No human expert has checked them.
 
-[Source](../../SOURCES.md#src-70ab2fa84393ce) · ERR-54 · [Original passage or record](https://doi.org/10.17398/2605-5686.39.2.255)
+[Source](../../SOURCES.md#src-2526901a73c6d1) · ERR-54 · [Original passage or record](https://doi.org/10.17398/2605-5686.39.2.255)

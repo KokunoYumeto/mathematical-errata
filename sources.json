@@ -161,6 +161,12 @@
     "title": "Stacks Project · correction proposals 44",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r44/source-map.jsonl"
   },
+  "src-2526901a73c6d1": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "2526901a73c6d1f04b2e166e4fc86a1c5d2144077d486aa0c375683a4a3b99a4",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
+  },
   "src-26311cbfbdecaf": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "26311cbfbdecafe00910a64312e6cd5f88f771e8f329f2c97d105bbb2fd1f4a2",
@@ -478,12 +484,6 @@
     "sha256": "6f3551f77f369b356ded348022b7b675135e9111f8f23f88577b8cb864665d29",
     "title": "Stacks Project · correction proposals 42",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl"
-  },
-  "src-70ab2fa84393ce": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "70ab2fa84393ce10744c4ccdf49c23b7efc236806502e4d6550ae3c328e4bab0",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
   },
   "src-7130ce5c55ac84": {
     "attribution": "Kyle Siegrist, Random, and QuantEcon contributors. AI-produced adaptations and corrections.",

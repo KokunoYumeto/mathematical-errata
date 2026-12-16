@@ -21,4 +21,4 @@ Integers 20 (2020), A91; arXiv:1609.08795v6
 Threshold mismatch in Theorem 1: Lemma 5 eq. (41) on p. 12 requires z >= x_0^{100.7} with log x_0 = max(ell, e^9), and the p. 13 application needs the same lower bound on x_1, whereas Theorem 1's definition gives log x_1 = e^9 at B=15, ell=3, s_0=2. Replacing e^{e^9} by e^{100.7 e^9} repairs Theorem 1 while preserving the order of dependence on B.
 ~~~~
 
-[Source](../../SOURCES.md#src-70ab2fa84393ce) · ERR-28 · [Original passage or record](https://arxiv.org/abs/1609.08795v6)
+[Source](../../SOURCES.md#src-2526901a73c6d1) · ERR-28 · [Original passage or record](https://arxiv.org/abs/1609.08795v6)

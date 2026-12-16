@@ -34,9 +34,9 @@ The distinct bases consisting of the integers and rationals show that an inner s
 ~~~~
 
 **Scope**  
-What still holds: The stated source theorem or construction and its corrected local proof remain valid; the bounded literal issue is fully repaired.
+What still holds: The stated source theorem or construction and its corrected local proof remain valid; the bounded literal issue is fully repaired. Book I, Tome A of the Grothendieck series (hexagon:2612.03030v1, 16 December 2026) states the finding, with the example k = Z, k′ = Q, as Remark 13.4 (p. 575).
 
 **Attribution**  
-Exact actor/version/primary-page/native limits are retained in the raw metadata, both final records, the source journals and the four bibliography scope appendices. No new independent INITIAL, human-expert check, whole-work reading, formal certificate or priority claim is made. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode).
+Exact actor/version/primary-page/native limits are retained in the raw metadata, both final records, the source journals and the four bibliography scope appendices. No new independent INITIAL, human-expert check, whole-work reading, formal certificate or priority claim is made. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read Section 1.3 in the arXiv source of the paper (math/0407227): one quantifier, c ∈ k′, precedes the relations (1.3.1) and (1.3.2), as the finding says.
 
 [Source](../../SOURCES.md#src-d1a3eb302a2295) · C5-SF-BORGER-WIELAND-TWO-SCALAR-QUANTIFIERS

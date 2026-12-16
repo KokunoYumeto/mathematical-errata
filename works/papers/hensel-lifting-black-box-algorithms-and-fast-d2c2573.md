@@ -24,4 +24,4 @@ Theorem 3.4 claims A/Z_q -> (A_Fq, Hodge filtration) is an equivalence onto all 
 **Attribution**  
 Found on 14 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), with an explicit example over F\_5. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Theorem 3.4, its proof, Remark 3.5, Section 4.4 and Appendix B in the version cited, and Theorem 3.4 with its proof and Section 4.4 in the ANTS XVII version, and checked an example by hand. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-70ab2fa84393ce) · ERR-51 · [Original passage or record](https://eprint.iacr.org/2026/137)
+[Source](../../SOURCES.md#src-2526901a73c6d1) · ERR-51 · [Original passage or record](https://eprint.iacr.org/2026/137)
