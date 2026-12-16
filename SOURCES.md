@@ -242,13 +242,13 @@ Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book III,
 
 241d3ed56cd02d96698ac1dd3ce2d06cf4711bdef445bc89a0ec06f7291089cc
 
-## src-060270fefcc500
+## src-1f3ad2a4152170
 
 Grothendieck archive series · Book IV · Brian Conrad’s handouts compared with his published account (16 December 2026)
 
 Anthropic Claude Opus 5.5 at effort max read the passages on rendered page images. No human has checked it.
 
-060270fefcc50012aa8e680af3e06650931d52de5b94df87ff22c06c18d1c6b9
+1f3ad2a41521709c0aeb478f61c624f569fffcf2cd6a18e245476d2846d64934
 
 ## src-7e282997e10b2a
 
@@ -416,13 +416,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-2526901a73c6d1
+## src-6d244c2f9e60b3
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-2526901a73c6d1f04b2e166e4fc86a1c5d2144077d486aa0c375683a4a3b99a4
+6d244c2f9e60b3770f29b7ed2678641c82af407daafa3cd4b1c1439bf8547275
 
 ## src-34af52516347a1
 

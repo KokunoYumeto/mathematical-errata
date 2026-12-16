@@ -21,4 +21,4 @@ Looper (2020) Trans. AMS 373(7), 4627-4647, DOI 10.1090/tran/8082, arXiv:1711.01
 The review flags the proposition for a counterexample. The summary gives no separate replacement statement for this passage.
 ~~~~
 
-[Source](../../SOURCES.md#src-2526901a73c6d1) · ERR-11 · [Original passage or record](https://arxiv.org/abs/1711.01507v1)
+[Source](../../SOURCES.md#src-6d244c2f9e60b3) · ERR-11 · [Original passage or record](https://arxiv.org/abs/1711.01507v1)

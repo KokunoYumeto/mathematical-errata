@@ -24,4 +24,4 @@ The proof reduces the corollary to: s fixed by infinitely many phi_v with s-bar 
 **Attribution**  
 Found on 14 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode); a second agent of that run reconstructed the example after reading the first one’s note. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Section 5.2, Lemma 2.1.3, Definition 2.3.1 and Section 5.3 in arXiv:1510.01357v3 and checked the example by hand; the version in Compositio was not compared. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-2526901a73c6d1) · ERR-47 · [Original passage or record](https://arxiv.org/abs/1510.01357v3)
+[Source](../../SOURCES.md#src-6d244c2f9e60b3) · ERR-47 · [Original passage or record](https://arxiv.org/abs/1510.01357v3)

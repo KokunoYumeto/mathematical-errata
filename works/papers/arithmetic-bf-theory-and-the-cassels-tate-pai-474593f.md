@@ -37,6 +37,6 @@ In the field space of §4.1 both classes are required to vanish at λ. Since μ�
 In the dual Selmer group the orthogonal of zero at λ is the full local group. Kummer theory now permits elements with valuations divisible by three away from λ. Triviality of the class group identifies the quotient by cubes with the localized units modulo cubes. The roots of unity and the generator λ each contribute a factor of three. In particular λ has valuation one and cannot be a local cube. Thus this factor has size nine, while the ordinary Selmer factor has size one.
 ~~~~
 
-[Source](../../SOURCES.md#src-2526901a73c6d1) · ERR-04 · [Original passage or record](https://arxiv.org/abs/2602.19621v2)
+[Source](../../SOURCES.md#src-6d244c2f9e60b3) · ERR-04 · [Original passage or record](https://arxiv.org/abs/2602.19621v2)
 
 [Source of the argument](../../SOURCES.md#src-f64fa0fb6a5390) · lines 7–122

@@ -39,4 +39,4 @@ What still holds: Proposition C.3.8 and the conclusion of its proof. The next st
 **Attribution**  
 Found on 16 December 2026 by Anthropic Claude Opus 5.5 at effort max, on a rendered image of the page, while comparing the entry T4-C20-SF-CONRAD-PAIR-SWAP on the author’s 2017 course handout with his published account; a second session of the same model read the same page and confirmed it. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-060270fefcc500) · Reductive group schemes, proof of Proposition C.3.8 · [Original passage or record](https://math.stanford.edu/~conrad/papers/luminysga3.pdf)
+[Source](../../SOURCES.md#src-1f3ad2a4152170) · Reductive group schemes, proof of Proposition C.3.8 · [Original passage or record](https://math.stanford.edu/~conrad/papers/luminysga3.pdf)

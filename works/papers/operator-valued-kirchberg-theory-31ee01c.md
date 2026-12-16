@@ -21,4 +21,4 @@ arXiv:1410.5379v1 (20 Oct 2014; unpublished preprint, 29 pp.)
 Separability gap in compact-action QWEP proof (surjection C*(F_infty)->B requires separable B), plus complete nonseparable/nonunital repair.
 ~~~~
 
-[Source](../../SOURCES.md#src-2526901a73c6d1) · ERR-08 · [Original passage or record](https://arxiv.org/abs/1410.5379v1)
+[Source](../../SOURCES.md#src-6d244c2f9e60b3) · ERR-08 · [Original passage or record](https://arxiv.org/abs/1410.5379v1)

@@ -41,12 +41,6 @@
     "title": "Stacks Project · correction proposals 4",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl"
   },
-  "src-060270fefcc500": {
-    "attribution": "Anthropic Claude Opus 5.5 at effort max read the passages on rendered page images. No human has checked it.",
-    "sha256": "060270fefcc50012aa8e680af3e06650931d52de5b94df87ff22c06c18d1c6b9",
-    "title": "Grothendieck archive series · Book IV · Brian Conrad’s handouts compared with his published account (16 December 2026)",
-    "url": ""
-  },
   "src-07c48e230f0ca3": {
     "attribution": "AI-produced observations and local counterexamples. These records have no independent certification.",
     "sha256": "07c48e230f0ca32d2b01a6d6942ee1dd144bc87f3d6696e2b25fd41bd97137aa",
@@ -119,6 +113,12 @@
     "title": "Orthogonality spaces of posets · observations on the literature",
     "url": ""
   },
+  "src-1f3ad2a4152170": {
+    "attribution": "Anthropic Claude Opus 5.5 at effort max read the passages on rendered page images. No human has checked it.",
+    "sha256": "1f3ad2a41521709c0aeb478f61c624f569fffcf2cd6a18e245476d2846d64934",
+    "title": "Grothendieck archive series · Book IV · Brian Conrad’s handouts compared with his published account (16 December 2026)",
+    "url": ""
+  },
   "src-1fcee0db6b9b39": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.",
     "sha256": "1fcee0db6b9b3958a944fb0ef107d9d5e52d523507da8257f7d502f3ef7ebe99",
@@ -166,12 +166,6 @@
     "sha256": "251f2ec01b2379fe1679c33ef462e787408d2b11701b3593c49457a2f3581ac1",
     "title": "Stacks Project · correction proposals 44",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r44/source-map.jsonl"
-  },
-  "src-2526901a73c6d1": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "2526901a73c6d1f04b2e166e4fc86a1c5d2144077d486aa0c375683a4a3b99a4",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
   },
   "src-26311cbfbdecaf": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -478,6 +472,12 @@
     "sha256": "6cf46a64569961d983805ad20672f66bc2245a71e46cc05e1908fbf5a25c65d6",
     "title": "Stacks Project · correction proposals 8",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl"
+  },
+  "src-6d244c2f9e60b3": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "6d244c2f9e60b3770f29b7ed2678641c82af407daafa3cd4b1c1439bf8547275",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
   },
   "src-6d8a6939ee91d6": {
     "attribution": "Alexander Grothendieck, with Michel Raynaud and Dock Sang Rim. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
