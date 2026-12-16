@@ -36,7 +36,7 @@ The punctured cone is \(H_0^\times=\{q=0\}\setminus\{0\}\). Over an algebraicall
 **Scope**
 
 ~~~~text
-What still holds: The even-rank connectedness statement survives; the later odd-rank \(q=1\) orbit based at \(e_0\) on p. 8 is unchanged. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: the proof of Proposition C.3.1 (pp. 318–319) takes the orbit through e_1 + e_2, a point of {q = 1}. Read on the page images (16 December 2026), the handout’s step is an error in its proof; the conclusion holds.
+What still holds: The even-rank connectedness statement survives; the later odd-rank \(q=1\) orbit based at \(e_0\) on p. 8 is unchanged. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014; pages as in the author’s copy on his web page), Appendix C, has it right: the proof of Proposition C.3.1 (pp. 318–319) takes the orbit through e_1 + e_2, a point of {q = 1}. Read on the page images (16 December 2026), the handout’s step is an error in its proof; the conclusion holds.
 ~~~~
 
 **Attribution**
@@ -77,7 +77,7 @@ For bivector coordinates \((a,b,c,d,e,f)\), the primitive form \(Q=af-be+cd\) ha
 **Scope**
 
 ~~~~text
-What still holds: The local orthogonal representations, ordinary rank-five form, and \(\mu_2\) kernel calculations survive. The source’s global quotient-isomorphism conclusions continue to use explicitly named representability, smoothness and fiber-to-global dependencies. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: Example C.6.5 (p. 363) takes q(ω) = ½(ω ∧ ω), over bases that are Z_(2)-flat at the points of residue characteristic 2.
+What still holds: The local orthogonal representations, ordinary rank-five form, and \(\mu_2\) kernel calculations survive. The source’s global quotient-isomorphism conclusions continue to use explicitly named representability, smoothness and fiber-to-global dependencies. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014; pages as in the author’s copy on his web page), Appendix C, has it right: Example C.6.5 (p. 363) takes q(ω) = ½(ω ∧ ω), over bases that are Z_(2)-flat at the points of residue characteristic 2.
 ~~~~
 
 **Attribution**  
@@ -113,7 +113,7 @@ For \(K=\mathbf F_2(t)\) and \(q_t=tx^2\), fixed-value-line isometries from \(x^
 ~~~~
 
 **Scope**  
-What still holds: The all-rank fppf normal form, the even-rank étale form, and the odd-rank form retaining a unit agree with the source proof. The line-varying interpretation is qualified explicitly rather than refuted. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: Lemma C.2.1 (p. 309) gives the étale form when n is even or 2 is a unit. Read on the page images (16 December 2026), the handout’s clause is a slip: as printed it is false, since t·x² over F\_2(t) needs a square root of t, which no étale extension supplies.
+What still holds: The all-rank fppf normal form, the even-rank étale form, and the odd-rank form retaining a unit agree with the source proof. The line-varying interpretation is qualified explicitly rather than refuted. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014; pages as in the author’s copy on his web page), Appendix C, has it right: Lemma C.2.1 (p. 309) gives the étale form when n is even or 2 is a unit. Read on the page images (16 December 2026), the handout’s clause is a slip: as printed it is false, since t·x² over F\_2(t) needs a square root of t, which no étale extension supplies.
 
 **Attribution**  
 Fixed-line counterexample, line-varying parameter schemes and inverse maps, hyperbolic splitting, and typed even-Clifford rescaling were checked. The supplied French Deligne XII §§1.1–1.5 was read; no new inspection of an original SGA scan is claimed. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
@@ -331,11 +331,11 @@ The written involution sends \(e_i\mapsto f_1\), \(f_i\mapsto e_1\), \(f_1\mapst
 **Scope**
 
 ~~~~text
-What still holds: The even-rank scalar-center conclusion for \(n\ge4\) survives with the corrected intermediate equation; the rank-two exception is handled separately.
+What still holds: The even-rank scalar-center conclusion for \(n\ge4\) survives with the corrected intermediate equation; the rank-two exception is handled separately. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014; pages as in the author’s copy on his web page), Appendix C, has the same slip: the proof of Proposition C.3.8 (p. 324) swaps the ordered pairs (e_i, e′_i) and (e′_1, e_1) and concludes t_1 = t_i. As printed, the pair (e′_1, e_1) gives t_1 t_i = 1; with (e_1, e′_1) it gives t_1 = t_i as written. The proposition and the conclusion of the proof stand (entry T4-IN16-CONRAD2014-PROP-C.3.8-PAIR-ORDER).
 ~~~~
 
 **Attribution**  
-Universal Laurent parameters and all commutative coefficient rings; full specified maps, inverse involutions, Clifford parity action and centralizer equations. Retained dependencies: The split Clifford representation proved earlier; ordinary local-form conjugation and faithful-flat descent for general forms. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017).
+Universal Laurent parameters and all commutative coefficient rings; full specified maps, inverse involutions, Clifford parity action and centralizer equations. Retained dependencies: The split Clifford representation proved earlier; ordinary local-form conjugation and faithful-flat descent for general forms. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
 
 [Source](../../SOURCES.md#src-f3b1b688b2e5d2) · C20-SF-CONRAD-PAIR-SWAP
 
@@ -367,7 +367,7 @@ The exact maps are \(\alpha(t)=\operatorname{diag}(1,t,\ldots,t)\), \(\beta(t)=t
 ~~~~
 
 **Scope**  
-What still holds: The source’s odd-center conclusion survives with this added equation and its specified group maps. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has the missing equation: the proof of Proposition C.3.8 (p. 324) places the center in the μ\_2 embedded by ζ ↦ (1, ζ, …, ζ) and uses an automorphism coming from SO(x\_0² + x\_1x\_2) to force ζ = 1. Read on the page images (16 December 2026), the handout’s step is an error in its proof; the conclusion holds.
+What still holds: The source’s odd-center conclusion survives with this added equation and its specified group maps. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014; pages as in the author’s copy on his web page), Appendix C, has the missing equation: the proof of Proposition C.3.8 (p. 324) places the center in the μ\_2 embedded by ζ ↦ (1, ζ, …, ζ) and uses an automorphism coming from SO(x\_0² + x\_1x\_2) to force ζ = 1. Read on the page images (16 December 2026), the handout’s step is an error in its proof; the conclusion holds.
 
 **Attribution**  
 Integral polynomial and Laurent identities; characteristic-two dual-number control; full split all-ring center proof and exact local conjugation transport. Retained dependencies: Normal-form availability and equality descent for general forms; no accidental-isomorphism proof is needed for the rank-three calculation. Check events recorded: targeted proof check; computation or formal certificate. The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 16 December 2026 Anthropic Claude Opus 5.5 at effort max read the passage on images of the pages of the handout (14 pp., the file whose PDF metadata date is 22 June 2017), and compared it with Conrad’s published account.
@@ -442,7 +442,7 @@ Under the explicit scheme parametrization \((u,\epsilon)\mapsto D(u)J^\epsilon\)
 **Scope**
 
 ~~~~text
-What still holds: The explicit rank-two torus description of \(\mathrm{SO}(q)\), its source-defined Dickson kernel, and the subsequent \(n\ge3\) discussion survive. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, does not repeat it: Section C.3 (p. 323) determines the center only for n ≥ 3 and leaves the case n ≤ 2 to direct analysis. Read on the page images (16 December 2026), the handout’s sentence is a slip.
+What still holds: The explicit rank-two torus description of \(\mathrm{SO}(q)\), its source-defined Dickson kernel, and the subsequent \(n\ge3\) discussion survive. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014; pages as in the author’s copy on his web page), Appendix C, does not repeat it: Section C.3 (p. 323) determines the center only for n ≥ 3 and leaves the case n ≤ 2 to direct analysis. Read on the page images (16 December 2026), the handout’s sentence is a slip.
 ~~~~
 
 **Attribution**  
@@ -480,7 +480,7 @@ The six invertible two-by-two matrices over \(\mathbf F_2\) act faithfully on th
 **Scope**
 
 ~~~~text
-What still holds: The neighboring \(\mathfrak S_4\) and \(\mathfrak S_5\) examples retain the separate C4 exact-action proofs and their historical scopes. The current targeted recheck does not claim to re-prove those two neighboring identifications. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: the list of Section C.6 (p. 356) begins with S_3 ≃ SL_2(F_2). Read on the page images (16 December 2026), the handout’s entry is a slip.
+What still holds: The neighboring \(\mathfrak S_4\) and \(\mathfrak S_5\) examples retain the separate C4 exact-action proofs and their historical scopes. The current targeted recheck does not claim to re-prove those two neighboring identifications. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014; pages as in the author’s copy on his web page), Appendix C, has it right: the list of Section C.6 (p. 356) begins with S_3 ≃ SL_2(F_2). Read on the page images (16 December 2026), the handout’s entry is a slip.
 ~~~~
 
 **Attribution**  
@@ -518,7 +518,7 @@ For \(q=xy\), the preservation equations are \(ac=bd=0\), \(ad+bc=1\). Inverse c
 **Scope**
 
 ~~~~text
-What still holds: The theorem’s smoothness, connectedness and quotient assertions are unchanged. The later \(n\ge3\) proposition already excludes rank two. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014), Appendix C, has it right: Theorem C.2.11 (p. 318) gives the central μ_2 for even n > 2, and Section C.3 (p. 323) leaves the case n ≤ 2 to direct analysis. Read on the page images (16 December 2026), the missing exception is a slip.
+What still holds: The theorem’s smoothness, connectedness and quotient assertions are unchanged. The later \(n\ge3\) proposition already excludes rank two. Conrad’s published account, Reductive group schemes (Autour des schémas en groupes I, Panoramas et Synthèses 42–43, Société Mathématique de France, 2014; pages as in the author’s copy on his web page), Appendix C, has it right: Theorem C.2.11 (p. 318) gives the central μ_2 for even n > 2, and Section C.3 (p. 323) leaves the case n ≤ 2 to direct analysis. Read on the page images (16 December 2026), the missing exception is a slip.
 ~~~~
 
 **Attribution**  

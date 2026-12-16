@@ -41,6 +41,12 @@
     "title": "Stacks Project · correction proposals 4",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r4/source-map.jsonl"
   },
+  "src-060270fefcc500": {
+    "attribution": "Anthropic Claude Opus 5.5 at effort max read the passages on rendered page images. No human has checked it.",
+    "sha256": "060270fefcc50012aa8e680af3e06650931d52de5b94df87ff22c06c18d1c6b9",
+    "title": "Grothendieck archive series · Book IV · Brian Conrad’s handouts compared with his published account (16 December 2026)",
+    "url": ""
+  },
   "src-07c48e230f0ca3": {
     "attribution": "AI-produced observations and local counterexamples. These records have no independent certification.",
     "sha256": "07c48e230f0ca32d2b01a6d6942ee1dd144bc87f3d6696e2b25fd41bd97137aa",

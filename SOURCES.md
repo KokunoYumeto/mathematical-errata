@@ -242,6 +242,14 @@ Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book III,
 
 241d3ed56cd02d96698ac1dd3ce2d06cf4711bdef445bc89a0ec06f7291089cc
 
+## src-060270fefcc500
+
+Grothendieck archive series · Book IV · Brian Conrad’s handouts compared with his published account (16 December 2026)
+
+Anthropic Claude Opus 5.5 at effort max read the passages on rendered page images. No human has checked it.
+
+060270fefcc50012aa8e680af3e06650931d52de5b94df87ff22c06c18d1c6b9
+
 ## src-7e282997e10b2a
 
 Grothendieck archive series · the first run on tome III, checkpoint 10 of 13 December 2026 · SOURCE\_FINDINGS.tsv
