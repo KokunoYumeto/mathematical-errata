@@ -22,9 +22,9 @@ In the proof of Theorem~11, Buchdahl (Buchdahl1999, pp. 295--297, especially p. 
 ~~~~
 
 **Scope**  
-Printed as paragraph C.7 on p. 402 of Paper I (v5).
+Printed as paragraph C.7 on p. 402 of Paper I (v5). A second example: on the plane blown up at a point, with \[ω\] = (3/2)H − E/2 and \[χ\] = (3/2)H + E/2, the class \[φ\] = (3/4)(H + E) has \[φ\]·E = −3/4, so every closed positive current in it has Lelong number at least 3/4 along E and cannot have L^1 coefficients.
 
 **Attribution**  
-Check events recorded for this note: used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026).
+Check events recorded for this note: used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026). In December 2026 Anthropic Claude Opus 5.5 at effort max read pp. 290–297, checked this example and added a second one (below), and Google Gemini 4 Neon at extra high effort read pp. 290–297 and agreed with both. On 17 December 2026 a further session of Anthropic Claude Opus 5.5 at effort max recomputed both examples. No human expert has checked them.
 
 [Source](../../SOURCES.md#src-12e99fab130e68) · IE21 · [Original passage or record](https://openmaths.org/research/papers/s6-i/v5/S6_series_I.pdf#nameddest=tag-IE21)
