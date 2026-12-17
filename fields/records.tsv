@@ -50618,7 +50618,6 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	T5-BV-SF-0089	topology	reading	-	-
 -	0	T5-BV-SF-0095	topology	reading	-	-
 -	0	T5-BV-SF-0096	topology	reading	-	-
--	0	T5-IN17-ARAPURA2003-THM-12.1.1-SUBMERSION	topology	reading	-	-
 -	0	T6-C3-SF-DK-001	topology	reading	-	-
 -	0	T6-C3-SF-DK-002	topology	reading	-	-
 -	0	T6-C7-SF-FINMON-001	topology	reading	-	-
@@ -50787,6 +50786,7 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	O003-C325	topology	editorial	-	-
 -	0	OA7-C6-1990-07	topology	editorial	-	-
 -	0	S6-IIIE05	topology	editorial	-	-
+-	0	T5-IN17-ARAPURA2003-THM-12.1.1-SUBMERSION	topology	editorial	-	-
 -	0	T6-C4-SCHWARTZ-2001-DATE	topology	editorial	-	-
 -	0	TT-E09-sf-taylor-displacement	topology	editorial	-	-
 p01	15	P01-E0015	topology	register	-	-

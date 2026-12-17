@@ -38,7 +38,7 @@ The field questions below link to 138 catalogue entries. The next column counts 
 
 Start with the edition and locator. Each entry gives the source wording or a summary, followed by any proposed correction and available evidence. A blank field means the report supplied no separate value. The original classification of a record is separate from the notice search and the question of mathematical consequence.
 
-- **Documented** (5,155)  
+- **Documented** (5,154)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
 - **Reported** (13,237)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
@@ -46,7 +46,7 @@ Start with the edition and locator. Each entry gives the source wording or a sum
   A proposed change to a specific text. It may concern exposition or typography.
 - **Historical** (292)  
   An erratum already recorded in the source tradition, including authors’ own lists.
-- **Editorial** (2,395)  
+- **Editorial** (2,396)  
   Style, notation, interpretation or clarification. Kept apart from claims of mathematical error.
 - **Unresolved** (2,960)  
   An ambiguity, uncertain reading or open question.
@@ -91,7 +91,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Gelʹfand seminar · Russian records and companion readings](works/gelfand/README.md) | 1,493 | 293 | 630 | 0 |
 | [Grothendieck and Dieudonné · Éléments de géométrie algébrique](works/ega/README.md) | 221 | 0 | 0 | 0 |
 | [Grothendieck and Dieudonné · Éléments de géométrie algébrique I and II, printed readings](works/ega-i/README.md) | 18 | 0 | 34 | 0 |
-| [Grothendieck archive series · source findings in the tomes (2026)](works/tomes/README.md) | 1,027 | 0 | 22 | 6 |
+| [Grothendieck archive series · source findings in the tomes (2026)](works/tomes/README.md) | 1,026 | 1 | 22 | 6 |
 | [Grothendieck · Pursuing Stacks, First Episode](works/pursuing/README.md) | 665 | 0 | 1,076 | 0 |
 | [Illusie · Complexe cotangent et déformations](works/illusie/README.md) | 1 | 0 | 0 | 0 |
 | [Individual articles and lecture notes](works/papers/README.md) | 95 | 0 | 6 | 0 |
