@@ -72,6 +72,6 @@ The six-vertex graph with edges \(ab,ac,ae,af,bc,be,bf,de,df,ef\) has an eightee
 What still holds: Proposition 4.2's exact fixed-point comparison, the direct six-element calculation and the separate split/deletion isomorphisms retain their proofs. No alternate universal object construction is asserted.
 
 **Attribution**  
-The statement-only independence covers the concrete eighteen-element construction. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
+The statement-only independence covers the concrete eighteen-element construction. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check. On 17 December 2026 Anthropic Claude Opus 5.5 at effort max read the LaTeX source of arXiv:2607.01259v1: the definitions, Lemma 2.5, Theorem 3.2 with Claims 1–4, Corollary 3.3 and Proposition 4.1. The proof of Claim 4 shows x ∨ y ≤ z for every ⊑-upper bound z, where a least upper bound needs x ∨ y ⊑ z. An exhaustive computation over the 18 closed sets confirmed the counterexample: ⊑ computed by Lemma 2.5(3) agrees with the generated-subalgebra test on all pairs; {a} and {b} are orthogonal in G(L), and of their ⊑-upper bounds {a, b}, {a, b, d, e}, {a, b, d, f} and Ω the first three are minimal, so they have no least upper bound; and the Boolean subalgebra {0, {a}, {b}, {a, b}, {a}′, {b}′, {a, b}′, Ω} of L is not one of G(L).
 
 [Source](../../SOURCES.md#src-24f6fa9c4e54bd) · BV-SF-0042
