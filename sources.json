@@ -29,6 +29,12 @@
     "title": "Studies of mathematical statements and proofs · 04fc57a7",
     "url": ""
   },
+  "src-058199256545e1": {
+    "attribution": "Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book IV (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.",
+    "sha256": "058199256545e169e501f04ba8c07ad2b2eca1c8c4f5326488543409b3598735",
+    "title": "Grothendieck archive series · Book IV · hexagon:2612.03003v3, as posted on 16 December 2026",
+    "url": "https://hexagonmath.org/pdf/2612.03003v3"
+  },
   "src-059dd9dd051e52": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "059dd9dd051e528e73fe26004d21a60bb25635427ce6b2601303082e7c189433",
@@ -94,6 +100,12 @@
     "sha256": "177ec9f424310e8f88d7a585e73b0f5d6d7e9ccea2f2aa79777efb828802ab4e",
     "title": "Fondements de la géométrie algébrique · review of the printed original",
     "url": ""
+  },
+  "src-18d3ddbdb566ca": {
+    "attribution": "Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book V (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.",
+    "sha256": "18d3ddbdb566ca8dee3b59a306a934a2a37c7178dacd48cf30db2319033376ef",
+    "title": "Grothendieck archive series · Book V · hexagon:2612.03195v1, as posted on 17 December 2026",
+    "url": "https://hexagonmath.org/pdf/2612.03195v1"
   },
   "src-1a83ce709f0b74": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
@@ -473,12 +485,6 @@
     "title": "Stacks Project · correction proposals 8",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r8/source-map.jsonl"
   },
-  "src-6d244c2f9e60b3": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "6d244c2f9e60b3770f29b7ed2678641c82af407daafa3cd4b1c1439bf8547275",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
-  },
   "src-6d8a6939ee91d6": {
     "attribution": "Alexander Grothendieck, with Michel Raynaud and Dock Sang Rim. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
     "sha256": "6d8a6939ee91d69f3e78631740a4d0e4ddf3a5f308a26a4e0810c074a809f7c2",
@@ -537,6 +543,12 @@
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.",
     "sha256": "787ec4489ea37730ca825ec8f18c027c14c5c7f8392d40ebfad2e3c818f9668c",
     "title": "VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7, reading of the Anthropic argument · OPERATIONAL_SOURCE_FINDINGS.tsv",
+    "url": ""
+  },
+  "src-79a5ecf6bf5ba6": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "79a5ecf6bf5ba6b4d02f3ab1be002e1253e53f7096d32eb2d44bad775fc0fb44",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
     "url": ""
   },
   "src-7b902be604ee28": {

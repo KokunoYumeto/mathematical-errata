@@ -24,4 +24,4 @@ In the paper’s Zariski convention (toroidal schemes without self-intersections
 **Attribution**  
 Found by 12 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and a second agent of that run checked each point. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Sections 2.2 and 3.1-3.3, Proposition 3.5.1 and Theorem 3.6.11 in arXiv version 4, and checked the examples by hand; no erratum or later correction was found. No human expert has checked them.
 
-[Source](../../SOURCES.md#src-6d244c2f9e60b3) · ERR-56 · [Original passage or record](https://arxiv.org/abs/1407.2629v4)
+[Source](../../SOURCES.md#src-79a5ecf6bf5ba6) · ERR-56 · [Original passage or record](https://arxiv.org/abs/1407.2629v4)

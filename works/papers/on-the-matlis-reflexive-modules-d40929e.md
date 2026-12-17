@@ -24,4 +24,4 @@ Prop 2.15 (reflexive iff pure-injective with no infinite direct sum as a summand
 **Attribution**  
 Found on 4 and 5 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and checked by another agent of the same run. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Theorem 2.1 with its proof, Examples 2.7 and 2.8, and Proposition 2.15 with its proof, compared them with the paper’s reference \[7\] (arXiv:2404.16711v3), and checked the examples by hand. No human expert has checked them.
 
-[Source](../../SOURCES.md#src-6d244c2f9e60b3) · ERR-53 · [Original passage or record](https://arxiv.org/abs/2609.06297v1)
+[Source](../../SOURCES.md#src-79a5ecf6bf5ba6) · ERR-53 · [Original passage or record](https://arxiv.org/abs/2609.06297v1)

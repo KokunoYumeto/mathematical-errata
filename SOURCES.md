@@ -250,6 +250,22 @@ Anthropic Claude Opus 5.5 at effort max read the passages on rendered page image
 
 1f3ad2a41521709c0aeb478f61c624f569fffcf2cd6a18e245476d2846d64934
 
+## src-058199256545e1
+
+[Grothendieck archive series · Book IV · hexagon:2612.03003v3, as posted on 16 December 2026](https://hexagonmath.org/pdf/2612.03003v3)
+
+Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book IV (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.
+
+058199256545e169e501f04ba8c07ad2b2eca1c8c4f5326488543409b3598735
+
+## src-18d3ddbdb566ca
+
+[Grothendieck archive series · Book V · hexagon:2612.03195v1, as posted on 17 December 2026](https://hexagonmath.org/pdf/2612.03195v1)
+
+Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book V (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.
+
+18d3ddbdb566ca8dee3b59a306a934a2a37c7178dacd48cf30db2319033376ef
+
 ## src-7e282997e10b2a
 
 Grothendieck archive series · the first run on tome III, checkpoint 10 of 13 December 2026 · SOURCE\_FINDINGS.tsv
@@ -416,13 +432,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-6d244c2f9e60b3
+## src-79a5ecf6bf5ba6
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-6d244c2f9e60b3770f29b7ed2678641c82af407daafa3cd4b1c1439bf8547275
+79a5ecf6bf5ba6b4d02f3ab1be002e1253e53f7096d32eb2d44bad775fc0fb44
 
 ## src-34af52516347a1
 
