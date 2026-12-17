@@ -432,13 +432,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-79a5ecf6bf5ba6
+## src-f8a1c7acb6503a
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-79a5ecf6bf5ba6b4d02f3ab1be002e1253e53f7096d32eb2d44bad775fc0fb44
+f8a1c7acb6503a92c7491c9e0576af62511d3610232e8197bc8a10dc487d3098
 
 ## src-34af52516347a1
 

@@ -24,4 +24,4 @@ Lemma 5.10 and the inequality (5.11.1) fail when alpha is power-multiplicative b
 **Attribution**  
 Found by 12 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and other agents of the same runs checked it. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Section 5 with the author’s errata of 5 December 2015 and checked the example by hand; no later correction of these points was found. No human expert has checked them.
 
-[Source](../../SOURCES.md#src-79a5ecf6bf5ba6) · ERR-58 · [Original passage or record](https://arxiv.org/abs/1004.0466v5)
+[Source](../../SOURCES.md#src-f8a1c7acb6503a) · ERR-58 · [Original passage or record](https://arxiv.org/abs/1004.0466v5)

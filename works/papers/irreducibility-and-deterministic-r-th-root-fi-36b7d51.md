@@ -21,4 +21,4 @@ Proc. ISSAC 2017, pp. 37-44; DOI 10.1145/3087604.3087620; author PDF cse.iitk.ac
 (1) Theorem 3.1's prescribed Lagrange resolvent L vanishes on q=7, f(X)=X^3-2, zeta_3=4 (beta^7=4*beta, beta^49=2*beta => L=7*beta=0), whereas the proof divides by L; Theorem 1.4 is unaffected and Gaussian periods + Lenstra Thm. 1.1 supply the degree-r extension cleanly. (2) Explicit F_3 counterexample (X^2+1)(X^4+X+2) to the observation after the family question in Section 6.1.
 ~~~~
 
-[Source](../../SOURCES.md#src-79a5ecf6bf5ba6) · ERR-21 · [Original passage or record](https://doi.org/10.1145/3087604.3087620)
+[Source](../../SOURCES.md#src-f8a1c7acb6503a) · ERR-21 · [Original passage or record](https://doi.org/10.1145/3087604.3087620)

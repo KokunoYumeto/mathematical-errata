@@ -21,4 +21,4 @@ arXiv:2508.15971v5 (2026; to appear in Munster J. Math.)
 Two concrete defects in a preprint to appear in Munster J. Math.: (1) eq. (2.2.7) claims surjectivity onto unrestricted residue characters after Rem. 2.1.13 explicitly omits Deninger's finite-kernel condition, refuted by b_ell = ell for all ell != p (infinite kernel); (2) at infinite level (e.g. K = Q^ab), Theorems 2.2.8(2) and 2.3.1 identify an intrinsic component with a single real orbit, whereas Theorem 2.1 of Hexagon 2612.00489v2 proves the component is a compact solenoid with uncountably many proper dense real orbits. Map construction (Lemmas 3.4-3.5, Thm. 3.6(1)) and finite unramified suspension stand on the finite-kernel domain.
 ~~~~
 
-[Source](../../SOURCES.md#src-79a5ecf6bf5ba6) · ERR-31 · [Original passage or record](https://arxiv.org/abs/2508.15971v5)
+[Source](../../SOURCES.md#src-f8a1c7acb6503a) · ERR-31 · [Original passage or record](https://arxiv.org/abs/2508.15971v5)
