@@ -107,6 +107,12 @@
     "title": "Grothendieck archive series · Book V · hexagon:2612.03195v1, as posted on 17 December 2026",
     "url": "https://hexagonmath.org/pdf/2612.03195v1"
   },
+  "src-19a92563cff77c": {
+    "attribution": "Anthropic Claude Opus 5.5 at effort max.",
+    "sha256": "19a92563cff77ce858af120b90126ccd7540e730bc1b29e6ad84638d97811b72",
+    "title": "Grothendieck archive · source checks of 22 November 2026",
+    "url": "https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/main/research/grh_20261120/outreach/OUTREACH_CHECKS_a447db23_20261122.md"
+  },
   "src-1a83ce709f0b74": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "1a83ce709f0b747e2f6afa8428b1825cec1f716b3cfc4226325a479d5ec49489",

@@ -37,6 +37,16 @@ Each link gives the edition, passage and supporting argument or observation. The
 - In the proof of Theorem A.1 (Appendix A of version 3) the real p-units modulo p-th powers have dimension p − 1, not p, so a trivial component of the kernel is not excluded. Version 4 no longer contains Appendix A.  
   [S. Ishii, Theorem A.1](../works/papers/on-the-kernels-of-the-pro-p-outer-galois-repr-12c1dc0.md#art-ishii-2312-04196-2)
 
+### Tate-Shafarevich groups of abelian schemes over higher-dimensional bases
+
+- Lemma 2.17 says that the closure of a closed point of the generic fibre of a relative curve is finite over the base. Over A^2 the closure of the point [u:v] = [x:y] is the blow-up at the origin, which contains a whole fibre. The author's erratum gives Lemma 2.17′, finite locally free away from a closed set of codimension at least 2, and new proofs of Corollary 2.18 and Theorem 4.27, which hold as stated.  
+  [T. Keller, Lemma 2.17](../works/papers/on-the-tate-shafarevich-group-of-abelian-sche-38780d3.md#art-keller-2016)
+
+### Anabelian geometry: sections of non-proper hyperbolic curves
+
+- Theorem F(ii) and Proposition 3.5(iii) allow non-proper curves. Their "if" direction fails when a cusp of Y maps to a point of Z: a tangential section at the cusp 2 of P^1 ∖ {0, 1, ∞, 2} maps to the section of the point 2 of P^1 ∖ {0, 1, ∞}. The proof gives the statements for points of the smooth compactifications.  
+  [S. Mochizuki, S. Tsujimura, Theorem F](../works/papers/resolution-of-nonsingularities-point-theoreti-a0f11a0.md#art-mochizuki-tsujimura-rims1974)
+
 ## Proof steps and calculations
 
 ### Trace formulas
