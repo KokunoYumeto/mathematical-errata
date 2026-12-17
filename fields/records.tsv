@@ -8975,6 +8975,7 @@ register	line	id	field	priority	type	lead
 -	0	T5-BV-SF-0105	geometry	reading	-	-
 -	0	T5-BV-SF-0106	geometry	reading	-	-
 -	0	T5-BV-SF-0107	geometry	reading	-	-
+-	0	T5-IN17-FRANC-GANNON-MASON2018-THM-4.2-CASE-B	geometry	reading	-	-
 -	0	T6-C3-SCHWEDE-II912-EDITORIAL	geometry	reading	-	-
 -	0	T6-C3-SCHWEDE-II912-PROZERO	geometry	reading	-	-
 -	0	T6-C3-SF-VII-001	geometry	reading	-	-
@@ -11028,6 +11029,7 @@ register	line	id	field	priority	type	lead
 -	0	T3B-E10-err-sutherland-cardinality	geometry	editorial	-	-
 -	0	T3B-E10-sf-bauer-sen-zvengrowski-references	geometry	editorial	-	-
 -	0	T3B-E10-sf-dll-arity-three-reference	geometry	editorial	-	-
+-	0	T4-IN17-GOEL-LUNIA-RAY2025-PROP-2.16-LOG-PLUS	geometry	editorial	-	-
 -	0	T4-sf-erickson-boundary-classifier	geometry	editorial	-	-
 -	0	T4-sf-erickson-component-cross-reference	geometry	editorial	-	-
 -	0	T4-sf-hmsv-author-pentad-display	geometry	editorial	-	-
@@ -21459,6 +21461,7 @@ stacks-fr-w	15	FR-ST-FC934106B9DC2D	geometry	register	-	-
 -	0	T5-BV-SF-0101	arithmetic	reading	-	-
 -	0	T5-BV-SF-0108	arithmetic	reading	-	-
 -	0	T5-BV-SF-0110	arithmetic	reading	-	-
+-	0	T5-IN17-MILNE-MF-V1.31-P89-SMALLEST-SUBSCRIPT	arithmetic	reading	-	-
 -	0	TT-C6-SF-ACMMATSUSAKASIGN	arithmetic	reading	-	-
 -	0	TT-C6-SF-MUMFORD-CONE-SPAN	arithmetic	reading	-	-
 -	0	TT-C6-SF-MUMFORD-FULL-DIMENSION	arithmetic	reading	-	-
@@ -50615,6 +50618,7 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	T5-BV-SF-0089	topology	reading	-	-
 -	0	T5-BV-SF-0095	topology	reading	-	-
 -	0	T5-BV-SF-0096	topology	reading	-	-
+-	0	T5-IN17-ARAPURA2003-THM-12.1.1-SUBMERSION	topology	reading	-	-
 -	0	T6-C3-SF-DK-001	topology	reading	-	-
 -	0	T6-C3-SF-DK-002	topology	reading	-	-
 -	0	T6-C7-SF-FINMON-001	topology	reading	-	-
