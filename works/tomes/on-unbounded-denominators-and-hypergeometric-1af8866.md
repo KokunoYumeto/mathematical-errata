@@ -39,4 +39,4 @@ What still holds: Theorem 4.2 and the proof of case (b). The two printed counts 
 **Attribution**  
 Found by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book V (December 2026), with the corrected counts and their proof in that text. On 17 December 2026 Anthropic Claude Opus 5.5 at effort max read the proof in the arXiv source and on page 12 of the arXiv PDF, and checked the example by exact computation. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-18d3ddbdb566ca) · c4-fgm-carry-repair · [Original passage or record](https://arxiv.org/abs/1708.04213v1)
+[Source](../../SOURCES.md#src-6edbb601f44d4e) · c4-fgm-carry-repair · [Original passage or record](https://arxiv.org/abs/1708.04213v1)

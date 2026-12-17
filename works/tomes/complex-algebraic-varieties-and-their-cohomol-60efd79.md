@@ -39,4 +39,4 @@ What still holds: Ehresmann’s theorem for proper submersions, for which the no
 **Attribution**  
 Found by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book V (December 2026), with both corrections in that text. On 17 December 2026 two sessions of Anthropic Claude Opus 5.5 at effort max read the theorem and the sketch on p. 97 of the notes as on the author’s web page; one of them also found that the errata on that page are for the author’s book of 2012 and do not mention this point. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-18d3ddbdb566ca) · corr:arapura-proper-submersion; corr:arapura-unit-speed-flow · [Original passage or record](https://www.math.purdue.edu/~arapura/preprints/sheaves.pdf)
+[Source](../../SOURCES.md#src-6edbb601f44d4e) · corr:arapura-proper-submersion; corr:arapura-unit-speed-flow · [Original passage or record](https://www.math.purdue.edu/~arapura/preprints/sheaves.pdf)

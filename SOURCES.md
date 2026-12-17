@@ -258,13 +258,13 @@ Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book IV (
 
 058199256545e169e501f04ba8c07ad2b2eca1c8c4f5326488543409b3598735
 
-## src-18d3ddbdb566ca
+## src-6edbb601f44d4e
 
 [Grothendieck archive series · Book V · hexagon:2612.03195v1, as posted on 17 December 2026](https://hexagonmath.org/pdf/2612.03195v1)
 
 Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book V (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.
 
-18d3ddbdb566ca8dee3b59a306a934a2a37c7178dacd48cf30db2319033376ef
+6edbb601f44d4e1c5050322bef7e90e0920887b3c2c6dc767bb9121829046a49
 
 ## src-7e282997e10b2a
 

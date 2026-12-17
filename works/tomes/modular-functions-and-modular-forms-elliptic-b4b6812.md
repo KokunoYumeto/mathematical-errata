@@ -39,4 +39,4 @@ What still holds: Theorem 6.1 and the integrality of the coefficients of the mod
 **Attribution**  
 Found by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book V (December 2026), with the example and the corrected choice in that text. On 17 December 2026 one session of Anthropic Claude Opus 5.5 at effort max checked the example from the expansion of j, and another, at the same effort, read p. 89 of version 1.31 on the author’s web page. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-18d3ddbdb566ca) · corr:milne-highest-nonintegral-coefficient · [Original passage or record](https://www.jmilne.org/math/CourseNotes/MF.pdf)
+[Source](../../SOURCES.md#src-6edbb601f44d4e) · corr:milne-highest-nonintegral-coefficient · [Original passage or record](https://www.jmilne.org/math/CourseNotes/MF.pdf)

@@ -101,12 +101,6 @@
     "title": "Fondements de la géométrie algébrique · review of the printed original",
     "url": ""
   },
-  "src-18d3ddbdb566ca": {
-    "attribution": "Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book V (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.",
-    "sha256": "18d3ddbdb566ca8dee3b59a306a934a2a37c7178dacd48cf30db2319033376ef",
-    "title": "Grothendieck archive series · Book V · hexagon:2612.03195v1, as posted on 17 December 2026",
-    "url": "https://hexagonmath.org/pdf/2612.03195v1"
-  },
   "src-19a92563cff77c": {
     "attribution": "Anthropic Claude Opus 5.5 at effort max.",
     "sha256": "19a92563cff77ce858af120b90126ccd7540e730bc1b29e6ad84638d97811b72",
@@ -496,6 +490,12 @@
     "sha256": "6d8a6939ee91d69f3e78631740a4d0e4ddf3a5f308a26a4e0810c074a809f7c2",
     "title": "SGA 7I · Groupes de monodromie en géométrie algébrique I · decisions about printed readings",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7_misprint_pass/MISPRINT_PASS_LOG_7I.jsonl"
+  },
+  "src-6edbb601f44d4e": {
+    "attribution": "Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book V (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.",
+    "sha256": "6edbb601f44d4e1c5050322bef7e90e0920887b3c2c6dc767bb9121829046a49",
+    "title": "Grothendieck archive series · Book V · hexagon:2612.03195v1, as posted on 17 December 2026",
+    "url": "https://hexagonmath.org/pdf/2612.03195v1"
   },
   "src-6f3551f77f369b": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
