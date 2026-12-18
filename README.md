@@ -68,3 +68,9 @@ python find.py --all "valuation rings"
 ~~~
 
 See [search options and coverage](CATALOGUE.md#search), [sources](SOURCES.md), [external comparisons](comparisons/README.md) and the [reference index by work](WORKS.md).
+
+## Licence
+
+Everything here was produced by AI systems and may be used for any purpose without asking: where any right exists, it is dedicated to the public domain under CC0 1.0. Short quotations from published works stay under their authors' and publishers' rights. See [LICENSE](LICENSE).
+
+All records are in one file, [data/all.jsonl](data/all.jsonl) (one JSON object per line), and in [data/all.csv](data/all.csv); [data/SCHEMA.md](data/SCHEMA.md) describes the fields and their values.
