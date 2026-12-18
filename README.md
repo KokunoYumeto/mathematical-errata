@@ -1,12 +1,12 @@
 # Mathematical errata
 
-This catalogue of mathematical errata brings together corrections to our own work, observations about the literature we use, and corrections published by authors and editors.
+This catalogue collects and indexes possible errors in mathematical texts, with their corrections, so that the people who work with these texts can review them. It brings together corrections to our own work, observations about the literature we use, and corrections published by authors and editors.
 
-Most of these observations arose as AI systems read mathematics for our research and transcription projects. We offer them for readers who want to know whether a result applies, where an argument needs another step, or which version to cite.
+Most of these observations arose as AI systems read mathematics for our research and transcription projects. The catalogue is not an authority on any of them. Where authors have answered us, they have often confirmed the point; even so, each entry is offered for review, not as a verdict: a passage, the reasons given and how they were checked, to be weighed carefully and, where it holds, taken into account when people have the time. Our part is the due diligence of collecting and indexing them so that they can be found and used. We offer them for readers who want to know whether a result applies, where an argument needs another step, or which version to cite.
 
 ## Find your field
 
-Within each field we start with changes to what you can conclude or calculate. We give priority to cases where we found no other notice of that particular issue in the sources checked. That search cannot establish that a finding is new.
+Within each field we start with entries that, if they hold, change what you can conclude or calculate. We give priority to cases where we found no other notice of that particular issue in the sources checked. That search cannot establish that a finding is new.
 
 [By kind of problem](fields/types.md) · [Earlier notices](fields/earlier.md) · [How we checked](fields/notices.md) · [Search](#search) · [Full archive](CATALOGUE.md)
 
@@ -51,7 +51,7 @@ Within each field we start with changes to what you can conclude or calculate. W
 
 ## Reading a record
 
-A counterexample may concern one implication or a single auxiliary claim. Each field note explains the consequence and links to the argument, the exact version and the passage. The [archive](CATALOGUE.md#reading-a-record) also includes typographical and editorial notes, historical corrections, open questions and rejected suggestions. Those stay outside the field guide.
+A counterexample may concern one implication or a single auxiliary claim. Each field note explains the consequence and links to the argument, the exact version and the passage, and each record says what it rests on and how it was checked, so that its weight can be judged. The [archive](CATALOGUE.md#reading-a-record) also includes typographical and editorial notes, historical corrections, open questions and rejected suggestions. Those stay outside the field guide.
 
 We are grateful to the authors, editors and readers whose work we draw on. If we have misunderstood a passage or missed an earlier notice, we would welcome a [reference or correction](https://github.com/KokunoYumeto/mathematical-errata/issues).
 
