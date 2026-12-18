@@ -24,7 +24,7 @@ Printed as lemma 14.11 on p. 204 of Paper II (v3).
 **Attribution**  
 Check events recorded for this note: used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026).
 
-[Source](../../SOURCES.md#src-837023bf3d6060) · IIE01 · [Original passage or record](https://openmaths.org/research/papers/s6-ii/v3/S6_series_II.pdf#nameddest=tag-IIE01)
+[Source](../../SOURCES.md#src-837023bf3d6060) · IIE01 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/II/v3/S6_series_II.pdf)
 
 ## S6-IIIE01
 
@@ -35,16 +35,41 @@ Paper III, paragraph 28.1, p. 762
 **Reading or claim**
 
 ~~~~text
-The displayed formula $\tau(V\oplus W)\simeq\tau(V)\wedge\tau(W)$ is valid for the external direct sum of bundles $V\to X$ and $W\to Y$ over $X\times Y$. It is not valid for the ordinary Whitney sum of two bundles over a common base. For a counterexample, take both bundles to be the zero bundle over $S^1$. The Thom space of a zero bundle over $X$ is $X_+$, so the two sides for the Whitney sum would be \[ \Sigma^\infty S^1_+\qquad\text{and}\qquad \Sigma^\infty(S^1\times S^1)_+. \] Their integral homology in degree two is respectively $0$ and $\mathbb Z$; hence these spectra are not equivalent. For the external direct sum, choose bundle metrics and write the Thom space as the one-point compactification in each fibre. The quotient of $D(V)\times D(W)$ by $S(V)\times D(W)\cup D(V)\times S(W)$ is the smash product of the individual Thom spaces and is fibrewise homeomorphic to the Thom space of the external sum. Suspending gives the stated external formula.
+The preliminary discussion in Debray--Gunningham
+DebrayGunningham2018Root (arXiv v1, \S2.2.3, p. 5)
+requires the following two qualifications. They concern that version's
+introductory constructions, and do not change the Lie-framed torus calculation
+in Example~3.8, p.~6, used in this paper.
+
+External direct sums.
+
+The displayed formula $\tau(V\oplus W)\simeq\tau(V)\wedge\tau(W)$
+is valid for the external direct sum of bundles $V\to X$ and $W\to Y$
+over $X\times Y$. It is not valid for the ordinary Whitney sum of two
+bundles over a common base. For a counterexample, take both bundles to
+be the zero bundle over $S^1$. The Thom space of a zero bundle over $X$
+is $X_+$, so the two sides for the Whitney sum would be
+\[
+ \Sigma^\infty S^1_+\qquad\text{and}\qquad
+ \Sigma^\infty(S^1\times S^1)_+.
+\]
+Their integral homology in degree two is respectively $0$ and $\mathbb Z$;
+hence these spectra are not equivalent. For the external direct sum,
+choose bundle metrics and write the Thom space as the one-point
+compactification in each fibre. The quotient of
+$D(V)\times D(W)$ by
+$S(V)\times D(W)\cup D(V)\times S(W)$ is the smash product of the
+individual Thom spaces and is fibrewise homeomorphic to the Thom space
+of the external sum. Suspending gives the stated external formula.
 ~~~~
 
 **Scope**  
 Printed as paragraph 28.1 on p. 762 of Paper III (v2).
 
 **Attribution**  
-The note does not state its own check level; the paper's PROVENANCE.md says who checked the paper.
+The note states its own check: Both qualifications and both counterexamples were independently checked by two model readers, both using GPT-6 Astra (OpenAI), ChatGPT Pro mode. \| The source's spin quadratic-form conventions, Arf formula, and Lie-framed torus value on p. 6 were checked separately; these two qualifications do not affect them.
 
-[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE01 · [Original passage or record](https://openmaths.org/research/papers/s6-iii/v2/S6_series_III.pdf#nameddest=tag-IIIE01)
+[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE01 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/III/v2/S6_series_III.pdf)
 
 ## S6-IIIE02
 
@@ -55,7 +80,39 @@ Paper III, paragraph 28.1, p. 762
 **Reading or claim**
 
 ~~~~text
-The next paragraph's construction of $\tau(-V)$ by choosing a finite-rank bundle $W$ with $V\oplus W\simeq\mathbb R^N$ requires the existence of such a finite complement. It does hold, for example, for a bundle on a finite CW complex, but not for every bundle on an arbitrary space. Let $L$ be the tautological real line bundle on $\mathbb {RP}^{\infty}$, and let $x\in H^1(\mathbb {RP}^{\infty};\mathbb F_2)$ be its nonzero first Stiefel--Whitney class. Since $H^*(\mathbb {RP}^{\infty};\mathbb F_2)=\mathbb F_2[x]$ and $w(L)=1+x$, a trivialization $L\oplus W\simeq\mathbb R^N$ would force, degree by degree, \[ w(W)=(1+x)^{-1}=1+x+x^2+x^3+\cdots. \] Every $x^k$ is nonzero, whereas a rank-$(N-1)$ bundle has $w_k(W)=0$ for $k>N-1$. Thus no finite complement exists here. The virtual Thom spectrum remains defined by stabilization over finite subcomplexes: choose finite complements after restricting to each finite subcomplex, desuspend by the corresponding ambient dimension, and use stabilization to compare these spectra. A single global finite complement is unnecessary for that definition. Both qualifications and both counterexamples were independently checked by two model readers, both using GPT-6 Astra (OpenAI), ChatGPT Pro mode. No human review is recorded. The source's spin quadratic-form conventions, Arf formula, and Lie-framed torus value on p.~6 were checked separately; these two qualifications do not affect them.
+The preliminary discussion in Debray--Gunningham
+DebrayGunningham2018Root (arXiv v1, \S2.2.3, p. 5)
+requires the following two qualifications. They concern that version's
+introductory constructions, and do not change the Lie-framed torus calculation
+in Example~3.8, p.~6, used in this paper.
+
+Finite complements.
+
+The next paragraph's construction of $\tau(-V)$ by choosing a finite-rank
+bundle $W$ with $V\oplus W\simeq\mathbb R^N$ requires the existence of
+such a finite complement. It does hold, for example, for a bundle on a
+finite CW complex, but not for every bundle on an arbitrary space.
+Let $L$ be the tautological real line bundle on $\mathbb {RP}^{\infty}$,
+and let $x\in H^1(\mathbb {RP}^{\infty};\mathbb F_2)$ be its nonzero
+first Stiefel--Whitney class. Since
+$H^*(\mathbb {RP}^{\infty};\mathbb F_2)=\mathbb F_2[x]$ and $w(L)=1+x$,
+a trivialization $L\oplus W\simeq\mathbb R^N$ would force, degree by degree,
+\[
+ w(W)=(1+x)^{-1}=1+x+x^2+x^3+\cdots.
+\]
+Every $x^k$ is nonzero, whereas a rank-$(N-1)$ bundle has
+$w_k(W)=0$ for $k>N-1$. Thus no finite complement exists here.
+The virtual Thom spectrum remains defined by stabilization over finite
+subcomplexes: choose finite complements after restricting to each finite
+subcomplex, desuspend by the corresponding ambient dimension, and use
+stabilization to compare these spectra. A single global finite complement
+is unnecessary for that definition.
+
+Both qualifications and both counterexamples were independently checked
+by two model readers, both using GPT-6 Astra (OpenAI), ChatGPT Pro mode.
+No human review is recorded. The source's spin quadratic-form conventions,
+Arf formula, and Lie-framed torus value on p.~6 were checked separately;
+these two qualifications do not affect them.
 ~~~~
 
 **Scope**  
@@ -64,7 +121,7 @@ Printed as paragraph 28.1 on p. 762 of Paper III (v2).
 **Attribution**  
 The note states its own check: Both qualifications and both counterexamples were independently checked by two model readers, both using GPT-6 Astra (OpenAI), ChatGPT Pro mode. \| The source's spin quadratic-form conventions, Arf formula, and Lie-framed torus value on p.~6 were checked separately; these two qualifications do not affect them.
 
-[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE02 · [Original passage or record](https://openmaths.org/research/papers/s6-iii/v2/S6_series_III.pdf#nameddest=tag-IIIE02)
+[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE02 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/III/v2/S6_series_III.pdf)
 
 ## S6-IIIE07
 
@@ -84,4 +141,4 @@ Printed as subsection 28.6 on p. 764 of Paper III (v2).
 **Attribution**  
 The note states its own check: Two model readers, each using GPT-6 Astra (OpenAI), ChatGPT Pro mode, independently checked the original definitions and diagram on pp.~259--260 and the normalization above. \| The authoring reader read the complete article, pp.~253--262; the independent reader also checked pp.~254, 256--257, without claiming a complete article read.
 
-[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE07 · [Original passage or record](https://openmaths.org/research/papers/s6-iii/v2/S6_series_III.pdf#nameddest=tag-IIIE07)
+[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE07 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/III/v2/S6_series_III.pdf)

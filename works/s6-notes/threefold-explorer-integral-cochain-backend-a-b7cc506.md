@@ -27,4 +27,4 @@ Printed as subsection 28.8 on p. 766 of Paper III (v2).
 **Attribution**  
 The note states its own check: The authoring model reader and a separate root model reader read the identified source functions and independently checked the frame calculation. \| A further model reader independently checked both signs, all twenty-nine full integral transports, the conjugation identity and the bar-prism homotopy. \| The checked scope is the stated frame sign and the weight-one homotopy repair, not a certification of every backend construction.
 
-[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE09 · [Original passage or record](https://openmaths.org/research/papers/s6-iii/v2/S6_series_III.pdf#nameddest=tag-IIIE09)
+[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE09 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/III/v2/S6_series_III.pdf)

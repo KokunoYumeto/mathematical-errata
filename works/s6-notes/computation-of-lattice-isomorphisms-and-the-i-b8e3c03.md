@@ -44,4 +44,4 @@ Printed as subsection 23.3 on p. 189 of Paper V (v7).
 **Attribution**  
 The note states its own check: Two model readers independently checked the original published p.~22 and the continuation on p.~23, including the theorem's list and both references. One also read the complete setup and nearest algorithmic proofs on pp.~2--23; the other check is bounded to pp.~22--23. Both were GPT-6 Astra (OpenAI), ChatGPT Pro mode. No human expert review is recorded; the earlier arithmetic algorithms cited by that article remain source inputs.
 
-[Source](../../SOURCES.md#src-4c3f29914f5977) · V-BHJ · [Original passage or record](https://openmaths.org/research/papers/s6-v/v7/S6_series_V.pdf#page=189)
+[Source](../../SOURCES.md#src-4c3f29914f5977) · V-BHJ · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/V/v7/S6_series_V.pdf)

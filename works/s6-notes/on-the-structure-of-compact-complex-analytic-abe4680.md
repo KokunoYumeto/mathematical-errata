@@ -27,4 +27,4 @@ Printed as remark 34.9 on p. 1935 of Paper IV (v2).
 **Attribution**  
 The note states its own check: Two model readers, both using GPT-6 Astra (OpenAI), ChatGPT Pro mode, independently read the complete actual p.~2 and checked the discrepancy against its table.
 
-[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE09 · [Original passage or record](https://openmaths.org/research/papers/s6-iv/v2/S6_series_IV.pdf#nameddest=tag-IVE09)
+[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE09 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/IV/v2/S6_series_IV.pdf)

@@ -27,4 +27,4 @@ Printed as subsection 28.7 on p. 765 of Paper III (v2).
 **Attribution**  
 The note states its own check: Two model readers, each using GPT-6 Astra (OpenAI), ChatGPT Pro mode, independently checked the original images on pp.~7, 9--10, 12--13, 18--22 and~36, the counterexample, and all the local corrections and the integral exact sequence above.
 
-[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE08 · [Original passage or record](https://openmaths.org/research/papers/s6-iii/v2/S6_series_III.pdf#nameddest=tag-IIIE08)
+[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE08 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/III/v2/S6_series_III.pdf)

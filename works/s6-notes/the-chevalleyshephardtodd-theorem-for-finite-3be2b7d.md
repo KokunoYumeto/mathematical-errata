@@ -27,4 +27,4 @@ Printed as remark 34.11 on p. 1936 of Paper IV (v2).
 **Attribution**  
 The note states its own check: Two model readers, both using GPT-6 Astra (OpenAI), ChatGPT Pro mode, read the complete text on pp.~1--6 and independently checked both examples and the localizations above.
 
-[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE11 · [Original passage or record](https://openmaths.org/research/papers/s6-iv/v2/S6_series_IV.pdf#nameddest=tag-IVE11)
+[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE11 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/IV/v2/S6_series_IV.pdf)

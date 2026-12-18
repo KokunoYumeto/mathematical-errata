@@ -27,4 +27,4 @@ Printed as remark 34.1 on p. 1930 of Paper IV (v2).
 **Attribution**  
 The note does not state its own check level; the paper's PROVENANCE.md says who checked the paper.
 
-[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE01 · [Original passage or record](https://openmaths.org/research/papers/s6-iv/v2/S6_series_IV.pdf#nameddest=tag-IVE01)
+[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE01 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/IV/v2/S6_series_IV.pdf)

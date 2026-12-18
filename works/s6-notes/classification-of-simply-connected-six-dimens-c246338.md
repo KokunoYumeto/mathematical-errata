@@ -30,4 +30,4 @@ Printed as subsection 28.3 on p. 763 of Paper III (v2).
 The note states its own check: Two model readers, each using GPT-6 Astra (OpenAI), ChatGPT Pro mode, independently checked original images of English pp.~793--796 and 809--810 and Russian pp.~839--841. | They checked the definitions, the statements of Theorems~1, 3 and~5, the reduction and splitting in \S\S4.1--4.3, and the rank and surgery-dimension arguments above.
 ~~~~
 
-[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE04 · [Original passage or record](https://openmaths.org/research/papers/s6-iii/v2/S6_series_III.pdf#nameddest=tag-IIIE04)
+[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE04 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/III/v2/S6_series_III.pdf)

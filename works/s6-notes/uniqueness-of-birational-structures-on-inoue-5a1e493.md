@@ -27,4 +27,4 @@ Printed as remark 61.2 on p. 819 of Paper II (v3).
 **Attribution**  
 Check events recorded for this note: used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026).
 
-[Source](../../SOURCES.md#src-837023bf3d6060) · IIE03 · [Original passage or record](https://openmaths.org/research/papers/s6-ii/v3/S6_series_II.pdf#nameddest=tag-IIE03)
+[Source](../../SOURCES.md#src-837023bf3d6060) · IIE03 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/II/v3/S6_series_II.pdf)

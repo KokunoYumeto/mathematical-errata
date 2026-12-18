@@ -27,4 +27,4 @@ Printed as paragraph 23.3 on p. 189 of Paper V (v7).
 **Attribution**  
 The note states its own check: The original pp.~1263--1265, including the complete nearest proof, were read by one model reader; a second independently viewed the complete original p.~1264 and checked this counterexample and its limited scope.
 
-[Source](../../SOURCES.md#src-4c3f29914f5977) · VE01 · [Original passage or record](https://openmaths.org/research/papers/s6-v/v7/S6_series_V.pdf#nameddest=tag-VE01)
+[Source](../../SOURCES.md#src-4c3f29914f5977) · VE01 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/V/v7/S6_series_V.pdf)

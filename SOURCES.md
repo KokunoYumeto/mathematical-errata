@@ -1446,7 +1446,7 @@ Alexander Grothendieck. AI-produced readings from the French and English edition
 
 ## src-12e99fab130e68
 
-[The (3,4,∞) family of complex six-spheres · Paper I, v5, TeX as released on 15 December 2026](https://openmaths.org/research/papers/s6-i/v5/S6_series_I.pdf)
+[The (3,4,∞) family of complex six-spheres · Paper I, v5, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/I/v5/S6_series_I.tex)
 
 Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
 
@@ -1454,7 +1454,7 @@ Source notes of the S6 papers; who wrote and checked them is in each paper's PRO
 
 ## src-837023bf3d6060
 
-[The (3,4,∞) family of complex six-spheres · Paper II, v3, TeX as released on 15 December 2026](https://openmaths.org/research/papers/s6-ii/v3/S6_series_II.pdf)
+[The (3,4,∞) family of complex six-spheres · Paper II, v3, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/II/v3/S6_series_II.tex)
 
 Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
 
@@ -1462,7 +1462,7 @@ Source notes of the S6 papers; who wrote and checked them is in each paper's PRO
 
 ## src-c311a6b5b61ce0
 
-[The (3,4,∞) family of complex six-spheres · Paper III, v2, TeX as released on 15 December 2026](https://openmaths.org/research/papers/s6-iii/v2/S6_series_III.pdf)
+[The (3,4,∞) family of complex six-spheres · Paper III, v2, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/III/v2/S6_series_III.tex)
 
 Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
 
@@ -1470,7 +1470,7 @@ c311a6b5b61ce0b80180ef64dd8ed50da4c43b0695382836aacbeaa4edb4d256
 
 ## src-4a8b5a6a4383da
 
-[The (3,4,∞) family of complex six-spheres · Paper IV, v2, TeX as released on 15 December 2026](https://openmaths.org/research/papers/s6-iv/v2/S6_series_IV.pdf)
+[The (3,4,∞) family of complex six-spheres · Paper IV, v2, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/IV/v2/S6_series_IV.tex)
 
 Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
 
@@ -1478,7 +1478,7 @@ Source notes of the S6 papers; who wrote and checked them is in each paper's PRO
 
 ## src-4c3f29914f5977
 
-[The (3,4,∞) family of complex six-spheres · Paper V, v7, TeX as released on 15 December 2026](https://openmaths.org/research/papers/s6-v/v7/S6_series_V.pdf)
+[The (3,4,∞) family of complex six-spheres · Paper V, v7, TeX as released on 15 December 2026](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/V/v7/S6_series_V.tex)
 
 Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
 

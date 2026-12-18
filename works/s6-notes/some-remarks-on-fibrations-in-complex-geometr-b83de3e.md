@@ -27,4 +27,4 @@ Printed as remark C.5 on p. 389 of Paper I (v5).
 **Attribution**  
 Check events recorded for this note: two distinct equality-clause counterexamples and primary proof reading (OpenAI GPT-6 Astra (ChatGPT Pro mode), 12 December 2026); used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026); used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 13 December 2026).
 
-[Source](../../SOURCES.md#src-12e99fab130e68) · IE05 · [Original passage or record](https://openmaths.org/research/papers/s6-i/v5/S6_series_I.pdf#nameddest=tag-IE05)
+[Source](../../SOURCES.md#src-12e99fab130e68) · IE05 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/I/v5/S6_series_I.pdf)

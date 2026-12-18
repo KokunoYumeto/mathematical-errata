@@ -2,7 +2,7 @@
 
 [Specialist field guide](README.md) · [Further passages](fields/further.md) · [Guide to the data](fields/README.md) · [Sources](SOURCES.md) · [Supplementary registers](registers/README.md) · [External comparisons](comparisons/README.md)
 
-The catalogue has 27,965 entries across 46 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
+The catalogue has 27,966 entries across 46 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
 
 Register 7 of the earlier Stacks series is missing. The [French translation register](registers/README.md) covers those chapters separately. It cannot establish that all the same observations were recorded.
 
@@ -13,7 +13,7 @@ The field questions below link to 138 catalogue entries. The next column counts 
 | Subject | Field questions | Other catalogue entries | Supplementary lines |
 | --- | ---: | ---: | ---: |
 | [Algebraic algorithms and finite fields](fields/computation.md) | 2 | 51 | 0 |
-| [Algebraic geometry and group actions](fields/geometry.md) | 7 | 11,046 | 10,010 |
+| [Algebraic geometry and group actions](fields/geometry.md) | 7 | 11,047 | 10,010 |
 | [Arithmetic dynamics and Collatz maps](fields/dynamics.md) | 3 | 166 | 0 |
 | [Arithmetic geometry and Galois representations](fields/arithmetic.md) | 9 | 195 | 0 |
 | [Calculus, numerical analysis and modelling](fields/teaching.md) | 2 | 1,381 | 304 |
@@ -38,7 +38,7 @@ The field questions below link to 138 catalogue entries. The next column counts 
 
 Start with the edition and locator. Each entry gives the source wording or a summary, followed by any proposed correction and available evidence. A blank field means the report supplied no separate value. The original classification of a record is separate from the notice search and the question of mathematical consequence.
 
-- **Documented** (5,164)  
+- **Documented** (5,165)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
 - **Reported** (13,237)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
@@ -117,7 +117,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Séminaire de géométrie algébrique 5](works/sga5/README.md) | 79 | 11 | 24 | 3 |
 | [Séminaire de géométrie algébrique 6](works/sga6/README.md) | 39 | 4 | 35 | 0 |
 | [The (3,4,∞) family of complex six-spheres · source findings of the proof-and-provenance run (2026)](works/s6-runs/README.md) | 94 | 0 | 0 | 0 |
-| [The (3,4,∞) family of complex six-spheres · source notes printed in the five papers](works/s6-notes/README.md) | 63 | 0 | 0 | 0 |
+| [The (3,4,∞) family of complex six-spheres · source notes printed in the five papers](works/s6-notes/README.md) | 64 | 0 | 0 | 0 |
 | [The exotic four-sphere construction, the readable monograph · source findings (2026)](works/s4/README.md) | 12 | 0 | 0 | 0 |
 | [VP versus VNP, the readable proof · source findings (2026)](works/vpvnp/README.md) | 82 | 0 | 0 | 0 |
 | [Éléments de géométrie algébrique · readings of the printed volumes](works/ega-readings/README.md) | 1,211 | 0 | 17 | 5 |

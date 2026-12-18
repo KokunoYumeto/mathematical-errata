@@ -27,4 +27,4 @@ Printed as remark 34.2 on p. 1931 of Paper IV (v2).
 **Attribution**  
 The note states its own check: In this continuation, two model readers additionally read the original p.~241 and checked its induction against Lemma~1 on p.~239; both read the original page image.
 
-[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE02 · [Original passage or record](https://openmaths.org/research/papers/s6-iv/v2/S6_series_IV.pdf#nameddest=tag-IVE02)
+[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE02 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/IV/v2/S6_series_IV.pdf)

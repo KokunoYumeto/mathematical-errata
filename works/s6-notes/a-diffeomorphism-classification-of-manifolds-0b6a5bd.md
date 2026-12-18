@@ -128,4 +128,4 @@ homotopy-sphere group computations remain unchecked retained inputs.
 No human expert review is recorded.
 ~~~~
 
-[Source](../../SOURCES.md#src-4c3f29914f5977) · V-KRAMER-STOLZ · [Original passage or record](https://openmaths.org/research/papers/s6-v/v7/S6_series_V.pdf#page=188)
+[Source](../../SOURCES.md#src-4c3f29914f5977) · V-KRAMER-STOLZ · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/V/v7/S6_series_V.pdf)

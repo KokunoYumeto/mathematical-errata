@@ -27,4 +27,4 @@ Printed as remark C.8 on p. 390 of Paper I (v5).
 **Attribution**  
 Check events recorded for this note: connected-argument first reading in an earlier checkpoint of the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 13 December 2026); used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026).
 
-[Source](../../SOURCES.md#src-12e99fab130e68) · IE08 · [Original passage or record](https://openmaths.org/research/papers/s6-i/v5/S6_series_I.pdf#nameddest=tag-IE08)
+[Source](../../SOURCES.md#src-12e99fab130e68) · IE08 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/I/v5/S6_series_I.pdf)

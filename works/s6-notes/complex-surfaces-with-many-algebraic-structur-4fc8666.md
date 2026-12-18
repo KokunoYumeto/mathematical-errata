@@ -18,7 +18,34 @@ International Mathematics Research Notices, 2024(9):7379–7400, 2024; doi:10.10
 **Reading or claim**
 
 ~~~~text
-Let $0<|\mu|<1$ and $N\ge2$. The map $G(z,w)=(z+w^N,w)$ induces an automorphism of $H(\mu^N,\mu)$ which has no linear diagonal lift to $\mathbb C^2\setminus\{0\}$.
+The unrestricted automorphism assertion in
+AbashevaDeev2024AB (arXiv v1, \S2.2.5, p. 4; journal version, \S2.2.5, p. 7383)
+requires a qualification. Scalar diagonal Hopf surfaces admit nondiagonal
+linear automorphisms, and resonant ones admit nonlinear automorphisms.
+The following explicit example isolates the latter issue.
+
+Let $0<|\mu|<1$ and $N\ge2$. The map
+$G(z,w)=(z+w^N,w)$ induces an automorphism of
+$H(\mu^N,\mu)$ which has no linear diagonal lift to
+$\mathbb C^2\setminus\{0\}$.
+
+Proof.
+Put $F(z,w)=(\mu^Nz,\mu w)$. Direct substitution gives $GF=FG$.
+The inverse of $G$ is $(z,w)\mapsto(z-w^N,w)$, and both maps preserve
+the complement of the origin. Hence $G$ descends to an automorphism.
+If the same quotient map had a linear diagonal lift $A$, uniqueness of
+lifts to the connected universal cover would give $G=F^kA$ for some
+integer $k$. The right side is linear and the left side is nonlinear,
+a contradiction. For the separate scalar case, coordinate interchange
+commutes with $F(z,w)=(\mu z,\mu w)$ and cannot become diagonal after
+composition with a scalar deck transformation.
+
+This does not affect the isomorphism criterion in the preceding sentence
+of \S2.2.5, nor the axis and normal-line descriptions in \S2.2.6 used in
+Propositions~\ref{push:src:B.4.7} and~\ref{push:src:B.4.8}. Those proofs
+use the lifting identity and the displayed deck factors directly.
+The counterexamples have been checked independently by two model readers,
+both using GPT-6 Astra (OpenAI), ChatGPT Pro mode.
 ~~~~
 
 **Scope**  
@@ -27,7 +54,7 @@ Printed as proposition C.2 on p. 388 of Paper I (v5).
 **Attribution**  
 Check events recorded for this note: primary-source counterexample and independent challenge (OpenAI GPT-6 Astra (ChatGPT Pro mode), 12 December 2026); used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026); used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 13 December 2026).
 
-[Source](../../SOURCES.md#src-12e99fab130e68) · IE02 · [Original passage or record](https://openmaths.org/research/papers/s6-i/v5/S6_series_I.pdf#nameddest=tag-IE02)
+[Source](../../SOURCES.md#src-12e99fab130e68) · IE02 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/I/v5/S6_series_I.pdf)
 
 ## S6-IE03
 
@@ -50,4 +77,4 @@ Printed as remark C.3 on p. 388 of Paper I (v5).
 **Attribution**  
 Check events recorded for this note: independent inverse-dictionary reconstruction (OpenAI GPT-6 Astra (ChatGPT Pro mode), 12 December 2026); used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026); used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 13 December 2026).
 
-[Source](../../SOURCES.md#src-12e99fab130e68) · IE03 · [Original passage or record](https://openmaths.org/research/papers/s6-i/v5/S6_series_I.pdf#nameddest=tag-IE03)
+[Source](../../SOURCES.md#src-12e99fab130e68) · IE03 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/I/v5/S6_series_I.pdf)

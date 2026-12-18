@@ -27,4 +27,4 @@ Printed as paragraph C.7 on p. 402 of Paper I (v5). A second example: on the pla
 **Attribution**  
 Check events recorded for this note: used and rechecked in the run (OpenAI GPT-6 Astra (ChatGPT Pro mode), 14 December 2026). In December 2026 Anthropic Claude Opus 5.5 at effort max read pp. 290–297, checked this example and added a second one (below), and Google Gemini 4 Neon at extra high effort read pp. 290–297 and agreed with both. On 17 December 2026 a further session of Anthropic Claude Opus 5.5 at effort max recomputed both examples. No human expert has checked them.
 
-[Source](../../SOURCES.md#src-12e99fab130e68) · IE21 · [Original passage or record](https://openmaths.org/research/papers/s6-i/v5/S6_series_I.pdf#nameddest=tag-IE21)
+[Source](../../SOURCES.md#src-12e99fab130e68) · IE21 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/I/v5/S6_series_I.pdf)

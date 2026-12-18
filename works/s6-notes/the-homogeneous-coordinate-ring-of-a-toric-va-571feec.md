@@ -27,4 +27,4 @@ Printed as remark 34.4 on p. 1932 of Paper IV (v2).
 **Attribution**  
 The note states its own check: In this continuation, one model reader read the complete Theorem~2.1 and Lemmas~2.2--2.3 on pp.~6--9, including the actual page images; a second independently read the actual p.~7 and checked its localization proof.
 
-[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE04 · [Original passage or record](https://openmaths.org/research/papers/s6-iv/v2/S6_series_IV.pdf#nameddest=tag-IVE04)
+[Source](../../SOURCES.md#src-4a8b5a6a4383da) · IVE04 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/IV/v2/S6_series_IV.pdf)

@@ -27,4 +27,4 @@ Printed as subsection 28.4 on p. 764 of Paper III (v2).
 **Attribution**  
 The note states its own check: Two model readers, each using GPT-6 Astra (OpenAI), ChatGPT Pro mode, independently checked original pp.~367, 379 and~380 and the hypothesis deduction above.
 
-[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE05 · [Original passage or record](https://openmaths.org/research/papers/s6-iii/v2/S6_series_III.pdf#nameddest=tag-IIIE05)
+[Source](../../SOURCES.md#src-c311a6b5b61ce0) · IIIE05 · [Original passage or record](https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/III/v2/S6_series_III.pdf)

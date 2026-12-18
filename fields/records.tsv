@@ -7481,6 +7481,7 @@ register	line	id	field	priority	type	lead
 -	0	S6-IVE09	geometry	reading	-	-
 -	0	S6-IVE13	geometry	reading	-	-
 -	0	S6-V-BHJ	geometry	reading	-	-
+-	0	S6-V-GRAUERT	geometry	reading	-	-
 -	0	S6A-I-SA-001	geometry	reading	-	-
 -	0	S6A-I-SA-002	geometry	reading	-	-
 -	0	S6A-I-SA-003	geometry	reading	-	-
