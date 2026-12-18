@@ -431,6 +431,12 @@
     "title": "Studies of mathematical statements and proofs · 5bfc736a",
     "url": ""
   },
+  "src-5c46fb028b8f52": {
+    "attribution": "Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book IV (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.",
+    "sha256": "5c46fb028b8f52a8f2e1f94e3ae886c258e86ddd6857208011b7d8a1ae793a81",
+    "title": "Grothendieck archive series · Book IV · hexagon:2612.03003v3, main file",
+    "url": "https://hexagonmath.org/pdf/2612.03003v3"
+  },
   "src-5e06c9d20f41bc": {
     "attribution": "Jean-Pierre Serre. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
     "sha256": "5e06c9d20f41bcb06ff2014c9c321685dbc0dc5851bd6d3af1431c7374058bbc",
@@ -807,6 +813,12 @@
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "aace7d95e4e0b4a196cc2e2b76f9bd64d7bd03fef1d331911eb1c25b48f6ae5f",
     "title": "Studies of mathematical statements and proofs · aace7d95",
+    "url": ""
+  },
+  "src-af36dd1336990e": {
+    "attribution": "Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book I, Tome A. Each entry states its check level.",
+    "sha256": "af36dd1336990efd23ba30429e3b2fc75093a25fcd150d03602566f73663bd06",
+    "title": "Grothendieck archive series · Book I, Tome A · findings in published sources, set aside from the version for Hexagon (15–16 December 2026)",
     "url": ""
   },
   "src-b177ec7b6f52ee": {

@@ -234,6 +234,14 @@ Seminar of I. M. Gelʹfand. The speakers and writers of the individual seminar r
 
 4bef34007cee75584d6c94d5e45034579accff39d55e890a9bd9f071c8a82569
 
+## src-af36dd1336990e
+
+Grothendieck archive series · Book I, Tome A · findings in published sources, set aside from the version for Hexagon (15–16 December 2026)
+
+Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book I, Tome A. Each entry states its check level.
+
+af36dd1336990efd23ba30429e3b2fc75093a25fcd150d03602566f73663bd06
+
 ## src-f16b5b429cd5ca
 
 Grothendieck archive series · Book II, Tome B · findings in published sources, set aside from the version for Hexagon (16 December 2026)
@@ -265,6 +273,14 @@ Anthropic Claude Opus 5.5 at effort max read the passages on rendered page image
 Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book IV (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.
 
 058199256545e169e501f04ba8c07ad2b2eca1c8c4f5326488543409b3598735
+
+## src-5c46fb028b8f52
+
+[Grothendieck archive series · Book IV · hexagon:2612.03003v3, main file](https://hexagonmath.org/pdf/2612.03003v3)
+
+Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book IV (December 2026); Anthropic Claude Opus 5.5 at effort max and at effort high and Claude Fable 5.2 at effort max edited it for publication. No human has checked it.
+
+5c46fb028b8f52a8f2e1f94e3ae886c258e86ddd6857208011b7d8a1ae793a81
 
 ## src-6edbb601f44d4e
 
