@@ -1,0 +1,4661 @@
+category	count
+printed reading	6000
+mathematics	1765
+Reading of the English text	1735
+faithful_error	1493
+misprint of the original	1104
+typography or wording	817
+corrected_in_target_not_reported	782
+copyedit	616
+ambiguity	604
+source comparison	504
+markup fix	436
+recorded by the editors	406
+notation	398
+source defect correction	392
+source-content-repair	368
+misprint	357
+language	302
+printing error	281
+misprint_in_print	273
+provenance	265
+published errata	221
+source correction	211
+resolved doubt	206
+typo that changes the mathematics	203
+missing hypothesis	176
+source defect	169
+Source reading	159
+gap in a proof	141
+corrected formulation	127
+false as stated	124
+open doubt	120
+corrected	118
+recorded_without_target_delta	112
+substantive	109
+clarification	99
+tagged passage	94
+wording	79
+mathematical source correction	64
+faithful	59
+argument or statement	57
+source-link-repair	56
+editorial or notational clarification	48
+author’s notice	43
+transcription error	43
+candidate reading	34
+mathematical	26
+uncategorized	26
+grammar	24
+mathematical_notation	21
+mathematical-missing-summand-grouping	20
+translation	20
+mathematical_variable	19
+source qualification	19
+spelling	19
+local source correction	18
+mathematical correction	18
+source_prose	18
+counterexample or contradiction	17
+pretext_structure	17
+Bounded source formula or hypothesis correction	16
+schema_structure	16
+typographical error	16
+normalized	15
+counterexample to a statement	13
+cross-reference	13
+formula	13
+Spelling	12
+notation clarification	12
+open question	12
+proof step	12
+typographical	12
+P2	11
+Wording	11
+false statement	11
+missing assumption	11
+missing preposition	11
+agreement	10
+bounded local notation, diagram or cross-reference repair; final theorem retained	10
+inherited_source_defect_preserved	10
+symbol	10
+word	10
+exact proof or source comparison	9
+number	9
+proof gap	9
+source reading	9
+bounded source statement, formula or proof-reference correction	8
+error	8
+format_adaptation	8
+manuscript correction or bounded source clarification	8
+mathematical-type-error	8
+mathematical-wrong-measure-symbol	8
+mathematical_domain	8
+number agreement	8
+retained source construction with precise inverse maps and scope	8
+sentence fragment	8
+transcription	8
+Confirmed bounded source correction	7
+Misprint	7
+local formula correction	7
+logical_scope	7
+mathematical-missing-measure-index	7
+missing article	7
+missing copula	7
+source confirmation and complete comparison	7
+subject verb agreement	7
+wrong indefinite article	7
+Counterexample	6
+arithmetic dynamics	6
+boundary convention	6
+bounded source notation/construction repair; substantive theorem retained	6
+checked local correction or completed proof	6
+mathematical qualification	6
+mathematical_hypothesis	6
+mathematical_scope	6
+punctuation	6
+scope correction with exact comparison maps	6
+source confirmation with full maps and refined scope	6
+bounded source typing or zero-form scope correction	5
+checked local source correction	5
+checked local statement or proof repair	5
+conceptual source correction recorded	5
+credit and citation	5
+mathematical-missing-absolute-value	5
+mathematical-missing-grouping	5
+mathematical-missing-integral-operator	5
+mathematical-undefined-variable	5
+mathematical_classification	5
+missing_hypothesis	5
+number disagreement	5
+source_typo	5
+subject verb disagreement	5
+unmatched parenthesis	5
+Bounded primary-HTML observation; source-versus-rendering origin unresolved because PDF ink is unavailable; centrally registered after root review.	4
+Correction in the source	4
+Lettering	4
+Local typographical index or target error	4
+Notation	4
+ambient-dimension misprint	4
+article	4
+bounded source hypothesis, formula or proof-comparison correction	4
+build_configuration	4
+domain-symbol misprint	4
+duplicated word	4
+exact retained theorem reuse and bounded typed source comparison	4
+false intermediate assertion	4
+false intermediate proof formula	4
+function_domain	4
+incorrect universal Fox calculation in the stated proof	4
+index or morphism-type correction	4
+inherited input citation mismatch, not a human theorem error	4
+local formula/scope correction	4
+local source hypothesis or formula repair	4
+mathematical-double-ended-index	4
+mathematical-wrong-ambient-space	4
+mathematical-wrong-integral-domain	4
+mathematical-wrong-terminal-index	4
+mathematical-wrong-underlying-set-symbol	4
+mathematical_containment	4
+minor prose misprint	4
+missing definite article	4
+missing terminal punctuation	4
+repeated word	4
+retained qualified source theorem with exact map comparison	4
+scope of a claim	4
+source confirmation and full comparison	4
+source confirmation with full inverse maps	4
+source-typographical-error	4
+source_dangling_reference	4
+source_index_typo	4
+subject-verb agreement	4
+typed group or local formula correction	4
+typesetting_compatibility	4
+typographical object-symbol error	4
+verb agreement	4
+Local notation error	3
+Missing hypothesis	3
+Missing qualification	3
+Normalization	3
+Numbering	3
+Refuted historical conjecture; no error in the adjacent conditional propositions is alleged	3
+Terminology	3
+Verified local typographical error in the inspected version-2 PDF and supplied TeX; exact local repair checked and centrally registered.	3
+accessibility_description	3
+algorithm error	3
+answered manuscript question or explicit normalization extension	3
+author correction	3
+bounded formula, category-type or diagram-label correction	3
+bounded local formula/type correction	3
+bounded source reference, notation or substitution correction	3
+checked correction and complete comparison maps	3
+delimiter	3
+domain mismatch	3
+editorial placeholder	3
+editorial_bridge	3
+exact proof and source comparison	3
+exact scoped completion and source comparison	3
+false inequality	3
+formula error	3
+formula or hypothesis	3
+indefinite article	3
+index mismatch	3
+index misprint	3
+local formula or label correction with precise surviving scope	3
+mathematical discrepancy in printed expression	3
+mathematical-bound-variable-error	3
+mathematical-index-error	3
+mathematical-missing-outer-measure-star	3
+mathematical-reversed-inequality	3
+mathematical-undefined-measure-symbol	3
+mathematical-wrong-ambient-dimension	3
+mathematical-wrong-bound-variable	3
+mathematical-wrong-coordinate-space	3
+mathematical-wrong-domain	3
+mathematical-wrong-product-index	3
+mathematical_object	3
+missing	3
+missing closing parenthesis	3
+missing finite verbs	3
+missing indefinite article	3
+missing qualification	3
+missing qualifier	3
+missing restriction	3
+non-error	3
+normalization	3
+number agreement error	3
+reference	3
+retained source assertion with precise maps and bounded literal flags	3
+retained source construction and completed explicit maps	3
+retained source construction with complete inverse maps and scope	3
+reversed inclusion	3
+scope of the assertion	3
+source-duplicate-word	3
+source-parentheses-typo	3
+source_markup	3
+source_precision	3
+source_proof_gap	3
+source_wrong_german_article	3
+spelling error	3
+substantive (missing hypothesis, minor)	3
+substantive parenthesization/type	3
+target implicit	3
+terminology	3
+totality versus density	3
+two grammatical slips	3
+unfilled reference	3
+unmatched closing parenthesis	3
+unresolved reference	3
+unrestricted fibre maps	3
+variable_reference	3
+verb form	3
+-	2
+Bounded earlier-witness formula discrepancy; published2014 correct	2
+Bounded false wording with proved correction	2
+Bounded local criterion notation	2
+Broken references	2
+Complex parameter domain includes a real-axis pole	2
+Concave secant comparison at the wrong endpoint	2
+Conflated subgroup, base field and multiplier in one local proof	2
+Convolution factors reversed in a derivative identity	2
+Copy slips	2
+Definite-signature exception to a blanket independence claim	2
+Double reciprocal in an exercise hint	2
+Euler coefficient typo	2
+Euler dimension index typo	2
+Exact boundary-modulus equality versus a power upper bound	2
+Exact derivative-order overstatement at order zero	2
+Factor	2
+False Montel assertions for the test space and its strong dual	2
+False as stated	2
+False dimension identification and missing evaluation map	2
+False endpoint claim about almost-everywhere principal values	2
+False implication	2
+Finite-moment list and sum assigned a real upper index	2
+Fixed center reused as a sphere variable	2
+Fourier homogeneity dimension	2
+Fourier logarithm sign	2
+Fourier-pairing integral uses the wrong dummy variable	2
+Functor argument replaced by the base field	2
+Gap	2
+Gaussian substitution scalar factor	2
+Ill-typed omitted descent twist	2
+Implicit convention	2
+Implicit nonzero hypothesis	2
+Incorrect base ring for relative pullback; functor changes	2
+Incorrect complementary derivative index	2
+Incorrect exceptional integer set in the Russian homogeneity condition	2
+Incorrect unramified domain in the wording	2
+Index error	2
+Index mismatch	2
+Index slip	2
+Index slips	2
+Inverse determinant factor in a quadratic coordinate change	2
+Inverted central factor omitted throughout one calculation	2
+Jacobian differential left in the old variable	2
+Literal coefficient-one modulus-class qualification	2
+Missing base change in the domain	2
+Missing commutative-target hypothesis; explicit counterexample	2
+Missing comparison sign before a derivative-sum bound	2
+Missing discriminant localization	2
+Missing evenization or principal-value interpretation in the final finite-part integral	2
+Missing inverse in the stated transverse singularity	2
+Missing last-root discriminant factors in even degree	2
+Missing minus in a Russian proof integral	2
+Missing nonzero hypothesis	2
+Missing positivity in a preliminary integrability claim	2
+Missing speed norm in scalar arclength substitution	2
+Missing support-length dependence in test-primitive estimates	2
+Missing test-value qualification in separate principal-value divergences	2
+Missing zeroth summand in a point-jet representation	2
+Notation slips	2
+Omitted prime choice; the full reduction is not generally a domain	2
+Ordinary derivative multiindices assigned a real domain	2
+Ordinary primitive order assigned a real domain	2
+P3	2
+Proof gap	2
+Qualification	2
+Quantifier qualification	2
+Reversed composition order	2
+Separate omitted prime choice in the abelian tower	2
+Taylor base-point variable typo	2
+Terminal exponent has the wrong sign	2
+Two missing inverse signs	2
+Two missing radical signs	2
+Typing error	2
+Typographic coefficient-field letter	2
+Typographical	2
+Undeclared field / missing base change	2
+Union in place of a local curve intersection	2
+Unrestricted global derivative necessity on an unbounded domain	2
+Variance	2
+Verified bounded typographical misprint; centrally registered after two source-exposed checks.	2
+Verified local editorial misprint in the inspected version-one PDF; exact lexical repair checked. Centrally registered after the second exposed check.	2
+Wrong constant index in a dilation estimate	2
+Wrong formula reference for logarithmic integral definitions	2
+Wrong inequality in a negative truncation branch	2
+Wrong proposition reference in a primitive corollary	2
+Wrong radical index in a generator name	2
+Wrong sign in the tail scaling exponent	2
+adverb	2
+algebraic factor error	2
+already author-corrected orientation hypothesis	2
+ambient dimension label	2
+ambient dimension mismatch	2
+arithmetic typographical error	2
+article agreement	2
+audit_reversal	2
+authorial correction	2
+auxiliary maximum symbol	2
+base-field subscript error; false literal stronger conclusion	2
+boundary	2
+boundary index typo	2
+boundary-chart qualification	2
+boundary-condition error	2
+boundary-operator codomain wording	2
+bounded proof-typing correction; theorem unchanged	2
+bounded published-source algorithm or cross-reference correction	2
+bounded signed-form correction with exact retained source formulas	2
+bounded source table/heading correction	2
+bounded source-formula repair with explicit maps and witnesses	2
+branch domain omitted from the derivative assertion	2
+change of model implicit	2
+chapter reference	2
+checked operation and torsor convention	2
+chosen radius index	2
+classical symbol incorrectly identified with a homogeneous full symbol	2
+codomain inconsistency / typographical slip	2
+coefficient	2
+coefficient-domain misprint	2
+completed pure-row source scope	2
+complex scalar convention	2
+contour-orientation sign error	2
+converse requires hypotheses	2
+coordinate comparison estimate does not reach the stated quotient	2
+copied endpoints in the positive-half-line boundary bracket	2
+counterexample with complete surviving repair	2
+cutoff symbol changes inside a finite-cutoff identity	2
+definite 1897 printed formula error	2
+definition	2
+definition_consistency	2
+definition_scope	2
+density of global range implicit	2
+dependency preservation	2
+derivative-coordinate upper index typo	2
+derivative_fidelity_fix	2
+dimension qualification	2
+direction of implication	2
+discontinuous linear maps	2
+domain convention	2
+domain of lemma, identified by author	2
+duplicated article	2
+duplicated article error	2
+duplicated copula	2
+duplicated factor in a solution sentence	2
+duplicated rescaling and inconsistent normalization factors	2
+editorial_field_scope_note	2
+empty set	2
+empty-family convention	2
+empty-set convention	2
+endpoint	2
+endpoint-index misprint	2
+equation cross-reference misprint	2
+exact proved reuse with source scope retained	2
+exact source repair and surviving scope	2
+example input-sign mismatch	2
+excluded discovery-source figure direction mismatch	2
+explicitly omitted proof	2
+extension proof restricted to zero-value tests	2
+extra Taylor-remainder factor	2
+extra article	2
+extra closing parenthesis	2
+extra sphere-area normalization factor	2
+false as stated in the earlier version	2
+false assertion	2
+false closure for the stated test space	2
+false density assertion for a closed proper subspace	2
+false directional inradius estimate	2
+false equivalence for a nonmaximal order; wrong coefficient order	2
+false generalization	2
+false inference from a nonreduced divisor	2
+false integral inradius estimate	2
+false intermediate analytic-radius assertion in a valid conclusion	2
+false intermediate implication at two-torsion; repaired proof	2
+false local implication	2
+false naturality claim with explicitly typed correction	2
+false translated-orthant localization	2
+fiber-form domain misprint	2
+fiber-index misprint	2
+finite-value scope qualification	2
+fixed-direction hypothesis replaced by a whole sphere	2
+fixed-order boundary division is not surjective	2
+form-degree notation error	2
+formula_parenthesis	2
+formula_reference	2
+forward reference retained	2
+free variable	2
+function-name prose misprint	2
+function-space dimension label	2
+half-plane transform sign error	2
+historical typographic error in errata	2
+ill typed composition error	2
+implicit choice of complete metric	2
+implicit diagonal convention	2
+implicit finite truncation	2
+implicit integrability	2
+implicit nonemptiness condition	2
+implicit normalization	2
+impossible target	2
+incompatible mode delta	2
+incompatible tangent-measure normalizations	2
+incomplete negative-degree classification	2
+incomplete solution classification; valid particular solution	2
+inconsistent approximation-sequence label	2
+inconsistent higher-order dilation recursion	2
+inconsistent rescaled argument of a Taylor coefficient	2
+inconsistent second-term test function	2
+inconsistent selected parameters in one displayed integrand	2
+inconsistent surface and parameter labels for a parametrized intersection	2
+incorrect Jacobian placement	2
+incorrect angular support annulus	2
+incorrect averaging formula	2
+incorrect bound	2
+incorrect coefficient-module symbols	2
+incorrect convergence half-plane	2
+incorrect degree of the odd-power residue	2
+incorrect distributional limit	2
+incorrect fiber dimension	2
+incorrect fiber dimension in a quantifier	2
+incorrect field in homomorphism domain and codomain	2
+incorrect first gamma-series coefficient and propagated quotient sign	2
+incorrect height variable in a displayed proof bound	2
+incorrect integral Taylor remainder	2
+incorrect intermediate identities; complete repair	2
+incorrect numerical Euler constant	2
+incorrect radial lower support bound	2
+incorrect range and sign in transcription of bad-set condition	2
+incorrect replacement of the boundary difference	2
+incorrect residual equation	2
+incorrect seminorm identity	2
+incorrect target dimension in the smoothness conclusion	2
+incorrect term	2
+index convention	2
+index omission	2
+index reversal	2
+insufficient countability hypothesis	2
+insufficient strict margin in proof inference	2
+insufficient test hypotheses for lower bound	2
+integration endpoint error	2
+integration-domain misprint	2
+integration-variable typo	2
+interchanged convex-combination coefficients	2
+interchanged function/surface labels	2
+internal cross-reference typo	2
+invalid equivalence	2
+known source assertion with bounded type/sign repair	2
+limit argument required	2
+limit parameter points in the wrong direction	2
+local formula error	2
+local proof display error	2
+local-to-global qualification missing from the explicit defining conditions	2
+logarithmic dilation sign	2
+logarithmic-radius domain	2
+lower bound reported as equality	2
+mathematical-codomain-type-error	2
+mathematical-malformed-display-delimiter	2
+mathematical-missing-factor	2
+mathematical-missing-limit-grouping	2
+mathematical-missing-parenthesis	2
+mathematical-off-by-one-count	2
+mathematical-reversed-displacement	2
+mathematical-self-subtraction-typo	2
+mathematical-swapped-coordinate-arguments	2
+mathematical-unbound-projection-variable	2
+mathematical-undefined-index	2
+mathematical-undefined-measure	2
+mathematical-undefined-sequence-variable	2
+mathematical-undefined-set-variable	2
+mathematical-undefined-underlying-set	2
+mathematical-wrong-function-argument	2
+mathematical-wrong-index-set	2
+mathematical-wrong-integral-bound	2
+mathematical-wrong-map-symbol	2
+mathematical-wrong-measure-component	2
+mathematical-wrong-monotonicity-direction	2
+mathematical-wrong-quantifier-domain	2
+mathematical-wrong-quotient-pseudometric	2
+mathematical-wrong-representative	2
+mathematical-wrong-set-index	2
+mathematical-wrong-set-variable	2
+mathematical-wrong-summand-index	2
+mathematical-wrong-upper-bound-and-grouping	2
+mathematical-zero-index-boundary	2
+mathematical_coordinate	2
+mathematical_delimiter	2
+mathematical_inequality	2
+mathematical_operator	2
+mathematical_reference	2
+mathematical_typo	2
+matrix convention	2
+minus sign in a finite-jet decomposition	2
+misdescribed proof dependency	2
+mismatched angular-function variable	2
+mismatched distribution and test labels	2
+mismatched distribution symbol	2
+mismatched indices	2
+mismatched test-function variable	2
+missing Euclidean density normalization	2
+missing Fourier normalization	2
+missing Leibniz coefficient	2
+missing absolute value in a whole-line denominator	2
+missing absolute-integrability hypothesis	2
+missing base point in an inverse-map Taylor identity	2
+missing bottom exception	2
+missing branch condition in a root-selection formula	2
+missing center index	2
+missing closing modulus bar in the Hölder condition	2
+missing complement marker	2
+missing completeness condition in explanatory assertion	2
+missing conjunction	2
+missing copula error	2
+missing cutoff-to-measure argument	2
+missing derivative in Jacobian determinant	2
+missing divisibility qualification	2
+missing domain intersection	2
+missing endpoint restriction	2
+missing equality sign	2
+missing exponent-ideal preservation condition	2
+missing factor	2
+missing factor two in tube normalization	2
+missing falling-factor coefficient	2
+missing finite-part normalization	2
+missing fixed-support justification in a proof step	2
+missing full-cylinder finiteness qualification	2
+missing graph-area density in the vertical-strip limit	2
+missing homogeneous-system qualification	2
+missing image-domain condition	2
+missing independent delta term	2
+missing mathematical union operator	2
+missing measure normalization in compactness claim	2
+missing minus in a proof degree bound	2
+missing multiplicative factor	2
+missing nonemptiness	2
+missing nonvanishing/positive qualifier for the auxiliary density	2
+missing nonzero hypothesis	2
+missing normalization factor	2
+missing occurrence-subset availability	2
+missing parallel-leaf treatment	2
+missing point-jet parity factor	2
+missing purity hypothesis	2
+missing radial normalization	2
+missing supported-space marker	2
+missing test-function factors	2
+missing triangle arrow	2
+missing uncountability condition	2
+missing uniqueness boundary condition	2
+missing uniqueness normalization	2
+missing universal quantifier	2
+missing variable in exponential normalization	2
+missing verb	2
+missing weight-preservation condition	2
+missing zero in the jet hypothesis	2
+missing zero-extension qualification	2
+moment multi-index label	2
+multi-index delimiter	2
+multiindex factorial typo	2
+multiplicity coefficient typo	2
+nonradial derivative treated as a radial constant	2
+normalization counterexample	2
+normalization error	2
+notation slip	2
+notation_consistency	2
+number/agreement	2
+off-by-one error in intermediate derivation	2
+omitted absolute value on determinant	2
+omitted completion subscript	2
+omitted factor	2
+omitted finite-part boundary term	2
+omitted logarithmic factors in a residual	2
+omitted middle bundle	2
+omitted point-supported solution parameter	2
+omitted radial powers	2
+omitted word	2
+order-theoretic proof terminology defect	2
+ordinary-derivative commutation missing jump term	2
+out-of-domain intermediate expressions; gap in this proof	2
+phase sign conflicts with the defining rescaling	2
+pole-index direction typo	2
+pole-index sign	2
+pole-order overstatement	2
+proof gap / missing surjectivity in this proof step	2
+proof qualification	2
+proposition cross-reference error	2
+qualification for total selection	2
+quotient-dimension subtraction error	2
+repeated typographical index error	2
+repeated typographical subscript error	2
+representatives and exceptional fibres	2
+residue-variable label	2
+retained source construction with complete inverse maps and precise value line	2
+retained statement and exact typing scope	2
+reversed difference	2
+reversed differential exponent	2
+reversed inequality sign	2
+reversed product inequality	2
+reversed sign	2
+reversed support-shifting translation	2
+rounding	2
+sampling equality and denominator errors	2
+scaling-bound exponent sign	2
+second example input-sign mismatch	2
+sentence fragments	2
+shrinking-cube equation reference	2
+sign	2
+sign and point-label errors in a proof; repaired collinearity step	2
+sign error in the universal Fox consequence	2
+singular plural disagreement	2
+smooth densities are not norm dense at fixed distributional order	2
+source hypothesis correction	2
+source-acknowledged proof gap	2
+source-duplicated-word	2
+source-grammatical-error	2
+source-index-typo	2
+source-malformed-norm-delimiter	2
+source-mismatched-delimiter	2
+source-missing-tex-control-space	2
+source-prose-duplication	2
+source-spelling-error	2
+source-terminology-repair	2
+source-wrong-cross-reference	2
+source-wrong-internal-subpart-reference	2
+source_characteristic_scope_omission	2
+source_field_hypothesis_error	2
+source_formula_typo	2
+source_indexed_variable_typo	2
+source_missing_field_scope	2
+source_notation_inconsistency	2
+source_punctuation	2
+source_set_identity_error	2
+source_sign_typo	2
+source_variable_typo	2
+source_wrong_projective_zero_locus_operator	2
+spelling typo	2
+strict dyadic endpoint selection	2
+subject verb agreement error	2
+substantive object misclassification	2
+substitution-label error	2
+support equality overstatement	2
+supremum-norm index typo	2
+swapped tensor-factor variables	2
+target-domain symbol	2
+terminal-velocity sign	2
+test Taylor increment is not consistently preserved	2
+test-variable label	2
+the transformed distribution is named with the test-function symbol	2
+transposed index	2
+type misprint	2
+typographic omission	2
+typographical base-field error	2
+typographical coefficient error	2
+typographical field-symbol error	2
+typographical internal reference error	2
+typographical missing doubling	2
+typographical omitted cardinality symbol	2
+typographical omitted equality	2
+typographical omitted quotient	2
+typographical omitted target subscript	2
+typographical polynomial error	2
+typographical statement-kind error	2
+typographical subscript error in a proof	2
+typographical unit-group subscript	2
+unbound filtration exponent index	2
+unbound index	2
+undefined boundary-set label	2
+undefined defining-function label	2
+undefined functor	2
+undefined input symbol	2
+undefined map-symbol misprint	2
+unfinished editorial placeholder	2
+unfinished or withdrawn source disposition	2
+unjustified parity restriction in the printed proof	2
+unnormalized Taylor remainder has the wrong symbol order	2
+unresolved cross-reference	2
+unrestricted bound variable	2
+upper bound incorrectly stated as equality	2
+variable name	2
+verb inflection	2
+word choice	2
+word misprint	2
+word substitution	2
+wrong ambient dimension	2
+wrong boundary signs in integration by parts	2
+wrong boundary-value factor	2
+wrong center in the regular-function rescaling sentence	2
+wrong differential degree	2
+wrong distribution-space symbol	2
+wrong equation cross-reference	2
+wrong excluded pole set	2
+wrong exterior flat-cutoff sign and branch	2
+wrong initial-value index	2
+wrong map in a proof diagram; repaired commuting-square argument	2
+wrong parameter space	2
+wrong part of speech	2
+wrong participle	2
+wrong power-parameter sign in prose	2
+wrong sign	2
+wrong space of integration	2
+wrong strict henselization base	2
+wrong subscript; false printed implication	2
+wrong two-term equation reference	2
+wrong volume sign in integration by parts	2
+zero case and two local wording slips	2
+zero measure	2
+zero space	2
+zero-case omission in proof parenthesis	2
+zero-distribution exception to a membership iff	2
+zero-order definition omission	2
+zeroth-order term omitted in a single-seminorm estimate	2
+A Matlis-reflexive injective module whose submodules violate the maximal condition	1
+A Poisson-kernel bound is printed as an equality	1
+A cartesian connection can lose one power in its coordinate derivative	1
+A complete DVR has a reflexive fraction field but an infinite direct sum of cyclic torsion modules is not minimax	1
+A false auxiliary regularity assertion in proof hints. The example below does not refute the base-change conclusion.	1
+A local sign error from reversed arguments, after the convention has already been fixed.	1
+A local variable typo in a proof; the lemma's conclusions are retained.	1
+A missing integrability hypothesis caused by a word substitution.	1
+A nonharmonic lift on the ball detects the wrong sign in the Dirichlet forcing	1
+Active-variable convention	1
+Algebraic correction	1
+Already documented author correction, confirmed at the exact cited locus. No new erratum is claimed.	1
+Already published historical correction; supplied corrected source is already repaired	1
+Alternative locator for a version mismatch	1
+Ambient complex dimension omitted from a set definition	1
+Ambient disk used in a relative-boundary containment	1
+Ambient-domain symbol substituted for the chosen polydisc boundary	1
+Ambiguous denominator	1
+Ambiguous topology	1
+Ambiguous use of occupy	1
+An alternating outer block in a self-dual algebra	1
+An incorrect degree in the displayed sign. The local printed formula and positivity assertion are incompatible.	1
+An incorrect theorem number and statement type in the citation.	1
+An omitted inverse in two occurrences of the same rigidification operation.	1
+An omitted scalar extension, equivalently an incorrect tensor base in the displayed target.	1
+An undefined extended-value rearrangement at a pole	1
+Approximation	1
+Arithmetic	1
+Arithmetic slip in the weight-conversion sentence.	1
+Arrow reversed	1
+Attribution qualification	1
+Author-acknowledged proof gap encountered in review; centrally registered; not a new discovery claim.	1
+Author-resolved version discrepancy, not new erratum	1
+Author’s correction of the name, with separate proposals for the wording	1
+Auxiliary counting argument left unsubstituted	1
+Auxiliary-form letter mismatch in a type assertion	1
+Base-change type error in the 2013 preprint	1
+Base-letter error in the actual revised2024 page	1
+Bessel and Hankel conversion phases in three related occurrences	1
+Bibliographic typo	1
+Bibliographical reference	1
+Boolean connective	1
+Borel algebra larger than the countable-cocountable algebra	1
+Borel choice implicit from the immediately preceding sentence	1
+Borel convention needed for equality of sigma-algebras	1
+Borel pasting if measurability includes the completion	1
+Borelness of the chosen tests is implicit	1
+Both polar compositions, invariant modules, intertwiners, the integral inverse numerator, exact determinant/isomorphism locus \(D(b\sigma)\), and reversal quadratic isometry are proved over every ring.	1
+Both reflected secant denominators have reversed signs	1
+Boundary approximation confused with its harmonic extension	1
+Boundary case	1
+Boundary convention and inclusion	1
+Boundary of model	1
+Boundary qualifications	1
+Boundary set substituted for the domain argument	1
+Bounded editorial-reading clarification	1
+Bounded first-version ground-field and reflection-list wording	1
+Bounded missing nondegeneracy qualification for a finite slope	1
+Bounded printed degree-label correction	1
+Bounded proof threshold typo	1
+Bounded reversal of the base and target in an explanatory parenthesis.	1
+Bounded scope qualification: the unqualified interpretation fails; no false proved theorem is alleged	1
+Bounded smooth-density coefficient correction	1
+Bounded wording correction if positivity is included	1
+Cardinality	1
+Category-base correction; theorem retained	1
+Cauchy denominator sign	1
+Center-name mismatch in a working manuscript	1
+Choice and domain	1
+Choice of primitive	1
+Codomain slip	1
+Coefficient	1
+Coefficient-type correction; theorem retained	1
+Coefficient/root substitution and intermediate-field exponent errors	1
+Complete boundary-coordinate/minor comparison, minor relation, polar map, integral norm, projection and all coefficient/localization inverses.	1
+Completeness fails	1
+Complex dimension confused with Jacobian codimension	1
+Composition slip	1
+Conditional false reading with an explicit finite counterexample. The word cartesian is ambiguous between the underlying strict square and the square equipped with its defining cell; no unconditional refutation is claimed.	1
+Conditional insufficiency caused by omitted canonical membership; ambient and typed domains distinguished	1
+Confirmed ambient-ring notation misprint.	1
+Confirmed false initial four-alternative wording; corrected five-case disjunction proved.	1
+Confirmed local bound-index misprint in actual ink; centrally registered after root review.	1
+Confirmed local codomain misprint in actual ink; centrally registered after root review. The stronger composite-to-finite-sets interpretation is false in general.	1
+Confirmed local duplicated phrase in actual ink; centrally registered after root review.	1
+Confirmed local duplicated words in actual ink; centrally registered after root review.	1
+Confirmed local grammatical omission in actual ink; centrally registered after root review.	1
+Confirmed local omission of the word abelian; editorial repair to match the already stated global scope.	1
+Confirmed local repeated-word misprint in actual PDF ink; centrally registered.	1
+Confirmed misidentification of a domain summand; the exact resolution remains valid.	1
+Confirmed missing argument; the equivalence is true and the repair is elementary.	1
+Confirmed missing range restriction in the printed equality for the minimum restricted-sum cardinality; root-reviewed bounded source finding.	1
+Confirmed printed numeral versus authenticated release-count discrepancy; bounded source finding. It does not show that the enumeration itself is incomplete.	1
+Confirmed prior finite-act applicability gap; exact original and stronger unrestricted conclusion now fully proved.	1
+Confirmed prior omission of the nonempty-graph hypothesis; exact counterexamples and corrected lemma proved.	1
+Confirmed quantifier misprint; the subsequent argument and the radical criterion survive.	1
+Confirmed related local base-label misprint in actual ink; centrally registered after root review; linked to the preceding codomain finding.	1
+Confirmed source typo	1
+Confirmed type misprint in the proof of Fitting decomposition.	1
+Confirmed typographical duplication in publication metadata; no mathematical error or new historical erratum claim.	1
+Conflated relation index ranges	1
+Conormal-rank statement correction with explicit counterexamples	1
+Context needed	1
+Convention	1
+Convention requiring clarification	1
+Convexity asserted in the radius instead of its logarithm	1
+Countability assumption in proof	1
+Counterexample to an unrestricted PD lifting proposition	1
+Counterexample to the first assertion	1
+Counting	1
+Counting and lettering	1
+Counting convention	1
+Counting error	1
+Counting slip	1
+Cross-reference	1
+Cross-reference labels	1
+Current space in place of the test-form space	1
+De Morgan identity	1
+Decimal precision	1
+Degree	1
+Determinant-sign error in definition	1
+Diagram direction	1
+Differentiation and missing nonconstant member	1
+Dimension convention fails at nonclosed points	1
+Dimension error	1
+Dimension mismatch	1
+Dimension qualification	1
+Dimension typo in the theorem opening	1
+Direction of citation	1
+Disconnected-level oversight	1
+Dittography	1
+Divergent lower limit in the tangent logarithm	1
+Divergent zero lower limits in the order term	1
+Domain of a definition	1
+Dropped constraint	1
+Dropped exponent in the coefficient reparameterization	1
+Duplicated sphere-radius normalization	1
+Empty case	1
+Empty diagram	1
+Endpoint	1
+Endpoint ambiguity	1
+Endpoint cases	1
+Endpoint condition	1
+Endpoint index	1
+Endpoint overstatement in a unit-circle surjectivity proof	1
+Endpoint qualification	1
+Endpoints and runtime bound	1
+Equality sign in place of the continuation of a polynomial sum	1
+Erroneous meromorphic prefactor	1
+Estimate gap	1
+Exact Gamma1 norm misquotation in intended finite-branch setting; two-reader bounded pass	1
+Exact all-characteristic maximal smoothness opens, universal halves, tridiagonal radical and its quadratic value, relative charts, low-rank cases and all base changes.	1
+Exact dimension overstated at tangencies	1
+Exact reversal/parity reuse plus affine substitution, localized product and half-specialization witnesses.	1
+Exact strict-normalization scope and separate geometric-realization question	1
+Exactness gap in displayed computation	1
+Example and predecessor count	1
+Exceptional local characters omitted; bounded independent repair confirmed	1
+Expansion	1
+Explanation missing	1
+Explicitly unfinished verification in the source; a gap in the written argument, not a counterexample to its theorem.	1
+Exponent	1
+Exponent index	1
+Exponent misprint	1
+Extra factor in the operator-synthesis identity	1
+Extraneous single epsilon equality	1
+Face indices	1
+Failed consequence of a primary axiom	1
+Failure of unrestricted realization preservation for cosimplicial rings	1
+False as printed	1
+False at a pendant tip	1
+False automatic-heredity assertion; exact missing internal-transitivity condition	1
+False automatic-model and universal-connectedness assertions; explicit failures of proposed bridges	1
+False auxiliary claim and zero denominator	1
+False characterization under the usual definition of subdirect product.	1
+False claimed equivalence: cross-open-lieu orthogonality does not imply whole-stratum disjointness	1
+False coefficient-ring inclusion in the stated class of newforms.	1
+False conjectural clause	1
+False containment step in proof	1
+False converse	1
+False displayed identity; innermost subscript misprint with an exact repair.	1
+False division-field disjointness	1
+False estimate	1
+False final universal implication: missing incidence-intersection membership condition	1
+False full-support partition consequence; missing residual-coverage condition explicitly repaired in later human text	1
+False general invariance assertion; corrected invariant preserves proof	1
+False intermediate construction with a complete replacement proof	1
+False inverse implication for angular projection	1
+False literal condition	1
+False local assertion and invalid normalization reduction in proof	1
+False local identity	1
+False monoid-surjectivity inference at the preliminary scope. A separate lower repetition is deleted and is not the basis of this record.	1
+False original-output extension; valid main theorems preserved	1
+False overbroad coefficient-ring scope	1
+False retained general compactness assertion; geometric padding is a separate valid claim.	1
+False separate-coordinate cancellation for a general quadratic Gaussian	1
+False simplicial recognition criterion; exact finite counterexample and repair	1
+False single-factor conclusion	1
+False stated implication	1
+False stated range	1
+False statement (the displayed point-count equality, refuted at seven).	1
+False statement in an intermediate proof assertion. The Smith normal form theorem remains valid.	1
+False stronger intermediate implication and false filtration inference; explicit elliptic counterexample and exact kernel sequence.	1
+False universal gradient lower bound caused by a lost cancellation	1
+False unnecessary derivative at the origin	1
+False unrestricted algebraic essential-surjectivity assertion; explicit abelian-surface counterexample and exact essential-image repair.	1
+False unrestricted section assertion; precise restricted replacement	1
+False zero-level exhaustion	1
+Fibre-product base-subscript inconsistency	1
+Field of definition and zero case	1
+Finite local cohomology omitted	1
+Finite-field proof-step gap	1
+Finite-recession paragraph needs the nondegenerate alternative	1
+Fixed parameter used instead of the extension variable	1
+Form and density normalization omitted	1
+Four bounded index/size errors in the 2013 preprint	1
+Four localized projection, symbol, and reference slips in one proof. This is not a refutation of the Künneth theorem.	1
+Free index	1
+French adjective agreement	1
+Full antipodal action and isometry, all vector/projective fixed schemes, actual thickening ideal, binary sections, double-section algebra, all inverse maps and base changes.	1
+Functor-domain subscript correction; theorem retained	1
+Gap in a proof (overstated closedness of the exceptional locus).	1
+Gap in a proof (the finite unit classes must be retained in the change of representatives).	1
+Gap in a proof (the printed logarithmic strength does not follow from the preceding bound alone).	1
+Gap in a proof: cancellation of a possibly zero element.	1
+Gap in injectivity proof	1
+General introductory birationality assertion refuted by its actual level37 map.	1
+Girth condition	1
+Grammar	1
+Green-kernel formula cross-reference	1
+Harmonicity mislabeled by an inequality	1
+Hilbert–Schmidt norm	1
+Historical comment	1
+Historical specification gap, already identified in November/December metadata; resolved for current printing by the exact indexed antecedent and a complete proof at the explicit trivial-middle scope. No new false-theorem or priority claim.	1
+Hypotheses	1
+Hypothesis and notation	1
+Image used in place of a preimage	1
+Implication direction	1
+Implicit choice	1
+Implicit diagram notation	1
+Implicit distinctness and normalization	1
+Implicit finite data	1
+Implicit nontriviality convention	1
+Implicit normalization	1
+Implicit zero convention	1
+Imprecise locator in linked preprint	1
+Incidental cubic discriminant sign error; two-reader confirmed	1
+Incidental displayed sign error; two-reader confirmed	1
+Incompatible finite group claim	1
+Incomplete sentence in the exact author-posted version	1
+Inconsistent Fourier normalization in the transpose pairing	1
+Inconsistent imported axioms	1
+Incorrect Taylor-remainder orders and associated estimate	1
+Incorrect argument of the outward normal	1
+Incorrect cohomological degree in the earlier boundary-map target.	1
+Incorrect denominator exponent in bump derivatives	1
+Incorrect exceptional function	1
+Incorrect fibre-ring identification and ensuing injectivity step	1
+Incorrect identity	1
+Incorrect inner figure label in the printed rotation equation.	1
+Incorrect internal reference.	1
+Incorrect lemma number at the end of the proof	1
+Incorrect many-one reduction	1
+Incorrect normality assertion	1
+Incorrect nowhere-continuity conclusion for a dense logarithmic-pole sum	1
+Incorrect offset	1
+Incorrect preceding paragraph number	1
+Incorrect quantifier	1
+Incorrect real coefficient in the full complex tangent/eigenspace decomposition.	1
+Incorrect reformulation of the colimit	1
+Incorrect remainder symbol in a cutoff-support condition	1
+Incorrect scalar factor in the displayed operator relation.	1
+Incorrect section reference	1
+Incorrect sign in the Fourier multiplication identity	1
+Incorrect small-parameter substitution	1
+Incorrect source condition and quantitative justification	1
+Incorrect source report	1
+Incorrect status	1
+Incorrect symbol in an analytic-extension statement	1
+Incorrect theorem locator	1
+Incorrect transformation and variables	1
+Incorrect variable of convexity	1
+Index	1
+Index depends on the summand	1
+Index endpoint	1
+Index typo	1
+Indices and composition order	1
+Infimum in place of inner-regular supremum	1
+Infimum in place of the required supremum	1
+Infinite-endpoint proof gap	1
+Infinitesimal-weight denominator typo	1
+Inherited bibliographic mismatch	1
+Input dimension and indices in the Levi pullback identity	1
+Insufficient constant	1
+Insufficient final weakened axiom lists; two conditional readings of the unresolved sign explicitly separated	1
+Insufficient lifting statement	1
+Insufficient statement for the application	1
+Insufficiently strong convergence stated for passing a distribution through a limit	1
+Internal theorem clause reference	1
+Internal-degree printing slip	1
+Intersection-sign misprint in the stated orbit inference.	1
+Invalid example and missing nonzero hypothesis	1
+Invalid injection into a selected irreducible component field	1
+Invalid polynomial identity	1
+Invalid roots-of-unity Riemann sum at a logarithmic boundary zero	1
+Iteration exponent and undefined parameter slips	1
+Join-preservation failure for the displayed restriction map under the literal finite-figure/subdivision clauses.	1
+Kernel sign and dimension-one proof endpoint	1
+Known exponent errors explicitly corrected in both editorial brackets.	1
+Known published correction to a false lemma assertion and the criterion proof	1
+Known sign-type correction explicitly supplied in editorial brackets.	1
+Known terminal-sign error explicitly corrected by the editors.	1
+Laplacian of the quadratic perturbation	1
+Layer bound false, floor may vanish	1
+Left-inverse identity printed for a measurable section	1
+Leibniz sign in Green identity	1
+Letter misprint	1
+Limit operator attached to the wrong integral	1
+Linear algebra and index	1
+Literal finite-order condition incompatible with nonzero infinity type; intended replacement still under investigation	1
+Local equation typo	1
+Local equation-reference error.	1
+Local missing exponential factor in the inspected preprint display.	1
+Local notation typo	1
+Local primed scope confirmed with explicit coordinate-range repair	1
+Local proof typo	1
+Local proof-index correction; transitivity retained	1
+Local reversed strict-inequality misprint	1
+Local shuffle-symbol reference typo.	1
+Local sign error in the displayed differential pullback.	1
+Local sign misprint; already noticed in the cited AI preprint.	1
+Locator	1
+Locator and sign	1
+Locator errors	1
+Mackey equicontinuity is stronger than relative compactness of individual orbits	1
+Malformed cutoff condition	1
+Malformed general-order connection coefficient	1
+Malformed theorem locator for homogeneous extension	1
+Mislabelled references	1
+Mismatched bound index	1
+Mismatched deRham realizations	1
+Misnormalization and index errors	1
+Misprint (equality in place of the required kernel containment).	1
+Misprint (multiplicative versus logarithmic Mahler normalization).	1
+Misprint (negation in place of inversion).	1
+Misprint (omitted original action in the twist).	1
+Misprint (omitted roots of unity in the radical-field definition).	1
+Misprint (one in place of zero for the local logarithm).	1
+Misprint (rank in place of cardinality in a proof sentence).	1
+Misprint (reversed residue-field inclusion).	1
+Misprint (the conjugation in the excluded point).	1
+Misprint (the density threshold in the inspected first arXiv version).	1
+Misprint (the extra factor in the intermediate residue expression).	1
+Misprint (the extraneous parameter in the fixed transform identity).	1
+Misprint (the missing nonarchimedean minus sign).	1
+Misprint (the norm and inverse-degree normalization in the displayed transition).	1
+Misprint (the omitted fixed dyadic factor in the conductor description).	1
+Misprint (the omitted logarithmic factor).	1
+Misprint (the scalar factor in the unit-circle identity).	1
+Misprint (the subgroup in the intended direct normal-core expansion).	1
+Misprint (the symbol naming the unit).	1
+Misprint in the pointwise norm formula: the leading coefficient is omitted. The resulting norm-square argument also needs the degree-zero condition on a divisor.	1
+Misprint in the quotation (prime versus coprime orders).	1
+Misprint in the recomposed proof (a product sign in place of an arrow).	1
+Misprint in the recomposed proof (the projection target).	1
+Misprint in the sign of the divisor inside the pullback.	1
+Misprint in the supplied proof (the included/complementary character index).	1
+Misprint: the generator domain omits the necessary nonzero-residue restriction.	1
+Missing Baire-domain assumption in uniform boundedness	1
+Missing Fourier prefactor in the kernel integration-by-parts formula	1
+Missing absolute value in an explicit supremum	1
+Missing argument of a maximum	1
+Missing bounded complete primeness in the typed equality-irreducible representation claim	1
+Missing case and overlap	1
+Missing category qualification; the lemma remains valid	1
+Missing center hypothesis in the delta-formula sentence	1
+Missing cofibrancy	1
+Missing compact-support cofinality in an exhaustion assertion	1
+Missing condition	1
+Missing constant and incorrect norm exponents in the Hermite coefficient bound	1
+Missing construction	1
+Missing continuity hypothesis in isolated lemma	1
+Missing convexity	1
+Missing data	1
+Missing degree-two case in an intermediate polynomial identity	1
+Missing dependence	1
+Missing dimension factor in the off-diagonal Hessian	1
+Missing distinct-center hypothesis in the intended nonvacuous density lemma	1
+Missing distinctness	1
+Missing dual and canonical twist	1
+Missing endpoint in the exponent range	1
+Missing essentialization in the literal geometric realization.	1
+Missing evaluation	1
+Missing exception	1
+Missing exclusion of the identically zero function	1
+Missing exclusion of zero in \(S\)	1
+Missing factor two in the primed smooth density	1
+Missing field case and overstrong unconditional fraction-field equality.	1
+Missing finite-center qualification for averaged absolute differences of extended-valued functions	1
+Missing finiteness	1
+Missing finiteness hypothesis	1
+Missing freeness	1
+Missing frequency normalization in an intermediate phase	1
+Missing head factor and counter convention	1
+Missing homogeneity in the unrestricted wording	1
+Missing hypotheses	1
+Missing hypothesis (affineness in the density assertion).	1
+Missing hypothesis (exclusion of a fixed pole neighborhood).	1
+Missing hypothesis (integral coordinates must generate the unit ideal).	1
+Missing hypothesis (the algebraic closure of a finite field).	1
+Missing hypothesis (the range of the zeta upper bound).	1
+Missing hypothesis (the residue-field restriction for decomposition self-normalization).	1
+Missing hypothesis under the identity-functor convention	1
+Missing ideal in a scalar-ring subscript.	1
+Missing indecomposability hypothesis	1
+Missing inequality and conjugacy qualification	1
+Missing integration-by-parts sign in a later convolution rearrangement	1
+Missing local/global scope qualification	1
+Missing logarithmic exception in the homogeneity statement	1
+Missing minus sign in the inverse-Laplacian heat integral	1
+Missing minus sign; two-reader confirmed	1
+Missing mixed terms	1
+Missing modulus in a logarithmic Laplacian	1
+Missing negative logarithm in the introductory distance assertion	1
+Missing nonadjacency	1
+Missing noncyclic qualification in a concluding display; preceding proposition correct	1
+Missing nonemptiness	1
+Missing nonzero and characteristic restrictions, and derivative typo	1
+Missing nonzero restriction	1
+Missing normalization	1
+Missing oracle in explanation	1
+Missing parity sign in the differentiated kernel identity	1
+Missing parity sign in the kernel integration-by-parts formula	1
+Missing parity sign in the transpose-amplitude differentiation	1
+Missing positivity condition	1
+Missing power of the weighted differential operator	1
+Missing prime on target curve; two-reader confirmed	1
+Missing qualification in proof	1
+Missing quotient convention	1
+Missing rank-one scope in nonzero assertion; independently confirmed	1
+Missing reciprocal scale increment in the fundamental-theorem identity	1
+Missing reciprocal unit-ball-volume factor	1
+Missing relative class	1
+Missing replacement in the proof	1
+Missing restriction	1
+Missing restriction and conflicting convention	1
+Missing scalar in displayed formula	1
+Missing separator in the preceding subharmonic-theorem reference	1
+Missing short case	1
+Missing sign	1
+Missing sparsity qualification	1
+Missing sphere-area denominator in an intermediate Poisson identity	1
+Missing square in prose identification	1
+Missing strictness	1
+Missing subtraction of the outer supremum	1
+Missing support subscript in displayed proof sequence	1
+Missing terminal assumption	1
+Missing test factor in the first-order pairing	1
+Missing test factor in the second-order pairing	1
+Missing truncation	1
+Missing uniform-degree hypothesis in auxiliary lemma	1
+Missing unknown factor	1
+Missing upper regularization	1
+Missing wedge-square factor	1
+Missing word in proof	1
+Missing y²; bounded two-reader correction	1
+Missing zero case	1
+Missing zero-coordinate exception in an indexed powerset isomorphism and augmented lemma invocation	1
+Mixed free boundary variables	1
+Mixed wedge-order sign	1
+Model clarification	1
+Multiplicity	1
+Natural direct-image term mislabelled, or chosen local identification left unstated.	1
+Noetherian modules need not have finite prime support even when every subquotient excludes infinite direct sums	1
+Nonnegative test restriction omitted from square approximation	1
+Nonunique terminal zero	1
+Nonvanishing inference fails by spherical Whittaker cancellation	1
+Normalization and inequalities	1
+Normalization and scope	1
+Normalization factor replaced by its reciprocal	1
+Not stated in the record	1
+Notation and indexing	1
+Notation and lettering	1
+Notation or typed-map discrepancy in the exact inspected witness	1
+Notation slip	1
+Number agreement	1
+Numerical constant in a Fourier difference-quotient estimate	1
+Off by one	1
+Omitted constant basis element in the displayed index.	1
+Omitted derivative argument	1
+Omitted endpoint	1
+Omitted field	1
+Omitted freeness step and sequence notation	1
+Omitted general calculation	1
+Omitted generator	1
+Omitted leading scalar	1
+Omitted necessary convention in the short definition	1
+Omitted place values	1
+Omitted prime	1
+Omitted qualifier	1
+Omitted restriction of the base in two local displays.	1
+Omitted sum	1
+Omitted sum in statement	1
+Omitted whole-space open set	1
+Omitted word	1
+Operators	1
+Opposite Tate twist	1
+Opposite translation sign in the recentering identity	1
+Orbit-span endpoint correction with exact triangular inverse	1
+Order and omitted subscript	1
+Order of justification	1
+Ordinary and weighted divided-power completions of a principal ideal can differ	1
+Orientation	1
+Orientation, block capacity and subscript	1
+Outside the mesh	1
+Overbroad identification	1
+Overcount	1
+Overgeneralization and example	1
+Overlapping cases with different values	1
+Overstatement	1
+Overstatement in the later re-edition: commutativity is missing from the global conclusion.	1
+Overstrong range assertion in the published proof; theorem unchanged	1
+Own-manuscript page-locator and immediate-theorem-attribution slip.	1
+Parameter range	1
+Persistent sign typo	1
+Physical80 unqualified intermediate vertical arrows	1
+Physical81 weaker characteristic-two reflection criterion	1
+Physical82 membership sign	1
+Physical83 characteristic-two parity	1
+Poisson comparison evaluated at the wrong point	1
+Polar integration with normalized sphere measure	1
+Premature use of smoothness in the regularity proof	1
+Previous exhaustion index used in the final inclusion chain	1
+Previously flagged overlap defect and local generator-notation error	1
+Previously reported local degree-index error	1
+Previously supplied fixed-base overstatement	1
+Previously supplied formula slip in a working manuscript	1
+Previously supplied hypothesis-reference defect	1
+Previously supplied malformed quotient and formula slips	1
+Prior published human correction	1
+Proper-function qualification for a holomorphic pullback	1
+Published residue-normalization misprint	1
+Publisher metadata	1
+Pure-injective indecomposable modules need not be Matlis reflexive	1
+Qualification of distinctness	1
+Quantifier and measure symbol	1
+Quantifier clarification	1
+Quantifier clarification and slips	1
+Radius exponent typo	1
+Radius inconsistent with the chosen center	1
+Reciprocal	1
+Reciprocal factor reversed	1
+Reciprocal of a negative Poisson power instead of the decaying weight	1
+Reference and precision	1
+Refined condition needed	1
+Refuted presumed consequence at explicitly verified relational and existence scope; not a false optional axiom	1
+Refuted proposed bound, explicitly presented as intuition and a marginal conjecture rather than as a proved theorem.	1
+Relation type and codomain	1
+Repeated argument-order notation defect; the compatibility lemma remains valid after the typed adjunction repair.	1
+Repeated bounded proof slips	1
+Residual variance error under the literal trivial-right-action reading; the corresponding displayed equation was deleted by the author.	1
+Restriction and variable names	1
+Reversed boundary-comparator direction in two prose descriptions	1
+Reversed exponent in a Newtonian-kernel bound	1
+Reversed indices in the limit-stage definition.	1
+Reversed inequality in the monotonicity proof	1
+Reversed informal comparator direction in two related explanations	1
+Reversed pair	1
+Reversed polarity	1
+Reversed quotient in a diagram	1
+Reversed sequence-limit arrow	1
+Reversed structure	1
+Riesz representation in the two duals	1
+Rotated gradient called a normal vector	1
+Rounding	1
+Rounding and endpoints	1
+Rounding qualification	1
+Scope	1
+Scope of the consequence	1
+Scope of the proof	1
+Selecting the indices that violate collapse	1
+Self-reference	1
+Separate numeral printing slip	1
+Sequence and limit	1
+Series and estimate	1
+Shifted internal reference numbers.	1
+Shifted-sphere denominator incorrectly replaced in a literal equality	1
+Sign	1
+Sign and index	1
+Sign convention needs justification	1
+Sign error	1
+Sign in the final convolution-proof substitution	1
+Sign inconsistent with the defined electric field	1
+Single reversed composition in the displayed factorization goal.	1
+Source proof gap	1
+Specialized coefficient-ring correction; transformation laws retained	1
+Square and derivative	1
+Standard-resolution base correction; theorem retained	1
+Statement fragment	1
+Stationary point	1
+Strict bound at equality	1
+Strict near-case comparison at the center	1
+Strict time inequality excludes the support vertex	1
+Subgroups versus labelled maps	1
+Subscript slip	1
+Sufficient choice	1
+Sum set used instead of the convolution difference set	1
+Summand order	1
+Support qualification	1
+Suppressed test-shape superscript; a typing clarification rather than a substantive theorem failure.	1
+Symmetric-power target degree typo	1
+Tate twist in the degree-zero source does not match the canonical purity arrow to the displayed supported target.	1
+Tate-twist sign error in stated cohomological convention	1
+Terminology or missing implication	1
+Test-space versus dual-space prime in the seminorm convergence criterion	1
+The Laplace half-line separates ordinary-jet and D-jet projection conventions	1
+The actual cote71 comparison involving \(\Sigma(|K|,|L|)\) is withdrawn in the same manuscript and ends with a question mark. The intended reconstruction remains undecided. This documentary disposition creates no mathematical theorem, proof event or asserted impossibility of a comparison.	1
+The ambient-variable count is used in place of the equation count.	1
+The area weight of a square grid	1
+The classifying arrow has the wrong target for its displayed pullback.	1
+The coefficient ring needed for the quotient map is repeated incorrectly; finiteness of R over itself remains a true tautology.	1
+The complement of a proper image is omitted from the neighborhood definition.	1
+The complete transfer-product theorem proves all four boundary entries and \(\sigma\sigma^\prime=b+\gamma\rho\) integrally, with both inverse products on \(D(b)\).	1
+The construction, all integral norms, every individual coefficient ideal \((\sigma,\gamma)\), exact zero scheme and linear rank-three coefficient \(\alpha_1+2\) are proved. The historical false-as-stated label remains historical metadata only: raw69 ink is ambiguous, the linear reading agrees, and both distinct squared candidates are refuted with their respective polynomial differences.	1
+The displayed Hom-product target omits the multiplicity coordinates of the stated decompositions.	1
+The entire four-way equivalence is false at its printed scope.	1
+The entire unqualified abelian-surface assertion is refuted, including the underlying-variety-isomorphism reading.	1
+The final integral retains an extra inverse-Fourier constant.	1
+The final object of the displayed factorization has the wrong label for the stated composite.	1
+The integral common-radius formulas and exact unit-homothety scheme \(R[\lambda,\lambda^{-1}]/(H\lambda^2-M)\) are proved. The final physical75 norm-one choice in \(D_0\) has an explicit counterexample and exact comparison with \(L_0\); the earlier corrected \(L_0\) condition is retained. The shared formal is counted once at299.	1
+The integral dual-basis theorem proves both inverse pairings, all basis-change and typed polar maps. The unsigned physical57 determinant and physical61 reversed length are refuted by the exact sign/transpose and rank/evaluation calculations. The general physical59 diagonal specializes by \(\lambda_i=-1\), with its coefficient quotient and section.	1
+The invariant line on \(D(\rho)\) is proved through the existing ambient classification and fixed-vector splitting, with inverse pullback/restriction and coefficient extraction. The boundary example retains the necessary \(x_0x_1\) term corrected in the current statement packet before author fixation. No new whole invariant-classification proof or formal environment is counted.	1
+The literal physical71 translated increment and scaled suffix formulas are false as stated. The complete shared theorem proves integral and affine coordinate maps, all inverse scalings, exact localized suffix coefficients, adjacent norms and arbitrary coefficient extension; physical78 already corrects the translated increment and retains its chronology.	1
+The normalization of a radial mollifier	1
+The pairing identity and its displayed p_v normalization conflict under the ordinary distribution pairing and p7 Fourier normalization.	1
+The parity sign under reflection	1
+The polynomial variables are omitted from the ambient ring.	1
+The preceding sentence reverses the association between the basis change and the coordinate-uniformization change.	1
+The product rolling conclusion fails for the printed conditions	1
+The recalled period module requires homology in degree one.	1
+The same lower-bound error in the two parts of a covering diagram.	1
+The scaled kernel and its common translated support	1
+The signed resolvent difference in a graded projector comparison preserves the order estimate	1
+The source complex is named where the target complex is intended.	1
+The square roots in the convergence estimate	1
+The stated ambient neighborhood omits corner boundary points	1
+The translated derivative in convolution	1
+The transposed D derivative lacks its odd-order sign.	1
+The unrestricted weight-zero rationality conclusion fails under its allowed scalar translations.	1
+The written exponential differentiation has the opposite sign.	1
+Three linked bounded published display/notation defects	1
+Too strong	1
+Transition-target exponent misprint	1
+Transposed arguments	1
+Transposed indices	1
+Two base-letter errors in the actual revised2024 page	1
+Two confirmed grammatical slips in the available primary HTML; bounded registered finding, no PDF-ink claim.	1
+Two elementary displayed convention slips; two-reader confirmed	1
+Two explicitly scoped readings of native double arrow	1
+Two extra inverse powers in an intermediate chain-rule expression	1
+Two implication-reference misprints	1
+Two linked bounded variance typos	1
+Two local base-index misprints; the first occurs for a pair of morphisms.	1
+Two missing product-rule coefficients	1
+Two notation slips	1
+Two-sided growth written in place of upper logarithmic growth	1
+Type	1
+Type error	1
+Type mismatch	1
+Type mismatch in formula	1
+Type of trace	1
+Typing and variance	1
+Typographical placement of the cycle map on the wrong factor for the two displayed product domains.	1
+Typographical slip	1
+Typographical substitution in a proof; printed justification presupposes the normality being established	1
+Unbound degree letter in the proper Gysin target; the dimension difference e determines the shift.	1
+Unbound endpoint subscript	1
+Unbound localized distribution letter in the local Sobolev definition	1
+Unbound order indices in an integer Sobolev norm comparison	1
+Undefined function in a level set	1
+Undefined notation	1
+Undefined set label	1
+Unfixed representing choices	1
+Unjustified inference in the cited proof	1
+Unjustified nonconstancy alternative	1
+Unjustified zero limit of the original subharmonic function	1
+Unnecessarily strict lower submean comparison	1
+Unprimed implication refuted; later primed proof retained	1
+Unstated closure step	1
+Vanishing of a single divided power need not bound the divided-power filtration	1
+Variable and dimension errors	1
+Variable and strict bound	1
+Variable mismatch	1
+Variables in definitions	1
+Variance slip	1
+Vector-valued domain printed for a scalar Sobolev order	1
+Verified adjunction terminology reversal.	1
+Verified bounded subject--verb agreement misprint in actual PDF ink.	1
+Verified capital/lowercase index misprint in the provisional proof. This does not invalidate the theorem.	1
+Verified direction/exponent mismatch in an example proof. The final conclusion is preserved by the repair below.	1
+Verified false rational-cohomology weakening; the stronger criterion is not refuted.	1
+Verified false reduction from all Hom groupoids to sections over the unchanged base.	1
+Verified false replacement of coherent fibre constancy by equivalence on vertical arrows.	1
+Verified false retained \(\pi_1\) assertion and resulting truncation implication. The earlier sphere/retraction error was already acknowledged by the author; that correction is credited separately below.	1
+Verified false sufficiency of equivalence transport over a \(1\)-connected base. The source's extra \(Z\) in the term for a fibre equivalence is a separate typing slip.	1
+Verified false termwise-vanishing sentence; corrected pro-zero statement preserves the conclusion.	1
+Verified inconsistent final inverse and grouping in the substituted relation.	1
+Verified interchange of the two left multipliers.	1
+Verified internal page-reference misprint.	1
+Verified left/right terminology misprint.	1
+Verified local direction error in the inverse-composition deletion sentence. Both correctly typed folds are proved; the original proposition remains proved.	1
+Verified local type/terminology misprint; centrally registered after the bounded root check.	1
+Verified mathematical overstatement; centrally registered after the bounded root check.	1
+Verified matrix-dimension misprint in the scalar prose caption. The displayed maps and the described summation operation are unchanged by the repair.	1
+Verified missing nonempty-connectedness hypothesis in the literal global corollary.	1
+Verified missing prime in a comma-category domain in the provisional proof. This does not invalidate the base-change proposition.	1
+Verified missing reindexing hypothesis in a retained general lemma.	1
+Verified omission of the star in the electronic edition; the underlying functor need not be fully faithful.	1
+Verified omitted connected-presheaf qualifier in a literal parenthetical conclusion.	1
+Verified omitted empty-act boundary justification in the standalone indexed proof; the full original conclusion is proved, including the empty act, and strengthened to arbitrary acts.	1
+Verified pullback misprint, explicitly corrected by the editors on the same page. This is a known correction.	1
+Verified retained autograph variable slip, reproduced by the supplied transcription. Centrally registered after source and mathematical checks; no novelty claim.	1
+Verified retained exponent misprint in the electronic edition.	1
+Verified retained missing prime in one middle equation; centrally registered after source and mathematical checks, with no novelty claim.	1
+Verified retained missing prime.	1
+Verified retained quantifier error.	1
+Verified retained variable misprint in the displayed simplicial model axiom.	1
+Verified self-complement misprint in a local definition; the surrounding collage remains conditional.	1
+Verified stage-index misprint; the subsequent change of edge convention also needs an explicit relabeling.	1
+Verified suppressed or incorrect comma index. Under the literal comma over \(S\), the displayed equality is false; reading the index via \(f\) repairs it.	1
+Verified terminology slip in an intermediate equivalence; the full proposition remains valid.	1
+Verified trigonometric misprint in the body text, already acknowledged and corrected by the authors. It is not a new uncorrected-source finding.	1
+Verified variable misprint and mismatch between the printed hypothesis and its use in the proof. The repaired local proof is established below; no counterexample to the literal global conclusion is asserted.	1
+Verified wrong argument of the final selector.	1
+Version-dependent proof-input qualification; no counterexample to the numerical conclusions is asserted.	1
+Volume-form orientation sign	1
+Weak-independence interpretation refuted; later strong convention retained	1
+Withdrawn/cancelled incomplete computation: omitted interval polar test; not an endorsed false primary theorem	1
+Wrong adjoint	1
+Wrong ambient center in maximal-ball description	1
+Wrong ambient-space symbol in proof	1
+Wrong boundary approach point	1
+Wrong center in the final equality	1
+Wrong coordinate in the pluripolar potential	1
+Wrong cross-reference	1
+Wrong current	1
+Wrong derivative base point	1
+Wrong differentiation variable in the amplitude estimate	1
+Wrong digit	1
+Wrong dimension	1
+Wrong directional radius in the final comparison	1
+Wrong domain	1
+Wrong existential symbol in the Hahn–Banach extension statement	1
+Wrong face	1
+Wrong homogeneous degree in the leading Taylor term	1
+Wrong inequality direction for a negative numerator	1
+Wrong label	1
+Wrong map on complement	1
+Wrong printed Weierstrass equation	1
+Wrong proposition number	1
+Wrong reference	1
+Wrong references	1
+Wrong residue modulus sign; two-reader confirmed	1
+Wrong section	1
+Wrong section cross-reference for applications of fundamental solutions	1
+Wrong sequence argument in proof bound	1
+Wrong set label	1
+Wrong sign	1
+Wrong sign in the Hessian homogeneity degree	1
+Wrong sign in the scalar derivative factor	1
+Wrong sign in the zero-index radial product formula	1
+Wrong support owner in the Koppelman proof	1
+Wrong symbol derivative parameter in the formal expansion	1
+Wrong target in a proof justification	1
+Wrong target notation	1
+Wrong target of canonical functor	1
+Wrong target set in formula	1
+Wrong theorem reference	1
+Wrong type of target in a chain-map factorization.	1
+Wrong variable in distribution-valued continuity wording	1
+Wrong variables in the line-domain condition	1
+Wrong volume number in a primary-source reference	1
+Zero case missing and ring letter	1
+Zero vector exception	1
+Zero vector omitted	1
+Zero-dimensional normalization qualification	1
+Zero-order endpoint	1
+a countable cover does not suffice	1
+abbreviation for the domain algebra	1
+absent spectral points	1
+absolute double summability	1
+absolute value against an asymmetric gauge	1
+absolute value and support	1
+accent	1
+actual-subgroup versusconjugacy-class count	1
+additional argument for the stronger Borel comparisons	1
+additional critical locus in the printed smoothing formula	1
+additional shrinking or a weaker conclusion	1
+additivity step	1
+adjective and number agreement	1
+adjoint kernel	1
+adjoint of a pointwise norm expansion	1
+admissible gauge parameters	1
+adverb form	1
+adverb in the English terminology	1
+affiliation spelling	1
+agreement and participle	1
+agreement and punctuation	1
+agreement and spelling	1
+agreement and squared norm	1
+agreement on indistinguishable source points is needed for arbitrary versions	1
+agreement/number	1
+algebra element in a function inequality	1
+algebraic and completed tensor tests	1
+all-target order reflection fails in the stated geometric test	1
+almost-everywhere convention	1
+already corrected by the author	1
+ambient affine hull	1
+ambient all-ring coefficient classification and exact restriction	1
+ambient category and section order	1
+ambient category identifier error	1
+ambient domain omitted	1
+ambient group misprint	1
+ambient interval convention	1
+ambient interval implicit	1
+ambient object target error	1
+ambient operator space	1
+ambient product and missing matching condition	1
+ambient product for the upper bound	1
+ambient rank misprint	1
+ambient rank needs a domain condition	1
+ambient rank of a parametrized family	1
+ambient set in inclusion	1
+ambient set in place of the subset being defined	1
+ambient set mismatch	1
+ambient set name	1
+ambient set versus domain	1
+ambient space	1
+ambient space and zero case	1
+ambient space distinction	1
+ambient space label	1
+ambient space needs a common norm bound	1
+ambient space of a slice	1
+ambient-cotangent-space correction	1
+ambient_space	1
+ambient_space_error	1
+ambiguity at limit levels	1
+ambiguous footnote attachment	1
+ambiguous hypothesis	1
+ambiguous ill typed colimit parentheses	1
+ambiguous relative clause chain	1
+analysis range for a redundant complex frame	1
+approximating-operator label changes after its definition	1
+arbitrary-output raw-integral scope failure	1
+argument at zero	1
+argument clarification	1
+argument letter	1
+argument of T and order of the inverse identities	1
+argument of pointwise comparison	1
+argument of section integral	1
+argument of the functional	1
+argument of the section	1
+argument order in the second marginal	1
+arguments of the transposed embedding	1
+arithmetic and notation slips	1
+article conjunction typo	1
+article misprint	1
+article number disagreement	1
+article placement	1
+article typo	1
+article with plural noun	1
+article/agreement	1
+articles and duplicated subject	1
+assignment notation/type	1
+atom/coatom roles fail on a four-element chain	1
+attribution precision	1
+attributive noun error	1
+author's published correction incorporated in current text	1
+author-supplied clarification	1
+author_error	1
+author_error_filtration_quotient_index	1
+author_error_inverse_limit_index	1
+author_error_local_arrow_direction	1
+author_error_local_codomain_typo	1
+author_error_local_variable_name	1
+author_error_local_variable_referent	1
+author_error_missing_prime_and_french_fidelity_repair	1
+author_error_named_sheaf_map_direction	1
+author_error_tensor_product_injectivity	1
+author_error_topological_space_referent	1
+author_error_unmatched_display_delimiter	1
+author_error_wrong_morphism_component_name	1
+author_internal_cross_reference_error	1
+author_notational_imprecision_literal_kernel_error	1
+author_omitted_point_quantification_and_image_definition	1
+authorial scope correction	1
+automorphism scope overbroad	1
+balancing signs	1
+ball/sphere averaging cross-reference	1
+band generation	1
+base at zero	1
+base of the cyclic field	1
+base point of the derivative	1
+base-space preposition	1
+basis comparison omitted in the indexed argument	1
+basis indices	1
+basis normalization convention	1
+bibliographic metadata error	1
+bibliographic pagination error	1
+binary collisions	1
+binding of intersection and starting index	1
+bottom level qualification	1
+bound index in pair description	1
+bound index variance error	1
+bound on the wrong representative	1
+boundary case	1
+boundary counterexample and explicit hypothesis repair	1
+boundary error	1
+boundary index misprint	1
+boundary interpretation and exact regular-closed support repair	1
+boundary/open-side confusion	1
+bounded action realization correction theorem valid	1
+bounded base-change typing correction with full gluing proof	1
+bounded category typing correction	1
+bounded coefficient-submodule typing correction	1
+bounded contraction cross reference correction theorem valid	1
+bounded convolution-index correction with complete coefficient proof	1
+bounded coordinate-presentation correction	1
+bounded current literature disposition and exact map comparison	1
+bounded displayed factorization sign correction	1
+bounded editorial misprint group	1
+bounded exceptional-case convention correction	1
+bounded incorrect attribution of boundary eigenvalues; displayed formulas and projective theorem remain valid	1
+bounded insufficient-equivalence criterion	1
+bounded inverse-image sheaf typing correction	1
+bounded localization missing	1
+bounded logarithm argument notation correction theorem valid	1
+bounded missing covariance denominator with exact surviving source formula	1
+bounded notation-reading distinction	1
+bounded pretransport matrix notation correction	1
+bounded reversed inequality with complete repair	1
+bounded simultaneous approximation	1
+bounded tensor-base correction with exact Koszul and Tor justification	1
+bounded terminology and curvature correction	1
+bounded terminology and symbol corrections theorem valid	1
+bounded typing correction with full affected proof	1
+bounded union absent from the source image family	1
+bounded variable-index typing correction	1
+bounded-supremum image is larger than the union	1
+boundedness hypothesis in covering theorem	1
+branch versus finite word	1
+broken display sentence	1
+build_closure	1
+cancelled source trial and retained-scope clarification	1
+cancelled trial retained at its actual scope	1
+cancelled/live scope preserved	1
+canonical bilinear map is not injective	1
+capitalization	1
+cardinal range in proof	1
+cardinality bound	1
+cardinality of an index versus the indexing set	1
+case and source-type typo in the nonexecuted example	1
+case of variable	1
+case-inconsistent operator notation	1
+catalogue variant	1
+cell-dimension label misprint	1
+chain-rule degeneracy of the stated target smoothing	1
+change of box size implicit in the proof	1
+change of notation	1
+change of variables	1
+change-of-density convention	1
+characteristic scope and differential base gap	1
+characteristic-sign typo	1
+checked finite and degenerate scope	1
+checked hypothesis and coherence scope	1
+checked primary-TeX inverse-order correction	1
+choice of a finite preimage	1
+choice of domain unitization	1
+choice of nonzero vectors	1
+choice of representative implicit	1
+choice of the piece	1
+circular field of fractions presentation	1
+circular set-builder condition	1
+citation and missing uniform-integrability step	1
+citation expose error	1
+citation mismatch	1
+clarifying the exhaustion argument	1
+class of admissible measures	1
+classification_scope	1
+clopens need not form a sigma-algebra	1
+closability if existence is inferred	1
+closed compound spelling	1
+closed domain omitted in image and proof	1
+closed endpoint asserted in an open Neumann radius	1
+closed level set and changed level	1
+closed set convention	1
+closure and Cauchy transfer	1
+closure convention needed for the quotient	1
+closure of a compact-support ideal	1
+closure of the range	1
+closure under products fails	1
+codomain misprint	1
+codomain slip	1
+coefficient confused with third derivative	1
+coefficient norm	1
+coefficient typo in a displayed equality	1
+coefficient-sign correction with inverse algebra maps	1
+coefficient-space notation	1
+coefficients of the finite lists	1
+cofinal enumeration and empty chain	1
+cohomological degree typo before passage to supports	1
+cokernel-index misprints	1
+colimit element noun error	1
+colimit map direction error	1
+colimit/directed-system terminology	1
+column lengths in an arbitrary basis	1
+comma separating subject and predicate	1
+comma splice error	1
+common domain of representatives	1
+compact domain needed in the argument	1
+compact versus relatively compact	1
+compactness over all weakly compact predual sets	1
+comparative misprint	1
+compatibility needed in the incompleteness remark	1
+compatibility of measurable structures	1
+compatibility of the fibre metrics implicit	1
+compatibility-only polar loses the disjointness factor	1
+complete explicitly specified local-gluing construction	1
+complete integral verification of the stated homogeneous identity	1
+completed exact monoidal scope	1
+completed measure convention	1
+completed sheaf sequence and global obstruction	1
+completeness argument for the amplified convention	1
+completeness confused with complete metrizability	1
+completeness needed for the target	1
+completeness of the receiving space	1
+completion convention for scalar measurability	1
+completion convention for sections	1
+completion step	1
+completion symbol and missing verb	1
+complex conjugation	1
+complex graph convention	1
+complex group type mismatch	1
+complex identification	1
+complex inequality	1
+complex norm justification	1
+complex pairing codomain and norm-supremum notation	1
+complex reduction	1
+complex scalar range and size of the neighborhood	1
+complex statement and real argument	1
+complex supremum and finiteness	1
+complex tensor convention	1
+complex versus real field	1
+complex-scalar qualification	1
+component codomain type error	1
+composition domain error	1
+composition label duplicated in the symmetry discussion	1
+composition order type error	1
+composition-order misprint	1
+composition-order wording error	1
+compound noun number error	1
+compound number agreement	1
+compressed inference	1
+conceptual correction	1
+condition from the appendix needed	1
+condition on the first coordinate	1
+conditional connective	1
+conditional domain test; additional observation	1
+conditional expectation delimiter	1
+conditional integral identity fails	1
+conditional note if the empty target is admitted	1
+conditional on retaining the previous whole-space assumption	1
+conditional qualification of the closed-subspace argument	1
+conditional-case-order-error	1
+cone need not contain positive differences	1
+cone substituted for compact cap	1
+cone-distance formula misprints	1
+cone/span indexing error	1
+confirmed dual-line parenthesis repair	1
+confirmed omitted transition factor and exact reuse	1
+confirmed retained human scalar identity	1
+confirmed trace-sign repair with retained correctly barred polar method	1
+confusion between the full unital function space and its zero-evaluation ideal	1
+conjugation of a phase	1
+conjugation of the input coefficient	1
+connectives	1
+constant holomorphic pullback can be identically minus infinity	1
+constant identifier	1
+constant path exception	1
+construction indices and sufficient bounds	1
+continuity in seminorm domination	1
+continuity of the dominating seminorm	1
+contour qualification	1
+contraction-index typo with integral repair	1
+conull domains	1
+conull-family set-algebra and zero-measure qualifications	1
+convention about empty Polish spaces	1
+convention clarified later	1
+convention for a function limit	1
+convention needed in this reference	1
+converse and perturbation detail	1
+converse fails for unrestricted target spaces	1
+converse fails for vector lattices without uniform completeness	1
+convexity arguments outside the declared domain	1
+convolution value at radius instead of center	1
+coordinate dimension slip	1
+coordinate order	1
+coordinate set and pullback confused	1
+coordinate ultrafilters and their limit	1
+coordinate-domain omission	1
+coordination/object-kind list	1
+copyediting and delimiter	1
+correct late source formula and exact earlier-sign comparison	1
+corrupted French quotation	1
+cost after a general quotient map	1
+count correction with diplomatic placement qualification	1
+count of distinct points	1
+countability qualification	1
+countable ambient set	1
+countable and null cases	1
+countable invariant family and normalization in the finite case	1
+countable outer approximation implicit	1
+countable parameterization	1
+countable reduction of a family	1
+countably infinite compact subsets exist	1
+counterexample	1
+counterexample and unavailable codomain in the stated proof	1
+counterexample for the full group; augmented-group repair	1
+counterexample to the literal topology parenthesis	1
+counterexample to the literal versioned conclusions	1
+coverage-versus-covering type error	1
+coverage_and_naming	1
+cross-reference wording	1
+cross-reference-wrong-subsection	1
+cross_reference	1
+crossed-pair conjugation equation correction	1
+crossing stroke in the recurrence equality	1
+cutoff and range	1
+cutoff argument	1
+dangling reference	1
+dangling_reference	1
+declaration name mismatch	1
+defined technical phrase	1
+definite 1897 printed error	1
+definite 1897 printed letter error	1
+definite 1897 printed sign error	1
+definite demonstrative lexeme error	1
+definite extra factor m	1
+definite incorrect page reference	1
+definite malformed affine pair	1
+definite misplaced index	1
+definite missing diacritic typographical error	1
+definite missing index separator	1
+definite repeated second index	1
+definite wrong source indices	1
+definition scope qualification	1
+definition_reference	1
+degenerate ambient space convention	1
+degenerate case	1
+degenerate cases implicit in the proof	1
+degenerate family convention	1
+degenerate system	1
+degenerate tensor product	1
+degree/rank index shift	1
+delimiters	1
+denominator powers in explanatory coordinate-sum line	1
+denominators in dual and induced norms	1
+dense span versus dense values	1
+dense-set approximation omitted	1
+density value in the complementary case	1
+dependent extension step	1
+dependent-line counterexample and exact determinant open	1
+derivative_link_omission	1
+descent proof gap	1
+description can be too small	1
+detail of indexing	1
+detail of the stated proof sketch for varying masses	1
+determinant rank drop and exact argument substitution	1
+determiner number agreement	1
+diagonal set versus diagonal map	1
+diagonal sign misprint	1
+diagram source correction	1
+differential placed in the function component	1
+differentiation variable	1
+digit convention	1
+digit list and typesetting	1
+dimension convention	1
+dimension in continuity failures	1
+dimension in the title and opening	1
+dimension mismatch	1
+dimension stratification implicit	1
+dimension-dependent adjunction twist omitted	1
+dimension-five equal-invariant deformation step left unproved in the supplied argument	1
+dimension-indexing correction	1
+dimension-symbol typo in a complex shift	1
+dimension_index	1
+directedness proof gap	1
+direction at zero	1
+direction convention	1
+direction of change	1
+direction of eventual repetition	1
+direction of implication under strong positivity	1
+direction of the cited implication	1
+direction of the direct product identification	1
+direction of the restriction argument	1
+direction of the separating inequality and local convexity	1
+disclosed scope boundary	1
+discrepant tensor subscripts in indexing	1
+disjoint union of the successive increments only	1
+disjointness implicit in the construction	1
+displacement integration over the original domain	1
+displayed branch lies outside its target	1
+displayed coefficient error with overwritten-letter qualification	1
+distance convention	1
+distinct representatives implicit	1
+distinction between connectedness and path connectedness	1
+distinction between total and orthonormal families	1
+distinctness understood	1
+distinguish a measure space from its measurable triple	1
+distinguished component index error	1
+division by zero and mass loss	1
+documentary exclusion with exact institutional attribution	1
+documentary exclusion with exact printed date	1
+documentary printed-year discrepancy	1
+documentation qualification	1
+domain and dual letter	1
+domain and measurability hypothesis	1
+domain and membership	1
+domain and null ideal indices	1
+domain and orthogonal complement	1
+domain and range confused	1
+domain error	1
+domain in indicator test	1
+domain in the proof	1
+domain norm label on a codomain vector	1
+domain of a partial limit	1
+domain of construction	1
+domain of measure	1
+domain of the Hilbert–Schmidt inner product	1
+domain of the associated operator	1
+domain of the factoring maps	1
+domain of the inverse images of Lebesgue sets	1
+domain of the lifting	1
+domain of the minimum test	1
+domain of the operators	1
+domain of the original measure	1
+domain of the relative maximal function	1
+domain of the representative map	1
+domain of the weighted product	1
+domain qualification	1
+domain reversal	1
+domain symbol	1
+domain type error	1
+domain unit-ball label	1
+domain written for graph	1
+domains of partial operations	1
+double connector	1
+double counting	1
+dropped mathematical qualifier	1
+dual and domain in the linearization isomorphisms	1
+dual-domain variable and unused-quantifier slips	1
+dual-space quantifier label	1
+dummy variable in the open-set family	1
+duplicate number and function-space notation	1
+duplicate subject error	1
+duplicate_prompt_retained	1
+duplicate_prompts_retained	1
+duplicated article and spectral projection qualification	1
+duplicated auxiliary grammar error	1
+duplicated copula error	1
+duplicated direction syntax	1
+duplicated equivalence node	1
+duplicated letter	1
+duplicated noun phrase	1
+duplicated preposition	1
+duplicated representative and omitted projective point	1
+duplicated space	1
+duplicated vowel	1
+earlier count corrected by later source	1
+earlier false included-endpoint composition identity	1
+editing of transitions	1
+edition-specific transcription correction	1
+editorial placeholder and dangling conjunction	1
+editorial proof completion	1
+editorial slips	1
+editorial word substitution attested by 1846 and 1908 collation	1
+editorial_case_scope_note	1
+editorial_geometric_scope_note	1
+editorial_scope_note	1
+editorial_terminology_scope_note	1
+effect on the function formula	1
+eigenvalue of the product versus its defect	1
+electric-field sign slip	1
+element versus subset	1
+embedded semidirect-kernel order correction	1
+embedding terminology	1
+empty action	1
+empty ambient space under the convention allowing it	1
+empty and finite families in the decomposition	1
+empty base and empty exponent	1
+empty case	1
+empty case in the proof of capacitability	1
+empty chain and increasing cofinal selection	1
+empty closed set convention	1
+empty closed sets in the hint	1
+empty complement	1
+empty complement convention	1
+empty domain convention	1
+empty family and converse	1
+empty family in the maximum and denominator	1
+empty filterbase convention	1
+empty index and empty chain	1
+empty index space	1
+empty member in metric domain	1
+empty metric space	1
+empty open set	1
+empty open set exception	1
+empty parameter case	1
+empty second closed set	1
+empty sections	1
+empty spanning family	1
+empty subset in a distance formula	1
+empty sum implicit in linearity	1
+empty summands in the necessity claim	1
+empty target under the zero mass convention	1
+empty test set at a zero factor	1
+empty unit sphere	1
+empty-case witness absent in the written decomposition	1
+empty-domain case	1
+empty-domain convention	1
+empty-factor identification and notation	1
+empty-family case	1
+empty-image convention	1
+empty-set qualification under the convention allowing empty spaces	1
+empty-space boundary	1
+empty-space boundary under the convention allowing the empty Polish space	1
+empty-space case	1
+empty-space exception if the empty metric space is admitted	1
+empty-target convention	1
+empty-target qualification under the convention admitting empty measurable spaces	1
+empty_subspace_edge_case	1
+endomorphism convention	1
+endpoint and constants	1
+endpoint approximation at the boundary	1
+endpoint convention for the lower endpoint	1
+endpoint norm index	1
+endpoint normalization	1
+endpoint of logarithm hint	1
+endpoint omissions	1
+endpoints	1
+endpoints of a net	1
+endpoints of the containing interval	1
+enumeration_scope	1
+equality of values does not choose the first index	1
+equation misprint	1
+equivalence relation terminology error	1
+equivalence_relation_scope	1
+equivariant projectivity and perfectness	1
+essential versus literal inclusion	1
+evaluation of the ordinary trace	1
+eventual equality on null cells	1
+eventual zero conclusion incorrectly quantified over every sequence index	1
+exact conjugate-action repair and all-base-line-twist counterexample	1
+exact external determinant comparison and weak-object obstruction	1
+exact mathematical comparison with qualified manuscript wording	1
+exact restriction/polar comparisons with characteristic-two witness	1
+exact retained angle correction application	1
+exact scope clarification with source-intent uncertainty	1
+exact source-proved earlier theorem reuse	1
+exact zero exception	1
+exception for the weak operator topology	1
+exceptional versions in an everywhere definition	1
+excess generality	1
+excessive index bound: total degree used as a string position	1
+excluded-index proof gap in a surviving evenness theorem	1
+exercise clarification	1
+existence of the indicated dissection needs cofinality	1
+existing published erratum reconciliation no new source error credit	1
+explanation of the indicator equality	1
+explanatory quantifier omission intended theorem valid	1
+exponent and zero degree	1
+extended endpoint notation	1
+extended range and full domain need to be stated	1
+extended trace norm	1
+extended trace-norm convention	1
+extended-real version convention	1
+extension by convention	1
+extension from fixed finite coordinate sums	1
+extension into the target of the bilinear map	1
+extension of the phases	1
+extra	1
+extra compact-radius factor in an already uniform error estimate	1
+extra complement in the singleton-complement identity	1
+extra conjugation	1
+extra factor in a displayed estimate	1
+extra final letter	1
+extra hypothesis in proof	1
+extra index	1
+extra preceding-block factor in an indicator product	1
+extra preposition	1
+extra projective index	1
+extra square on a composed operator norm	1
+extra word	1
+extraneous article	1
+extraneous auxiliary	1
+extraneous copula	1
+extraneous finite subgroup containment phrase with complete fppf repair theorem valid	1
+extraneous indefinite article	1
+extraneous multiplicative center value	1
+extraneous polynomial variable	1
+extraneous preposition	1
+extraneous symbol in prose	1
+extraneous verb	1
+extraneous verb grammar error	1
+extremal comparison radii unnecessary	1
+extremum direction in preliminary discussion	1
+factor and dummy indices in the selfadjoint decomposition	1
+factor from summation	1
+failed strict inequality and undefined index	1
+failure of closure under complements	1
+failure of nesting	1
+failure of the claimed canonical embedding for dual targets	1
+failure of the implication from fixed vectors to weakly compact sets	1
+failure of the proposed threshold	1
+failure of the specified morphism and object assignment	1
+faithful family versus individual state	1
+false approximation estimate	1
+false assertion at the stated generality	1
+false auxiliary freeness assertion with counterexample and repair	1
+false bound in principal witness, origin of mark uncertain	1
+false closed-segment genericity assertion in a proof	1
+false coequalizer preservation claim	1
+false cohomological bound	1
+false converse	1
+false converse for reducible fibre	1
+false converse in an auxiliary countability equivalence	1
+false converse, including the natural strengthened fixed-set variant	1
+false equivalence	1
+false estimate	1
+false factor deletion	1
+false field assertion	1
+false final-object assertion	1
+false for a proper range	1
+false formula	1
+false growth exponent	1
+false identity	1
+false in superseded version	1
+false in the stated generality	1
+false in the stated unrestricted generality	1
+false included-endpoint composition identity	1
+false inclusion	1
+false integrability assertion for the maximal function	1
+false integrability exponent	1
+false intermediate evaluation formula; derivative-index correction	1
+false intermediate formula; missing empty-partition boundary term	1
+false intermediate integer leading coefficient bound with complete replacement proof	1
+false intermediate quantifier with complete positive-rank repair	1
+false isotopy-uniqueness assertion	1
+false literal product equivalences; correctedmarkedtypes	1
+false local property	1
+false lower and upper bounds	1
+false lower bound at height two	1
+false necessity of fullness upstairs	1
+false necessity: local monodromy conflated with global monodromy	1
+false normalized bound under an explicitly unnormalized hypothesis	1
+false on a total sequence	1
+false positive-distance assertion for closed bounded sibling sets	1
+false product classification	1
+false quantitative bounds	1
+false range for the retained fraction	1
+false representable equality error	1
+false restatement of the correct carry formula	1
+false scaling	1
+false section assertion	1
+false selection predicate	1
+false separability-to-Radon–Nikodym assertion	1
+false unconditional assertion missing kummer normality context	1
+false universal assertion and missing-modulus misprint	1
+false unmarked count and bounded marking ambiguity	1
+false unrestricted assertion about complementary genera	1
+false unrestricted automorphism assertion	1
+false unrestricted local-system and bundle finiteness assertion	1
+false unrestricted necessity direction, already explicitly corrected by Oort–Ueno	1
+false unrestricted order-enlargement assertion; resulting gap in the arbitrary-order reduction	1
+false zero prime square claim	1
+false zero-uniqueness statement under unrestricted radial exponential growth	1
+family type	1
+fibre indices implicit	1
+field convention	1
+field of values versus field of realization	1
+field versus fibre	1
+field-symbol misprint	1
+final subscript	1
+finite and empty systems	1
+finite atom mass needed for the inference	1
+finite covers of atomic sets	1
+finite families and the contraction used for testing	1
+finite generated field case	1
+finite index set in cyclic decomposition	1
+finite localization	1
+finite mass	1
+finite measure needed in the approximation step	1
+finite partition case	1
+finite partition convention	1
+finite volume at the radii used	1
+finite weight versus square-finite	1
+finite-character normalization	1
+finite-dimensional reading	1
+finite-group identification correction with exact subgroup map	1
+finite-measure convention	1
+finite-measure members in the dense family	1
+first term of the paired binary expansion	1
+five numerical entries contradicted by a concrete elliptic example	1
+fixed set in place of the variable	1
+fixed versus varying target	1
+fixed-generator mixed-sign repair and full coefficient scheme	1
+fixed-pair cancellation obstruction and universal coefficient replacement	1
+font_glyph	1
+form type	1
+formula and sentence repair	1
+formula_glyph	1
+forward/circular reference for the smoothing majorant	1
+free choice of the wrong filter	1
+free index in conclusion	1
+free letter in two comments	1
+free parameter and reversed set	1
+full linear/projective centralizers and typed dual operation	1
+full orthonormal bases need not be available together	1
+full range property also needed	1
+full two-section divisor and specified-section comparison	1
+fully represented extension fiber; broader question retained open	1
+function missing from the second term	1
+function versus measure family	1
+function-valued difference	1
+function_type	1
+functional name	1
+functor notation error	1
+gap for p greater than one, even for a norm-convergent sequence	1
+gap in the displayed surjectivity inference; no theorem refutation	1
+gap in the indexed refinement and conclusion	1
+general join assertion fails without a majorant hypothesis	1
+generated topology and Borel-set argument	1
+generator_clarity	1
+geometric scope qualification	1
+geometric sum and initial index	1
+geometric_description	1
+global finite stage map and input variable mismatch theorem valid	1
+global mixed topology needed before fixing a last coordinate	1
+graded quotient kernel ill typed	1
+grammar/coordination	1
+grammar/mathematical prose	1
+grammar/successive predicates	1
+grammar/typed module construction	1
+grammar_and_logic	1
+grammatical form and conjunction	1
+graph domain symbol	1
+group construction and exact human-scope credit	1
+group versus algebra	1
+grouping and order of compressions	1
+historical attribution error, with the mathematical assertion preserved	1
+historical direction correction	1
+historical precision correction	1
+historical recollection and exact algebraic-projector consequence	1
+historical scope refinement; primary image argument confirmed	1
+historical topology convention	1
+historical_pdf_formula_drift	1
+homogeneity and spelling	1
+homogeneity sign slip	1
+homology cohomology misnomer	1
+homotopy component indices swapped	1
+hypotheses of cited reduction not established	1
+hypothesis and continuation scope	1
+hypothesis of the observation	1
+hypothesis too broad	1
+ideal summand	1
+ideal too small for the quantified test	1
+ideality after completion	1
+identification supplied in the proof	1
+identity element must be excluded	1
+identity exception in universal fixed point claim	1
+identity notation error	1
+identity preservation	1
+ill typed algebra subject	1
+ill typed arrow label	1
+ill typed composition and category	1
+ill typed homotopy coboundary	1
+ill typed homotopy differential	1
+ill typed homotopy indices	1
+ill typed identity object	1
+ill typed internal hom	1
+ill typed lies over relation	1
+ill typed maximum scope	1
+ill typed naturality equation	1
+ill typed pushforward	1
+ill typed relative dimension	1
+ill typed residue class representatives	1
+ill typed tensor base	1
+ill-typed and false converse	1
+ill-typed inverse-limit compatibility locus	1
+image of a basis vector	1
+image reconstruction and exact radical repair	1
+imaginary factor in a real angular endpoint	1
+implication label	1
+implicit Banach hypothesis in the reflexivity equivalence	1
+implicit Borel digit test	1
+implicit Borel image step	1
+implicit Fubini step	1
+implicit antecedent and converse	1
+implicit approximation step	1
+implicit arbitrary-chain scope	1
+implicit auxiliary topology	1
+implicit basis refinement	1
+implicit boundedness and well-definedness step	1
+implicit change of coefficients	1
+implicit change of notation	1
+implicit closedness step	1
+implicit completion convention	1
+implicit continuity argument in the compactness step	1
+implicit continuity step	1
+implicit convention and subscript	1
+implicit convention for undefined values in the comparison	1
+implicit coordinate identification and domain convention	1
+implicit countability step	1
+implicit countable adjustment	1
+implicit countable reduction	1
+implicit countable restriction	1
+implicit cylinder reduction	1
+implicit disjoint layers	1
+implicit distinctness	1
+implicit distinctness convention	1
+implicit distinctness in the comparison	1
+implicit distinctness of centres	1
+implicit domain	1
+implicit empty complement convention	1
+implicit empty-list convention	1
+implicit empty-section convention	1
+implicit empty-space case	1
+implicit endpoint of a notation	1
+implicit essential-union argument	1
+implicit extension for subalgebras	1
+implicit faithfulness requirement	1
+implicit filter step	1
+implicit finite-target case in an otherwise valid reduction	1
+implicit hypothesis	1
+implicit identification of a Boolean element with its indicator	1
+implicit index restriction	1
+implicit integrand measurability	1
+implicit intersection	1
+implicit linearity convention	1
+implicit measurable pieces and countable generation	1
+implicit measure	1
+implicit membership and defined-coordinate conventions	1
+implicit mixed scalar products	1
+implicit nonemptiness	1
+implicit nonemptiness convention	1
+implicit nonemptiness of the test opens	1
+implicit nonempty case	1
+implicit nonempty convention	1
+implicit nonempty unit sphere	1
+implicit nonempty variable domain	1
+implicit nonnegativity	1
+implicit nonzero denominator	1
+implicit null remainder	1
+implicit null-set check	1
+implicit padding convention	1
+implicit passage from total to dense	1
+implicit passage to elementary sums	1
+implicit passage to the closure	1
+implicit positive mass	1
+implicit positive threshold	1
+implicit probability argument and coset orientation	1
+implicit proof steps	1
+implicit properness	1
+implicit qualification	1
+implicit quantification	1
+implicit range adjustment for a proper Borel subset	1
+implicit range of the induction hypothesis	1
+implicit range of the positivity condition	1
+implicit reduction	1
+implicit reduction for finite and empty sections	1
+implicit reduction to the probability case	1
+implicit reindexing	1
+implicit restriction check	1
+implicit restriction of a witness	1
+implicit restriction on the number of factors in the remark	1
+implicit restriction to trees	1
+implicit reverse implication	1
+implicit reverse inequality	1
+implicit scope of a modification on a null set	1
+implicit scope of continuity from below	1
+implicit second range restriction	1
+implicit separation	1
+implicit simultaneous conull restriction	1
+implicit standing assumption in the generator test	1
+implicit starting index in the tail estimate	1
+implicit step if applying the rectangle clause of Proposition 1.4 directly	1
+implicit summability and representative choice	1
+implicit tail quantifier	1
+implicit tail restriction	1
+implicit terminal limit	1
+implicit truncation at the root	1
+implicit truncation of the chain	1
+implicit uniform estimate	1
+implicit union in the additivity check	1
+implicit uniqueness argument for the generating family	1
+implicit universal quantifier	1
+implicit use of completeness and the null ideal	1
+implicit use of isometry	1
+implicit use of quotient and scaling	1
+implicit use of the action	1
+implicit use of the algebra enlargement in Remark 3.5	1
+implicit zero padding	1
+impossible strict diameter requirement at the endpoint	1
+included endpoint	1
+inclusion scope and missing boundary line	1
+inclusive containment convention	1
+inclusive upper endpoint	1
+incompatible character for the reconstructed group	1
+incompatible sign in a displayed formula	1
+incompatible starting indices without a reindexing	1
+incompatible uniform finiteness requirement	1
+incomplete bibliography	1
+incomplete clause	1
+incomplete minimal prime product range	1
+incomplete monoid-object datum and axioms	1
+incomplete participial modifier	1
+incomplete proof missing gcd bezout step	1
+incomplete squarefree method in characteristic p	1
+incomplete systems	1
+incomplete wording	1
+inconsistent coefficient symbol	1
+inconsistent component order	1
+inconsistent degree notation	1
+inconsistent index	1
+inconsistent index bound	1
+inconsistent indices and membership	1
+inconsistent integral typography	1
+inconsistent normalization	1
+inconsistent parameter symbol	1
+inconsistent quantified coefficient letter	1
+inconsistent radii	1
+inconsistent rank and prime assignment	1
+inconsistent well-foundedness label	1
+incorrect Boolean operation	1
+incorrect Fourier contraction	1
+incorrect carry bound with complete repaired count	1
+incorrect coefficient after dividing the Euler identity	1
+incorrect coefficient and omitted boundary obstruction	1
+incorrect coefficient in a displayed identity	1
+incorrect coefficient-ring classification	1
+incorrect colimit field identity	1
+incorrect common-intersection chain	1
+incorrect determinant sign	1
+incorrect distribution index	1
+incorrect exponent	1
+incorrect exponent and resulting volume scale	1
+incorrect final coefficient signs with one unresolved handwritten sign	1
+incorrect generated-group identification	1
+incorrect group assigned to invariant ring and quotient/torsor base	1
+incorrect homogeneity exponent	1
+incorrect identity	1
+incorrect index sets	1
+incorrect induction predicate not supplied by its base case; explicit repair	1
+incorrect input variable in the quadratic difference	1
+incorrect internal cross-reference	1
+incorrect lemma application quantifier	1
+incorrect linear upper bound for a geometric sum	1
+incorrect middle factor of the quadratic parameter open	1
+incorrect norm	1
+incorrect normalization in an averaging operator	1
+incorrect positivity in a proof sentence	1
+incorrect prime label	1
+incorrect product coefficient sign	1
+incorrect quantifier in positivity proof	1
+incorrect quotient parenthesization	1
+incorrect recurrence	1
+incorrect residue condition	1
+incorrect restriction	1
+incorrect scalar	1
+incorrect second Laurent coefficient	1
+incorrect squared-trace sign	1
+incorrect subject	1
+incorrect tangent identification and missing evaluation	1
+incorrect tensor base field	1
+incorrect trace-polynomial argument	1
+incorrect triple-trace coefficient sign	1
+incorrect union conclusion	1
+incorrect unrestricted upper-set assertion	1
+incorrect values and indexing	1
+incorrect variable	1
+incorrect_affine_map	1
+independence and linearity of the defining sum	1
+independence in the larger tensor product	1
+independence of a completed presentation	1
+independent naming of systems	1
+independent versus joint costs	1
+index	1
+index and agreement	1
+index and agreement errors	1
+index and compactness	1
+index and domain	1
+index and reference	1
+index and register errors	1
+index binding type error	1
+index bound	1
+index convention for the embedding	1
+index domain	1
+index labels	1
+index range	1
+index scope	1
+index set and measure convention	1
+index set mismatch	1
+index shift	1
+index shifted by one	1
+index slip	1
+index-count error under the printed zero-based convention	1
+index_chain	1
+index_domain	1
+indexed family convention	1
+indexing omission	1
+indices and zero endpoint	1
+indices copied from the directed case	1
+indices in the consistency identity	1
+indices omitted from the independence test	1
+indistinguishable input and output symbols	1
+induction index	1
+induction range and subscript	1
+inductive sequence index error	1
+inequality direction	1
+infimum strict-sublevel set operation	1
+infinite stratum implicit	1
+infinitive misprint	1
+inflection after an auxiliary	1
+informal identification of two different types	1
+inherited positivity	1
+initial coverage for surjectivity	1
+initial index and closure	1
+initial projection identity	1
+input and output order in kernel expansion	1
+input of weighted square sum	1
+input subspace in finite-rank expansion	1
+insufficient exceptional set and wrong domain	1
+insufficient implication in the operator-algebra application	1
+insufficient intermediate identity	1
+insufficient separation hypothesis	1
+insufficient stated precision	1
+insufficient step	1
+integrability	1
+integrability and terminology	1
+integrability needs justification	1
+integral identity and exact uniqueness qualification	1
+integral quadratic refinement and value-line repair	1
+interchange of two basis sums	1
+interchanged endpoint factors in the Hölder bound	1
+interchanged names	1
+interchanged partition indices	1
+interchanged surnames	1
+interior convolution distance to the wrong set	1
+intermediate integrand need not be measurable	1
+internal cross reference typo theorem valid	1
+internal reference	1
+interpretation of the continuous subalgebra	1
+intersection for product	1
+intersection for union	1
+intersection in place of union	1
+intersection need not commute with maximization	1
+intersection with the antidiagonal implicit	1
+interval convention needed for directedness	1
+interval notation	1
+invalid assume be construction	1
+invalid closure step	1
+invalid counterexample to nonradical expressibility	1
+invalid n zero proof step	1
+invalid zero cancellation	1
+inverse direction	1
+inverted fraction	1
+inverted threshold and endpoint	1
+joint continuity detail	1
+journal volume	1
+kernel integral and space letters	1
+kernel integration-by-parts normalization and sign	1
+known Kummer datum with proved rigidification product	1
+known author-corrected ball-index slip, re-observed in the supplied edition	1
+known normalized classification with exact scalar and prefix comparisons	1
+left endpoint, already in author errata	1
+left multiplication bound	1
+left tensor order repeated in right inverse display theorem valid	1
+lemma: Foliations and the Chern defect of a surface map	1
+length convention	1
+letter case	1
+letter change	1
+letter for the first set	1
+letter in the induction step	1
+letter order	1
+letter switch	1
+letters, wording and path direction	1
+level of the containment	1
+lexical typo	1
+lexical_mathematical_error	1
+limit attached to the wrong side	1
+limit direction	1
+limit-subscript-notation-inconsistency	1
+limiting argument omitted	1
+limiting probability omitted	1
+limiting variable, already in author errata	1
+linear extension and faithfulness step	1
+linear span versus order ideal and wording	1
+linear versus bilinear	1
+linear-isometry convention	1
+linearity implicit	1
+linearization-map label change	1
+linked hypercover index errors	1
+literal axiom nonimplication; no intent assertion	1
+literal coordinate discrepancy; additional observation	1
+literal equality in place of multiplication isomorphism	1
+literal expressions fail two exact finite evaluations	1
+literal matrix formula	1
+literal output formula fails continuity	1
+literal printed count expression fails an explicit pair of permitted partitions	1
+literal relation conflict in the displayed coordinate interpretation	1
+literal relative-test quantifiers miss components	1
+literal union identities proved; intended geometry unselected	1
+local action-unit definition typing/value error	1
+local adjacency-variable error	1
+local ambient-space notation	1
+local and period counterexample	1
+local codomain misprint	1
+local coefficient and bound-index errors in an operator identity	1
+local coefficient exponent label	1
+local composition-label error in a displayed equality	1
+local contour-label inconsistency	1
+local count and fixer-type repairs	1
+local count-word misprint	1
+local displayed index error	1
+local domain/codomain clarification in the inverse scalar map	1
+local erroneous addition in a displayed equality chain	1
+local explanatory direction mismatch	1
+local exponent-selection error in the integrality proof	1
+local extraneous factor in an otherwise valid norm estimate	1
+local family-symbol error	1
+local finite-sum index and sign errors	1
+local formula typo	1
+local generator-index error	1
+local ideal-equality error	1
+local initial-index defect	1
+local intermediate linear-sign slip	1
+local limit-variable misprint	1
+local maximum versus attained global supremum	1
+local missing scalar coefficient in a Taylor series	1
+local missing sign in a finite resolvent expansion	1
+local notation clarification	1
+local operator-composition misprint	1
+local operator-label misprint	1
+local operator-letter misprint	1
+local order error	1
+local printed exponent slip	1
+local proof formula typo theorem valid	1
+local proof variable type correction theorem valid	1
+local proof-line coefficient inconsistent with its two-term norm estimate	1
+local proof-scope gap in an invocation with a missing separability premise	1
+local repeated index and marking clarification	1
+local sheaf-symbol error	1
+local sign errors in a scalar geometric expansion	1
+local source typing error	1
+local tail-index slip in the pointwise-convergence estimate	1
+local two-base scalar quantifier/type error	1
+local typographical error in exact author-version display	1
+local versus total dimension	1
+local/global lattice mismatch	1
+local/global notation	1
+localization to bounded balls	1
+localized_in_target_not_reported	1
+locally compact versus compact spaces	1
+logical_direction	1
+lost adjoint on the Fourier factor	1
+lost factor two	1
+lost pseudo coherence qualifier	1
+lost scaling in a convergent-net argument	1
+lost subscripts in exponent	1
+lower bound on the base	1
+lower modulus bound for a convex combination	1
+lower-index typo; explicit preservation of correct source dimension count	1
+macro_consistency	1
+malformed Let declaration	1
+malformed and shadowed sieve definition	1
+malformed associated prime terminology	1
+malformed assumption clause	1
+malformed cardinality phrase	1
+malformed cohomology argument	1
+malformed definition clause	1
+malformed denote construction	1
+malformed equivalence wording	1
+malformed fibre-product base subscript	1
+malformed flat locus sentence	1
+malformed formula reference prose error	1
+malformed fraktur identifier	1
+malformed given then construction	1
+malformed hypothesis	1
+malformed idiom	1
+malformed invariant subfield apposition	1
+malformed logical coordination	1
+malformed map description	1
+malformed nominalization error	1
+malformed parallel clause	1
+malformed parallel replacement clause	1
+malformed relative clause	1
+malformed site description	1
+malformed summation range	1
+malformed three-lines display	1
+map direction	1
+map induced by the conjugation	1
+map target correction with glyph intent uncertainty	1
+map-convention clarification	1
+map_type	1
+marked Hermitian recurrence repair with retained overwritten glyphs	1
+marked versus unmarked category convention	1
+matching/exponent corrections retained with integral parity comparison	1
+mathematical-ambient-space-type-error	1
+mathematical-bound-variable	1
+mathematical-circular-piecewise-condition	1
+mathematical-contradictory-derivative-symbol	1
+mathematical-dropped-index	1
+mathematical-duplicated-approximant	1
+mathematical-duplicated-derivative-symbol	1
+mathematical-duplicated-factor	1
+mathematical-endpoint-proof-gap	1
+mathematical-extra-opening-parenthesis	1
+mathematical-false-converse-hypothesis	1
+mathematical-false-probability-normalization	1
+mathematical-fixed-point-limit	1
+mathematical-free-variable-in-integrand	1
+mathematical-function-outside-domain	1
+mathematical-ill-typed-phase	1
+mathematical-impossible-indicator-sandwich	1
+mathematical-inconsistent-pseudometric-notation	1
+mathematical-index-bound-error	1
+mathematical-integral-limit	1
+mathematical-invalid-control-measure	1
+mathematical-invalid-initial-terms	1
+mathematical-malformed-equality-prose	1
+mathematical-malformed-integral-formula	1
+mathematical-malformed-interval-set	1
+mathematical-measure-domain-mismatch	1
+mathematical-measure-notation-mismatch	1
+mathematical-misapplied-truncation	1
+mathematical-misplaced-delimiter	1
+mathematical-misplaced-event-parenthesis	1
+mathematical-misplaced-index-star	1
+mathematical-missing-centering	1
+mathematical-missing-codomain-norm	1
+mathematical-missing-coordinate-declaration	1
+mathematical-missing-denominator-grouping	1
+mathematical-missing-displacement	1
+mathematical-missing-domain-extension	1
+mathematical-missing-domain-hypothesis	1
+mathematical-missing-domain-qualifier	1
+mathematical-missing-equality	1
+mathematical-missing-family-index	1
+mathematical-missing-function-subscript	1
+mathematical-missing-hypotheses	1
+mathematical-missing-imaginary-factor	1
+mathematical-missing-index	1
+mathematical-missing-index-case	1
+mathematical-missing-induction-case	1
+mathematical-missing-math-delimiter-and-clause-punctuation	1
+mathematical-missing-mesh-factor	1
+mathematical-missing-metric-range-condition	1
+mathematical-missing-normalizing-factor	1
+mathematical-missing-order-relation	1
+mathematical-missing-positive-measure-hypothesis	1
+mathematical-missing-positivity-hypothesis	1
+mathematical-missing-primes	1
+mathematical-missing-punctured-neighborhood	1
+mathematical-missing-scalar-argument	1
+mathematical-missing-square-grouping	1
+mathematical-missing-translated-function-subscript	1
+mathematical-missing-union-scope	1
+mathematical-missing-zero-normalization	1
+mathematical-normalization	1
+mathematical-omitted-first-interval	1
+mathematical-parseval-limits	1
+mathematical-predicate-order-and-qualifier-error	1
+mathematical-product-space-type-and-index-errors	1
+mathematical-redundant-absolute-value	1
+mathematical-spurious-factor	1
+mathematical-spurious-scale-denominator	1
+mathematical-stale-symbol	1
+mathematical-stray-delimiter	1
+mathematical-substitution-sign	1
+mathematical-substitution-variable	1
+mathematical-summation-scope	1
+mathematical-summation-scope-clarification	1
+mathematical-summation-scope-error	1
+mathematical-symbol-collision	1
+mathematical-tautological-hint	1
+mathematical-transform-sign-error	1
+mathematical-transposed-cover-index	1
+mathematical-transposed-matrix-dimensions	1
+mathematical-trigonometric-argument	1
+mathematical-truncation-index	1
+mathematical-unbound-quantified-symbol	1
+mathematical-unbound-sequence-member	1
+mathematical-unbound-set-symbol	1
+mathematical-undefined-ambient-space	1
+mathematical-undefined-and-mismatched-witnesses	1
+mathematical-undefined-approximant	1
+mathematical-undefined-cover-index	1
+mathematical-undefined-event-symbol	1
+mathematical-undefined-family-symbol	1
+mathematical-undefined-graph-symbol	1
+mathematical-undefined-index-range	1
+mathematical-undefined-interval	1
+mathematical-undefined-measure-variable	1
+mathematical-undefined-referent	1
+mathematical-undefined-set-symbol	1
+mathematical-undefined-symbol	1
+mathematical-undefined-terminal-index	1
+mathematical-unmatched-delimiter	1
+mathematical-unmatched-norm-delimiter	1
+mathematical-unmatched-parenthesis	1
+mathematical-wrong-algebra-membership	1
+mathematical-wrong-ambient-and-duplicate-index	1
+mathematical-wrong-approximated-function	1
+mathematical-wrong-average-decomposition	1
+mathematical-wrong-bound-index	1
+mathematical-wrong-bump-function-sign	1
+mathematical-wrong-cluster-point-characterization	1
+mathematical-wrong-component-bound	1
+mathematical-wrong-component-measure	1
+mathematical-wrong-continuity-witness	1
+mathematical-wrong-convergent-sequence	1
+mathematical-wrong-coordinate-domain	1
+mathematical-wrong-coordinate-index	1
+mathematical-wrong-derivative-term	1
+mathematical-wrong-distribution-symbol	1
+mathematical-wrong-distribution-tail-inequality	1
+mathematical-wrong-dyadic-index-bound	1
+mathematical-wrong-event-symbol	1
+mathematical-wrong-extension-target	1
+mathematical-wrong-factor-measure	1
+mathematical-wrong-factor-measure-symbol	1
+mathematical-wrong-factor-set-symbol	1
+mathematical-wrong-family-symbol	1
+mathematical-wrong-fiber-domain	1
+mathematical-wrong-filtration-surface	1
+mathematical-wrong-finite-subcover-bound	1
+mathematical-wrong-finite-union-index	1
+mathematical-wrong-function-factor	1
+mathematical-wrong-function-space	1
+mathematical-wrong-function-space-notation	1
+mathematical-wrong-function-subscript	1
+mathematical-wrong-function-variable	1
+mathematical-wrong-functional-arity	1
+mathematical-wrong-index-range	1
+mathematical-wrong-index-variable	1
+mathematical-wrong-indicator-endpoint	1
+mathematical-wrong-inequality	1
+mathematical-wrong-integral-value	1
+mathematical-wrong-intersection-index	1
+mathematical-wrong-interval-endpoint	1
+mathematical-wrong-least-upper-bound-variable	1
+mathematical-wrong-limit	1
+mathematical-wrong-local-function-symbol	1
+mathematical-wrong-negative-part-operation	1
+mathematical-wrong-normalization	1
+mathematical-wrong-normalization-index	1
+mathematical-wrong-order-symbol	1
+mathematical-wrong-parameter-domain	1
+mathematical-wrong-part-reference	1
+mathematical-wrong-positive-part-operation	1
+mathematical-wrong-power-set	1
+mathematical-wrong-product-operator	1
+mathematical-wrong-product-point-variable	1
+mathematical-wrong-projection	1
+mathematical-wrong-proof-part-reference	1
+mathematical-wrong-property-name	1
+mathematical-wrong-reference-measure	1
+mathematical-wrong-representative-variable	1
+mathematical-wrong-second-factor-set	1
+mathematical-wrong-section-measure	1
+mathematical-wrong-sequence-family	1
+mathematical-wrong-sequence-index	1
+mathematical-wrong-set-difference	1
+mathematical-wrong-set-in-fiber-definition	1
+mathematical-wrong-set-operation	1
+mathematical-wrong-space-notation	1
+mathematical-wrong-space-tuple	1
+mathematical-wrong-summand-indices	1
+mathematical-wrong-summation-limit	1
+mathematical-wrong-tail-bound	1
+mathematical-wrong-tail-start	1
+mathematical-wrong-terminal-limit	1
+mathematical-wrong-third-space-label	1
+mathematical-wrong-threshold	1
+mathematical-wrong-underlying-space-symbol	1
+mathematical-zero-index-wald-off-by-one	1
+mathematical_ambient_space	1
+mathematical_attribution	1
+mathematical_choice	1
+mathematical_closure	1
+mathematical_codomain	1
+mathematical_complement	1
+mathematical_composition	1
+mathematical_direction	1
+mathematical_equivalence	1
+mathematical_exposition	1
+mathematical_identity	1
+mathematical_indexing	1
+mathematical_limit	1
+mathematical_logic	1
+mathematical_subscript	1
+mathematical_symbol	1
+mathematical_terminology	1
+mathematical_typing	1
+mathematical_value	1
+matrix corner coefficient sets misidentified	1
+matrix index order	1
+matrix units and extension beyond finite matrices	1
+maximal independence hypothesis must be retained	1
+maximality needed in this application of Lemma 4.2.2	1
+maximum of the compactification must be removed first	1
+meaning of fullness	1
+measurability convention	1
+measurability of approximants implicit	1
+measurability of limits and adjoints implicit	1
+measurability of the factor remains necessary	1
+measurability of the original field implicit	1
+measurability of the polar factors and identification of their integral	1
+measurability of the product sections	1
+measurable inverse image	1
+measure in indicator test	1
+measure of the vertical section	1
+measure qualification	1
+measure space in the example	1
+membership bit reversed	1
+membership versus inclusion	1
+metric mismatch	1
+metric notation and variable type	1
+midpoint convexity without a regularity hypothesis	1
+minor comparator misprint; the printed inequality and example conclusion remain true	1
+mis scoped purely inseparable extension	1
+misattribution	1
+misidentified domain of the translate	1
+mismatch between abstract and theorem	1
+mismatched adic ideals	1
+mismatched localization variable and scope	1
+mismatched multiplier variables	1
+misnamed sequence	1
+misordered expectation and absolute-value delimiters	1
+misplaced complement	1
+misplaced complex decoration	1
+misplaced division	1
+misplaced parenthesis	1
+misplaced square and domain	1
+misprinted factor index	1
+misprints	1
+missing AP hypothesis	1
+missing Gaussian denominator and opening modulus delimiter	1
+missing Laurent-unit multiplier	1
+missing O in the polynomial prefactor	1
+missing Polish hypothesis on the factors	1
+missing Riemann–Roch factorial	1
+missing absolute value in the norm estimate for a complex-shifted kernel	1
+missing algebra restriction in a local proof choice	1
+missing ambient space subscript	1
+missing angular normalization factor	1
+missing article and preposition	1
+missing article and subject	1
+missing article or plural ending	1
+missing article/linking syntax	1
+missing base field in generated subfield	1
+missing basepoint equality in the written argument	1
+missing bijectivity	1
+missing binomial normalization and reversed scalar difference	1
+missing bound qualification in a closure equality	1
+missing boundary hypothesis	1
+missing boundary symbol in isolated-point membership	1
+missing boundedness restriction	1
+missing cancellation	1
+missing case	1
+missing change-of-measure justification	1
+missing characteristic condition	1
+missing characteristic restriction	1
+missing common-orbit hypothesis	1
+missing compact-support marker	1
+missing compactness hypothesis	1
+missing compatibility between generators	1
+missing complex bullet	1
+missing complex component grouping	1
+missing component index in a norm bound	1
+missing component subscripts on the measure in the direct-sum calculation	1
+missing congruence hypothesis	1
+missing connective	1
+missing continuity or neighborhood hypothesis	1
+missing contraction definition	1
+missing copula and misattached predicate	1
+missing copula parallelism	1
+missing copula/number	1
+missing countability hypothesis	1
+missing countable-base argument for this inference	1
+missing coupling condition in equality case	1
+missing covered object	1
+missing critical value in the local power normal form	1
+missing cross-reference command	1
+missing definition	1
+missing degree cutoff	1
+missing degree quantifier	1
+missing dependence of the infimum on the function	1
+missing determinant term	1
+missing determiner	1
+missing dimension hypothesis	1
+missing disagreement set in the pointwise comparison	1
+missing disjointness in the literal cover equivalence	1
+missing disk-area normalization	1
+missing distinctness	1
+missing divisor in retained additive term	1
+missing dual in domain	1
+missing empty branch	1
+missing empty-chain boundary in the indexed proof; direct normal-sequence repair; theorem and final formula retained	1
+missing empty-set hypothesis for the range assertion	1
+missing endpoint	1
+missing endpoint condition	1
+missing endpoint definition	1
+missing equality	1
+missing exception	1
+missing exclusion of the coefficient	1
+missing exponent	1
+missing exponent domain	1
+missing ext vanishing predicate	1
+missing external-sum convention	1
+missing factor and incorrect equality criterion	1
+missing factor in odd characteristic and endpoint qualification	1
+missing factor in the second expression of one formula	1
+missing factor three in the exceptional quotient	1
+missing factor two in bracket display	1
+missing faithfulness step	1
+missing fibre and normalization	1
+missing fibre quantifier in the sketch	1
+missing fibre subscript	1
+missing filter locator	1
+missing final letter	1
+missing final letter in a word	1
+missing final odd-rank centralizing equation	1
+missing finite point masses	1
+missing finite verb	1
+missing finite-complement hypothesis	1
+missing finite-map hypothesis	1
+missing finite-measure hypothesis	1
+missing finiteness of the enumerated basis	1
+missing flatness adjective	1
+missing full-dimensional hypothesis	1
+missing functor	1
+missing grammatical relation	1
+missing grammatical subject	1
+missing head noun	1
+missing hypotheses	1
+missing hypotheses in a source cross-reference	1
+missing hypothesis (degenerate case)	1
+missing hypothesis carried over from Theorem 7.5	1
+missing hypothesis for descent	1
+missing hypothesis in a cited implication	1
+missing hypothesis in an auxiliary assertion	1
+missing hypothesis in an intervening remark	1
+missing induction index	1
+missing infinite value	1
+missing initial trace in telescoping	1
+missing initial zero ideal case	1
+missing initial zero polynomial case	1
+missing injectivity hypothesis	1
+missing input in a function-norm expression	1
+missing integral closure definition	1
+missing invariance condition	1
+missing isomorphism-field qualification	1
+missing item punctuation	1
+missing lattice hypothesis	1
+missing least element base case	1
+missing let clause	1
+missing letter	1
+missing linear-order guard	1
+missing list separator	1
+missing localization preposition	1
+missing locator	1
+missing locator and zero case	1
+missing logarithmic-case qualification	1
+missing lower indices in supplied scan	1
+missing mathematical intersection operator	1
+missing matrix operand	1
+missing measurability hypothesis	1
+missing measurability in the stated setup	1
+missing measurability of multipliers	1
+missing measure factor in the displayed Hölder inequality	1
+missing member	1
+missing minus sign	1
+missing module subscript	1
+missing modulus on a complex distribution pairing	1
+missing multiplicative coefficient in the last proof line	1
+missing n plus one endpoint in shifted kernel sum theorem valid	1
+missing negation	1
+missing negative branch	1
+missing negative sign in an inverse exponent	1
+missing nonconstant qualifier	1
+missing nondegeneracy input	1
+missing nonempty condition	1
+missing nonempty target	1
+missing nonfield hypothesis	1
+missing nonnegative parameter restriction	1
+missing nontriviality condition	1
+missing nontriviality qualifier in the literal separation sentence	1
+missing nonzero boundary with counterexample and complete repair	1
+missing nonzero hypotheses	1
+missing nonzero hypothesis with boundary counterexample	1
+missing nonzero parameter with boundary counterexample	1
+missing norm subscripts	1
+missing normalized-circle factor in the submean step	1
+missing noun	1
+missing one-sided ideal category in the quasi-inverse criterion	1
+missing outer parenthesis	1
+missing parenthetical comma	1
+missing parity qualification	1
+missing parity sign	1
+missing plus sign	1
+missing polynomial variable separator	1
+missing positivity in norm comparison	1
+missing positivity restriction	1
+missing predicate	1
+missing predicate error	1
+missing predicative link error	1
+missing preposition in the description of a stage	1
+missing prime	1
+missing primes and fibre index	1
+missing product of the two residuals in a tensor decomposition	1
+missing proof requiring normal intersection argument	1
+missing properness	1
+missing properness qualification under the explicit nonzero-identity convention	1
+missing pushforward notation	1
+missing qualification in the introduction	1
+missing qualification when unit factors are allowed	1
+missing quantifier and predicate	1
+missing quantifier/type binder	1
+missing r algebra compatibility	1
+missing rank multiplicities in a tensor determinant	1
+missing rank-two exception	1
+missing relation in chain	1
+missing relative ampleness hypothesis	1
+missing relative clause	1
+missing relative clause verb	1
+missing relative marker error	1
+missing relative preposition	1
+missing restriction in the preliminary description	1
+missing restriction on the converse	1
+missing scalar factor	1
+missing scale and metric notation	1
+missing sentence terminator	1
+missing separability	1
+missing separability for closed tests	1
+missing separability in the explanatory equivalence	1
+missing separability restriction	1
+missing separation requirement for the fibre assertion and category test	1
+missing set index	1
+missing sheafification	1
+missing sign	1
+missing simultaneous approximation argument	1
+missing size choice	1
+missing source locator	1
+missing space name	1
+missing square	1
+missing square integrability	1
+missing strict-damping qualification in an intermediate proof identity	1
+missing structure for translation	1
+missing subject	1
+missing subject and wrong adjective	1
+missing subnet locator	1
+missing subring subject and comma	1
+missing subscript changes the bound	1
+missing subscripts	1
+missing sum in the informal description of the application	1
+missing summand in count	1
+missing summand index	1
+missing support assumption	1
+missing support restriction in the proof	1
+missing supposition in a proof by contradiction	1
+missing surjectivity unless implicit	1
+missing target and completion	1
+missing target metric	1
+missing terminal colimit	1
+missing text-math boundary space	1
+missing totality	1
+missing transitive pairs in local extension rule	1
+missing unit and zero ideal cases	1
+missing unit ball	1
+missing unit condition for the converse	1
+missing unit-ball restriction	1
+missing unital normalization hypothesis in a norm equality	1
+missing upper bound	1
+missing weight in the displayed integral	1
+missing word	1
+missing words	1
+missing zero branch	1
+missing zero factorization cases	1
+missing zero integral element case	1
+missing zero-boundary qualification in a negative-power normalization	1
+missing zeroth-power hypothesis in a local power estimate	1
+missing-density counterexample and complete corrected equivalence	1
+missing-strength clarification of a true intermediate membership	1
+missing_case	1
+missing_copula	1
+missing_external_surface	1
+missing_imperative	1
+mixed intermediate signs with final coherent convention retained	1
+mixed ordinary/trace substitution with handwriting qualification	1
+mode of summation for other Schatten exponents	1
+model space versus truth set	1
+module convention	1
+morphism-subobject type error	1
+name of the displayed relation	1
+name of the map on finite elements	1
+name of theorem	1
+names of the norming functional and complementary half spaces	1
+necessary additional boundary correction	1
+neighbourhood not open	1
+nested systems require taking increments	1
+new quotient coordinate in the supremum	1
+next dense vector and accumulated correction	1
+no separation condition at zero	1
+no topology on this parameter	1
+no uniform countable bound on derivative ranks	1
+non-Boolean support lattice in a stated finite-figure example	1
+non-atomicity does not supply the countable cover in (g1)	1
+non-strict threshold in conclusion	1
+nondecreasing induction and grammar	1
+nonemptiness inherited from definition	1
+nonemptiness required for the strengthened claim	1
+nonempty all-null exception	1
+nonempty distance-set convention	1
+nonempty domain needed if empty spaces are admitted	1
+nonempty fibres implicit	1
+nonempty normalization	1
+nonempty tree required in the display	1
+nonempty-cell convention	1
+nonempty-domain convention carried from (3.7)	1
+nonempty-space convention	1
+nonmeasurable norm in the proposed space	1
+nonnegative summands	1
+nonseparable scope of the homotopy argument	1
+nontrivial holomorphic-family qualification	1
+nonunital ideal	1
+nonzero convention	1
+nonzero evaluations in the converse	1
+nonzero fibre condition	1
+nonzero measure needed	1
+nonzero separator and disjointness carried into the strict assertion	1
+norm and topology conventions	1
+norm clarification	1
+norm of the map for a zero factor	1
+norm of the remainder	1
+norm versus square	1
+normality implicit	1
+normalization and increment sign	1
+normalization convention	1
+normalization of simple functions	1
+normalization required	1
+normalizations for a zero functional or tensor space	1
+normalized function label	1
+normalized trace-factor and active cross-term correction	1
+normalized-function label	1
+notation and agreement	1
+notation and two directions of the scaling test	1
+notation and typography	1
+notation and typography in the supplied file	1
+notation and wording	1
+notation change	1
+notation collision	1
+notation for the target norm	1
+notation_clarity	1
+notation_definition	1
+notation_parenthesization	1
+notation_portability	1
+noun agreement	1
+noun form	1
+null versus conull	1
+number and agreement	1
+number and article error	1
+number and modal omission	1
+number of operators in the constant	1
+number/established phrase	1
+numbering	1
+numbering and local geometric scope	1
+numerical multiplicity and local freeness	1
+object being concentrated	1
+object domain type error	1
+object of the inductive claim	1
+object size restriction needed	1
+object-label mismatch in an inverse bound	1
+object-morphism type error	1
+obstruction from isolated points	1
+official HTML base-notation slip	1
+official HTML typed-expression slip	1
+omitted Tate twist in coefficient target	1
+omitted article	1
+omitted auxiliary verb	1
+omitted balancedness in the choice of neighborhood basis	1
+omitted base case in stated range	1
+omitted bounded term in the local inference; dimension-symbol typo	1
+omitted calculation	1
+omitted case	1
+omitted case and associated prime check	1
+omitted characterization reference	1
+omitted closure restriction	1
+omitted common zero in the Serre-vanishing formula	1
+omitted complementizer	1
+omitted contraction and normality localization argument	1
+omitted degenerate convention and proof case	1
+omitted degenerate proof case	1
+omitted diagonal case	1
+omitted disconnected capped-complement branch	1
+omitted distinct-pair restriction	1
+omitted dual codomain marker	1
+omitted dual marker	1
+omitted element and membership relation in a quantifier	1
+omitted empty model	1
+omitted empty occurrence set	1
+omitted explicit hypothesis in the online English sentence	1
+omitted factor in the derivative	1
+omitted factor list endpoint	1
+omitted functor and undefined sheaf error	1
+omitted governing verb	1
+omitted index	1
+omitted index-range justification in a true coefficient identity	1
+omitted input-only vertices	1
+omitted integrality transitivity step	1
+omitted letter	1
+omitted locality descent	1
+omitted mixed identity in a proposed presentation	1
+omitted nonidentity qualification	1
+omitted nonidentity quantifier	1
+omitted nonzero-representative step before the finite prime choices	1
+omitted normality argument	1
+omitted norming-operator normalization	1
+omitted order-two exclusion in the retained parameter display	1
+omitted outer annulus in an asserted integral identity	1
+omitted passage from the coefficient orbit to the full ambient-ring target	1
+omitted positive-dimension qualifier	1
+omitted power; literal lower-functional assertion false	1
+omitted product factor	1
+omitted reciprocal convention for a zero algebra	1
+omitted reduction	1
+omitted reduction after field enlargement	1
+omitted scope-reduction step in the printed proof	1
+omitted separation hypothesis corrected by author	1
+omitted signs and final representation multiplicity	1
+omitted square on the bracket	1
+omitted submersion hypothesis in the literal differentiable wording	1
+omitted supremum operator	1
+omitted unions in a description of a topology	1
+one extra vector	1
+one level of shrinkage implicit	1
+one-sided Fredholm check	1
+onto the image	1
+open shrinking needed	1
+open versus closed convention	1
+open-range completeness inference fails	1
+open_ball_boundary	1
+operations must be applied to functions before taking cuts	1
+operator cluster point versus convex average	1
+operator orientation in the identification	1
+operator versus vector	1
+opposite antipode sign and complete specified-data kernel repair	1
+opposite dual character	1
+opposite imaginary-time label on a signed-power difference	1
+optimization reversed	1
+orbit-space correction with complete stabilizer replacement	1
+order mismatch	1
+order of choices for the lengths and the infimum	1
+order of composition	1
+order of factors	1
+order of factors in the universal test	1
+order of the codomain restriction	1
+order of the comparison maps	1
+order of the trace-ideal estimates	1
+ordered product in the ideal bound	1
+ordinal type and cardinality distinguished	1
+ordinary colimit in place of homotopy colimit	1
+ordinary versus sigma generation	1
+orientation convention for the order code	1
+orientation of the leading digit	1
+orientation of the test	1
+orientation qualification	1
+orphaned citation fragment	1
+orthogonal basis convention	1
+orthogonal pair has no supremum in the specified construction	1
+orthogonality and monotonicity of the projections	1
+orthogonality omitted, repaired in the thread	1
+outside the free space	1
+overbroad factorization quantifiers	1
+overbroad maximal ideal quantifier	1
+overbroad uniqueness if read without irredundancy	1
+overlap in an asserted equality	1
+overlapping cutoff pieces	1
+overlapping pieces	1
+overly restrictive explanatory equivalence	1
+overstated nowhere-continuity conclusion	1
+overstated unique prime	1
+overstrong necessity at the stated target scope	1
+overwide quantifiers	1
+padding by zero vectors	1
+pair notation in the function codomain	1
+pair-space notation	1
+paired adjunction grammar error	1
+paragraph: A pullback qualification in Demailly–P\uaun	1
+paragraph: A weak-limit qualification in Buchdahl	1
+paragraph: External direct sums	1
+paragraph: Finite complements	1
+parameter measurability must be specified	1
+parameter order in the caption	1
+parameter placed outside the denominators of a scalar identity	1
+parameter set	1
+parameter-space dimension	1
+parent-conditioned selection versus unrestricted hit	1
+parenthesis	1
+parenthesis placement	1
+parenthesization error	1
+parenthetic determinant misprint	1
+partial evaluation	1
+partial order in the first reduction	1
+partition convention	1
+passage to representatives on a possibly incomplete base	1
+passage to the whole dual	1
+pdf_attribution_portability	1
+period_error	1
+phase in the unsymmetrized identity	1
+placement and punctuation	1
+placement of closure in a face formula	1
+placement of regularizer	1
+plural	1
+plural agreement	1
+plural ending	1
+plural ending omitted	1
+point and representative types	1
+point separation required	1
+point versus ambient space	1
+point versus singleton	1
+point-of-evaluation label	1
+pointwise false for arbitrary choices of Hahn decompositions	1
+pointwise orbit compactness versus uniformity on weakly compact sets	1
+pointwise scope of section integration and uniqueness	1
+polynomial ring notation for field adjunction	1
+polynomial variable in place of operator evaluation	1
+positive cofinal thresholds in the extension step	1
+positive denominator convention	1
+positive-index convention needed	1
+positive-radius restriction lost in projection formula	1
+positivity needed for the zero-set argument	1
+positivity of a sum versus positivity of its factors	1
+possessive in the completion discussion	1
+possessive typography	1
+possible versus necessary failure of ordinary duality	1
+possible zero eigenvalues	1
+possible zero fibres	1
+power applied to the value instead of the argument	1
+power notation	1
+power of the mass	1
+power-map radial scaling at two occurrences	1
+power-set cardinal versus exponent	1
+predual subscript	1
+prefix subscript	1
+premature proof closure	1
+premature terminology	1
+premise scope	1
+preposition in heading	1
+preposition typo	1
+presentation variable collision	1
+presheaf/sheaf object-kind conflation	1
+previously noted human index correction with bounded coefficient verification	1
+previously published correction of constructible-set scope	1
+previously published missing-factor correction	1
+primary PDF local-reference slip	1
+primary PDF text typed-expression slip	1
+prime element zero case	1
+printed count refuted by explicit substitution example	1
+printed exponent contradicted by adjacent concrete example	1
+printing and wording	1
+product closure	1
+product measure convention for general spaces	1
+product sigma-algebra notation	1
+product-measure scope	1
+projection argument	1
+projection domains	1
+projective_geometry_error	1
+pronoun	1
+pronoun in the introduction to the Riesz theorem	1
+proof circularity error	1
+proof gap selected resolvent can vanish	1
+proof labels and scalar order of the ultraweak tests	1
+proof repair, conclusion retained	1
+proof slip	1
+proof step, disjointness of siblings	1
+proof termination overclaim	1
+proof terminology slip	1
+proof-construction indexing defect	1
+proof-scope limit	1
+proof-step identification defect	1
+proof_gap	1
+proof_scope	1
+proper subfield factors not removed	1
+proposition: A nonlinear automorphism of a resonant diagonal Hopf surface	1
+proposition: Real structures on parabolic Inoue surfaces	1
+prose in the frame comparison	1
+proved coefficient correction	1
+proved etale consequence	1
+proved fixed-model pencil with corrected labels and retained source uncertainty	1
+proved full-family correction with paleographic uncertainty	1
+proved mathematical correction	1
+proved regular odd-quadratic scalar quotient comparison	1
+published counterexample already credited to Hughes	1
+published version of a density claim	1
+published_erratum_algebra_direction_reversal	1
+published_erratum_sheaf_component_variables	1
+punctuation and unfilled reference	1
+quadratic sign in the trace-minus-two gcd expression	1
+quadratic-law subgroup and geometric versus infinitesimal nonidentity	1
+qualification for reduced zero sets	1
+qualification if separation means different memberships only	1
+qualification of an informal exception	1
+qualification of the introductory comparison	1
+qualification on projections	1
+quantifier and support	1
+quantifier clarification	1
+quantifier convention	1
+quantifier domain	1
+quantifier gap	1
+quantifier preposition error	1
+queried finite-group identification answered at its specified quotient scope	1
+quotient convention	1
+quotient convention implicit	1
+quotient labels	1
+quotient of a sum versus sum of two quotient distances	1
+radius after translation	1
+radius sign domain	1
+range of multiplier implicit	1
+range of radius	1
+range of subscripts in shorthand	1
+range of the cited assertion	1
+range of the dual supremum before a bound	1
+range of the function lifting	1
+range of the harmonic-conjugate additive constant	1
+range of the maximum, already in author errata	1
+range of the question	1
+range of the restricted polar factor	1
+rank versus level	1
+rank-two group law and commutativity correction	1
+rank-zero correction with exact all-ranks inverses	1
+raw-coordinate misprint	1
+reading: a hypothesis given in the surrounding text, not in the statement	1
+real interval used for a complex-valued range	1
+real order and negative thresholds	1
+real scalar convention implicit	1
+real version of the finite-factor issue	1
+reasonableness needed for the lower bound	1
+rebinding the old functional	1
+reciprocal local parameter	1
+recursive indexing error	1
+reduction to a proper fraction	1
+redundant binary condition or incomplete index range	1
+redundant invariants superscript	1
+reference and terminology, compare author errata	1
+reflection convention	1
+relative coning index includes already prescribed simplices	1
+relative interior	1
+relative interior in the closed unit ball	1
+remainder and congruent representative	1
+remark: A condition label in \Lojasiewicz's proof	1
+remark: A finite-character normalization in Jia's preprint	1
+remark: A row number in the surface classification table	1
+remark: An exponent in Tate's expansion	1
+remark: Completeness of a specified horizontal connection	1
+remark: Disjointness in a Mordell–Weil torsion criterion	1
+remark: Five local corrections in Miller's pairing paper	1
+remark: Kreck's correction and rank-one spin bordism	1
+remark: Local conventions in Fan–Wan's construction	1
+remark: Local corrections in Ramis–Ruget–Verdier	1
+remark: Local corrections in the complex Smale calculation	1
+remark: Local corrections in the lifted-link formulas	1
+remark: Local corrections in the rank-one CM BSD preprint	1
+remark: Local factors and descent in Li–Tian–Yan–Zhu	1
+remark: Local normalizations in Li–Liu–Tian	1
+remark: Local qualifications in Catanese's deformation proof	1
+remark: Miller's invariant formula and rank scope	1
+remark: Negation and the constant kernel polynomial	1
+remark: Norm of the derivative in cubic descent	1
+remark: Notation and exceptional cases in Michel–Pichon–Weber	1
+remark: Qualifications in the CM leading-term source	1
+remark: Tameness in the stability examples and integral lift	1
+remark: The Laplace equation in Teleman's Lemma 2.3(1)	1
+remark: The barycentric flow in A'Campo's construction	1
+remark: The central torsion need not split	1
+remark: The cohomology used in the Kato Betti-number calculation	1
+remark: The equivariant perfectness claim in Johnson–Leung–Kings	1
+remark: The hyperbolic subspace in signature additivity	1
+remark: The inverse change of line-bundle coordinates	1
+remark: The last sentence of Reid's Proposition 4.14(ii)	1
+remark: The parity in Kodaira's sixth class	1
+remark: The rank-one scope of Rubin's nonzero height comparison	1
+remark: The residue prime in the CM character	1
+remark: The shift in van Straten's comparison	1
+remark: The sign of the lattice $j$-invariant	1
+remark: The sign of the odd twisting discriminant	1
+remark: The target of the maximal-order isogeny	1
+remark: Three local corrections in Cox's author version	1
+remark: Three local corrections in Takase's author version	1
+remark: Twisting lines, duality and genus-one boundaries	1
+remark: Two assertions about class VII groups	1
+remark: Two equality clauses in the fibration inequalities	1
+remark: Two local corrections in Zhao's exposition	1
+remark: Two local slips in the smooth deformation proof	1
+remark: Two qualifications in Peters's article	1
+remark: Two qualifications in Ramis–Ruget	1
+rendering support	1
+repairable gap in the printed maximum-norm averaging argument	1
+repeated adjoint order in one marginal term	1
+repeated article	1
+repeated differential	1
+repeated inequality direction	1
+repeated inequality direction in the minimality conclusion	1
+repeated integration variable	1
+repeated label	1
+repeated missing fraktur prime notation	1
+repeated missing localization subscript	1
+repeated missing morphism name	1
+repeated missing preposition	1
+repeated phrase	1
+repeated relative adverb typo	1
+repeated subject verb agreement	1
+repeated subscript	1
+repeated text	1
+repeated word in the reading text	1
+repeated words	1
+repeated wrong ambient space	1
+repeated wrong associated prime terminal index	1
+repetition and article	1
+replacement opens fail to cover the point at infinity	1
+representation subscript and cyclicity	1
+representation-dependent undefined difference	1
+representations and characters	1
+represented quotient and explicit twisted-group transport	1
+required incidence predicate with palaeographic uncertainty retained	1
+rescaling fails at closed prime	1
+residue field agreement	1
+restored exact hypothesis and cancelled-proof scope	1
+restricted test domain	1
+restriction of a prescribed move	1
+restriction symbol	1
+restriction written on the wrong scheme	1
+retain the bound on test cardinality	1
+retained affine criterion with complete global inverse construction	1
+retained correct source criterion with exact extended parameter	1
+retained quotient square with exact action conventions	1
+retained source correction and precise geometric flatness locus	1
+retained source-proved cokernel and involution assertions	1
+retained sufficient coefficient with exact annihilator refinement	1
+retained torsor/trace datum with exact coefficient maps	1
+retained unfinished proposal with precise proved reused comparisons	1
+retouched-sign reading uncertainty with checked coordinate transports	1
+return to original representatives	1
+return to the position-space convention	1
+reused name for the free module and target	1
+reverse domain inclusion implicit	1
+reversed cardinal bound	1
+reversed colimit map and malformed cohomology map	1
+reversed comparison	1
+reversed complex differential	1
+reversed composition order	1
+reversed coordinate indices	1
+reversed difference in the decomposition	1
+reversed dimension inequality	1
+reversed directions and missing nonzero condition	1
+reversed endpoint labels	1
+reversed functor tuple	1
+reversed graph coordinates	1
+reversed implication	1
+reversed index arrow	1
+reversed induction range	1
+reversed inequality	1
+reversed inequality in the stated remaining task	1
+reversed interior condition	1
+reversed localization indices error	1
+reversed logical-arrow strengths	1
+reversed lower-jet dilation exponent	1
+reversed modulus condition for a geometric series	1
+reversed order in proof	1
+reversed prefix condition	1
+reversed simplex category direction	1
+reversed singularity exponent	1
+reversed source and target	1
+reversed strict inequalities	1
+reversed substitution in prose	1
+reversed surjection	1
+reversed terminology under the usual topology ordering	1
+reversed truncation inequality	1
+reversed type of the map in the coordinate test	1
+right endpoint of the spectral partition	1
+right identity convention	1
+right-normal directional derivative sign	1
+role of the measurable unit field	1
+roles of the three preceding results	1
+root convention	1
+root index	1
+row and column interchange	1
+run on sentence	1
+sampling-vector index range	1
+saturation requires justification	1
+scalar ambiguity and exact paired repair	1
+scalar convention	1
+scalar convention and multiplicity	1
+scalar field convention	1
+scalar field of the operator space	1
+scalar integral versus direct integral	1
+scalar normalization does not preserve the defining product inequality	1
+scalar target implicit	1
+scalar versus operator scope	1
+scaling over a two-element field	1
+scope	1
+scope and strictness of the final estimate	1
+scope and uniqueness step	1
+scope gap with marginal repair	1
+scope if uncountability alone is read as sufficient	1
+scope of a negative assertion	1
+scope of almost everywhere uniqueness	1
+scope of an attribution	1
+scope of cited result	1
+scope of comparison	1
+scope of converse	1
+scope of cover graph test	1
+scope of cross-reference	1
+scope of degree convention	1
+scope of equality of two operator topologies	1
+scope of essential surjectivity	1
+scope of extremal ideals	1
+scope of informal summary	1
+scope of invocation	1
+scope of isomorphism and passage to completion	1
+scope of maximality	1
+scope of minimality among ideals	1
+scope of negative assertion	1
+scope of nonexistence of a least cross norm	1
+scope of proof	1
+scope of similarity	1
+scope of strict topology comparison	1
+scope of terminology	1
+scope of the cardinality estimate	1
+scope of the characterization	1
+scope of the coordinate minimum	1
+scope of the countable testing argument	1
+scope of the definition	1
+scope of the duality warning	1
+scope of the equivalence	1
+scope of the example	1
+scope of the inverse in the informal wording	1
+scope of the left regular norm	1
+scope of the limit variable	1
+scope of the lower-rank quantifier	1
+scope of the model	1
+scope of the nested-cell repair	1
+scope of the point supremum	1
+scope of the real-part comparison	1
+scope of the scalar criterion	1
+scope of the standing nonatomic convention	1
+scope of the subalgebra convention	1
+scope of the topological conclusion	1
+scope of the underlying standard model	1
+scope of the usual recursion	1
+scope precision	1
+scope specified by notation, no error	1
+scope under the convention allowing the empty Polish space	1
+second countability versus finite Haar mass	1
+second factor norm repeated incorrectly	1
+second variable	1
+section identification implicit	1
+section implicit in the notation	1
+section measurability and typing	1
+section typing grammar error	1
+selection of a subnet	1
+selector leaves the lift domain and loses the relative lift	1
+self-adjoint generating family implicit	1
+self-reference	1
+semantic-label typesetting	1
+semifiniteness convention for the standard form	1
+seminorm before quotient	1
+semiring element printed in place of real functional value	1
+sense of countable combination	1
+sentence fragment/reference number	1
+sentence-boundary punctuation	1
+sentence-initial capitalization	1
+separate coefficient systems and exact intersection	1
+sequence and grammar	1
+sequence and net types	1
+sequence space in place of finite words	1
+sequential tests on an unbounded operator space	1
+series estimate	1
+set being partitioned	1
+set family and measure symbol	1
+set names interchanged in a reformulation	1
+set operation	1
+shared unit convention	1
+sheaf category operator notation error	1
+sheaf domain error	1
+sign and delimiting error in the radius	1
+sign and denominator in one reduction step	1
+sign and input-index misprints	1
+sign convention	1
+sign error	1
+sign error in inverse coordinate dictionary	1
+sign error under the displayed convention	1
+sign exception	1
+sign in the determinant-completion equation	1
+sign misprint	1
+sign of a discarded coefficient	1
+sign of the first correction and its bound	1
+sign qualification supplied in the proof	1
+signed coordinates and lengths	1
+singular plural agreement	1
+singular predicate complement	1
+slice codomain type error	1
+source and target exchanged	1
+source and target in the tensor identification	1
+source and target interchanged in the inverse-image display	1
+source and target of a restriction	1
+source defect correction supersession	1
+source of separating functional	1
+source of the composite and reference	1
+source proof formula typo theorem valid	1
+source question answered by counterexample	1
+source question completed in its stated scope	1
+source rejection with complete surviving quotient formula	1
+source target open locus typo theorem valid	1
+source theorem confirmed	1
+source-broken-cross-reference-unresolved	1
+source-center-radius-typo	1
+source-cross-reference-adjudication	1
+source-dependency-metadata-error	1
+source-editorial-missing-conjunction	1
+source-extra-delimiter	1
+source-extraneous-word	1
+source-hidden-section-boundary	1
+source-identification qualification requiring an exact sign conversion	1
+source-index-notation-typo	1
+source-language-repair	1
+source-malformed-math-delimiter	1
+source-malformed-parenthesis	1
+source-malformed-volume-guard	1
+source-missing-proof-part-label	1
+source-missing-subpart-label	1
+source-neighborhood-syntax-typo	1
+source-notation-grouping-clarification	1
+source-notation-typo	1
+source-notational-clarification	1
+source-proof-logic-typo	1
+source-quantifier-typo	1
+source-set-union-typo	1
+source-tex-hyphenation-error	1
+source-theorem-kind-mislabel	1
+source-typographical-intrusion	1
+source-unbalanced-parenthesis	1
+source-unmatched-closing-parenthesis	1
+source-variable-omission	1
+source-vector-difference-typo	1
+source-wrong-cross-reference-range	1
+source-wrong-enumeration-count	1
+source-wrong-page-reference	1
+source-wrong-proof-part-reference	1
+source-wrong-subpart-reference	1
+source/codomain type error	1
+source_ambient_ring_error	1
+source_boundary_case_omitted	1
+source_case_and_localization_omission	1
+source_chart_coordinate_index_ambiguity	1
+source_coefficient_family_typo	1
+source_coefficient_omission	1
+source_coefficient_ring_switch	1
+source_common_component_scope_omission	1
+source_composition_orientation_error	1
+source_coordinate_change_type_error	1
+source_coordinate_error	1
+source_coordinate_name_mismatch	1
+source_coordinate_order	1
+source_cross_product_component	1
+source_cross_reference_omission	1
+source_cross_surface_citation_year	1
+source_curve_referent	1
+source_degenerate_common_component_case	1
+source_degree_bound_and_cancellation_error	1
+source_domain_omission	1
+source_domain_typo	1
+source_double_typo_skyscraper_stalks	1
+source_dummy_index_error	1
+source_equation_omission	1
+source_factor_coefficient_typo	1
+source_false_common_standard_chart_assumption	1
+source_false_degree_one_derivative_claim	1
+source_false_equivalence	1
+source_false_homogeneous_maximality_claim	1
+source_false_universal_claim	1
+source_field_dependency	1
+source_field_scope_omission	1
+source_formula_error	1
+source_free_point_symbol	1
+source_garbled_neighborhood_filter_sentence	1
+source_geometric_misnomer	1
+source_gradient_component_order	1
+source_grammar_number_mismatch	1
+source_hint_ring_mismatch	1
+source_ill_typed_composition	1
+source_image_misattribution	1
+source_imprecise_stalk_object	1
+source_incomplete_hom_sheaf_proof	1
+source_index_and_object_type_error	1
+source_index_domain_error	1
+source_initial_condition_notation_ambiguity	1
+source_invalid_cross_reference	1
+source_line_classification_duplication	1
+source_malformed_dehomogenization_notation	1
+source_malformed_field_alternative	1
+source_malformed_macro_call	1
+source_map_symbol_mismatch	1
+source_matrix_type_mismatch	1
+source_media_attribution_mismatch	1
+source_membership_error	1
+source_missing_arbitrary_neighborhood_step	1
+source_missing_cardinality_hypothesis	1
+source_missing_characteristic_two_exception	1
+source_missing_condition	1
+source_missing_finiteness_hypothesis	1
+source_missing_neighborhood_inclusion	1
+source_missing_open_neighborhood_qualifier	1
+source_missing_operand	1
+source_missing_premise	1
+source_missing_restriction_compatibility	1
+source_missing_summation_bound	1
+source_missing_syzygy_sign	1
+source_missing_unit_factor	1
+source_missing_variety_operator	1
+source_monomial_ideal_notation_ambiguity	1
+source_notation_ambiguity	1
+source_notation_disclosure	1
+source_notation_overload	1
+source_notation_precision	1
+source_omission	1
+source_omitted_hypothesis	1
+source_parameter_and_field_scope_omission	1
+source_parameterization_coordinate_order	1
+source_point_value_discrepancy	1
+source_positive_bound_omission	1
+source_proof_overclaim	1
+source_proof_precision	1
+source_quotient_class_scope_omission	1
+source_rank_symbol_mismatch	1
+source_rational_point_scope_ambiguity	1
+source_reference_error	1
+source_referent_typo	1
+source_relation_operator_error	1
+source_reversed_restriction_square	1
+source_scope_overstatement	1
+source_section_restricts_to_germ	1
+source_section_stalk_confusion	1
+source_section_type_mismatch	1
+source_sequence_notation_and_duplicate_word	1
+source_solution_scope_gap	1
+source_stalk_index_case_mismatch	1
+source_transition_map_index_direction	1
+source_type_error	1
+source_typo_presheaves	1
+source_typo_sheaf_morphisms_heading	1
+source_unbound_variable	1
+source_undefined_degree_variable	1
+source_undefined_scalar_symbol	1
+source_undefined_symbol	1
+source_undefined_variable	1
+source_variable_index_typo	1
+source_vector_bundle_transition_index_direction	1
+source_vector_field_undefined_at_origin	1
+source_without_loss_step_omission	1
+source_wrong_base_space	1
+source_wrong_factor_order	1
+source_wrong_localization_subscript	1
+source_wrong_object_for_zero_and_pole	1
+source_wrong_variety_operator	1
+source_zero_tuple_and_product_scope	1
+space label	1
+space of forms	1
+space of functions	1
+space of the vector	1
+space substituted for map	1
+specialization required before checking the CDF limits	1
+specified product-relation comparison with inverse presentations	1
+spectral argument	1
+spelling and TeX slips	1
+spelling and agreement	1
+spelling, grammar and case	1
+splitting component indices swapped	1
+spurious article	1
+spurious comma after then	1
+spurious equality for an inverse	1
+square-root convention	1
+square-root reparametrization	1
+squared tolerance	1
+stable-id-wrong-section-prefix	1
+standing convention from the integration paragraph needed	1
+standing separability	1
+state comparison does not imply projection order	1
+state names changed between definition and use	1
+statement/proof convention qualification; fixed-value-line parity correction	1
+stationary sequence convention	1
+stray editorial fragment	1
+stray noun phrase	1
+stray preposition	1
+stray relation symbol	1
+strict and amplified strong topologies on the whole space	1
+strict bound in proof	1
+strict endpoint	1
+strict endpoint inequality	1
+strict inclusion and finite factors	1
+strict inequality after a limit	1
+strict inequality incorrectly retained after a closed-set limit	1
+strict logarithmic concavity at equal arguments	1
+strict partial sum at finite support	1
+strict positivity in the C*-algebra sense	1
+strict positivity is not implied by the listed conditions	1
+strict relation needed with the stated convention	1
+strict slack and internal partial sums	1
+strict threshold	1
+strict upper-envelope criterion lacks a uniform gap	1
+strict-comparison counterexample	1
+strictness	1
+strictness on null sets	1
+strictness_error	1
+stronger normalization in the cited formulation	1
+stronger than necessary if used as a test	1
+subject and verb agreement	1
+subject number error	1
+subnet in the two limits	1
+subscript and superscript	1
+subscript scope	1
+subsection: A diagram label and its normalization in tom Dieck	1
+subsection: Integral quotients and local formulas in Fukae's junction proof	1
+subsection: The based sign of the backend's base-line clutch	1
+subsection: The handle index in Kas's abstract	1
+subsection: The normal type in Kramer–Stolz	1
+subsection: The source sheaf in Grauert's coherence theorem	1
+subsection: The sphere dimension in Adams's real \texorpdfstring\(e\)e-invariant proof	1
+subsection: The subproblem labels in Bley–Hofmann–Johnston	1
+subsection: Two formulas in Andrus's torsion classification	1
+subsection: Two local references in Barden's classification proof	1
+subsection: Zhubr's rank convention and a surgery dimension	1
+subspace label instead of the bounded set in a Minkowski-functional definition	1
+subspace letter	1
+substantive (minor proof gap)	1
+substantive 1897 false mathematical claim	1
+substantive 1897 false modular impossibility	1
+substantive 1897 invalid inference	1
+substantive 1897 missing hypothesis	1
+substantive 1897 missing nonvanishing hypothesis	1
+substantive 1897 missing regularity hypothesis	1
+substantive 1897 too restrictive classification	1
+substantive component-domain error	1
+substantive composition typing	1
+substantive definition gap	1
+substantive free index	1
+substantive map-kind/variance error	1
+substantive module-ring mismatch	1
+substantive morphism-data/wording	1
+substantive presheaf/sheaf functor mismatch	1
+substantive typing	1
+substantive undefined restrictions	1
+substantive undefined/ill-typed section	1
+substantive variance reversal	1
+successor shift	1
+sufficient coefficient convention	1
+summation bounds interchanged	1
+summation scope	1
+summation scope error	1
+summation variable in the Jensen summand	1
+support and convergence	1
+support and indexing set in the discrete part	1
+support dimension proof step false theorem valid	1
+support qualification	1
+suppressed argument	1
+surname misprint	1
+surplus closing parenthesis in a duality pairing	1
+swapped factorization endpoints	1
+swapped generator labels in a respectively clause	1
+symbol mismatch	1
+symbol_case	1
+tail constants	1
+tail estimate for p greater than one	1
+tail notation	1
+target domain in the local pullback proof	1
+target for the complex alternative	1
+target mismatch	1
+target restriction	1
+tense disagreement	1
+tensor norm subscript	1
+tensor spaces in the dual norm notation	1
+tensor-power direction typo	1
+terminal equality error	1
+terminology and count mismatch	1
+terminology and index conventions	1
+terminology spelling error	1
+terminology/formula error	1
+terminology/number	1
+terminology_consistency	1
+terminology_evidence	1
+terminology_precision	1
+terminology_spelling	1
+terminology_typo	1
+test function space	1
+test-set quantifier for the assertion about evaluations	1
+test-support symbol	1
+text and index slips in the preliminary version	1
+textual slips	1
+the chosen intervals can overlap	1
+the induced map in the quotient criterion	1
+the local justification names the descended map instead of the quotient map	1
+theorem-name cross-reference	1
+three compact-support Euler notation slips	1
+time-domain formula error	1
+tolerance convention	1
+tolerance schedule and ambient limit	1
+topological terminology	1
+topology implicit	1
+topology name error	1
+topology of the closed convex hull of pure limits	1
+torsion object and coefficient projection	1
+total mass domain	1
+trace and integration indices	1
+trace versus its complex conjugate	1
+trace-complement reconstruction with exact descent criterion	1
+trace-norm truncation	1
+translated balls	1
+translation and the empty convex set	1
+translation_tex_typo	1
+transport needed before taking inverse images	1
+transposed domain and codomain in a complement-preimage proof line	1
+transposed generator indices	1
+transposed index error	1
+transposed letters	1
+transposed or mistyped hierarchy indices	1
+transposed projection	1
+transposed relation indices	1
+tuple versus sum	1
+two further editorial slips	1
+two incorrect middle fractions in a single differential identity	1
+two index conventions	1
+two missing supremum symbols in the separation proof	1
+two pair-inequality readings with distinct polynomial differences	1
+two sigma-algebras with different underlying sets	1
+two typographical cohomological-degree omissions	1
+two weight exponents assigned to opposite factors	1
+two word forms	1
+two-space typing omission in a local proof line	1
+type and endpoint errors	1
+type and equality notation	1
+type of a measurable cover	1
+type of cross-reference	1
+type of input	1
+type of quotient value	1
+type of the functional	1
+type of the product form	1
+type of the trace sum	1
+type of trace functional	1
+type_correspondence_clarity	1
+typed algorithm argument order correction theorem valid	1
+typed kernel and cancellation scope	1
+typed line dual and adjacent-range correction	1
+typed orientation repair	1
+typed quadratic-expansion and coordinate-name repair	1
+typed scalar/subspace mismatch in two neighboring displayed definitions	1
+typed transition argument error	1
+types of restricted maps	1
+typesetting_reflow	1
+typing/prose	1
+typographical error in the inspected re-edition	1
+typographical error in two cohomological indices	1
+typographical error, corrected by authors	1
+typographical omission	1
+typographical wording	1
+typographical/grammar	1
+typography	1
+typography and grammar	1
+typography and weak-star linearity	1
+typography spacing error	1
+unarchived_interactive_dependency	1
+unbalanced product	1
+unbound cohomological index	1
+unbound coordinate	1
+unbound image set	1
+unbound index error	1
+unbound input index and strict bound	1
+unbound localization object error	1
+unbound measure	1
+unbound ordered-set symbols	1
+unbound parameter space and notation	1
+unbound projection sequence	1
+unbound proof index	1
+unbound second space	1
+unbound symbol	1
+unbound threshold variable	1
+unbound zeroth context in proof display	1
+unbound_variable	1
+unbounded endpoints convention	1
+unbounded statement fails on three elements	1
+uncertain numeric reading and explicit marking scope	1
+uncontrolled global supremal regularization	1
+uncountability qualification	1
+uncovered null set in the lower density	1
+undeclared coefficient notation	1
+undefined Poisson-extension label	1
+undefined ambient category	1
+undefined base change algebra	1
+undefined boundary expression	1
+undefined cardinality operand	1
+undefined category identifier	1
+undefined category symbol	1
+undefined complex symbol	1
+undefined constant coefficient and missing determinant sign	1
+undefined derived functor symbol	1
+undefined differential shorthand	1
+undefined dimension symbol	1
+undefined divisor and approximation bound	1
+undefined extended-real difference	1
+undefined harmonic-function label	1
+undefined index	1
+undefined index category error	1
+undefined inverse for the constant-polynomial case	1
+undefined inverse system symbol	1
+undefined local adjoint	1
+undefined local name	1
+undefined localization morphism error	1
+undefined morphism symbol	1
+undefined object name error	1
+undefined operation at infinite-extension scope	1
+undefined parameter and false composite degree generality	1
+undefined parameter ideal symbol	1
+undefined principal kernel generator	1
+undefined product terminal index	1
+undefined residue field	1
+undefined resolution argument	1
+undefined resolution complex	1
+undefined rhom argument	1
+undefined ring symbol	1
+undefined signed integrals	1
+undefined simplicial set symbol	1
+undefined small-radius symbol	1
+undefined space subscript	1
+undefined structure sheaf	1
+undefined subscripted object	1
+undefined symbol	1
+undefined tensor base	1
+undefined unindexed polynomial	1
+undefined variable count	1
+undefined variable replacing the quantified element	1
+undefined zero denominator	1
+undefined_map	1
+underdetermined_equivalence_relation	1
+underdetermined_equivalence_relations	1
+unfilled bibliography	1
+unfilled references	1
+unfilled references in the preliminary manuscript	1
+unfinished and uncertain formulation	1
+unfinished shrinking question with proved boundary equivalence	1
+unfinished source disposition	1
+unfinished unit sentence	1
+ungrammatical causal construction	1
+ungrouped ill typed quotients	1
+uniform coefficient step too strong for arbitrary modules	1
+uniform separation implicit	1
+unintroduced index set in this proof	1
+unintroduced lifting symbol	1
+uniqueness does not hold	1
+uniqueness needs a clopen partition	1
+uniqueness up to isomorphism	1
+unit convention required for this converse	1
+unit sphere when a space is zero	1
+universal quantifier extended beyond its domain	1
+universal quantifiers retained with repaired inherited rank criterion	1
+unjustified double sums	1
+unjustified normality restriction	1
+unmatched bracket	1
+unmatched delimiter error	1
+unmatched opening parenthesis	1
+unnamed prime and unstated contraction	1
+unnamed set in the transfer	1
+unnecessary restriction	1
+unneeded false assertion in the proof	1
+unnormalized Poisson integral mass	1
+unproved passage from global to restricted forms	1
+unproved reverse inclusion beyond the proposition	1
+unrealized codes	1
+unrecorded data at zeros	1
+unresolved editorial placeholder	1
+unresolved general specification; no false theorem asserted	1
+unresolved reference and local versus point finiteness	1
+unrestricted equality too strong	1
+unscaled gradient used with an incorrect prescribed base-time parameter	1
+unstated choice of rectangle in the converse	1
+unstated fraction field extension of derivation	1
+unstated locality and topology agreement	1
+unsupported distinctness implication	1
+unsupported surjectivity for an unbounded weight	1
+unused subsets and omitted subject	1
+unwritten contradiction	1
+updated exact abelian consequence of named human inputs	1
+upper limit and exceptional endpoints	1
+upstream_pdf_typography	1
+usual quotient convention implicit	1
+vacuous conditional example not false theorem	1
+valuation gap	1
+value type	1
+vanishing individual relations	1
+variable and conjugation	1
+variable in the cost	1
+variable in the union of a chain	1
+variable mismatch	1
+variable misprint	1
+variable of measurability	1
+vector functional labels	1
+vector inside the GNS estimate	1
+vector versus Bloch coordinates	1
+vector versus operator notation	1
+verb	1
+verb form error	1
+verb form in the reading text	1
+verb tense agreement	1
+version convention in an informal example	1
+weak versus weak-star	1
+weak-star closure can introduce boundary frequencies	1
+well-definedness of a kernel	1
+whole-space case	1
+withdrawn cancelled construction	1
+withdrawn inference	1
+withdrawn-trial clarification	1
+word domain	1
+word form	1
+word misprints	1
+word repeated	1
+word repetition and domain convention	1
+wording and case	1
+wording and name	1
+wording and spacing	1
+wording in the supplied source	1
+wording qualification	1
+worked binary conversion	1
+wrong Hom category	1
+wrong Laurent exponent	1
+wrong SGA volume in the cited proof locator	1
+wrong additive closure subject	1
+wrong adverb	1
+wrong alternative connective	1
+wrong ambient algebra in the density conclusion	1
+wrong ambient module	1
+wrong ambient products	1
+wrong ambient scheme in the line bundle and infinitesimal thickening	1
+wrong ambient space	1
+wrong ambient space for inverse images	1
+wrong ambient variety	1
+wrong article	1
+wrong auxiliary cohomology calculation; final theorem stands	1
+wrong base in the degree test	1
+wrong base object error	1
+wrong base symbol	1
+wrong bound variable	1
+wrong bounded complex category	1
+wrong canonical truncation triangle	1
+wrong cardinality of empty orthogonality-space logic	1
+wrong class in stated closure property	1
+wrong closed set tested	1
+wrong closure requirement	1
+wrong cochain index form	1
+wrong codomain	1
+wrong cohomological degree	1
+wrong cohomological index	1
+wrong cohomological index form	1
+wrong cohomological term notation	1
+wrong cohomology degree	1
+wrong cohomology quotient degree	1
+wrong comparison, already in author errata	1
+wrong completion prime	1
+wrong complex in principality conclusion	1
+wrong complex subscript	1
+wrong composite	1
+wrong composition requirement	1
+wrong condition label in the tensor-kernel argument	1
+wrong condition number error	1
+wrong conjunction	1
+wrong cosimplicial map source target	1
+wrong cross chapter reference	1
+wrong derived functor variance	1
+wrong differential codomain	1
+wrong domain	1
+wrong double complex shift	1
+wrong dual-class symbol	1
+wrong dualized object	1
+wrong dualizing complex index	1
+wrong endpoint subscript and equation-reference misprint	1
+wrong enumeration reference	1
+wrong eta complex operation	1
+wrong eta component degree	1
+wrong exceptional parameter with a correct vertex-count criterion	1
+wrong exhaustion index in the measure bound	1
+wrong exponent already repaired by the source author	1
+wrong exponent in the equality for the cutoff piece	1
+wrong exponent placement in the first term	1
+wrong exponent variable	1
+wrong ext base ring	1
+wrong ext ring	1
+wrong extended automorphism	1
+wrong factor	1
+wrong factor in displayed equality	1
+wrong factorization index	1
+wrong factorization object prime count	1
+wrong family and threshold	1
+wrong fibre algebra base	1
+wrong filtered object category	1
+wrong filtered object symbol	1
+wrong filtered stage index	1
+wrong form symbol	1
+wrong functor domain	1
+wrong functor name	1
+wrong generated subcomplex	1
+wrong generated subcomplex bound	1
+wrong hom base ring	1
+wrong hom category subscript	1
+wrong hom category subscripts	1
+wrong hom exactness	1
+wrong homotopy category	1
+wrong hypothesis label in a proof	1
+wrong identity object	1
+wrong image	1
+wrong index and missing terminal case	1
+wrong index at height two	1
+wrong induction degree	1
+wrong induction preposition	1
+wrong inferential adverb	1
+wrong infinitive	1
+wrong initial parameter index	1
+wrong injective-resolution index in the cosimplicial group	1
+wrong input set	1
+wrong integration range in a local integration-by-parts identity	1
+wrong internal hom target	1
+wrong internal reference	1
+wrong inverse system exponent	1
+wrong limit map subscript	1
+wrong local condition label	1
+wrong local factor index	1
+wrong local obstruction conclusion	1
+wrong local reference	1
+wrong localization categories	1
+wrong localization element	1
+wrong localized module	1
+wrong map source	1
+wrong marginal in one local fourth-moment bound	1
+wrong marginal labels in a displayed expansion	1
+wrong matrix case	1
+wrong measure in horizontal sections	1
+wrong measure letter	1
+wrong measure symbol	1
+wrong measure-space label in the common input domain	1
+wrong member variable in the boundary Perron class	1
+wrong middle sign in a displayed resolvent identity	1
+wrong module base and missing finiteness	1
+wrong moment formula and estimate	1
+wrong morphism in extension equation	1
+wrong morphism label	1
+wrong morphism property	1
+wrong morphism subscript	1
+wrong norm in compact-set normalization	1
+wrong noun form	1
+wrong noun number	1
+wrong object	1
+wrong object of enlargement	1
+wrong operation and repeated label	1
+wrong operator	1
+wrong outer measure	1
+wrong pair domain and missing fixed-difference index in a counting definition	1
+wrong permutation set	1
+wrong point subscript error	1
+wrong point symbol	1
+wrong polynomial argument and placement of the modulus	1
+wrong polynomial indeterminate	1
+wrong polynomial reference	1
+wrong polynomial variable bound	1
+wrong power and placement of the truncation parameter	1
+wrong power-of-two formula already repaired by the authors	1
+wrong preposition	1
+wrong preposition for localization	1
+wrong primed Postnikov target	1
+wrong primed adjoint	1
+wrong product idempotent	1
+wrong product index	1
+wrong projectivity ring	1
+wrong property name	1
+wrong pullback operator for pushout	1
+wrong purely inseparable polynomial	1
+wrong quantifier in the density test	1
+wrong quantifier index	1
+wrong quotient dimension	1
+wrong rectangle label	1
+wrong representative codomain	1
+wrong result kind	1
+wrong result type noun	1
+wrong result type reference	1
+wrong ringed-topos qualifier	1
+wrong second factor	1
+wrong set	1
+wrong shifted vertical morphism	1
+wrong side of exceptional sets	1
+wrong sign in polynomial elimination	1
+wrong sign indices	1
+wrong sign on the second outer inverse-computation operator	1
+wrong signs of the smooth exceptional-pullback twist and shift in the original printed display	1
+wrong simplicial map source target	1
+wrong singular plural reference noun	1
+wrong source and pairing notation theorem valid	1
+wrong space	1
+wrong space for the closed factor	1
+wrong space in the section test	1
+wrong spectral sequence abutment and missing degreewise clause	1
+wrong strict henselization superscript	1
+wrong subcategory class	1
+wrong subject	1
+wrong summand index	1
+wrong support index prime count	1
+wrong technical term	1
+wrong terminal exponent in a displayed reduction	1
+wrong terminal parameter index	1
+wrong terminal variable index	1
+wrong third component	1
+wrong total degree and target	1
+wrong total degree index in middle diagram term theorem valid	1
+wrong total differential sign and quantifier placement	1
+wrong trace centers	1
+wrong trace index	1
+wrong transition-map symbol	1
+wrong union	1
+wrong vanishing sign	1
+wrong variable	1
+wrong variable in extension conditions	1
+wrong variety and base field in a degree formula	1
+wrong vector label in the basis projection	1
+wrong verb	1
+wrong verb preposition	1
+wrong yoneda test category	1
+wrong_ambient_set	1
+wrongly asserted injectivity	1
+xref_reference	1
+zero Banach space convention	1
+zero algebra inadvertently simple	1
+zero and finite cases	1
+zero case	1
+zero case and map target correction	1
+zero case in an explicit division step	1
+zero coordinate	1
+zero denominator	1
+zero denominator and compact support	1
+zero denominator and zero space	1
+zero denominator convention	1
+zero denominator convention for the expanded computation	1
+zero denominators	1
+zero divisor-target case	1
+zero endpoint	1
+zero fibre	1
+zero fibre convention	1
+zero fibre not excluded in this draft	1
+zero functional in a strict estimate	1
+zero localization outside n2 domain	1
+zero module counterexample to double centralizer	1
+zero module dimension case	1
+zero norm	1
+zero operator	1
+zero outer measure case	1
+zero product	1
+zero reference case	1
+zero residue omitted	1
+zero ring counterexample to quotient claim	1
+zero scalar in the dense sequence	1
+zero source factor in the norm formula	1
+zero spaces and the null-vector variant	1
+zero subspace exception	1
+zero support	1
+zero total mass	1
+zero total mass case	1
+zero vector	1
+zero vector convention	1
+zero vector exception	1
+zero-bound boundary qualification in a denominator	1
+zero-cell convention in a real formula	1
+zero-coefficient counterexample	1
+zero-dimensional case	1
+zero-dimensional qualification	1
+zero-extension regularity slip	1
+zero-factor conventions	1
+zero-measure boundary	1
+zero-measure boundary of a characterization	1
+zero-measure convention	1
+zero-space convention	1
+zero-tail convention implicit	1
