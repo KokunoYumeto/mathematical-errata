@@ -7480,6 +7480,7 @@ register	line	id	field	priority	type	lead
 -	0	S6-IVE08	geometry	reading	-	-
 -	0	S6-IVE09	geometry	reading	-	-
 -	0	S6-IVE13	geometry	reading	-	-
+-	0	S6-V-BHJ	geometry	reading	-	-
 -	0	S6A-I-SA-001	geometry	reading	-	-
 -	0	S6A-I-SA-002	geometry	reading	-	-
 -	0	S6A-I-SA-003	geometry	reading	-	-
@@ -8483,6 +8484,8 @@ register	line	id	field	priority	type	lead
 -	0	T1-C7-SF-KLIVANS-SPIELMAN-MULTIPLIER	geometry	reading	-	-
 -	0	T1-C7-SF-PETERS-STERK-TRACE-TOWER	geometry	reading	-	-
 -	0	T1-C7-SF-POSTPROCESSED-ORIGINAL-OUTPUT	geometry	reading	-	-
+-	0	T1-IN18-EGA-IV-15.6.4-FIBRE-INDEX	geometry	reading	-	-
+-	0	T1-IN18-FAC-33-PROP7-EMPTY-FACTOR	geometry	reading	-	-
 -	0	T3A-C5-A-BOGGI-EXPONENT-IDEALS	geometry	reading	-	-
 -	0	T3A-C5-A-BOGGI-ZALESSKII-WEIGHTS	geometry	reading	-	-
 -	0	T3A-C6-A-FURUSHO-DEPENDENCY	geometry	reading	-	-
@@ -8632,6 +8635,7 @@ register	line	id	field	priority	type	lead
 -	0	T4-C8-UVB-CHERN	geometry	reading	-	-
 -	0	T4-C8-UVB-DEP	geometry	reading	-	-
 -	0	T4-C8-UVB-SEP	geometry	reading	-	-
+-	0	T4-IN18-C78-SCAN113-TERMINAL-EQUALITY	geometry	reading	-	-
 -	0	T4-IV-SF-C67-EIGENSPACE-DOMAIN	geometry	reading	-	-
 -	0	T4-IV-SF-C67-EULER-COEFFICIENT	geometry	reading	-	-
 -	0	T4-IV-SF-C67-INVARIANT-METRIC	geometry	reading	-	-
@@ -37681,6 +37685,7 @@ stacks-fr-s	189	FR-ST-FF9D7CDC002ED7	derived	register	-	-
 -	0	T1-C6-SF-LYONS-SUPPORT-OVERLAPS	groups	reading	-	-
 -	0	T1-C6-SF-MAUGER-BIDEGREE	groups	reading	-	-
 -	0	T1-C6-SF-SPIRITO-PICARD-TYPES	groups	reading	-	-
+-	0	T1-IN18-SGA1-XIII-2.11-BRANCHES	groups	reading	-	-
 -	0	T3B-E10-sf-baumard-schneps-equation11	groups	reading	-	-
 -	0	T3B-E10-sf-baumard-schneps-weight	groups	reading	-	-
 -	0	T3B-E10-sf-cohen-suciu-essential-slice	groups	reading	-	-
@@ -50599,6 +50604,7 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	S6-IVE01	topology	reading	-	-
 -	0	S6-IVE06	topology	reading	-	-
 -	0	S6-IVE10	topology	reading	-	-
+-	0	S6-V-KRAMER-STOLZ	topology	reading	-	-
 -	0	S6-VE01	topology	reading	-	-
 -	0	S6B-HV2025-GLOBAL	topology	reading	-	-
 -	0	S6B-HV2025-LOCAL	topology	reading	-	-
