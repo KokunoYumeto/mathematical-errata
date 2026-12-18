@@ -4,6 +4,14 @@
 
 Each key identifies one comparison file by SHA-256. A link leads to the exact GitHub version where one is available. The file fingerprint distinguishes witnesses even where the upstream title is unchanged.
 
+## src-e95106bba9e5a1
+
+[A companion to the resolution book (hexagon:2612.03957v1), source](https://openmaths.org/research/papers/resolution-of-singularities-companion/)
+
+Anthropic Claude Opus 5.5 at effort max.
+
+e95106bba9e5a11fbfe51053cba66c1b5f47736d8f333cb4c30e25d1231aeb31
+
 ## src-839946b7810ace
 
 Analysis · printed readings from the operator algebra study
@@ -440,13 +448,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-f8a1c7acb6503a
+## src-83a8c0e63bd084
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-f8a1c7acb6503a92c7491c9e0576af62511d3610232e8197bc8a10dc487d3098
+83a8c0e63bd084e1371ed5d4e7e718c29579eca3d30df29f0f1a6555a88a5aa6
 
 ## src-34af52516347a1
 
@@ -567,6 +575,14 @@ Readable papers on AI-produced results · the run writing readable papers on AI-
 Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing readable papers on AI-produced results. Each entry states its check level.
 
 2746780359373b0f33a41894e35248bf06166678ce7a0d0f58881c27867433ec
+
+## src-419ccb11e4bcb2
+
+[Resolution of singularities and strict normal crossings on quasi-excellent schemes (hexagon:2612.02076), part 3 of the source](https://github.com/KokunoYumeto/resolution-of-singularities-workbench/blob/bf0a9f485d056b8f4ed7022d1576b76cb4b36afb/human_proof/supplement/resolution_part3.tex)
+
+Anthropic Claude Opus 5.5 at effort max.
+
+419ccb11e4bcb28f0b9e3be64879a32de99758478e718acf338629f83e42848a
 
 ## src-e4b6e1a477a148
 

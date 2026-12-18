@@ -317,6 +317,12 @@
     "title": "SGA 7II · Groupes de monodromie en géométrie algébrique II · decisions about printed readings",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7_misprint_pass/MISPRINT_PASS_LOG_7II.jsonl"
   },
+  "src-419ccb11e4bcb2": {
+    "attribution": "Anthropic Claude Opus 5.5 at effort max.",
+    "sha256": "419ccb11e4bcb28f0b9e3be64879a32de99758478e718acf338629f83e42848a",
+    "title": "Resolution of singularities and strict normal crossings on quasi-excellent schemes (hexagon:2612.02076), part 3 of the source",
+    "url": "https://github.com/KokunoYumeto/resolution-of-singularities-workbench/blob/bf0a9f485d056b8f4ed7022d1576b76cb4b36afb/human_proof/supplement/resolution_part3.tex"
+  },
   "src-419dcc496216b2": {
     "attribution": "Jean-Pierre Serre. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
     "sha256": "419dcc496216b22ad62fca5b84dcc5e7f99905a5e4eec9284129d0aa6ffdfb5d",
@@ -633,6 +639,12 @@
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Unverified leads are marked individually.",
     "sha256": "839946b7810ace1496395742b264bfa005db110b8903a9718654910c4a7c8295",
     "title": "Analysis · printed readings from the operator algebra study",
+    "url": ""
+  },
+  "src-83a8c0e63bd084": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "83a8c0e63bd084e1371ed5d4e7e718c29579eca3d30df29f0f1a6555a88a5aa6",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
     "url": ""
   },
   "src-85f764b0e202da": {
@@ -1049,6 +1061,12 @@
     "title": "Lega · Introduction to Mathematical Modeling · source readings and Indonesian edition",
     "url": "https://github.com/KokunoYumeto/mathematical-modeling-nonlinear-dynamics-id/blob/f8dcfcb93c0be160ef6f963c90be6b5fa00e5b5b/00_control/SOURCE_CORRECTIONS.csv"
   },
+  "src-e95106bba9e5a1": {
+    "attribution": "Anthropic Claude Opus 5.5 at effort max.",
+    "sha256": "e95106bba9e5a11fbfe51053cba66c1b5f47736d8f333cb4c30e25d1231aeb31",
+    "title": "A companion to the resolution book (hexagon:2612.03957v1), source",
+    "url": "https://openmaths.org/research/papers/resolution-of-singularities-companion/"
+  },
   "src-e9ba4255f50c99": {
     "attribution": "Maxwell C. Siegel and the authors named in each reference. The Collatz workbench contains the AI-produced exposition, mathematical checks and qualifications.",
     "sha256": "e9ba4255f50c99b1763c136d6307b27ee554146eccfa283e3bd711e5577a2b8c",
@@ -1150,12 +1168,6 @@
     "sha256": "f730cffe36d96ab75222302b16c99fdf182a39cca2eeffb12bd4e91818d7082b",
     "title": "Stacks Project · correction proposals 21",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl"
-  },
-  "src-f8a1c7acb6503a": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "f8a1c7acb6503a92c7491c9e0576af62511d3610232e8197bc8a10dc487d3098",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
   },
   "src-f8d99c9cd6a4fd": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",

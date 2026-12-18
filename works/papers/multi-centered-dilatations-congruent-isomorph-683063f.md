@@ -24,4 +24,4 @@ Prop. 2.49 (universal property for modules) is false as stated: A = M = M' = Z, 
 **Attribution**  
 Found on 12 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and a second agent of that run checked both points. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Section 2.4 and Proposition 2.49 in the published version and in arXiv:2303.07712v5, and checked both examples by hand. No human expert has checked them.
 
-[Source](../../SOURCES.md#src-f8a1c7acb6503a) · ERR-49 · [Original passage or record](https://arxiv.org/abs/2303.07712v5)
+[Source](../../SOURCES.md#src-83a8c0e63bd084) · ERR-49 · [Original passage or record](https://arxiv.org/abs/2303.07712v5)

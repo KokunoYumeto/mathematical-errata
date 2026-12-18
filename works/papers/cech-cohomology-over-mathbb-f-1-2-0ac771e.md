@@ -21,4 +21,4 @@ J. Algebra 485 (2017), 269-287; DOI 10.1016/j.jalgebra.2017.04.029; arXiv:1511.0
 6-chart counterexample over F_{1^2} (15x11 Cech diff rank 10, 1D kernel Z*(2,1,1,-1,-1,1,1,1,-1,1,1) with no {0,+-1} vector) + exact replacement & total-unimodularity criterion.
 ~~~~
 
-[Source](../../SOURCES.md#src-f8a1c7acb6503a) · ERR-01 · [Original passage or record](https://arxiv.org/abs/1511.06875v1)
+[Source](../../SOURCES.md#src-83a8c0e63bd084) · ERR-01 · [Original passage or record](https://arxiv.org/abs/1511.06875v1)

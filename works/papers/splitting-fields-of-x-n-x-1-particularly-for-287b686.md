@@ -21,4 +21,4 @@ Expositiones Mathematicae 41(3) (2023), 475-491; DOI 10.1016/j.exmath.2023.02.00
 Determinant of image of complex conjugation for the binary icosahedral representation is printed as 1 instead of -1; the corrected sign gives exactly the oddness required for their modularity conclusion, which is unchanged.
 ~~~~
 
-[Source](../../SOURCES.md#src-f8a1c7acb6503a) · ERR-32 · [Original passage or record](https://arxiv.org/abs/2206.08116v3)
+[Source](../../SOURCES.md#src-83a8c0e63bd084) · ERR-32 · [Original passage or record](https://arxiv.org/abs/2206.08116v3)

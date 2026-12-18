@@ -24,4 +24,4 @@ Theorem 6.14 (EX: LS_{<=1} -> Cat_infinity fully faithful) fails as stated: for 
 **Attribution**  
 Found in December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode), and checked by a separate agent of the same run. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Definitions 3.1, 6.3, 6.5 and 6.10, Construction 6.11, Theorem 6.14, Definition 6.20 and the proof of Lemma 6.23, and checked both counts by hand. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-f8a1c7acb6503a) · ERR-55 · [Original passage or record](https://arxiv.org/abs/2301.02063v4)
+[Source](../../SOURCES.md#src-83a8c0e63bd084) · ERR-55 · [Original passage or record](https://arxiv.org/abs/2301.02063v4)
