@@ -44,7 +44,7 @@ Each link gives the edition, passage and supporting argument or observation. The
 
 ### Anabelian geometry: sections of non-proper hyperbolic curves
 
-- Theorem F(ii) and Proposition 3.5(iii) allow non-proper curves. Their "if" direction fails when a cusp of Y maps to a point of Z: a tangential section at the cusp 2 of P^1 ∖ {0, 1, ∞, 2} maps to the section of the point 2 of P^1 ∖ {0, 1, ∞}. The proof gives the statements for points of the smooth compactifications.  
+- In the versions of 2023 and 2024, Theorem F(ii) and Proposition 3.5(iii) speak of points of curves that need not be proper, and the "if" direction fails when a cusp of Y maps to a point of Z: a tangential section at the cusp 2 of P^1 ∖ {0, 1, ∞, 2} maps to the section of the point 2 of P^1 ∖ {0, 1, ∞}. The authors have corrected both statements in their version of 4 December 2026, which speaks of points of the smooth compactifications.  
   [S. Mochizuki, S. Tsujimura, Theorem F](../works/papers/resolution-of-nonsingularities-point-theoreti-a0f11a0.md#art-mochizuki-tsujimura-rims1974)
 
 ## Proof steps and calculations
