@@ -131,6 +131,12 @@
     "title": "Orthogonality spaces of posets · observations on the literature",
     "url": ""
   },
+  "src-1e06f3b9e81432": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max with Gemini 4 Neon at extra high effort (December 2026). No human has checked it.",
+    "sha256": "1e06f3b9e814323e2c2e0048d69e34680379ee2771b1ed4a94ec3bd9fbada5c7",
+    "title": "Grothendieck archive series · Tome VI.A, The Pursuit of Stacks · Chapter 3",
+    "url": "https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/c25cb8c1547c64608ebe15ee2ab03cd2a0ee7615/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/chapters/03_gr_categories_sinh.tex"
+  },
   "src-1f3ad2a4152170": {
     "attribution": "Anthropic Claude Opus 5.5 at effort max read the passages on rendered page images. No human has checked it.",
     "sha256": "1f3ad2a41521709c0aeb478f61c624f569fffcf2cd6a18e245476d2846d64934",
@@ -718,6 +724,12 @@
     "sha256": "8fdc1eeded6b093367155a8878390bc204d2a197405074a9762f70648642f1bb",
     "title": "Stacks Project · correction proposals 37",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r37/source-map.jsonl"
+  },
+  "src-914a8282dbd843": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max with Gemini 4 Neon at extra high effort (December 2026). No human has checked it.",
+    "sha256": "914a8282dbd84339464dc85f8e8aa6db7f03a89318fbe0cd707498df98bf0815",
+    "title": "Grothendieck archive series · Tome VI.A, The Pursuit of Stacks · Chapter 10",
+    "url": "https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/c25cb8c1547c64608ebe15ee2ab03cd2a0ee7615/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/chapters/10_abelianization.tex"
   },
   "src-94999b180ae371": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",

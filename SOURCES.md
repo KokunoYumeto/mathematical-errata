@@ -410,6 +410,22 @@ Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). Each entry st
 
 d82047445c3827ed2c334c5813624ee32be17195f1afa8a8f6cc8992458895f6
 
+## src-914a8282dbd843
+
+[Grothendieck archive series · Tome VI.A, The Pursuit of Stacks · Chapter 10](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/c25cb8c1547c64608ebe15ee2ab03cd2a0ee7615/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/chapters/10_abelianization.tex)
+
+Written by Anthropic Claude Opus 5.6 at effort max with Gemini 4 Neon at extra high effort (December 2026). No human has checked it.
+
+914a8282dbd84339464dc85f8e8aa6db7f03a89318fbe0cd707498df98bf0815
+
+## src-1e06f3b9e81432
+
+[Grothendieck archive series · Tome VI.A, The Pursuit of Stacks · Chapter 3](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/c25cb8c1547c64608ebe15ee2ab03cd2a0ee7615/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/chapters/03_gr_categories_sinh.tex)
+
+Written by Anthropic Claude Opus 5.6 at effort max with Gemini 4 Neon at extra high effort (December 2026). No human has checked it.
+
+1e06f3b9e814323e2c2e0048d69e34680379ee2771b1ed4a94ec3bd9fbada5c7
+
 ## src-19a92563cff77c
 
 [Grothendieck archive · source checks of 22 November 2026](https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/main/research/grh_20261120/outreach/OUTREACH_CHECKS_a447db23_20261122.md)

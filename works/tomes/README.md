@@ -135,6 +135,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Complex Algebraic Varieties and their Cohomology](complex-algebraic-varieties-and-their-cohomol-60efd79.md) | D. Arapura | [1](complex-algebraic-varieties-and-their-cohomol-60efd79.md) |
 | [Complex Multiplication](complex-multiplication-49e3e38.md) | Milne, James S | [8](complex-multiplication-49e3e38.md) |
 | [Convergent isocrystals on simply connected varieties](convergent-isocrystals-on-simply-connected-va-a4b895b.md) | Esnault, H\\'el\\&#96;ene, Shiho, Atsushi | [3](convergent-isocrystals-on-simply-connected-va-a4b895b.md) |
+| [Correspondances de Dold-Kan homotopiques](correspondances-de-dold-kan-homotopiques-96f2fbd.md) | Léo Hubert | [1](correspondances-de-dold-kan-homotopiques-96f2fbd.md) |
 | [Cote71 memoir or correction interleaf, individual author uncertainty retained](cote71-memoir-or-correction-interleaf-individ-06cf41d.md) | Not stated separately in the record | [7](cote71-memoir-or-correction-interleaf-individ-06cf41d.md) |
 | [Crystalline cohomology and de Rham cohomology](crystalline-cohomology-and-de-rham-cohomology-e5ec54b.md) | Bhatt, Bhargav, de Jong, Aise Johan | [2](crystalline-cohomology-and-de-rham-cohomology-e5ec54b.md) |
 | [Crystalline cohomology over general bases](crystalline-cohomology-over-general-bases-c3cf3fe.md) | Masullo, A. M | [5](crystalline-cohomology-over-general-bases-c3cf3fe.md) |
@@ -179,6 +180,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Gerard van der Geer and Ben Moonen, same chapter](gerard-van-der-geer-and-ben-moonen-same-chapt-84e76c2.md) | Not stated separately in the record | [2](gerard-van-der-geer-and-ben-moonen-same-chapt-84e76c2.md) |
 | [Gerhard Pfister, Afshan Sadiq and Stefan Steidel, arXiv1008.2074v3](gerhard-pfister-afshan-sadiq-and-stefan-steid-a54dbd9.md) | Not stated separately in the record | [4](gerhard-pfister-afshan-sadiq-and-stefan-steid-a54dbd9.md) |
 | [Giesbrecht, Factoring in skew-polynomial rings over finite fields](giesbrecht-factoring-in-skew-polynomial-rings-69c1fb7.md) | Not stated separately in the record | [1](giesbrecht-factoring-in-skew-polynomial-rings-69c1fb7.md) |
+| [Gr-catégories](gr-categories-4ac466a.md) | Hoàng Xuân Sính | [1](gr-categories-4ac466a.md) |
 | [Grothendieck and SGA2 contributors, Cohomologie locale et theoremes de Lefschetz](grothendieck-and-sga2-contributors-cohomologi-6cd8a39.md) | Not stated separately in the record | [1](grothendieck-and-sga2-contributors-cohomologi-6cd8a39.md) |
 | [Grothendieck and SGA2 contributors, Cohomologie locale et théorèmes de Lefschetz](grothendieck-and-sga2-contributors-cohomologi-9a96835.md) | Not stated separately in the record | [2](grothendieck-and-sga2-contributors-cohomologi-9a96835.md) |
 | [Grothendieck and collaborators, \\emph{SGA~1} \\cite{SGA1}](grothendieck-and-collaborators-emph-sga-1-cit-fb755da.md) | Not stated separately in the record | [2](grothendieck-and-collaborators-emph-sga-1-cit-fb755da.md) |
