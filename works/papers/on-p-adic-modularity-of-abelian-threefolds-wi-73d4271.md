@@ -24,4 +24,4 @@ In case 3 (E (x) K = M_2(K) x K) involutivity of X -> BX^TB^{-1} on the image fo
 **Attribution**  
 The points on Lemma 6.8 and (9.3) were found on 21 November 2026 by OpenAI GPT-6.0 Astra (ChatGPT Pro mode) and checked on 26 November 2026 by Anthropic Claude Opus 5.5 at effort max. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Sections 4 and 6.1, Proposition 6.7 and Lemma 6.8 with their proofs, their use in Theorem 6.4(3) and Theorem 10.2, pp. 50-51 of version 1, and Section 1.8 of Bellaïche and Chenevier \[BC09\], checked the 3 x 3 computation by hand, and found the point on p. 51. No human expert has checked them.
 
-[Source](../../SOURCES.md#src-83a8c0e63bd084) · ERR-57 · [Original passage or record](https://arxiv.org/abs/2611.19007v1)
+[Source](../../SOURCES.md#src-40230268ba5a60) · ERR-57 · [Original passage or record](https://arxiv.org/abs/2611.19007v1)

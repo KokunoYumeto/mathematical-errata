@@ -52,6 +52,14 @@ AI-translated edition and AI-produced editorial annotations. The original author
 
 23a2f4afa6955ecd729e1716dfa19610b7c0b728668b694f27af5aad409242b7
 
+## src-c71d7d0886939d
+
+[Clebsch and Gordan, Theorie der Abelschen Functionen (1866) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/reader/appendix.tex)
+
+Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
+
+c71d7d0886939d0486cac767db5eb69a3a5e5973fbe6dde0be0ef28407d3964a
+
 ## src-e9d2cafc1df364
 
 CLP-2 · Integral Calculus · Indonesian edition
@@ -233,6 +241,46 @@ Gelʹfand seminar · readings, corrected edition and unresolved passages
 Seminar of I. M. Gelʹfand. The speakers and writers of the individual seminar records are credited in the underlying edition. AI-produced comparison and commentary.
 
 4bef34007cee75584d6c94d5e45034579accff39d55e890a9bd9f071c8a82569
+
+## src-8d0a3745fb9ddc
+
+[Gordan, De linea geodetica (1862) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex)
+
+Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
+
+8d0a3745fb9ddc10406c12acdb2a31879ee7a93a14391b0ad0856c229fe5c62c
+
+## src-173595f6aeda4c
+
+[Gordan, Ueber das Formensystem binaerer Formen (1875) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex)
+
+Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
+
+173595f6aeda4c8d6c2d83e50ac0fb8877b22bc189b8fe9bb62696264dc26148
+
+## src-9724022f46db52
+
+[Gordan, Ueber die Transformation der Θ-Functionen (1863) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex)
+
+Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
+
+9724022f46db5268e4635c735378648271bcb63d25aa59336ac1aa54bbfc5bf2
+
+## src-ea8d1ee5cb01bc
+
+[Gordan, Vorlesungen über Invariantentheorie I (1885) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_I/appendix.tex)
+
+Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
+
+ea8d1ee5cb01bc9895fdd20b7eec187cb8cb75dddcf656021a480097e8f20a37
+
+## src-6aa1925becd50d
+
+[Gordan, Vorlesungen über Invariantentheorie II (1887) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_II/appendix.tex)
+
+Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
+
+6aa1925becd50d807b63659723771130d77bf4d5064224237cd4d752189fb886
 
 ## src-af36dd1336990e
 
@@ -464,13 +512,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-83a8c0e63bd084
+## src-40230268ba5a60
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-83a8c0e63bd084e1371ed5d4e7e718c29579eca3d30df29f0f1a6555a88a5aa6
+40230268ba5a605dbbed273c4516d1075d6db3fede065fe4a839811e42851b12
 
 ## src-34af52516347a1
 

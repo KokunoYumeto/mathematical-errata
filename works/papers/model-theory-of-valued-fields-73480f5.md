@@ -21,4 +21,4 @@ Model Theory of Valued Fields (Fall 2018 UIC lecture notes), https://homepages.m
 (1) Lemma 3.22 writes prod_{sigma in Gal(L/K)} sigma(b) = prod_{i=1}^d beta_i = a_0 in A, omitting the multiplicity [L:K(b)] and sign (-1)^d (on splitting field of X^3-2 over Q with b=2^{1/3}, prod sigma(b)=4, prod beta_i=2, a_0=-2; prime-ideal conclusion stands). (2) Lemma 3.23 states 'For every valuation ring O subset K with m_A subseteq m_O' instead of a prolongation O subset L with O cap K = A (allowing proper residue refinements in K rather than prolongations in L; Theorem 3.24 already states the prolongation hypothesis and stands).
 ~~~~
 
-[Source](../../SOURCES.md#src-83a8c0e63bd084) · ERR-40 · [Original passage or record](https://homepages.math.uic.edu/~marker/valued_fields.pdf)
+[Source](../../SOURCES.md#src-40230268ba5a60) · ERR-40 · [Original passage or record](https://homepages.math.uic.edu/~marker/valued_fields.pdf)

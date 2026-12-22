@@ -95,6 +95,12 @@
     "title": "Stacks Project · Schemes",
     "url": ""
   },
+  "src-173595f6aeda4c": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
+    "sha256": "173595f6aeda4c8d6c2d83e50ac0fb8877b22bc189b8fe9bb62696264dc26148",
+    "title": "Gordan, Ueber das Formensystem binaerer Formen (1875) · misprints and slips of the print, from the bilingual edition of 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex"
+  },
   "src-177ec9f424310e": {
     "attribution": "Alexander Grothendieck. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
     "sha256": "177ec9f424310e8f88d7a585e73b0f5d6d7e9ccea2f2aa79777efb828802ab4e",
@@ -317,6 +323,12 @@
     "title": "SGA 7II · Groupes de monodromie en géométrie algébrique II · decisions about printed readings",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7_misprint_pass/MISPRINT_PASS_LOG_7II.jsonl"
   },
+  "src-40230268ba5a60": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "40230268ba5a605dbbed273c4516d1075d6db3fede065fe4a839811e42851b12",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
+  },
   "src-419ccb11e4bcb2": {
     "attribution": "Anthropic Claude Opus 5.5 at effort max.",
     "sha256": "419ccb11e4bcb28f0b9e3be64879a32de99758478e718acf338629f83e42848a",
@@ -466,6 +478,12 @@
     "sha256": "6a72347eb96d361dabd4765262dc6ef4af4bee2fc5659e9c065cd066974be0f7",
     "title": "SGA 6 · printed readings",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga6/MISPRINTS_6.json"
+  },
+  "src-6aa1925becd50d": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
+    "sha256": "6aa1925becd50d807b63659723771130d77bf4d5064224237cd4d752189fb886",
+    "title": "Gordan, Vorlesungen über Invariantentheorie II (1887) · misprints and slips of the print, from the bilingual edition of 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_II/appendix.tex"
   },
   "src-6ad5b7ea73f9e8": {
     "attribution": "OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.",
@@ -647,12 +665,6 @@
     "title": "Analysis · printed readings from the operator algebra study",
     "url": ""
   },
-  "src-83a8c0e63bd084": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "83a8c0e63bd084e1371ed5d4e7e718c29579eca3d30df29f0f1a6555a88a5aa6",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
-  },
   "src-85f764b0e202da": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "85f764b0e202dabb80aaf847e4dca5c95618c95dd316846bde9382ce1362bbfc",
@@ -682,6 +694,12 @@
     "sha256": "8aec77764c4979f115c6ead631d98072079d2e0ed7316118e2a874df15e1aa96",
     "title": "Stacks Project · correction proposals 34",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl"
+  },
+  "src-8d0a3745fb9ddc": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
+    "sha256": "8d0a3745fb9ddc10406c12acdb2a31879ee7a93a14391b0ad0856c229fe5c62c",
+    "title": "Gordan, De linea geodetica (1862) · misprints and slips of the print, from the bilingual edition of 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex"
   },
   "src-8f8c2428963bf2": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -718,6 +736,12 @@
     "sha256": "969649f7b3acc4b991b8e8c8b0fb9b4303e1b655ef41974aa2edccc64b4abb1f",
     "title": "Stacks Project · correction proposals 14",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r14/source-map.jsonl"
+  },
+  "src-9724022f46db52": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
+    "sha256": "9724022f46db5268e4635c735378648271bcb63d25aa59336ac1aa54bbfc5bf2",
+    "title": "Gordan, Ueber die Transformation der Θ-Functionen (1863) · misprints and slips of the print, from the bilingual edition of 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex"
   },
   "src-97fa0d3600b9be": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -947,6 +971,12 @@
     "title": "Source and proof comparisons · algebraic geometry · dga-additions",
     "url": ""
   },
+  "src-c71d7d0886939d": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
+    "sha256": "c71d7d0886939d0486cac767db5eb69a3a5e5973fbe6dde0be0ef28407d3964a",
+    "title": "Clebsch and Gordan, Theorie der Abelschen Functionen (1866) · misprints and slips of the print, from the bilingual edition of 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/reader/appendix.tex"
+  },
   "src-c74b4ff40e3d51": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "c74b4ff40e3d51a9030782f598df04fdcad5aebed2ce21ee9ba751fea6675854",
@@ -1090,6 +1120,12 @@
     "sha256": "e9d2cafc1df364c000fadbb9058b5cb37254a348a3c2e4b8c176aa3921116f5a",
     "title": "CLP-2 · Integral Calculus · Indonesian edition",
     "url": ""
+  },
+  "src-ea8d1ee5cb01bc": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
+    "sha256": "ea8d1ee5cb01bc9895fdd20b7eec187cb8cb75dddcf656021a480097e8f20a37",
+    "title": "Gordan, Vorlesungen über Invariantentheorie I (1885) · misprints and slips of the print, from the bilingual edition of 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_I/appendix.tex"
   },
   "src-eb715ed46cff87": {
     "attribution": "Ledger by OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.",
