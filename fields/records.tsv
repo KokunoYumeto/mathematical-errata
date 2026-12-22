@@ -9240,6 +9240,7 @@ register	line	id	field	priority	type	lead
 -	0	T6-C9-SF-FINMON-002	geometry	reading	-	-
 -	0	T6-C9-SF-FINMON-003	geometry	reading	-	-
 -	0	T6-C9-SF-FINMON-004	geometry	reading	-	-
+-	0	T6A-IN22-SINH-GR-CATEGORIES-P220	geometry	reading	-	-
 -	0	TT-C6-SF-BASE-SGA-VOLUME	geometry	reading	-	-
 -	0	TT-C6-SF-SERRE-ENGLISH-SEMISIMPLICITY-HYPOTHESIS	geometry	reading	-	-
 -	0	TT-C6-SF-SGA3-VIIA-POWER-MAP	geometry	reading	-	-
@@ -24687,6 +24688,7 @@ openstax	304	A00-UP-0304	teaching	register	-	-
 -	0	T6-C3-SF-VII-GJ-001	categories	reading	-	-
 -	0	T6-C3-SF-VII-GJ-002	categories	reading	-	-
 -	0	T6-C5-SWEENEY-V2-ORDER11-COUNT	categories	reading	-	-
+-	0	T6A-IN22-HUBERT-2505.08321-CUBES	categories	reading	-	-
 -	0	PS-ERR-0148	categories	open	-	-
 -	0	PS-ERR-0149	categories	open	-	-
 -	0	PS-ERR-0150	categories	open	-	-
