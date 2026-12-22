@@ -4,6 +4,7 @@ mathematics	1765
 Reading of the English text	1735
 faithful_error	1493
 misprint of the original	1104
+misprint in a formula	956
 typography or wording	817
 corrected_in_target_not_reported	782
 copyedit	616
@@ -19,7 +20,7 @@ language	302
 printing error	281
 misprint_in_print	273
 provenance	265
-published errata	221
+published errata	242
 source correction	211
 resolved doubt	206
 typo that changes the mathematics	203
@@ -40,13 +41,18 @@ mathematical source correction	64
 faithful	59
 argument or statement	57
 source-link-repair	56
+spelling or wording of the print	52
 editorial or notational clarification	48
 author’s notice	43
 transcription error	43
+wrong reference in the print	38
 candidate reading	34
+mathematical correction	30
+misprint in the text	30
 mathematical	26
 uncategorized	26
 grammar	24
+mathematical error in the print	23
 mathematical_notation	21
 mathematical-missing-summand-grouping	20
 translation	20
@@ -54,7 +60,6 @@ mathematical_variable	19
 source qualification	19
 spelling	19
 local source correction	18
-mathematical correction	18
 source_prose	18
 counterexample or contradiction	17
 pretext_structure	17
