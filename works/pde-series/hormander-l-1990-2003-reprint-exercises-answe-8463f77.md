@@ -1,6 +1,6 @@
 # Hörmander, L. (1990; 2003 reprint). Exercises, answers and hints. In The analysis of linear partial differential operators I: Distribution theory and Fourier analysis (2nd ed., pp. 371--434). Springer.
 
-Not stated separately in the record
+Lars Hörmander
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

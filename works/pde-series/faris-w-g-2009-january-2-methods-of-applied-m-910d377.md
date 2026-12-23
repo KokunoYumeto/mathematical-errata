@@ -1,6 +1,6 @@
 # Faris, W. G. (2009, January 2). Methods of applied mathematics: Second semester lecture notes. University of Arizona.
 
-Not stated separately in the record
+William G. Faris
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

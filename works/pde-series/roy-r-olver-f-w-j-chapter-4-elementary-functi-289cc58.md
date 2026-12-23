@@ -1,6 +1,6 @@
 # Roy, R., &amp; Olver, F. W. J. Chapter 4: Elementary functions. NIST Digital Library of Mathematical Functions, version 1.2.8, released September 15, 2026.
 
-Not stated separately in the record
+Ranjan Roy, Frank W. J. Olver
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

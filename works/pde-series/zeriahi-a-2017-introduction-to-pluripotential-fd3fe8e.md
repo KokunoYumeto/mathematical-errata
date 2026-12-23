@@ -1,6 +1,6 @@
 # Zeriahi, A. (2017). Introduction to pluripotential theory \[SEAMS School lecture notes\].
 
-Not stated separately in the record
+Ahmed Zeriahi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

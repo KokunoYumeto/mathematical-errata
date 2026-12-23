@@ -1,6 +1,6 @@
 # Lelong, P. (1950). Propriétés métriques des variétés analytiques complexes définies par une équation. Annales scientifiques de l’École Normale Supérieure, 67, 393–419.
 
-Not stated separately in the record
+Pierre Lelong
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

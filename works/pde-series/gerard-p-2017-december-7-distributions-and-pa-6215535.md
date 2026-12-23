@@ -1,6 +1,6 @@
 # Gérard, P. (2017, December 7). Distributions and partial differential equations (Lecture notes; footer Fall 2016, Version 2.06). Université Paris-Sud.
 
-Not stated separately in the record
+Patrick Gérard
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

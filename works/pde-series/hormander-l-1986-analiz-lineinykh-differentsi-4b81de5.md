@@ -1,6 +1,6 @@
 # Hörmander, L. (1986). Analiz lineinykh differentsial'nykh operatorov s chastnymi proizvodnymi. Vol. 1: Teoriya raspredelenii i analiz Fur'e (M. A. Shubin, Ed.). Mir.
 
-Not stated separately in the record
+Lars Hörmander
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

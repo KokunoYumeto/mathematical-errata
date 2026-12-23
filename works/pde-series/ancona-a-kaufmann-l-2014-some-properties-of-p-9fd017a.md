@@ -1,6 +1,6 @@
 # Ancona, A., &amp; Kaufmann, L. (2014). Some properties of plurisubharmonic functions. arXiv:1409.8145v1.
 
-Not stated separately in the record
+Alano Ancona, Lucas Kaufmann
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

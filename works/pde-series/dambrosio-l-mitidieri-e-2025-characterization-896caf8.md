@@ -1,6 +1,6 @@
 # D’Ambrosio, L., &amp; Mitidieri, E. (2025). Characterization of positive superharmonic functions in a half-space (arXiv:2506.02305v1; submitted June 2, 2025; inspected PDF title dated August 15, 2025). arXiv. https://arxiv.org/abs/2506.02305
 
-Not stated separately in the record
+Lorenzo D'Ambrosio, Enzo Mitidieri
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

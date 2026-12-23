@@ -1,6 +1,6 @@
 # Stegbuchner, H. (1982). On some extensions of a theorem of Hardy and Littlewood. Annales Academiae Scientiarum Fennicae Mathematica, 7, 113--117. https://doi.org/10.5186/aasfm.1982.0729
 
-Not stated separately in the record
+H. Stegbuchner
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

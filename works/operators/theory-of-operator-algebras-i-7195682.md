@@ -2,38 +2,11 @@
 
 Masamichi Takesaki
 
+The corrections to the three volumes, in the order of the pages, and extensions of their results are in one document: [PDF](../../documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf) and [LaTeX](../../documents/takesaki-theory-of-operator-algebras/takesaki_notes.tex).
+
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 rejected · 24 reported
-
-## OA-S20
-
-**Reported** · Source reading
-
-A fixed product cannot parametrize every Polish space bijectively · p. 379
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-A fixed product cannot parametrize every Polish space bijectively
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (1979), Appendix, Lemma A.5, p. 379. The lemma claims a continuous bijection from a product of discrete factors, each either the positive integers or a finite initial segment, onto every Lusin space, hence onto every Polish space. The restriction to a fixed product is false.
-
-Let X be the disjoint topological union of Cantor space 2^N and one isolated point p. This is a Polish space and is uncountable. A product P of the allowed factors is countable if only finitely many factors contain more than one point. If infinitely many factors contain more than one point, P has no isolated point: every basic open set fixes only finitely many coordinates, leaving a nontrivial unfixed coordinate.
-
-Suppose a continuous bijection φ:P→X existed. Uncountability of X forces the second alternative. But φ^{-1}({p}) would be an open singleton, since {p} is open in X and φ is bijective. This contradicts the absence of isolated points in P.
-
-The partition construction must permit its available successors to depend on the previously chosen coordinates; a closed tree domain in N^N permits that dependence, while an unrestricted product of fixed factors does not. This counterexample concerns the printed parametrization, not the valid descriptive-set-theoretic results subsequently proved using suitable parametrizations. No accepted row at this audit stage cites Lemma A.5 as its justification.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S20 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
+21 documented · 1 rejected · 3 reported
 
 ## OA-S21
 
@@ -60,13 +33,201 @@ On X=[0,1], the family of all singleton subsets is a separating family of Borel 
 The valid assertion is the one established immediately above the corollary: a countable separating family of Borel sets in a Souslin–Borel space generates its Borel structure. The audit retains this hypothesis. No accepted row at this stage cites the unqualified corollary.
 ~~~~
 
+**Scope**  
+This is the same place as the record OA7-C6-1979-01, which has the full text.
+
 [Source](../../SOURCES.md#src-b49dc88cc0b43c) · S21 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
+
+## OA-S20
+
+**Documented** · a statement that has to be changed
+
+Appendix, Lemma A.5, p. 379, Lemma A.5 and its proof, and its use in the proof of Theorem A.6, pp. 379–380 (definition of \\(N\\), and "Since \\(n\_k\\le N\_k\\), \\(\\bar n\\) is a point of \\(N\\)") and of Corollary A.11, p. 381 ("Then \\(N\_k\\ge2\\) for infinitely many \\(k\\)"); the appendices of II and III do not repeat the lemma
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+"For any Lusin space \(X\) (hence for any Polish space), there exists a continuous bijection \(\varphi\) from \(\prod_{k=1}^{\infty}\mathbf N_k\) onto \(X\), where \(\mathbf N_k=\mathbf N\) or \(\{1,2,\ldots,N_k\}\)."
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+"For any Lusin space \(X\) (hence for any Polish space), there exist a closed subset \(N\) of \(\mathbf N^{\mathbf N}\) and a continuous bijection \(\varphi\) from \(N\) onto \(X\)." In the proof the number of sets \(F(n_1,\ldots,n_k,n)\), \(1\le n\le N(n_1,\ldots,n_k)\), is allowed to depend on \((n_1,\ldots,n_k)\), and \(N\) is the set of all sequences with \(n_{k+1}\le N(n_1,\ldots,n_k)\) for every \(k\). In the proof of Theorem A.6 one takes \(N(n_1,\ldots,n_k)=\{\bar m\in N:m_1=n_1,\ldots,m_k=n_k\}\), and \(\bar n\in N\) because \(N\) is closed. In the proof of Corollary A.11 the sentence "Then \(N_k\ge2\) for infinitely many \(k\)" becomes: "Then \(N\) contains a homeomorphic image of \(C=\{0,1\}^{\mathbf N}\)."
+~~~~
+
+**Evidence**
+
+~~~~text
+Let \(X\) be the topological sum of the Cantor set and one point \(p\). It is Polish and uncountable, and \(p\) is isolated. If only finitely many of the discrete factors \(\mathbf N_k\) have more than one point, their product \(P\) is countable and does not map onto \(X\). If infinitely many have more than one point, \(P\) has no isolated point, whereas a continuous bijection \(\varphi\) of \(P\) onto \(X\) would make \(\varphi^{-1}(\{p\})\) an open set with one point.
+
+With the closed set \(N\) the printed proof goes through. Let \(X\) be Polish with property \((*)\) and complete metric \(d\). An open and closed set \(F\ne\varnothing\) has, for each \(\varepsilon>0\), a countable covering by open and closed subsets of diameter at most \(\varepsilon\); subtracting from each set the preceding ones and leaving out the empty ones, one gets a disjoint covering indexed by \(\mathbf N\) or by an initial segment of \(\mathbf N\). Repeating this with \(\varepsilon=2^{-k}\) at step \(k\), one gets the sets \(F(n_1,\ldots,n_k)\) and the closed set \(N\), and \(\{\varphi(\bar n)\}=\bigcap_kF(n_1,\ldots,n_k)\) defines a continuous bijection of \(N\) onto \(X\). In the proof of Theorem A.6 a point \(y\in B\) gives a sequence \(\bar n\) with \(y\in\overline{Y(n_1,\ldots,n_k)}\) for all \(k\); hence every \(N(n_1,\ldots,n_k)\) is non-empty, and \(\bar n\in N\) since \(N\) is closed. The rest is as printed.
+
+For Corollary A.11 let \(N\subset\mathbf N^{\mathbf N}\) be closed and uncountable, and let \(N^\prime\) be the set of those \(\bar n\in N\) for which all \(N(n_1,\ldots,n_k)\) are uncountable. Then \(N\setminus N^\prime\) is a countable union of countable sets which are open in \(N\), so that \(N^\prime\) is closed and every non-empty set \(N^\prime(n_1,\ldots,n_k)\) is uncountable. Hence each of them contains two disjoint non-empty sets of the same form with longer indices, and the usual dyadic construction gives an injective continuous map of the compact space \(C\) into \(N\).
+~~~~
+
+**Scope**  
+Theorem A.6, Corollary A.11 and all later results of the appendix stand; Lemma A.5 is used only in the proofs of these two. The printed form is right for spaces such as the space of irrational numbers.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S20 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S128
+
+**Documented** · a step in a proof
+
+Appendix, Theorem A.1, p. 376, proof of Theorem A.1, the lines after "we may assume that \\(\\{U\_n\\}\\) is decreasing"; the appendices of II and III do not repeat Theorem A.1
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+The open subsets \(U_n\cap Y\) of \(Y\) decrease and their diameters tend to zero: "Hence \(\bigcap_{n=1}^{\infty}\{U_n\cap Y\}\) is a singleton, say \(\{y\}\)."
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+"Hence the intersection of the closures of the sets \(U_n\cap Y\) in \(Y\) is a singleton, say \(\{y\}\). Since \(\{U_n\}\) can be chosen to be a fundamental system of neighborhoods of \(x\), we have \(x=y\in Y\)."
+~~~~
+
+**Evidence**
+
+~~~~text
+Completeness of \(d\) gives a common point for decreasing nonempty closed sets whose diameters tend to zero; for open sets it does not suffice, as the intervals \(\left]0,1/n\right[\) in \(\mathbf R\) show. With the closures \(F_n\) of \(U_n\cap Y\) in \(Y\) the step is complete: \(F_n\ne\varnothing\) because \(x\in\overline Y\), the diameter of \(F_n\) is that of \(U_n\cap Y\), so \(\bigcap_n F_n=\{y\}\) with \(y\in Y\). If \(\{U_n\}\) is a fundamental system of neighborhoods of \(x\) in the metrizable space \(X\), then \(\bigcap_n\overline{U_n}=\{x\}\), and \(y\in\overline{U_n}\) for every \(n\) gives \(x=y\in Y\).
+~~~~
+
+**Scope**  
+Theorem A.1 and the rest of its proof stand as printed, and so does everything that uses the theorem. The same argument with closed sets is given correctly on p. 377 before Lemma A.2.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S128 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S22
+
+**Documented** · a step in a proof
+
+Appendix, Theorem A.16, p. 384, proof of Theorem A.16, "Indeed, if \\(A\\) is a closed set in \\(\\varLambda\\) … "; II, p. 483, and III, p. 515, use the least element in the proof of A.16 without this sentence
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+"Indeed, if \(A\) is a closed set in \(\varLambda\), let \(n_k\) be the least number among the \(k\)th coordinates of elements of \(A\). Then \((n_1,n_2,\ldots,n_k,\ldots)\) belongs to \(A\) by the closedness of \(A\)."
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+"Indeed, if \(A\) is a non-empty closed set in \(\varLambda\), let \(n_1\) be the least number among the first coordinates of elements of \(A\) and, by induction, \(n_k\) the least number among the \(k\)th coordinates of those elements of \(A\) whose first \(k-1\) coordinates are \(n_1,\ldots,n_{k-1}\). Then \((n_1,n_2,\ldots,n_k,\ldots)\) belongs to \(A\) by the closedness of \(A\)."
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(A=\{(1,2,1,1,\ldots),(2,1,1,1,\ldots)\}\) the least number among the \(k\)th coordinates is \(1\) for every \(k\), and \((1,1,1,\ldots)\) is not in \(A\). With the successive choice every set \(A\cap\varLambda(n_1,\ldots,n_k)\) is non-empty, so that \((n_1,n_2,\ldots)\) is a limit of elements of \(A\) and belongs to \(A\). If \(\bar m\in A\) differs from it and \(k\) is the first index with \(m_k\ne n_k\), then \(n_k<m_k\) by the choice of \(n_k\); hence it is the least element of \(A\).
+~~~~
+
+**Scope**  
+Theorem A.16 and the rest of its proof stand, and so do its applications in I (p. 282), II and III, and the proof of A.16 in II and III.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S22 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S01
+
+**Documented** · an exercise
+
+Chapter I, Exercise 1(f) at the end of the chapter, p. 56, Exercise 1(f)
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+Show that the map \(x\in\mathrm{Fred}(\mathfrak H)\mapsto\dim\ker(x)\in\mathbf Z\) is continuous. Hence the index is a continuous function of \(\mathrm{Fred}(\mathfrak H)\). (Hint: Show that the polar decomposition in \(\mathrm{Fred}(\mathfrak H)\) is continuous and use (e).)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Show that every \(a\in\mathrm{Fred}(\mathfrak H)\) has a neighborhood in which \(\dim\ker(x)\le\dim\ker(a)\) and \(\mathrm{index}(x)=\mathrm{index}(a)\). Hence the index is a continuous function on \(\mathrm{Fred}(\mathfrak H)\). (Hint: Write \(x\) as a \(2\times2\) matrix \((x_{ij})\) from \(\mathfrak H=\ker(a)^\perp\oplus\ker(a)\) to \(\mathfrak H=a\mathfrak H\oplus\ker(a^*)\); if \(\|x-a\|\) is small, then \(x_{11}\) is invertible.)
+~~~~
+
+**Evidence**
+
+~~~~text
+Let \(x_t\) be the diagonal operator with the entries \(t,1,1,\ldots\) with respect to a normalized orthogonal basis. Then \(\|x_t-x_0\|=|t|\), and \(\dim\ker(x_t)=0\) for \(t\neq0\), \(\dim\ker(x_0)=1\). The partial isometry of the polar decomposition of \(x_t\), \(t\in\mathbf R\), has the first entry \(1\), \(0\) or \(-1\) according to the sign of \(t\), so that it is not continuous at \(t=0\) either. Proof of the suggested statement: with \(x_{11}\) invertible one has \[\begin{pmatrix}x_{11}&x_{12}\\x_{21}&x_{22}\end{pmatrix}=\begin{pmatrix}1&0\\x_{21}x_{11}^{-1}&1\end{pmatrix}\begin{pmatrix}x_{11}&0\\0&d\end{pmatrix}\begin{pmatrix}1&x_{11}^{-1}x_{12}\\0&1\end{pmatrix},\qquad d=x_{22}-x_{21}x_{11}^{-1}x_{12},\] where \(d\) maps the finite dimensional space \(\ker(a)\) into the finite dimensional space \(\ker(a^*)\). Hence \(\dim\ker(x)=\dim\ker(d)\le\dim\ker(a)\), \(\dim\ker(x^*)=\dim\ker(d^*)\), and \(\dim\ker(d^*)-\dim\ker(d)=\dim\ker(a^*)-\dim\ker(a)\).
+~~~~
+
+**Scope**
+
+~~~~text
+The conclusion that the index is continuous is true, and it is all that (g) to (k) need. The map \(x\mapsto\dim\ker(x)\) is upper semicontinuous.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S01 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S51
+
+**Documented** · a formula
+
+Chapter I, § 1, Proposition 1.7 and Proposition 2.3 (proofs), and the expansion at infinity before Proposition 2.4, p. 5, last display of the proof of Proposition 1.7; p. 7, proof of Proposition 2.3 and the paragraph after the definition of r(x); p. 8, lines 4-5 and 8
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+(i) p. 5: \(x^{-1}=x_0^{-1}+\sum_{n=0}^{\infty}[x_0^{-1}(x_0-x)]^nx_0^{-1}\). (ii) p. 7: for \(|\lambda|>\|x\|\) the series \(\sum_{n=0}^\infty[(1/\lambda)x]^n\) converges to \([(1/\lambda)x-1]^{-1}\), and \((x-\lambda1)^{-1}=\frac1\lambda\bigl(\frac1\lambda-x\bigr)^{-1}\). (iii) pp. 7–8: the sum of \(\sum_{n=0}^\infty(1/\lambda^{n+1})x^n\) is the inverse \((x-\lambda)^{-1}\), and this series is the Laurent expansion of \(f(\lambda)=(x-\lambda)^{-1}\) at infinity; likewise \(\sum_{n=0}^\infty(1/\lambda^{n+1})\langle x^n,\varphi\rangle\) for \(f_\varphi\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(i) \(x^{-1}=x_0^{-1}+\sum_{n=1}^{\infty}[x_0^{-1}(x_0-x)]^nx_0^{-1}\). The author's correction list of December 2004 already starts the sum at \(n=1\); in the list the bracket reads \([x_0(x_0-x)]^n\), and the factor \(x_0^{-1}\) of the book is to be kept there. (ii) The series \(\sum_{n=0}^\infty[(1/\lambda)x]^n\) converges to \([1-(1/\lambda)x]^{-1}\), and \((x-\lambda1)^{-1}=-\frac1\lambda\bigl(1-\frac x\lambda\bigr)^{-1}\). The list has the second formula as \((x-\lambda1)^{-1}=\frac1\lambda\bigl(1-\frac x\lambda\bigr)^{-1}\); the minus sign is still to be added. (iii) (not in the list) The sum of the series \(\sum_{n=0}^\infty(1/\lambda^{n+1})x^n\) is \(-(x-\lambda)^{-1}=(\lambda-x)^{-1}\); the Laurent expansions of \(f\) and \(f_\varphi\) at infinity are \(-\sum_{n=0}^\infty x^n/\lambda^{n+1}\) and \(-\sum_{n=0}^\infty\langle x^n,\varphi\rangle/\lambda^{n+1}\).
+~~~~
+
+**Evidence**
+
+~~~~text
+(i) The term \(n=0\) of the series is already \(x_0^{-1}\); for \(x=x_0=1\) in \(A=\mathbf C\) the printed right side is \(2\). The factor in the bracket is \(1-x_0^{-1}x=x_0^{-1}(x_0-x)\); for \(x_0=2\), \(x=\frac74\) the formula with \(x_0^{-1}\) gives \(\frac12+\frac12\cdot\frac{1/8}{7/8}=\frac47=x^{-1}\), and the one with \(x_0\) in its place gives \(\frac12+\frac12\cdot\frac{1/2}{1/2}=1\). (ii) Proposition 1.6, applied to \(1-(1/\lambda)x\), gives \([1-(1/\lambda)x]^{-1}=\sum_{n\ge0}[(1/\lambda)x]^n\), and \(x-\lambda1=-\lambda\bigl(1-\frac x\lambda\bigr)\). For \(x=0\), \(\lambda=2\) the left side of the second formula is \(-\frac12\); the right side is \(1\) as printed in the book and \(\frac12\) in the list. (iii) \((\lambda-x)\sum_{n\ge0}x^n/\lambda^{n+1}=1\); for \(x=0\), \(\lambda=1\) the series has the sum \(1\), and \((x-\lambda)^{-1}=-1\).
+~~~~
+
+**Scope**
+
+~~~~text
+Propositions 1.7, 2.3, 2.4 and Theorem 2.5 are unaffected: only invertibility, convergence and absolute values are used. The local expansion of \(f\) at \(\lambda_0\) on p. 8 has the correct sign, and from p. 9 on the book uses \((\lambda-x)^{-1}\), for which the series without the minus sign is the right one.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S51 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S09
 
-**Reported** · Source reading
+**Documented** · a statement that has to be changed
 
-A single outer contour does not define the general holomorphic calculus · p. 9
+Chapter I, § 2, Construction of f(x) before Proposition 2.7, p. 9, second paragraph and proof of Proposition 2.7; p. 11, choice of curves in the proof of Proposition 2.8; p. 19, sentence after the display that follows Proposition 4.6
 
 *Version*  
 1979
@@ -74,29 +235,186 @@ A single outer contour does not define the general holomorphic calculus · p. 9
 **Reading or claim**
 
 ~~~~text
-A single outer contour does not define the general holomorphic calculus
+\(f\) is holomorphic in an open neighborhood \(U_f\) of \(\mathrm{Sp}_A(x)\), and \(C\) is a smooth simple closed curve in \(U_f\) enclosing \(\mathrm{Sp}_A(x)\); the element \(f(x)=\frac1{2\pi i}\int_Cf(\lambda)(\lambda-x)^{-1}\,d\lambda\) does not depend on the choice of \(C\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Let \(C\) be a finite system of smooth closed curves in \(U_f\setminus\mathrm{Sp}_A(x)\) whose winding number is \(1\) about every point of \(\mathrm{Sp}_A(x)\) and \(0\) about every point outside \(U_f\) (the positively oriented boundary of a suitable bounded open set between \(\mathrm{Sp}_A(x)\) and \(U_f\)). In the proof of Proposition 2.7 one first chooses \(C_2\) as such a boundary of a bounded open set \(V\) with \(\mathrm{Sp}_A(x)\subset V\subset\overline V\subset U\), and then \(C_1\) in \(U\setminus\overline V\) with winding number \(1\) about every point of \(\overline V\) and \(0\) about every point outside \(U\).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki (1979), I, I.2, construction on p. 9 and the contour arguments on pp. 10–11. This is a defect in the printed contour prescription, not in the standard holomorphic functional calculus theorem.
-
-The construction asks for one simple closed curve in the function's domain enclosing the spectrum. That condition is insufficient when the domain has a hole. In \(A=C(\mathbb T)\), take \(u(z)=z\), \(f(\lambda)=1/\lambda\), and the domain \(1/2<|\lambda|<2\). For a positively oriented circle \(|\lambda|=R\), \(1<R<2\), the uniformly convergent resolvent series gives
-\[
-\frac{1}{2\pi i}\int_{|\lambda|=R}\frac1\lambda(\lambda-u)^{-1}\,d\lambda
-=\sum_{n\geq0}u^n\frac{1}{2\pi i}\int_{|\lambda|=R}\lambda^{-n-2}\,d\lambda=0.
-\]
-But a unital homomorphism extending polynomial evaluation must send \(1/\lambda\) to \(u^{-1}\ne0\). Use an admissible contour cycle with winding number1 near the spectrum and0 outside the holomorphy domain. Here an outer circle minus an inner circle \(|\lambda|=r\), \(1/2<r<1\), gives \(u^{-1}\). The source's spectral mapping and composition conclusions are the standard valid theorems when formulated with that calculus. The principal-logarithm arguments use holomorphic functional calculus and do not adopt the defective single-contour prescription.
+If \(U_f\) has a hole or is not connected, one simple closed curve is not enough. Let \(A=C(\mathbf T)\), \(x(z)=z\), \(U_f=\{\frac12<|\lambda|<2\}\) and \(f(\lambda)=1/\lambda\). Then \(\mathrm{Sp}_A(x)=\mathbf T\), the circle \(C=\{|\lambda|=R\}\), \(1<R<2\), encloses it and lies in \(U_f\), and \[\frac1{2\pi i}\int_C\frac1\lambda(\lambda-x)^{-1}\,d\lambda=\sum_{n=0}^\infty x^n\,\frac1{2\pi i}\int_C\lambda^{-n-2}\,d\lambda=0,\] whereas a homomorphism as in Proposition 2.7 has to send \(1/\lambda\) to \(x^{-1}\). With the inner circle \(|\lambda|=r\), \(\frac12<r<1\), in the negative orientation added to \(C\), the integral is \(\sum_{n\ge0}x^{-n-1}\frac1{2\pi i}\int_{|\lambda|=r}\lambda^{n-1}\,d\lambda=x^{-1}\). If \(\mathrm{Sp}_A(x)=\{0,3\}\) and \(U_f\) is the union of two disjoint disks about \(0\) and \(3\), no single closed curve in \(U_f\) encloses the spectrum.
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S09 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
+**Scope**  
+Propositions 2.7 and 2.8 are true, and with systems of curves as above the computations on pp. 10 and 11 go through as printed, since they use only Cauchy's theorem and Cauchy's formula. The same choice of curve is described on p. 19 before Definition 4.7.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S09 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S56
+
+**Documented** · an exercise
+
+Chapter I, § 3, Exercise 1(c) and (e), p. 16, Exercise 1, (c) and (e)
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+(c) For any \(\omega\in\Omega(A)\), show that \(\omega(f_1)=e^{2\pi it}\) for some \(t=t_\omega\in\Omega(A)\). (e) Show that \(\Omega(A)\) is identified with \([0,1]\) by the mapping \(\omega\to t_\omega\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(c) … for some \(t=t_\omega\in[0,1)\). (e) Show that \(\Omega(A)\) is identified, by the mapping \(\omega\to t_\omega\), with the space obtained from \([0,1]\) by identifying the end points \(0\) and \(1\), that is, with \(\mathbf R/\mathbf Z\).
+~~~~
+
+**Evidence**
+
+~~~~text
+Every \(f\in A\) satisfies \(f(0)=f(1)\), so that \(\omega_0=\omega_1\) in (b), and \(e^{2\pi it}\) determines \(t\in[0,1]\) only up to the exchange of \(0\) and \(1\). By (c) and (d) the map \(t\mapsto\omega_t\) of \([0,1]\) onto \(\Omega(A)\) is continuous, and \(\omega_s(f_1)=\omega_t(f_1)\) only if \(s-t\in\mathbf Z\); hence it induces a homeomorphism of the circle \(\mathbf R/\mathbf Z\) onto \(\Omega(A)\). In particular \(\Omega(A)\) is not homeomorphic to \([0,1]\).
+~~~~
+
+**Scope**
+
+~~~~text
+Parts (a), (b), (d), (f) and the theorem on \(1/f\) are unaffected.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S56 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S57
+
+**Documented** · a step in a proof
+
+Chapter I, § 4, Proposition 4.5 (proof), p. 18, display in the proof of Proposition 4.5 and the sentence after it
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+For \(\rho\in\Omega(A)\), \(A=C_\infty(\Omega)\), with the representing measure \(\mu\), \(\mu(\Omega)=1\): \(\int_\Omega|x(\omega)-\rho(x)|^2\,d\mu(\omega)=\rho((x-\rho(x))^*(x-\rho(x)))=0\). Hence every \(x\in C_\infty(\Omega)\) is \(\mu\)-almost everywhere constant, which means that \(\mu\) is concentrated at a single point.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\(\int_\Omega|x(\omega)-\rho(x)|^2\,d\mu(\omega)=\rho(x^*x)-\overline{\rho(x)}\rho(x)-\rho(x)\rho(x^*)+|\rho(x)|^2\mu(\Omega)=0\). Hence the continuous function \(x-\rho(x)\) vanishes on the support of \(\mu\) for every \(x\in C_\infty(\Omega)\); since \(C_\infty(\Omega)\) separates the points of \(\Omega\), the support of \(\mu\) consists of a single point.
+~~~~
+
+**Evidence**
+
+~~~~text
+If \(\Omega\) is not compact and \(\rho(x)\neq0\), then \(x-\rho(x)\) does not vanish at infinity, and \(\rho\) is not defined at \((x-\rho(x))^*(x-\rho(x))\): for \(\Omega=\mathbf R\), \(x\) of compact support with \(x(0)=1\) and \(\rho=\hat0\), the function \(|x-\rho(x)|^2\) is \(1\) outside a compact set. One may read \(\rho\) as extended to the algebra \(A_{\mathrm I}\) by \(\rho(1)=1\), which is consistent with \(\mu(\Omega)=1\), or expand as suggested; each term is then defined, and the sum is \(0\) because \(\rho\) is multiplicative and \(\rho(x^*)=\overline{\rho(x)}\). The set of measure zero in "almost everywhere constant" depends on \(x\); the argument with the support removes this dependence without a countability assumption on \(\Omega\): a continuous function that is not zero at a point of the support is not zero on an open set of positive measure.
+~~~~
+
+**Scope**
+
+~~~~text
+The statement of Proposition 4.5 and the rest of the proof are unaffected; for compact \(\Omega\) the display is correct as printed.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S57 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S48
+
+**Documented** · an exercise
+
+Chapter II, § 1, Exercise 4(a), (c), (e), p. 66, Exercise 4, (a), (c) and (e)
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+(a) \(e_j\) is the spectral projection of \(h\) corresponding to \([\lambda_{j-1},\lambda_j)\), \(j=1,\ldots,n\), with \(\lambda_n=\|h\|\). (c) Set \(a_1=-(1-p)hp-ph(1-p)\) and \(k_1=h-a_1\) with \(n\) so large that \(\|a_1\|_2\le\sqrt n\,\delta_n<\varepsilon/2\). Show that \(k_1\) commutes with \(p\). (e) Apply the above procedure to \((1-q_1)\xi_1\) and \(k_1(1-q_1)\) … to obtain \(a_2\), \(k_2\) and \(q_2\) such that … \(k_2=h-a_2\) commutes with \(q_2\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(a) … corresponding to the interval \([\lambda_{j-1},\lambda_j)\) for \(j<n\) and \([\lambda_{n-1},\lambda_n]\) for \(j=n\). (c) Set \(a_1=(1-p)hp+ph(1-p)\) and \(k_1=h-a_1\) with \(n\) so large that \(\|a_1\|_2\le\sqrt{2n}\,\delta_n<\varepsilon/2\). (e) Apply the above procedure (a)–(d) to \((1-q_1)\xi_2\) and \(k_1(1-q_1)\) on the Hilbert space \((1-q_1)\mathfrak H\) with \(\varepsilon\) replaced by \(\varepsilon/2\) to obtain \(a_2\), \(k_2\) and \(q_2\) such that \(\|a_2\|_2\le\varepsilon/4\), \(k_2=k_1-a_2=h-a_1-a_2\) commutes with \(q_1\) and \(q_2\), and the rank of \(q_2\) is finite, where \(a_2\) and \(q_2\) are taken to be \(0\) on \(q_1\mathfrak H\).
+~~~~
+
+**Evidence**
+
+~~~~text
+(a) The projection of \(h\) belonging to the point \(\|h\|\) is not contained in \(\sum_je_j\). For \(h=1\) all \(e_j\) are \(0\), hence \(p=0\), and \(p\xi_1=\xi_1\) in (d) does not hold for \(\xi_1\neq0\). With the last interval closed, \(\sum_je_j=1\), and the estimate in (a) is the same. (c) \(p\) and \(h-(1-p)hp-ph(1-p)=php+(1-p)h(1-p)\) commute. With the printed signs \((1-p)k_1p=2(1-p)hp\), which is \(0\) only if \(h\) itself commutes with \(p\). The two summands of \(a_1\) are orthogonal in \(\mathscr{LS}(\mathfrak H)\) and have the same norm, so that (b) gives \(\|a_1\|_2=\sqrt2\,\|(1-p)hp\|_2\le\sqrt{2n}\,\delta_n\). (The bound \(\sqrt n\,\delta_n\) can be kept if the midpoint \(\mu_j\) of the interval is used in (a): \((1-p)hp_j=(1-p)(h-\mu_j)p_j\) has norm at most \(\delta_n/2\).) (e) By (d), \((1-q_1)\xi_1=0\); the vector to be treated next is \((1-q_1)\xi_2\), and \(q_2(1-q_1)\xi_2=(1-q_1)\xi_2\) gives (f)(ii) for \(n=2\). The operator \(k_2\) has to be \(h-a_1-a_2\), as in (f)(iv): the blocks \(q_1h(1-q_1)\) and \((1-q_1)hq_1\) are removed by \(a_1\) only.
+~~~~
+
+**Scope**
+
+~~~~text
+With these changes (f) and (g) follow as printed: \(\|a\|_2<\varepsilon/2+\sum_{n\ge2}\varepsilon/2^n=\varepsilon\), and \(k=\sum_nq_nhq_n\) is a direct sum of self-adjoint operators on finite dimensional spaces.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S48 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S81
+
+**Documented** · a step in a proof
+
+Chapter II, § 1, Proposition 1.4 (proof), p. 60, last display and last three lines, to p. 61, lines 1-3; p. 61, "Putting" before the end of the proof
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+For each \(n\) one chooses an orthogonal basis \(\{\xi_{n,k}:1\le k\le m_n\}\) of \(e_n\mathfrak H\) consisting of eigenvectors of \(x_n\); then the systems \(\{\xi_{n,k}\}\) and \(\{\alpha_{n,k}\}\), for all \(k\) and all \(n\), are rearranged as a normalized orthogonal system \(\{\xi_n\}\) and a sequence \(\{\alpha_n\}\) with \(x=\sum\alpha_nt_{\xi_n,\xi_n}\). For general \(x=uh\), \(h=\sum\alpha_nt_{\xi_n,\xi_n}\), \(\alpha_n\ge0\), one puts \(\eta_n=u\xi_n\), \(n=1,2,\ldots\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+With \(e_0=0\) choose for each \(n\) a normalized orthogonal basis of \((e_n-e_{n-1})\mathfrak H\) consisting of eigenvectors of \(x\); the union of these systems over all \(n\) is a normalized orthogonal system, and with the corresponding eigenvalues it gives \(x\). In the general case keep only the terms with \(\alpha_n>0\) and put \(\eta_n=u\xi_n\) for these. If only finitely many terms remain, extend \(\{\xi_n\}\) and \(\{\eta_n\}\) to infinite normalized orthogonal systems in \(\mathfrak H\) and take the coefficients of the new terms to be \(0\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The subspaces \(e_n\mathfrak H\) increase, so that an eigenvector with eigenvalue \(\lambda\) belongs to \(e_n\mathfrak H\) for every \(n\ge1/|\lambda|\), and the systems for different \(n\) are not orthogonal to each other. For a projection \(x=t_{\zeta,\zeta}\), \(\|\zeta\|=1\), all \(e_n\) are equal to \(x\), and the collection of all \(\xi_{n,1}\) consists of infinitely many multiples of \(\zeta\) with the coefficient \(1\). With the differences \(e_n-e_{n-1}\) every eigenvector is taken once, and \(\|x-xe_n\|\le1/n\) gives the convergence. In the second part \(u\xi_n=0\) whenever \(\alpha_n=0\), since \(u\) vanishes on the null space of \(h\); such an \(\eta_n\) is not normalized. If \(x\) has finite rank, the orthogonal complements of \(\{\xi_n:\alpha_n>0\}\) and of \(\{\eta_n:\alpha_n>0\}\) are infinite dimensional, and both systems can be extended.
+~~~~
+
+**Scope**
+
+~~~~text
+The proposition is true as stated for infinite dimensional \(\mathfrak H\), and its use in Theorem 1.6 is unaffected.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S81 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S50
 
-**Reported** · Source reading
+**Documented** · an exercise
 
-An uncountable probability product can have one-dimensional L² · printed page 79
+Chapter II, § 3, Exercise 3, p. 79, Exercise 3
 
 *Version*  
 1979
@@ -104,28 +422,186 @@ An uncountable probability product can have one-dimensional L² · printed page 
 **Reading or claim**
 
 ~~~~text
-An uncountable probability product can have one-dimensional L²
+Let \(\{\Gamma_i,\mu_i\}_{i\in I}\) be a family of probability measure spaces and suppose \(I\) is uncountable. Set \(\mathfrak H=L^2(\Gamma,\mu)\) for the product measure space. Show that the constant function \(1\) is a separating and cyclic vector for \(\mathscr M\), yet \(\mathfrak H\) is not separable.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+… and suppose that \(I\) is uncountable and that every \(\Gamma_i\) has a measurable subset \(E_i\) with \(0<\mu_i(E_i)<1\).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki I, Chapter II §3, Exercise 3, printed page 79
-
-The statement that the product Hilbert space is nonseparable requires a hypothesis on the factors. For any uncountable index set, take every factor to have one point of probability one. The product is a one-point probability space and its Hilbert space is one-dimensional. This also tests the cyclic and separating assertions, which hold as printed. For any probability space, bounded measurable functions are dense in L² by truncation, and a multiplication operator that kills the constant one is zero.
-
-One sufficient repair asks that uncountably many coordinate spaces have a measurable event of probability strictly between zero and one. For each such coordinate, subtract the event probability from its indicator and normalize in L². Each resulting function, pulled back to the product, has norm one and mean zero. Products of functions from different coordinates integrate to the product of their integrals. Thus the chosen vectors form an uncountable orthonormal family. This is a sufficient repair and makes no separability assumption on the other factors.
-
-The exercise states only that the index set is uncountable.
+If every \(\Gamma_i\) consists of one point, \(\mathfrak H\) is one dimensional. With the added hypothesis put \(c_i=\mu_i(E_i)\) and \(f_i(\gamma)=(\chi_{E_i}(\gamma_i)-c_i)/\sqrt{c_i(1-c_i)}\) for \(\gamma=(\gamma_i)\in\Gamma\). Then \(\int f_i\,d\mu=0\), \(\|f_i\|_2=1\), and \((f_i|f_j)=\int f_i\,d\mu\int f_j\,d\mu=0\) for \(i\neq j\), so that \(\{f_i\}_{i\in I}\) is an uncountable normalized orthogonal system in \(\mathfrak H\).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S50 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
+**Scope**
+
+~~~~text
+The assertion on the vector \(1\) is true without the additional hypothesis. It is enough that uncountably many of the \(\Gamma_i\) satisfy it.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S50 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S24
+
+**Documented** · a formula
+
+Chapter III, § 1, Construction of the integral and Theorem 1.27, p. 116, last display, and p. 117, third line of the proof of Theorem 1.27
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+P. 116: \(|f(\gamma)-f_n(\gamma)|\le \dfrac1{2^n}\) for \(\gamma\in\Gamma-N\). P. 117: for any \(f\in L^\infty(\Gamma,\mu)\) we have \(\|f-f_n\|\le 1/2^n\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+P. 116: \(|f(\gamma)-f_n(\gamma)|\le \dfrac1{2^n}\|f\|\) for \(\gamma\in\Gamma-N\). P. 117: since for any real \(f\in L^\infty(\Gamma,\mu)\) we have \(\|f-f_n\|\le\|f\|/2^n\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The set \(E_k^n\) consists of the points where \(\frac{k}{2^n}\|f\|\le f(\gamma)<\frac{k+1}{2^n}\|f\|\), and \(f_n=\frac{k}{2^n}\|f\|\) there, so the difference is bounded by the length \(2^{-n}\|f\|\) of the interval. For the function \(f=(4,1)\) on two points and \(n=1\) the intervals have length 2, \(f_1=(4,0)\), and \(|f-f_1|=1\) at the second point, while \(2^{-n}=\tfrac12\). The functions \(f_n\) are defined for real \(f\); for a complex \(f\) one uses the real and the imaginary part, as in the definition of \(\nu(f)\) on p. 117.
+~~~~
+
+**Scope**
+
+~~~~text
+For a fixed \(f\) the bound \(2^{-n}\|f\|\) gives the uniform convergence \(f_n\to f\) as before, so the definition of \(\nu(f)\) and Theorem 1.27 stand.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S24 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S02
+
+**Documented** · an exercise
+
+Chapter III, § 1, Exercise 6(a), (b), p. 120, Exercise 6, parts (a) and (b)
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+For a stonean space \(\Omega\), \(\mathscr A=C(\Omega)\) and \(A=l^\infty(\Omega)\), part (a) defines \(\varepsilon(f)\) for a real valued \(f\in A\) as \(\mathrm{l.u.b.}\{g\in\mathscr A_h:g\le f\}\), and part (b) asks to show that \(\varepsilon\) is a linear map of \(A_h\) onto \(\mathscr A_h\) such that \(\mathscr F\varepsilon=\varepsilon\) and \(\|\varepsilon\|=1\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(a) For a real valued \(f\in A\) set \(f_*=\mathrm{l.u.b.}\{g\in\mathscr A_h:g\le f\}\) and \(f^*=\mathrm{g.l.b.}\{g\in\mathscr A_h:g\ge f\}\) in \(\mathscr A_h\). Show that \(f_*\le f^*\), \(f_*=-(-f)^*\), \((f_1+f_2)^*\le f_1^*+f_2^*\), and \((\lambda f)^*=\lambda f^*\) for \(\lambda\ge0\). (b) Show that there exists a linear map \(\varepsilon\) of \(A_h\) onto \(\mathscr A_h\) such that \(f_*\le\varepsilon(f)\le f^*\) for every \(f\in A_h\), and that \(\varepsilon\circ\varepsilon=\varepsilon\) and \(\|\varepsilon\|=1\). (Hint: Follow the proof of the Hahn–Banach theorem for the identity map of \(\mathscr A_h\), with the conditionally complete lattice \(\mathscr A_h\) in place of \(\mathbf R\).)
+~~~~
+
+**Evidence**
+
+~~~~text
+The map \(f\mapsto f_*\) need not be additive. By Proposition 1.26 there is a stonean space \(\Omega\) with a dense subset \(B\) of the first category, for instance the spectrum of \(B([0,1])\). Since \(\Omega\) is a Baire space, \(\Omega\setminus B\) is dense too. If \(g\in\mathscr A_h\) and \(g\le\chi_B\), then \(g\le0\) on the dense set \(\Omega\setminus B\), hence everywhere; as \(0\le\chi_B\), we get \((\chi_B)_*=0\). In the same way \((\chi_{\Omega\setminus B})_*=0\), whereas \((\chi_B+\chi_{\Omega\setminus B})_*=1_*=1\). The suggested map exists: let \(\varepsilon\) be linear on a subspace \(V\supset\mathscr A_h\) with \(\varepsilon(v)\le v^*\) for \(v\in V\), and let \(f\in A_h\setminus V\). For \(u,v\in V\) we have \(\varepsilon(u)+\varepsilon(v)\le(u+v)^*\le(u-f)^*+(v+f)^*\), so \(c=\mathrm{l.u.b.}\{\varepsilon(u)-(u-f)^*:u\in V\}\) exists in \(\mathscr A_h\) and \(\varepsilon(v+\lambda f)=\varepsilon(v)+\lambda c\) again satisfies the inequality; then apply Zorn’s lemma. From \(\varepsilon(f)\le f^*\) for \(f\) and \(-f\) one gets \(f_*\le\varepsilon(f)\le f^*\), so \(\varepsilon\) is positive, is the identity on \(\mathscr A_h\), and has norm one. Such an \(\varepsilon\) is not unique in general.
+~~~~
+
+**Scope**
+
+~~~~text
+Parts (c) to (f) stand with this \(\varepsilon\). For (d)(ii) take \(e=\chi_E\) with \(E\) open and closed and \(0\le g\le1\): then \(0\le\varepsilon(eg)\le e\) and \(0\le\varepsilon((1-e)g)\le1-e\), so \(\varepsilon(eg)=e\varepsilon(g)\), and the linear combinations of such \(e\) are dense in \(\mathscr A\). The conclusion in (f), the extension property of \(C(\Omega)\), is unchanged. We found no later reference to this exercise.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S02 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S67
+
+**Documented** · a formula
+
+Chapter III, § 4, Theorem 4.2, p. 142, proof of Theorem 4.2(ii), line before the last two display lines
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+Hence \(s(\varphi_1)=s(\varphi_2)=s(\varphi_2)=s(\varphi_-)\), which implies that …
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Hence \(s(\varphi_1)=s(\varphi_+)\) and \(s(\varphi_2)=s(\varphi_-)\), which implies that …
+~~~~
+
+**Evidence**
+
+~~~~text
+The line before gives \(s(\varphi_1)-s(\varphi_2)=s(\varphi_+)-s(\varphi_-)\), where the two projections on each side are orthogonal. Taking positive and negative parts (or squaring, which gives \(s(\varphi_1)+s(\varphi_2)=s(\varphi_+)+s(\varphi_-)\)) yields the two equalities, and these are used in the two display lines that follow.
+~~~~
+
+**Scope**
+
+~~~~text
+The two display lines \(\varphi_1=\varphi_+\), \(\varphi_2=\varphi_-\) and the theorem stand as printed.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S67 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S86
+
+**Documented** · a step in a proof
+
+Chapter IV, § 7, Lemma 7.15, p. 262, Lemma 7.15, statement and proof
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+The function \(\varphi(\cdot)\) is assumed to satisfy “condition (i) in the previous proposition”. In the proof \(x(\cdot)\) is continuous on a compact set \(K_0\), \(E_0\) is a separable closed subspace of \(E\) containing \(x(K_0)\), \(I\) is the imbedding of \(E_0\) into \(E\), and then: “By Proposition 7.2, the \(E_0^*\)-valued function \(\gamma\in\Gamma\mapsto{}^tI\varphi(\gamma)\in E_0^*\) is \(\mu\)-measurable”.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+In the statement: “condition (i) in Lemma 7.13”. In the proof, after the choice of \(K_0\): “By Proposition 7.3 there exists a sequence \(x_n=\sum_{i=1}^{m_n}f_i^n\otimes a_i^n\) in \(C(K_0)\otimes E\) which converges to \(x\) uniformly on \(K_0\). Since each \(\varphi(\gamma)\) is a bounded linear functional, we have \[\langle x(\gamma),\varphi(\gamma)\rangle=\lim_{n\to\infty}\sum_{i=1}^{m_n}f_i^n(\gamma)\langle a_i^n,\varphi(\gamma)\rangle,\qquad\gamma\in K_0 .\] By assumption the right side is the limit of a sequence of \(\mu\)-measurable functions, so that there exists a compact subset \(K_1\) of \(K_0\) such that \(\mu(K_0-K_1)<\varepsilon\) and \(\gamma\in K_1\mapsto\langle x(\gamma),\varphi(\gamma)\rangle\) is continuous.”
+~~~~
+
+**Evidence**
+
+~~~~text
+Proposition 7.2 asks for the measurability of \(\gamma\mapsto\langle{}^tI\varphi(\gamma),x^{\ast\ast}\rangle\) for every \(x^{\ast\ast}\in E_0^{\ast\ast}\) and for an essentially separable range in \(E_0^*\); the hypothesis gives the first only for \(x^{\ast\ast}\in E_0\), and \(E_0^*\) need not be separable. Example: let \(\Gamma=[0,1]\) with the Lebesgue measure, \(E=l^1\), and \(\varphi(t)=(1-2d_n(t))_{n\ge1}\in l^\infty\), where \(d_n(t)\) is the \(n\)-th binary digit of \(t\). For \(a\in l^1\) the function \(\langle a,\varphi(t)\rangle=\sum_na_n(1-2d_n(t))\) is a uniformly convergent series of step functions, so the hypothesis holds. But \(\|\varphi(t)-\varphi(s)\|=2\) for \(t\neq s\), so \(\varphi(\cdot)\) is not norm continuous on any infinite compact set, in particular on none of positive measure. A smaller choice of \(E_0\) does not help in general: for the continuous function \(x(t)=(2^{-n}t^n)_{n\ge1}\in l^1\) and a compact set \(K_0\) of positive measure the closed linear span of \(x(K_0)\) is \(l^1\), because \((a_n)\in l^\infty\) with \(\sum_na_n(t/2)^n=0\) for all \(t\in K_0\) is zero by the identity theorem for power series.
+~~~~
+
+**Scope**  
+The lemma is true as stated, and so are Proposition 7.16 and Theorem 7.17, which use only its statement. The suggested argument is the one of the proof of Lemma 7.5.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S86 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S95
 
-**Reported** · Source reading
+**Documented** · a step in a proof
 
-Closed supports of normalized Urysohn functions · pp. 254–255
+Chapter IV, § 7, Proposition 7.3, p. 254, last lines, and p. 255, line 1 and first display
 
 *Version*  
 1979
@@ -133,16 +609,212 @@ Closed supports of normalized Urysohn functions · pp. 254–255
 **Reading or claim**
 
 ~~~~text
-Closed supports of normalized Urysohn functions
+The functions \(h_i\in C(\Gamma)\) are chosen with \(0\le h_i\le 1\), \(h_i(\gamma)=1\) if \(\gamma\in U_i\) and \(h_i(\gamma)=0\) if \(\gamma\notin V_i\); then \(g_i=h_i/\sum_{j=1}^n h_j\), and p. 255 begins with \(\sum_{i=1}^n g_i(\gamma)=1\) and \(\operatorname{supp} g_i\subset V_i\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+In both places on p. 255 one may write “\(g_i(\gamma)=0\) if \(\gamma\notin V_i\)” instead of “\(\operatorname{supp} g_i\subset V_i\)”. (Or the \(h_i\) may be chosen with \(h_i(\gamma)=0\) if \(\|f(\gamma)-f(\gamma_i)\|\ge \tfrac34\varepsilon\), and then the closed supports lie in \(V_i\).)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki I, IV §7, Proposition 7.3, pp. 254–255. The conditions imposed on the continuous coefficients only ensure that their nonzero sets lie in the designated opens. Normalizing by a strictly positive sum preserves their closed supports, which may meet the boundaries of those opens. For an example with exactly the printed choice of sets, take Γ=[−1,1], f(t)=t, tolerance 1 and centers −1,−1/2,0,1/2,1. For each center a put hₐ(t)=max(0,min(1,2(1−|t−a|))). It is one where |t−a|≤1/2 and zero when |t−a|≥1. The normalized coefficient for a=0 has support [−1,1], whereas its designated open set is (−1,1). Every point is strictly within 1/2 of some center, as required. The approximation bound remains valid since only positive coefficients contribute. To obtain the stated support inclusion directly, require zero already when the distance reaches three quarters of the tolerance. This bounds each support by a closed set inside its designated open set.
+The choice of \(h_i\) gives only that \(\{\gamma:g_i(\gamma)\ne0\}\subset V_i\); the closure of this set may meet the boundary of \(V_i\). Example: \(\Gamma=[-1,1]\), \(E=\mathbf C\), \(f(t)=t\), \(\varepsilon=1\), with the points \(-1,-\tfrac12,0,\tfrac12,1\) and \(h_a(t)=\max(0,\min(1,2(1-|t-a|)))\). For \(a=0\) one has \(U=[-\tfrac12,\tfrac12]\), \(V=(-1,1)\), and all the printed conditions hold, while \(\operatorname{supp}g_0=[-1,1]\). The estimate on p. 255 uses only that \(\|f(\gamma)-x_i\|<\varepsilon\) whenever \(g_i(\gamma)\neq0\), and this is what the choice of \(h_i\) gives.
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S95 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
+**Scope**  
+The estimate and the proposition stand as printed; the later uses (pp. 256, 257 and 258) are of the statement only.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S95 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S53
+
+**Documented** · a step in a proof
+
+Chapter IV, § 7, Proposition 7.4, p. 256, proof of Proposition 7.4, from line 3 of the proof to the end of the second display
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+The sequence \(\{f_n\}\) in \(\mathscr K(\Gamma)\otimes E\) is chosen with \(\sum_{n=0}^\infty\|f_{n+1}-f_n\|^p<+\infty\) and \(f_0=0\). From \(\sum_{n=0}^\infty\|f_{n+1}(\gamma)-f_n(\gamma)\|^p<+\infty\) for \(\gamma\notin S\) the convergence of \(\{f_n(\gamma)\}\) is deduced, and then \(\|f(\gamma)-f_n\|_p^p=\int\|f(\gamma)-f_n(\gamma)\|^p\,d\mu(\gamma)\le\int\sum_{k=n}^\infty\|f_{k+1}(\gamma)-f_k(\gamma)\|^p\,d\mu(\gamma)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Replacing \(\{f_n\}\) by a subsequence if necessary, we assume that \(\sum_{n=0}^\infty\|f_{n+1}-f_n\|_p<+\infty\) with \(f_0=0\). Put \(s(\gamma)=\sum_{n=0}^\infty\|f_{n+1}(\gamma)-f_n(\gamma)\|\). By Minkowski's inequality for the partial sums and the monotone convergence theorem, \(\|s\|_p\le\sum_{n=0}^\infty\|f_{n+1}-f_n\|_p<+\infty\), so that \(s(\gamma)<+\infty\) except on a locally \(\mu\)-null set \(S\), and \(\{f_n(\gamma)\}\) converges for every \(\gamma\notin S\). For these \(\gamma\) we have \(\|f(\gamma)-f_n(\gamma)\|\le\sum_{k=n}^\infty\|f_{k+1}(\gamma)-f_k(\gamma)\|\), and in the same way \[\|f-f_n\|_p\le\sum_{k=n}^\infty\|f_{k+1}-f_k\|_p\to0\quad\text{as }n\to\infty .\]
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(p=1\) the printed argument is complete. For \(p>1\) the \(p\)-summability of the increments does not give convergence of \(\{f_n(\gamma)\}\), even when \(\{f_n\}\) converges in the \(p\)-norm. Example: let \(\Gamma=\{0,1\}^{\mathbf N}\) with the product measure of the fair coin and \(E=\mathbf C\). At stage \(m=1,2,\dots\) take the \(2^m\) cylinder sets \(C\) of length \(m\) one after the other, and for each of them let the sequence run through \(\frac{j}{2^m}\mathbf 1_C\) with \(j=0,1,\dots,2^m\) and then back to \(j=0\). These functions are continuous, and \(\|f_n\|_p\le2^{-m/p}\) at stage \(m\), so \(f_n\to0\) in the \(p\)-norm. Each step has \(\|f_{n+1}-f_n\|_p^p=2^{-mp}2^{-m}\) and stage \(m\) has \(2^m\cdot2\cdot2^m\) steps, so stage \(m\) contributes \(2\cdot2^{-m(p-1)}\), and \(\sum_n\|f_{n+1}-f_n\|_p^p<+\infty\). Nevertheless \(\{f_n(\gamma)\}\) takes the values \(0\) and \(1\) at every stage, for every \(\gamma\in\Gamma\). For the second display take a one-point space of mass \(1\) with \(f_0=0\), \(f_1=1\) and \(f_n=2\) for \(n\ge2\): at \(n=0\) the left side is \(2^p\) and the right side is \(2\).
+~~~~
+
+**Scope**
+
+~~~~text
+The proposition is true as stated, and the rest of the proof (Egoroff's theorem, the converse) is not affected. The hint to Exercise 1 of Section 8 (p. 286) refers to this argument for the completeness of a direct integral, with exponent \(2\); with the norms summable instead of their squares it applies there as well.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew; it takes the place of an earlier text of ours that was not right in every point. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S53 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S82
+
+**Documented** · a formula
+
+Chapter IV, § 7, Proposition 7.4, p. 257, last two lines of the long display in the proof of Proposition 7.4
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+\(\bigl\|f-\sum_{i=1}^n g_i\otimes x_i\bigr\|_p^p\le\varepsilon^p\mu(K)^p+\mu(U-K)M\le\varepsilon^p\mu(K)^p+\varepsilon\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\(\bigl\|f-\sum_{i=1}^n g_i\otimes x_i\bigr\|_p^p\le\varepsilon^p\mu(K)+\mu(U-K)M\le\varepsilon^p\mu(K)+\varepsilon\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The integrand of \(\int_K\|f(\gamma)-\sum_{i=1}^n f_i(\gamma)x_i\|^p\,d\mu(\gamma)\) is at most \(\varepsilon^p\), so this integral is at most \(\varepsilon^p\mu(K)\). When \(\mu(K)<1\) and \(p>1\) the printed bound can be too small: let \(\Gamma=K=U\) be one point of mass \(\tfrac14\), \(E=\mathbf C\), \(p=2\), \(f=\tfrac34\varepsilon\), \(n=1\), \(f_1=g_1=0\), \(x_1=1\). Then the left side is \(\tfrac{9}{64}\varepsilon^2\) and \(\varepsilon^p\mu(K)^p+\mu(U-K)M=\tfrac{4}{64}\varepsilon^2\).
+~~~~
+
+**Scope**
+
+~~~~text
+The conclusion is unchanged: \(K\) is fixed, and \(\varepsilon^p\mu(K)+\varepsilon\to0\) with \(\varepsilon\).
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S82 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S83
+
+**Documented** · a step in a proof
+
+Chapter IV, § 7, after Corollary 7.8, p. 258, display before (4)
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+For a bounded measurable \(\mathscr L(\mathfrak H)\)-valued function \(x(\cdot)\) and \(\xi\in L^2_{\mathfrak H}(\Gamma,\mu)\): \(\int_\Gamma\|x(\gamma)\xi(\gamma)\|^2\,d\mu(\gamma)\le\int_\Gamma\|x(\gamma)\|^2\|\xi(\gamma)\|^2\,d\mu(\gamma)\le\bigl(\sup_{\gamma\in\Gamma}\|x(\gamma)\|\bigr)^2\int_\Gamma\|\xi(\gamma)\|^2\,d\mu(\gamma)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+One may omit the middle integral: since \(\|x(\gamma)\xi(\gamma)\|\le\bigl(\sup_{\gamma\in\Gamma}\|x(\gamma)\|\bigr)\|\xi(\gamma)\|\) for every \(\gamma\in\Gamma\), \[\int_\Gamma\|x(\gamma)\xi(\gamma)\|^2\,d\mu(\gamma)\le\Bigl(\sup_{\gamma\in\Gamma}\|x(\gamma)\|\Bigr)^2\int_\Gamma\|\xi(\gamma)\|^2\,d\mu(\gamma).\]
+~~~~
+
+**Evidence**
+
+~~~~text
+At this place \(\mathfrak H\) need not be separable, and then \(\gamma\mapsto\|x(\gamma)\|\) need not be \(\mu\)-measurable. As in Remark 7.11, let \(\Gamma=[0,1]\) with the Lebesgue measure, \(\mathfrak H=l^2[0,1]\), and let \(e(t)\) be the projection to \(\mathbf C\varepsilon_t\); take a subset \(A\) of \([0,1]\) that is not Lebesgue measurable and put \(x(t)=\mathbf 1_A(t)e(t)=x(t)^*\). For each \(\xi\in\mathfrak H\) we have \(x(t)\xi=0\) except for countably many \(t\), so \(x(\cdot)\) is measurable in the sense of Definition 7.7. But \(\|x(t)\|=\mathbf 1_A(t)\), and for the constant function \(\xi(t)=\varepsilon_0\) the integrand of the middle integral is \(\mathbf 1_A\).
+~~~~
+
+**Scope**
+
+~~~~text
+The function \(x(\cdot)\xi(\cdot)\) is measurable by Lemma 7.5, so the operator (4), the last formula of (5) and Definition 7.9 stand. For separable \(\mathfrak H\) the middle integral is meaningful by the remark before (6) on p. 259.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S83 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S121
+
+**Documented** · a step in a proof
+
+Chapter IV, § 8, Lemma 8.22, p. 275, first two sentences of the proof of Lemma 8.22
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+“Since a standard Borel space is either countable or isomorphic to \([0,1]\), we may assume that \(\Gamma_1=\Gamma_2=[0,1]\). Replacing both \(\mu_1\) and \(\mu_2\) by equivalent probability measures, we assume \(\mu_1(\Gamma_1)=\mu_2(\Gamma_2)=1\).”
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+“If one of the two measures is zero, then so is the other, and we take \(N_1=\Gamma_1\), \(N_2=\Gamma_2\). Otherwise, since a standard Borel space is isomorphic to a Borel subset of \([0,1]\), we may assume that \(\Gamma_1\) and \(\Gamma_2\) are Borel subsets of \([0,1]\), and, extending \(\mu_1\) and \(\mu_2\) by zero to \([0,1]\), that \(\Gamma_1=\Gamma_2=[0,1]\); from the resulting \(\Phi\) we return to the given spaces by restricting it to the set of those \(\gamma\in\Gamma_2-N_2\) with \(\Phi(\gamma)\in\Gamma_1\).” Then as printed.
+~~~~
+
+**Evidence**
+
+~~~~text
+A countable standard Borel space, for instance one point of mass \(1\), is not isomorphic to \([0,1]\), and the two spaces may be of different kinds (one point of mass \(1\), and \([0,1]\) with a unit point mass, have isomorphic algebras). With the embedding all cases are treated at once. The restriction at the end is harmless: the set removed from \(\Gamma_2-N_2\) is \(\Phi^{-1}([0,1]-\Gamma_1)\), which is \(\mu_2\)-null because \(\mu_1([0,1]-\Gamma_1)=0\) and \(\Phi(\mu_2)\) is equivalent to \(\mu_1\); in the same way \(\Phi([0,1]-\Gamma_2)\) is \(\mu_1\)-null, and the image of the restricted map is Borel, \(\Phi\) being an injective Borel map between standard Borel spaces.
+~~~~
+
+**Scope**  
+Lemma 8.22 and its use in Theorem 8.23 and Proposition 8.27 hold as stated.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S121 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S111
+
+**Documented** · a step in a proof
+
+Chapter IV, § 8, Theorem 8.2, p. 266, lines 3-7, continuity of L and M
+
+*Version*  
+1979
+
+**Reading or claim**
+
+~~~~text
+In the induction for the weak\({}^*\) density of \(\{f_r^F\}\): “Since \(L\) is a convex function on \(X_n(F)^*\), it is continuous, and hence \(M\) is also continuous on \(X_n(F)^*\).”
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The function \(L\) is finite and convex on the unit ball of \(X_n(F)^*\); hence it is continuous in the interior of this ball, and so is \(M\). If \(g\in F_1\) and \(\|g\|<1\), then \(g|_{X_n(F)}\) lies in this interior for every \(n\), so that the induction applies to \(g\) in place of \(f_t^F\) and shows that \(g\) is approximated by the functionals \(f_r^F\). Since the functionals \(g\) with \(\|g\|<1\) are norm dense in \(F_1\), the family \(\{f_r^F\}\) is weakly\({}^*\) dense in \(F_1\).
+~~~~
+
+**Evidence**
+
+~~~~text
+By (1), \(L(f)>-\infty\) for all \(f\), but \(L(f)\le M(f)<+\infty\) is known only for \(\|f\|\le 1\), and a convex function on a closed ball need not be continuous at its boundary. Example: let \(K\subset\mathbf R^3\) be the convex hull of the circle \(\{(\cos\theta,\sin\theta,0)\}\) and the two segments \(\{(\pm1,0,z):|z|\le1\}\). This is a compact symmetric convex set with \(0\) in its interior, so \(\|x\|=\max_{k\in K}\langle x,k\rangle\) is a norm on \(E=\mathbf R^3\) with dual unit ball \(K\). Let \(X\) be the span of the first two basis vectors \(e_1,e_2\) and \(x=e_3\). A functional \(f=(a,b)\) on \(X\) has norm \(\le1\) if and only if \(a^2+b^2\le1\), and \([L(f),M(f)]=\{z:(a,b,z)\in K\}\). For \(f=(1,0)\) this interval is \([-1,1]\). For \(f=(\cos\theta,\sin\theta)\) with \(0<\theta<\pi/2\) the linear form \(a\cos\theta+b\sin\theta\) attains its maximum \(1\) on \(K\) only at \((\cos\theta,\sin\theta,0)\), so the interval is \(\{0\}\). Hence \(L\) jumps from \(0\) to \(-1\) and \(M\) from \(0\) to \(1\) as \(\theta\to0\). For \(\|g\|<1\) the step is as printed: if \(f_{r_1,\ldots,r_n}^F\) is close to \(g|_{X_n(F)}\), an interior point, then \(L\) and \(M\) take nearby values at the two functionals, and a rational \(r_{n+1}\) close to the parameter of \(g(x_{n+1}(F))\) gives the approximation on \(X_{n+1}(F)\).
+~~~~
+
+**Scope**  
+Theorem 8.2 and everything deduced from it (Corollary 8.3, Theorem 8.4, Corollary 8.6, Theorem 8.13) hold as stated; only this sentence of the proof is concerned.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S111 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S36
 
@@ -169,310 +841,10 @@ Takesaki (1979), TheoremA.15, pp383–384. The open-tree proof is valid. Its par
 The theorem's closed-saturation alternative remains true: each metric open set is a countable union of closed sets, and saturation commutes with unions. First deduce Borel open saturations and then use the valid open-tree proof. The accepted complete-class theorem also makes explicit that completeness is needed only within each class for the specified metric.
 ~~~~
 
+**Scope**  
+This is the same place as the record OA7-C6-1977-02, which has the full text.
+
 [Source](../../SOURCES.md#src-b49dc88cc0b43c) · S36 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S82
-
-**Reported** · Source reading
-
-Compact-set measure in the Lᵖ approximation estimate · p. 257
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Compact-set measure in the Lᵖ approximation estimate
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki I, IV §7, Proposition 7.4, compact approximation estimate on p. 257
-
-The displayed split integral is the p-th power of the Lᵖ error. A uniform error at most ε on K contributes at most εᵖμ(K), including when μ(K)<1. The printed εᵖμ(K)ᵖ bound can then be too small. On a one-point space with mass 1/4 take p=2, f=3ε/4, approximant zero and U=K (a zero tensor can be represented by a zero scalar coefficient and a nonzero vector so the auxiliary M is positive). The integral of the squared error is 9ε²/64, exceeding ε²/16. With the fixed bound and the independently controlled exterior contribution the approximation still tends to zero. On the same page the displayed unions of the first j compact pieces are finite, as confirmed in the page image. Their piecewise approximants are continuous on that finite union. This is a second issue in the proof of Proposition 7.4, distinct from the successive-differences error on p. 256.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S82 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S111
-
-**Reported** · Source reading
-
-Continuity of the endpoints of Hahn–Banach extension intervals · p. 266
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Continuity of the endpoints of Hahn–Banach extension intervals
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki I, IV.§8, proof of Theorem 8.2, p. 266. The finite-dimensional lower extension endpoint is convex and the upper endpoint is concave. They are continuous on the relative interior of their common effective domain, the closed dual unit ball. Continuity can fail at its boundary. Let K in ℝ³ be the convex hull of the horizontal unit circle at height zero and the two vertical segments {(±1,0,z):|z|≤1}. This is a compact symmetric convex body with interior containing 0. Its support function is a norm on the primal space, with dual unit ball K. Extending a functional (a,b) on the first two coordinate axes to the third amounts to choosing z with (a,b,z) in K. At (1,0) the fibre is [−1,1]. At (cos θ,sin θ), 0<θ<π/2, the planar supporting functional with this normal exposes only the single point of the horizontal circle. The fibre is {0}. Both endpoint functions jump as θ tends to zero. Khovanskii gives the corresponding one-sided lifted-disk example in §6, Example 2, p. 422. [Author’s article](https://www.math.toronto.edu/askold/MatZam2012-3English.pdf).
-
-For density of the selections, first replace a target g of norm at most one by sg for 0<s<1. Its restrictions to all finite stages lie in the relative interiors of their unit balls. Approximate using the two continuous endpoints at each stage, and let s tend to one in the finitely many prescribed weak-star tests. In Effros’s 1965 paper, §2, p. 1156 expressly restricts the continuity to the interior. On p. 1157 restrict g to norm strictly below one in the approximation step and use the preceding interior-density observation for boundary points. The selector theorem stands and the lower endpoint sign is correct as explained in the withdrawal of S59. [Publisher, pp. 1155–1158](https://msp.org/pjm/1965/15-4/pjm-v15-n4-p07-s.pdf).
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S111 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S22
-
-**Reported** · Source reading
-
-Coordinates of a selector must be chosen successively · p. 384
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Coordinates of a selector must be chosen successively
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (1979), Appendix, the proof of Theorem A.16, p. 384. The proof claims that the coordinatewise minima of an arbitrary nonempty closed subset of N^N form an element of that subset. They need not.
-
-For example, consider the two-point closed set
-\[
-A=\{(1,2,1,1,\ldots),(2,1,1,1,\ldots)\}.
-\]
-The minimum in every coordinate is 1, but (1,1,1,…) does not belong to A. Thus the printed coordinate choice does not construct its asserted lexicographically least member.
-
-The valid construction chooses the coordinates successively. After choosing n_1,…,n_{k-1}, take n_k to be the least integer whose corresponding prefix cylinder still meets A. Each stage is possible because the preceding prefix was chosen with this property. For every k choose a point of A with the selected first k coordinates. These points converge in the product topology to the selected sequence, which belongs to A because A is closed. At the first coordinate where another element differs, its value cannot be smaller, so the sequence is lexicographically least.
-
-This repairs the selection step; it does not refute the measurable-section theorem. Its later measurability argument still requires its stated hypotheses and its own source justification. No accepted row at this stage relies on the defective independent-minima step.
-
-Additional cylinder correction, 6 December 2026. The same page has an additional error in its description of a prefix cylinder as a lexicographic interval. If ℓ is the least possible sequence with prefix (n₁,…,nₖ), and u the lower endpoint for the next prefix (n₁,…,nₖ+1), the cylinder is given by ℓ≤m<u. The printed lower inequality is reversed. For any sequence m with the given prefix whose tail is lexicographically greater than the least tail, ℓ<m<u; the printed test excludes m. When zero is only a formal endpoint, the two inequalities still describe the cylinder after intersection with Baire space.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S22 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S81
-
-**Reported** · Source reading
-
-Disjoint spectral shells in the compact singular expansion · pp. 60–61
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Disjoint spectral shells in the compact singular expansion
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki I, II.§1 Proposition 1.4, pp. 60–61. I compared the PDF pages directly. Two small steps in the proof of compact spectral expansion need precision.
-
-The proof diagonalizes x on each eₙH, where eₙ is the spectral projection of {|λ|≥1/n}, then says the systems indexed by all n,k can be rearranged as one normalized orthogonal system. Independent eigenbases of overlapping nested subspaces cannot in general be rearranged that way. Even for rank-one projection P on ℓ², all eₙ=P, hence the procedure would repeat a unit vector on the same one-dimensional line at every level. No enumeration of these copies is orthogonal; summing their eigenvalue-one contributions also fails. Repair by diagonalizing the disjoint reducing differences (eₙ−eₙ₋₁)H, e₀=0. Each finite-dimensional shell gives a normalized eigenbasis. Their union is orthonormal and the omitted operator norm is ≤1/n. Equivalently, choose compatible eigenbases inductively and retain only new vectors at each step.
-
-At the end on p. 61, x=u|x| gives ηₙ=uξₙ. This is normalized for eigenvectors of |x| with strictly positive eigenvalue. For a finite-rank x, a zero-eigenvalue auxiliary vector in the kernel of |x| is sent to zero, hence does not give a normalized ηₙ. Keep only the finitely many nonzero singular terms, or, if two infinite normalized systems are intended, complete the left and right systems independently inside the orthogonal complements of their supports and give the additional terms coefficient zero. The theorem's nonnegative-coefficient version then holds for finite rank and for x=0 on an infinite-dimensional H. The text's later αₙ≥0 supports this convention.
-
-Source: Takesaki I PDF pages with printed numbers 60–61.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S81 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S01
-
-**Reported** · Source reading
-
-Fredholm nullity is not locally constant · p. 56
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Fredholm nullity is not locally constant
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (1979), Volume I, Chapter I, exercise 1(f), p. 56. 
-
-On an infinite-dimensional Hilbert space with an orthonormal sequence, use the norm-continuous family
-
-\[
-T_t=\operatorname{diag}(t,1,1,\ldots).
-\]
-
-Every member is Fredholm. For nonzero \(t\), both nullity and cokernel dimension are zero. At \(t=0\), both equal one. The index therefore remains zero, but the nullity jumps. The polar partial isometry also fails to be norm-continuous at zero: on the first coordinate its value is \(\operatorname{sgn}(t)\) for real nonzero \(t\), and zero at \(t=0\). Thus continuity of nullity, and the proposed continuity of polar phases used to support it, are false. Local constancy of the Fredholm index is unaffected.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S01 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S56
-
-**Reported** · Source reading
-
-I §3, p. 16, exercise (c) and (e)
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Character parameters in the Wiener algebra
-~~~~
-
-**Evidence**
-
-~~~~text
-In the exercise after I.§3, p. 16, (c) and (e), the character parameter t belongs to ℝ/ℤ. The evaluation characters at the real numbers 0 and 1 coincide on every allowed periodic function. The interval [0,1] as named in (e) therefore does not parametrize distinct characters with the asserted topology. Identifying its endpoints gives the circle, or use t∈[0,1) as unique set-theoretic representatives and give it the quotient-circle topology. In (c) t is a parameter of the character, not already an element of the character space as printed there. The unitary coordinate distinguishes every pair of distinct circle parameters.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S56 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S67
-
-**Reported** · Source reading
-
-III §4, Theorem 4.2(ii), uniqueness of the Jordan decomposition
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-The support projections of the two Jordan parts
-~~~~
-
-**Evidence**
-
-~~~~text
-Immediately before the last two displayed equations of the uniqueness proof, the printed supports are equated in one chain. They must be equated in pairs: the positive support of the first decomposition equals the positive support of the second, and the two negative supports agree. Indeed the preceding argument gives equality of the differences of the respective orthogonal pairs of support projections. Taking the positive and negative spectral parts of this common self-adjoint operator gives equality component by component. For an explicit test take the two coordinate states on the algebra of functions on a two-point set. The positive and negative supports of their difference are the distinct nonzero coordinate projections. The displayed conclusion identifying the two positive and the two negative functionals is correct.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S67 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S121
-
-**Reported** · Source reading
-
-Lemma 8.22, pp. 275–276
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Countable or null standard bases in Takesaki I, Lemma 8.22
-~~~~
-
-**Evidence**
-
-~~~~text
-The first paragraph of the proof on printed p. 275 reduces both standard σ-finite bases to the entire interval [0,1], then replaces their measures by equivalent probabilities. A singleton standard Borel space is not Borel isomorphic to the interval, and a zero measure has no equivalent probability. Both omissions concern the proof; the spatial isomorphism assertion of the lemma is valid as stated.
-
-Embed each standard Borel space Borel isomorphically onto a Borel subset of [0,1]. This includes countable or empty spaces. Push the measure to that subset and extend by zero outside it. Restriction/extension gives exactly the original L∞ quotient up to canonical isomorphism. If one measure vanishes, its algebra is zero, so the isomorphism forces the other measure to vanish as well. Take the two entire bases as the discarded Borel null sets. Otherwise both measures are nonzero, hence their σ-finite class admits a reweighting to a probability measure. Apply the interval proof. Restrict the resulting Borel isomorphism to the intersection of its conull domain with the image of the second base and with the inverse image of the first base. Both discarded complements are null by the two-way measure-class equivalence, and the restricted range remains Borel and conull in the first base. Transport back along the embeddings. This also deals with a countable source and an uncountable target carrying a countably supported measure.
-
-Volume I, pp. 275–276, Lemma 8.22 and its proof. The initial reduction affects the zero/atomic cases only and leaves all positive-measure applications valid.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S121 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S83
-
-**Reported** · Source reading
-
-Measurability of the pointwise norm of an operator field · p. 258
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Measurability of the pointwise norm of an operator field
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki I, IV.§7, following Corollary 7.8, p. 258. A bounded measurable operator field in the sense of Definition 7.7 can have a nonmeasurable operator norm in a nonseparable fibre. The middle integral in the display following Corollary 7.8 can therefore be undefined. On [0,1] with completed Lebesgue measure, take a non-Lebesgue-measurable A, H=ℓ²([0,1]), and x(t)=1_A(t)p_t, where p_t projects onto ℂe_t. For each fixed vector v the actions x(t)v and x(t)*v vanish except on its countable support, so both are norm-Lusin measurable. Yet ‖x(t)‖=1_A(t). For a constant unit section the middle integrand is exactly 1_A. The first integrand is measurable by Lemma 7.5. With M=sup_t‖x(t)‖, pointwise domination by M²‖ξ(t)‖² gives the needed integrated estimate directly. The bounded decomposable operator, the L² bound and Definition 7.9 survive. In a separable fibre the norm is a countable measurable supremum and the original intermediate integral is legitimate. The construction adapts the projection field of Remark 7.11, p. 260.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S83 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S51
-
-**Reported** · Source reading
-
-Neumann terms, resolvent scaling and exterior Laurent coefficients · p. 5
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Neumann terms, resolvent scaling and exterior Laurent coefficients
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki I, I.§1 Proposition 1.7, p. 5, and I.§2 Proposition 2.3 and subsequent exterior expansion, pp. 7–8.
-
-These are original descriptions and scalar tests. The mathematical conclusions about invertibility, compactness and spectral radius persist with the corrected formulas.
-
-* Page 5, last display in the proof of Proposition 1.7. The separate constant term is counted twice because the accompanying series also starts at zero. Use the series alone starting at zero, or keep the separate term and start the series at one. In the scalar algebra set x=x₀=1. The displayed right-hand side gives 2 and the inverse equals 1. The Neumann series in Proposition 1.6 earlier on this page is correct.
-* Page 7, proof of Proposition 2.3. For |λ|>‖x‖, the positive geometric series in x/λ inverts 1−x/λ. The text instead identifies it with the inverse of x/λ−1. The following rescaling display also interchanges λ and 1/λ inside the inverse. With the book’s resolvent convention the correct factorization gives (x−λ1)⁻¹=−λ⁻¹(1−x/λ)⁻¹. As a scalar check, x=0 and λ=2 give −1/2 on the left, whereas the rescaling as printed gives +1.
-* Page 7, paragraph just after the definition of r(x), and p. 8, Laurent expansion following the correct local expansion at λ₀. For the stated function (x−λ1)⁻¹ the exterior series has coefficients −xⁿ, so its leading term is −1/λ. The positive series belongs to the opposite convention (λ1−x)⁻¹. At x=0, λ=1 these values have opposite signs. The preceding local expansion about λ₀ on p. 8 is correct for the book’s convention. References to Laurent coefficients in the subsequent proof must use that same sign consistently. For the spectral radius the sign disappears upon taking absolute values.
-
-Its last factor is ‖y₂‖, as required. The OCR transcribes it as ‖y₁‖. The printed formula needs no correction there.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S51 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S53
-
-**Reported** · Source reading
-
-Pointwise subsequence convergence and fibrewise total tests · p. 256
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Pointwise subsequence convergence and fibrewise total tests
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki I, IV §7, proof of Proposition 7.4, p. 256, and IV §8, Exercises 1–2, p. 286
-
-The proof of Proposition 7.4 uses summability of the p-th powers of successive differences to infer pointwise convergence when p>1. Its subsequent telescoping bound uses an integral of the sum of the p-th powers instead of an Lᵖ triangle bound. For two equal positive successive increments on a one-point space this would bound 2ᵖ by 2.
-
-A full counterexample to the asserted subsequence inference, with convergence in L² already assumed, uses binary Cantor space with fair product probability. At stage k, visit all 2ᵏ cylinders of length k, one at a time. For each cylinder C, run through (j/2ᵏ)1_C from j=0 to j=2ᵏ and back. These are continuous functions of L² norm at most 2^(−k/2), so the resulting sequence tends to zero in L². For one cylinder the sum of squared L² increments is 2·2ᵏ·2^(−2k)·2^(−k)=2·2^(−2k). For the whole stage this is 2·2^(−k), summable over k. Every point still takes values zero and one at every stage. The proposition and the completeness exercise remain valid. Select a subsequence with summable Lᵖ norms of its differences instead. Minkowski on partial sums of the pointwise norms and monotone convergence give an Lᵖ majorant. Fibrewise absolute convergence then defines the limit outside one measurable null set, and the Lᵖ tail norm is bounded by the sum of remaining Lᵖ norms.
-
-Exercise 2's hint invokes a countable dense subset of the entire integral Hilbert space. The given σ-finite base need not have a separable L². For uncountably many independent fair Bernoulli coordinates on a probability product, the centered normalized coordinate functions are an uncountable orthonormal family already for the constant one-dimensional field. The exercise's conclusion is true. Choose a countable increasing measurable finite-measure exhaustion Fₖ and fundamental sections eⱼ. The countably many sections 1_{Fₖ ∩ {‖eⱼ‖≤m}}eⱼ lie in the integral and give a total set at every fibre. Apply strong convergence to these sections and use a single diagonal subsequence for almost-everywhere convergence of all their images. The common operator bound then extends convergence to every vector in each remaining fibre. This countable family need not span the whole integral densely.
-
-Both defects concern the indicated proofs or hints. The corresponding unit proofs retain their full claims.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S53 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
 
 ## OA-IMAGE
 
@@ -489,181 +861,10 @@ Printed p. 378, second cylinder-image definition in the first display
 The displayed second image uses unprimed \(f\), although the maps introduced on p.377 and the later inverse-image step use \(f,f^{\prime}\). For \(f(t)=0\) and \(f^{\prime}(t)=1\) into the discrete space \(\{0,1\}\), every nonempty cylinder has image \(\{0\}\) under the printed map and \(\{1\}\) under the required second map.
 ~~~~
 
+**Scope**  
+This is the same place as the record OA7-C6-1984-01, which has the full text.
+
 [Source](../../SOURCES.md#src-7f15f4fb721bd2) · item 1 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S57
-
-**Reported** · Source reading
-
-Proposition 4.5, p. 18
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-The variance in the proof of the character theorem for C₀
-~~~~
-
-**Evidence**
-
-~~~~text
-In the proof of Proposition 4.5, p. 18, the displayed variance applies the character ρ to |f−ρ(f)|². If the space is noncompact and ρ(f)≠0, that function does not vanish at infinity. For instance take Ω=ℝ, f compactly supported with f(0)=1 and ρ evaluation at 0. The displayed input equals 1 off a compact set and lies outside the domain of ρ. Extend ρ by ρ̃(f+c)=ρ(f)+c to C(Ω⁺), or expand the variance into terms that can be integrated separately using μ(Ω)=1. Each f then equals its constant value at every point of supp μ, since continuous nonzero deviations persist on an open set of positive measure there. The test functions of C₀ separate points, so supp μ has at most one point; Radon inner regularity and positive total mass ensure it has exactly one point and all mass is there. This justification works without countability assumptions.
-
-On pp. 14–15, before Proposition 3.8, uniqueness of a scalar-quotient isomorphism uses a complex-linear algebra automorphism of ℂ. If “linear automorphism” is read solely in the vector-space sense, z↦2z is a counterexample. In the intended algebra category, multiplicativity and surjectivity give T(1)=1, so complex linearity gives T(z)=z. This last wording is read in its algebraic context.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S57 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S86
-
-**Reported** · Source reading
-
-Scalar pairings for weak-star measurable fields · p. 262
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Scalar pairings for weak-star measurable fields
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki I, IV §7, Lemma 7.15, p. 262, and Proposition 7.16, pp. 262–263.
-
-The weak-star scalar hypothesis is condition (i) of Lemma 7.13 on p. 261. Proposition 7.14 has no numbered condition (i). More substantively, restricting a weak-star measurable functional field to a separable subspace does not in general make the restriction norm measurable as claimed in the proof of Lemma 7.15. On [0,1] take E=ℓ¹ and Φ(t)=(1−2dₙ(t)) in ℓ∞ for the binary digits. Each evaluation at a fixed vector is a uniformly convergent sum of measurable step functions. On the nondyadic points the distinct values are pairwise at distance 2; restriction to no positive-measure compact set is norm continuous. This is the Sierpiński example in Diestel–Uhl, II §1 Example 6, up to an affine change of coordinates.
-
-Even the minimal closed span of a continuous primal section on a large compact need not help. Take x(t)=(2⁻ⁿtⁿ)ₙ≥₁ in ℓ¹. This section is continuous. If a bounded coefficient sequence annihilates its values on any positive-measure compact K, the analytic power series ∑ₙaₙ(z/2)ⁿ vanishes on a set with an accumulation point in the disk |z|<2. All its coefficients are zero. Hahn–Banach then shows that x(K) has closed linear span all of ℓ¹. Thus no smaller admissible choice of the subspace on K salvages the proof.
-
-Approximate the primal section uniformly by finitely valued Borel maps on its large compact continuity sets. Pair each approximant with Φ by using finitely many fixed-vector evaluations. Their pointwise limit is the required scalar pairing because each Φ(t) is an individually bounded functional. No uniform bound on the field of functionals is needed for the lemma. If it is uniformly bounded, the pairing is dominated by the constant uniform bound times the vector norm; this proves Proposition 7.16(i). Its representation and supremum-norm conclusion (ii) use a lifting into the bounded measurable functions. The proof on p. 263 calls the lifting onto that algebra, which is unnecessary and generally impossible: on [0,1] the zero function and the indicator of a singleton are different bounded measurable functions in the same class. A right inverse of the quotient can contain at most one in its range. The density formula and upper/lower norm estimates survive unaffected.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S86 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S128
-
-**Reported** · Source reading
-
-Shrinking open neighborhoods in the proof of Takesaki I, Appendix A.1
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-Shrinking open neighborhoods in the proof of Takesaki I, Appendix A.1
-~~~~
-
-**Evidence**
-
-~~~~text
-In proving that a completely metrizable subspace Y of Polish X is Gδ, the proof selects decreasing ambient neighborhoods Uₙ of x∈cl Y with diam_d(Uₙ∩Y)≤1/n in a compatible complete metric on Y. It invokes a singleton intersection for the decreasing open sections. Completeness gives this directly for closed sets. The open intervals (0,1/n) in the complete real line illustrate the missing inference. These intervals test the justification alone. The theorem, including the asserted intersection under its full hypotheses, holds.
-
-Choose Uₙ also subordinate to a decreasing countable neighborhood base at x, as the source permits. Choose yₙ∈Uₙ∩Y. The tail has diameter at most 1/n in d, hence yₙ→y∈Y. In X the same sequence converges both to y, by compatibility, and to x, by the neighborhood-base choice. Hausdorffness gives x=y∈Y. Thus x itself belongs to every section, and the diameter bound gives uniqueness. Volume I A.2, p. 377, uses genuinely closed sets and the closed intersection argument correctly.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S128 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S02
-
-**Reported** · Source reading
-
-The Stonean lower envelope need not be additive · p. 120
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-The Stonean lower envelope need not be additive
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (1979), Volume I, Chapter III, §1, exercise 6(a–b), p. 120; compare Theorem 1.25 and Proposition 1.26, pp. 114–116. 
-
-The exercise uses all bounded functions on a Stonean compact space \(K\), and prescribes the supremum of continuous minorants, with the supremum taken in the ordered vector lattice \(C(K,\mathbb R)\). Its own category-quotient construction supplies an admissible \(K\) with a dense meager subset \(B\). A compact Hausdorff space is Baire, so \(K\setminus B\) is also dense.
-
-Let \(m(f)=\sup_{C(K,\mathbb R)}\{g\in C(K,\mathbb R):g\le f\}\). If a continuous \(g\) lies below \(1_B\), then \(g\le0\) on the dense complement, hence everywhere. Since zero is an admissible minorant, \(m(1_B)=0\). Exchanging the two dense sets proves \(m(1_{K\setminus B})=0\). However,
-
-\[
-m(1_B+1_{K\setminus B})=m(1)=1.
-\]
-
-The prescribed map is not additive. This refutes that construction, not the existence of a positive contractive projection onto \(C(K)\), nor Stonean injectivity. The ordered Hahn–Banach proof constructs a valid projection between the lower and upper envelopes without asserting that the lower envelope is linear.  Goodner's and Hadwin–Paulsen's independently read results support the true existence assertions; their exact locators are in those rows.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S02 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S24
-
-**Reported** · Source reading
-
-The dyadic simple-function error must scale with the function norm · p. 116
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-The dyadic simple-function error must scale with the function norm
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (1979), III.§1, the dyadic construction on p. 116 and its reuse in the proof of Theorem 1.27 on p. 117. The displayed cells have width \(2^{-n}\|f\|_\infty\), but the subsequent error bound omits \(\|f\|_\infty\). The same omission occurs in the uniform-norm bound in the following theorem proof.
-
-For a concrete counterexample, take counting measure on the two-point set \(\{a,b\}\), with \(f(a)=4\) and \(f(b)=1\), and choose \(n=1\). The printed construction assigns \(f_1(b)=0\), so \(|f(b)-f_1(b)|=1>1/2\). The correct bound for the real-valued construction is
-\[
-\|f-f_n\|_\infty\leq2^{-n}\|f\|_\infty,
-\]
-with the zero function handled directly. This bound still gives the required uniform convergence for every fixed bounded function, so the finitely additive integration construction and duality theorem are unaffected. The approximation and localized-integration proofs establish their estimates independently and do not use the unscaled printed bound.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S24 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
-
-## OA-S48
-
-**Reported** · Source reading
-
-The spectral cutoff, off-diagonal subtraction and iteration · p. 66
-
-*Version*  
-1979
-
-**Reading or claim**
-
-~~~~text
-The spectral cutoff, off-diagonal subtraction and iteration
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki I, II.§1, Exercise 4, p. 66. The source location is the first volume's exercise on approximating a bounded self-adjoint operator by a diagonal operator modulo an arbitrarily small Hilbert–Schmidt perturbation. The following verification uses fresh examples and contains no reproduction of the page.
-
-The final spectral interval in (a). The finite partition uses lower-closed, upper-open intervals even at the right endpoint. It omits the spectral projection of the singleton at the norm of the operator. On any nonzero Hilbert space, take the identity operator and a nonzero vector. Every spectral piece in that partition is zero, so the projection built from them is zero and fails to fix the vector as required in (d). Include the right endpoint in the last interval. For the zero operator take the projection onto the span of the given vector directly.
-
-The block correction in (c). Write P for the selected projection and Q=I−P. The off-diagonal part of h is B=QhP+PhQ. To make P a reducing projection, subtract B from h. The two signs as printed instead together produce h+B, whose lower-left block is 2QhP. A projection from the exercise itself can have QhP nonzero. Take h=diag(1,2,5) on ℂ³, take a single spectral interval and let ξ=(e₁+e₂)/√2. The projection P is onto ℂξ, since both 1 and 2 lie in that interval, whether or not the final endpoint 5 is repaired. With η=(−e₁+e₂)/√2 one has QhPξ=η/2. Thus the printed k sends ξ to a vector with η-component one. This computation is independent of the endpoint issue. Rescaling h by any positive constant makes the perturbation estimate as small as desired. The sign choice compatible with the later subtraction convention is a₁=B and k₁=h−a₁.
-
-The second iterative step in (e). Let q₁ be the first finite-rank projection. After the sign correction, k₁=h−a₁ already reduces q₁. Apply the cutoff construction to its compression to (I−q₁)H; call the resulting projection q₂ and extend its off-diagonal correction a₂ by zero on q₁H. The global new operator is k₂=k₁−a₂=h−a₁−a₂. In particular q₁ and q₂ both reduce k₂. Read globally, the printed formula h−a₂ need not even commute with q₂. Its compression to the complement of q₁ is the intended compression, because the two diagonal blocks of a₁ relative to q₁ are zero, but that does not identify the global operator. For an explicit illustration use the same h,P,ξ,η as above, put q₁=P and choose η for the second test vector. The compression of k₁ to q₁⊥ is diagonal on η and e₃, hence q₂ can be the projection onto ℂη and a₂=0. The global operator h−a₂=h fails to commute with q₂ since its matrix coefficient between ξ and η is 1/2. The cumulative expression in (f)(iv) already uses the intended successive subtractions.
-
-These corrections preserve the approximation theorem. No scanned page or text is included with this note.
-
-Kato, *Perturbation Theory for Linear Operators*, X.§2, Lemma 2.2, formulas (2.8)–(2.11), pp. 526–527, gives an independent sign and midpoint check.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S48 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)
 
 ## OA-S37
 
@@ -687,5 +888,8 @@ The printed theorem expressly assumes surjectivity
 ~~~~text
 An earlier reading attributed a missing hypothesis to Takesaki I, Appendix A.16, p. 384. This was a reading error. The edition states the onto hypothesis and gives a right inverse. A map from a singleton into a two-point space shows why the hypothesis matters. S22 records an independent proof issue.
 ~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also found that nothing has to be changed. No human has checked it.
 
 [Source](../../SOURCES.md#src-b49dc88cc0b43c) · S37 · [Original passage or record](https://doi.org/10.1007/978-1-4612-6188-9)

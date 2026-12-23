@@ -1,6 +1,6 @@
 # Lechner, K. (2016). Dynamics of self-interacting strings and energy-momentum conservation (arXiv:1605.00159v1). arXiv.
 
-Not stated separately in the record
+Kurt Lechner
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

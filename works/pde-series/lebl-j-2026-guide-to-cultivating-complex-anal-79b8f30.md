@@ -1,6 +1,6 @@
 # Lebl, J. (2026). Guide to cultivating complex analysis: Working the complex field (Version 1.10, November 5).
 
-Not stated separately in the record
+Jiří Lebl
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

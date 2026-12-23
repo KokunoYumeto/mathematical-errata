@@ -1,6 +1,6 @@
 # van Zuijlen, W. (2020, July 22). Theory of function spaces. Weierstrass Institute.
 
-Not stated separately in the record
+Willem van Zuijlen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

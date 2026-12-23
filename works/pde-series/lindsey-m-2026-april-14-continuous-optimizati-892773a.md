@@ -1,6 +1,6 @@
 # Lindsey, M. (2026, April 14). Continuous optimization \[Lecture notes\]. https://quantumtative.github.io/optimization.pdf
 
-Not stated separately in the record
+Michael Lindsey
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

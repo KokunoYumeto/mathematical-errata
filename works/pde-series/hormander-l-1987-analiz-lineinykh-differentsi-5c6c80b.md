@@ -1,6 +1,6 @@
 # Hörmander, L. (1987). Analiz lineinykh differentsial'nykh operatorov s chastnymi proizvodnymi. Vol. 3: Psevdodifferentsial'nye operatory (M. A. Shubin, Ed.). Mir.
 
-Not stated separately in the record
+Lars Hörmander
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

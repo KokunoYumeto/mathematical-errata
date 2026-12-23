@@ -1,6 +1,6 @@
 # Norwegian University of Science and Technology, Department of Mathematical Sciences. (2009, March 30). Solutions for Problem Set Week 7 \[TMA4305 Partial Differential Equations course solutions\].
 
-Not stated separately in the record
+Norwegian University of Science and Technology, Department of Mathematical Sciences
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

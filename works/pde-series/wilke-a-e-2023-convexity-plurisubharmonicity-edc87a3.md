@@ -1,6 +1,6 @@
 # Wilke, A.-E. (2023). Convexity, plurisubharmonicity and the strong maximum modulus principle in Banach spaces. Confluentes Mathematici, 15, 83–106.
 
-Not stated separately in the record
+Anne-Edgar Wilke
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

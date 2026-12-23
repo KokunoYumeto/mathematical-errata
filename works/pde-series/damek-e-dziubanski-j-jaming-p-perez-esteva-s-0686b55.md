@@ -1,6 +1,6 @@
 # Damek, E., Dziubański, J., Jaming, P., &amp; Pérez-Esteva, S. (2009). Distributions that are convolvable with generalized Poisson kernel of solvable extensions of homogeneous Lie groups. Mathematica Scandinavica, 105, 31–65. https://doi.org/10.7146/math.scand.a-15105
 
-Not stated separately in the record
+Ewa Damek, Jacek Dziubański, Philippe Jaming, Salvador Pérez-Esteva
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

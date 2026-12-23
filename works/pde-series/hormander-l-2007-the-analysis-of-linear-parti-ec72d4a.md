@@ -1,6 +1,6 @@
 # Hörmander, L. (2007). The analysis of linear partial differential operators III: Pseudo-differential operators. Springer.
 
-Not stated separately in the record
+Lars Hörmander
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

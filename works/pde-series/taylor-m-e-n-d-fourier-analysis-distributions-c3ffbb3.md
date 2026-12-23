@@ -1,6 +1,6 @@
 # Taylor, M. E. (n.d.). Fourier analysis, distributions, and constant-coefficient linear PDE \[Author's online chapter\].
 
-Not stated separately in the record
+Michael E. Taylor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

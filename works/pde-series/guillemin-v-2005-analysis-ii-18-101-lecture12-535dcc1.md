@@ -1,6 +1,6 @@
 # Guillemin, V. (2005). Analysis II,18.101,Lecture12 (Fall2005). Massachusetts Institute of Technology OpenCourseWare.
 
-Not stated separately in the record
+Victor Guillemin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

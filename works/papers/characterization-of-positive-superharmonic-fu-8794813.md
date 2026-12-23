@@ -24,4 +24,4 @@ The gradient lower bound (89) fails near the pole (N=2, eps=0, x=(0,1), y=(0,2):
 **Attribution**  
 Found on 13 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode): one agent of the run found it, and a second, given only its location, reconstructed both examples. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Proposition A.1 with its proof and the proof of point D in the published version and in arXiv:2506.02305v1, checked the formula for the gradient against difference quotients, and computed for N = 2, 3, 4 and 6 where (89) fails. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-96617cd4c7661f) · ERR-46 · [Original passage or record](https://arxiv.org/abs/2506.02305v1)
+[Source](../../SOURCES.md#src-e9ebbbaba91d18) · ERR-46 · [Original passage or record](https://arxiv.org/abs/2506.02305v1)

@@ -1,6 +1,6 @@
 # Melrose, R. B. (2013, November 7). Lecture 18, 18.155 \[Course lecture notes\]. Massachusetts Institute of Technology.
 
-Not stated separately in the record
+Richard B. Melrose
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

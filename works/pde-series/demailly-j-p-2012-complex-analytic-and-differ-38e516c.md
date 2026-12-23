@@ -1,6 +1,6 @@
 # Demailly, J.-P. (2012). Complex analytic and differential geometry (June 21 version). Institut Fourier, Université de Grenoble I. https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/agbook.pdf
 
-Not stated separately in the record
+Jean-Pierre Demailly
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

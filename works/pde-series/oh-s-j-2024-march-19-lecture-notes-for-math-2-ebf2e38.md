@@ -1,6 +1,6 @@
 # Oh, S.-J. (2024, March 19). Lecture notes for Math 222A \[Course notes, Fall 2023\]. University of California, Berkeley.
 
-Not stated separately in the record
+Sung-Jin Oh
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

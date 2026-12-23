@@ -1,6 +1,6 @@
 # Lebl, J. (2026, May 15). Basic analysis II (Version6.3). https://www.jirka.org/ra/realanal2.pdf
 
-Not stated separately in the record
+Jiří Lebl
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

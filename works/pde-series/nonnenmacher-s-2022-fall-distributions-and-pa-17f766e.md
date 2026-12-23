@@ -1,6 +1,6 @@
 # Nonnenmacher, S. (2022, Fall). Distributions and partial differential equations. Université Paris-Saclay.
 
-Not stated separately in the record
+Stéphane Nonnenmacher
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

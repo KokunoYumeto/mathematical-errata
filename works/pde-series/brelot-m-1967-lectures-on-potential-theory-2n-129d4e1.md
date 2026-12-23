@@ -1,6 +1,6 @@
 # Brelot, M. (1967). Lectures on potential theory (2nd ed., revised and enlarged). Tata Institute of Fundamental Research. Official retypeset digital witness.
 
-Not stated separately in the record
+Marcel Brelot
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

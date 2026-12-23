@@ -1,6 +1,6 @@
 # Crainic, M., &amp; Mestre, J. N. (2020, April 13). Measures on differentiable stacks (arXiv:1603.01673v2; journal version2019).
 
-Not stated separately in the record
+Marius Crainic, João Nuno Mestre
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

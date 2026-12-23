@@ -1,6 +1,6 @@
 # Taylor, M. E. (1991/online revision). Pseudodifferential operators and nonlinear PDE \[Author-hosted revised text\]. Birkhäuser.
 
-Not stated separately in the record
+Michael E. Taylor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Lefèvre, P., &amp; Queffélec, H. (2026). A primer, and beyond, on composition operators on the unit disk. Cambridge University Press.
 
-Not stated separately in the record
+Pascal Lefèvre, Hervé Queffélec
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

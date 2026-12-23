@@ -1,6 +1,6 @@
 # Barton, A., &amp; Mayboroda, S. (n.d.). Boundary-value problems for higher-order elliptic equations in non-smooth domains. Author-hosted manuscript; date not established from the inspected pages.
 
-Not stated separately in the record
+Ariel Barton, Svitlana Mayboroda
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Kiselman, C. O. (1999, February 23). On some especially interesting distributions. Uppsala University.
 
-Not stated separately in the record
+Christer O. Kiselman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

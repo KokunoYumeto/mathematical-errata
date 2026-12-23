@@ -1,6 +1,6 @@
 # Diller, J. (2010). Assignment 1, Math 60380, Winter 2010 (solutions; due February 5). University of Notre Dame.
 
-Not stated separately in the record
+Jeffrey Diller
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

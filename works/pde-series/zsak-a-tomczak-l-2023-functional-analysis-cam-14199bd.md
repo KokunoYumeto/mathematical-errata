@@ -1,6 +1,6 @@
 # Zsák, A., &amp; Tomczak, L. (2023). Functional analysis \[Cambridge Part III lecture notes; taught by A. Zsák, notes by L. Tomczak\]. https://math.berkeley.edu/~ltomczak/notes/Lent2023/FuncAna\_Notes.pdf
 
-Not stated separately in the record
+András Zsák, Leonard Tomczak
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

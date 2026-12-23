@@ -1,6 +1,6 @@
 # Bharali, G. (2016). Complex geodesics, their boundary regularity, and a Hardy--Littlewood-type lemma. Annales Academiae Scientiarum Fennicae Mathematica, 41, 253--263. https://doi.org/10.5186/aasfm.2016.4116
 
-Not stated separately in the record
+Gautam Bharali
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

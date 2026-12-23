@@ -1,6 +1,6 @@
 # Dereziński, J., &amp; Sikorski, B. (2024). Bessel potentials and Green functions on pseudo-Euclidean spaces (arXiv:2406.08327v2). https://arxiv.org/abs/2406.08327
 
-Not stated separately in the record
+Jan Dereziński, Bartłomiej Sikorski
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

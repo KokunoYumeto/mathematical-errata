@@ -1,6 +1,6 @@
 # Hörmander, L. (2003). The analysis of linear partial differential operators I (2nd ed., 1990; reprint).
 
-Not stated separately in the record
+Lars Hörmander
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

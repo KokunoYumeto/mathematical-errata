@@ -1,6 +1,6 @@
 # Cerroni, F. (2025/2026). Distribution theory done right, or how I lost my mind dealing with locally convex topologies \[Notes of a course given by Pietro Majer\]. Università di Pisa.
 
-Not stated separately in the record
+F. Cerroni
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

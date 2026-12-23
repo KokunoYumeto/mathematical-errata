@@ -1,6 +1,6 @@
 # Kristensen, J. (2018). B4.3 Distribution theory and Fourier analysis: An introduction (Michaelmas Term; notes typed by G. Taujanskas). University of Oxford.
 
-Not stated separately in the record
+Jan Kristensen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

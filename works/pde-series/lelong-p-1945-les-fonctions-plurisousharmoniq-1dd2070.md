@@ -1,6 +1,6 @@
 # Lelong, P. (1945). Les fonctions plurisousharmoniques. Annales scientifiques de l’École Normale Supérieure, 3rd series, 62, 301–338. https://doi.org/10.24033/asens.927
 
-Not stated separately in the record
+Pierre Lelong
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Ogilvie, R. (2024). Introduction into partial differential equations: HWS 2024 \[Corrected lecture notes\]. University of Mannheim.
 
-Not stated separately in the record
+Ross Ogilvie
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

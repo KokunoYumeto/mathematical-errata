@@ -1,6 +1,6 @@
 # Estrada, R., &amp; Fulling, S. A. (1999). Distributional asymptotic expansions of spectral functions and of the associated Green kernels. Electronic Journal of Differential Equations, 1999(7), 1--37.
 
-Not stated separately in the record
+Ricardo Estrada, Stephen A. Fulling
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

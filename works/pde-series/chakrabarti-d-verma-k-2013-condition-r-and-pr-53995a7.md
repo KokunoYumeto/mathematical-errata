@@ -1,6 +1,6 @@
 # Chakrabarti, D., &amp; Verma, K. (2013). Condition R and proper holomorphic maps between equidimensional product domains (arXiv:1204.0265v3, August 16).
 
-Not stated separately in the record
+Debraj Chakrabarti, Kaushal Verma
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

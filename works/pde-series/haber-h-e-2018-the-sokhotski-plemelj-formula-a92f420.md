@@ -1,6 +1,6 @@
 # Haber, H. E. (2018). The Sokhotski-Plemelj formula \[Physics215 handout, Winter2018\]. University of California, Santa Cruz.
 
-Not stated separately in the record
+Howard E. Haber
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

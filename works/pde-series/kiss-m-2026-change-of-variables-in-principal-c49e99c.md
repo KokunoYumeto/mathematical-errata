@@ -1,6 +1,6 @@
 # Kiss, M. (2026). Change of variables in principal value integrals. Mathematics, 14(23), Article 4447. https://doi.org/10.3390/math14234447
 
-Not stated separately in the record
+Márton Kiss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

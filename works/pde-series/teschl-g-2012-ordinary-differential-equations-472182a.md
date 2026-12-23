@@ -1,6 +1,6 @@
 # Teschl, G. (2012). Ordinary differential equations and dynamical systems. American Mathematical Society. Author preliminary version.
 
-Not stated separately in the record
+Gerald Teschl
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

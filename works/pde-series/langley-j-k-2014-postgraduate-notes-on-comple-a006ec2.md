@@ -1,6 +1,6 @@
 # Langley, J. K. (2014). Postgraduate notes on complex analysis (updated January 27). University of Nottingham.
 
-Not stated separately in the record
+J. K. Langley
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

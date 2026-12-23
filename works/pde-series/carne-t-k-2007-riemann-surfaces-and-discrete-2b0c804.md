@@ -1,6 +1,6 @@
 # Carne, T. K. (2007). Riemann surfaces and discrete groups: Chapter 7, Constructing harmonic functions \[Lent 2007 lecture notes\]. University of Cambridge.
 
-Not stated separately in the record
+T. K. Carne
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

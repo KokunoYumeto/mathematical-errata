@@ -1,6 +1,6 @@
 # Hörmander, L. (2003). The analysis of linear partial differential operators I: Distribution theory and Fourier analysis (1990 second edition reprinted). Springer.
 
-Not stated separately in the record
+Lars Hörmander
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

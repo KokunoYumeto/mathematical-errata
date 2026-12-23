@@ -1,6 +1,6 @@
 # Brudnyi, A. (1999). Local inequalities for plurisubharmonic functions. Annals of Mathematics, 149, 511–533.
 
-Not stated separately in the record
+Alexander Brudnyi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

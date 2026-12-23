@@ -1,6 +1,6 @@
 # Muthukumar, T. (2023, December 17). Sobolev spaces and applications. Indian Institute of Technology Kanpur. Author-hosted lecture notes.
 
-Not stated separately in the record
+T. Muthukumar
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

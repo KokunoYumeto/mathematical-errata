@@ -1,6 +1,6 @@
 # Błocki, Z. (1998). The complex Monge–Ampère operator in pluripotential theory (May draft lecture notes). Jagiellonian University.
 
-Not stated separately in the record
+Zbigniew Błocki
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

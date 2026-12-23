@@ -1,6 +1,6 @@
 # Schwartz, L. (1966/1978). Théorie des distributions (Revised and expanded edition, December 1978 printing). Hermann.
 
-Not stated separately in the record
+Laurent Schwartz
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

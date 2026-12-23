@@ -1,6 +1,6 @@
 # Hunter, J. K. (2014). Notes on partial differential equations, Chapter2: Laplace's equation \[Revision datedJune18,2014; exact institutional chapter mirror\]. University of California, Davis.
 
-Not stated separately in the record
+John K. Hunter
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

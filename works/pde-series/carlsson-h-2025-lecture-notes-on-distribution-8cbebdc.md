@@ -1,6 +1,6 @@
 # Carlsson, H. (2025). Lecture notes on Distributions. Chalmers University of Technology.
 
-Not stated separately in the record
+Hasse Carlsson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

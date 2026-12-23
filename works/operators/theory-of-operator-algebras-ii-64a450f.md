@@ -2,38 +2,17 @@
 
 Masamichi Takesaki
 
+The corrections to the three volumes, in the order of the pages, and extensions of their results are in one document: [PDF](../../documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf) and [LaTeX](../../documents/takesaki-theory-of-operator-algebras/takesaki_notes.tex).
+
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-17 reported
+16 documented · 1 editorial
 
-## OA-S61
+## OA-S06
 
-**Reported** · Source reading
+**Documented** · a statement that has to be changed
 
-Affiliation and the commutant in the last line of a proof · printed p. 7
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-Affiliation and the commutant in the last line of a proof
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki II, VI.§1, Lemma 1.11, printed p. 7. The lemma correctly tests affiliation with M by commutation on the domain with a σ-weakly dense star subalgebra of M′. Its proof extends this commutation to M′ and then identifies the algebra of affiliation as M′ in its final line. The conclusion there must be affiliation with M. For M=B(ℂ²), a nonscalar diagonal matrix commutes with its scalar commutant but does not commute with all of M. It is affiliated with M and fails the commutation test for affiliation with M′.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S61 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S05
-
-**Reported** · Source reading
-
-Appendix A.6(ii), pp. 469–470
+Appendix, A.11, II, p. 477, A.11 (Increasing Limit of Positive Self-Adjoint Operators), hypothesis, and first lines of the proof; the text is the same in III, p. 509
 
 *Version*  
 2003
@@ -41,334 +20,39 @@ Appendix A.6(ii), pp. 469–470
 **Reading or claim**
 
 ~~~~text
-Strong limits of resolvents need not be resolvents
+"Let \(\{H_n\}\) be an increasing sequence of positive self-adjoint operators on \(\mathfrak H\). If \(\bigcap_{n=1}^{\infty}\mathfrak D(H_n^{1/2})=\mathfrak D\) is dense in \(\mathfrak H\), then there exists a positive self-adjoint operator \(H\) such that \(\mathfrak D(H^{1/2})=\mathfrak D\) and \(\|H^{1/2}\xi\|^2=\lim_{n\to\infty}\|H_n^{1/2}\xi\|^2\), \(\xi\in\mathfrak D\)."
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+"… If \(\mathfrak D=\bigl\{\xi\in\bigcap_{n=1}^{\infty}\mathfrak D(H_n^{1/2}):\sup_n\|H_n^{1/2}\xi\|<+\infty\bigr\}\) is dense in \(\mathfrak H\), then there exists … ". In the next sentence: "in the strong resolvent sense".
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki (2003, Volume II), Appendix A.6(ii), p. 469. The printed implication assumes only strong convergence of the resolvents at one point in each open half-plane.
+For \(H_n=n1\) every \(\mathfrak D(H_n^{1/2})\) is \(\mathfrak H\), and \(\lim_n\|H_n^{1/2}\xi\|^2=+\infty\) for every \(\xi\ne0\). Also, if \(H_n\) is the increasing sequence \(HE([0,n])+nE(\left]n,\infty\right[)\) of bounded operators for an unbounded \(H\ge0\) with spectral projections \(E(\cdot)\), the intersection of the domains is \(\mathfrak H\), while the limit is \(H\) with \(\mathfrak D(H^{1/2})\ne\mathfrak H\).
 
-Counterexample. Let \(H_n=nI\) on a nonzero Hilbert space. For every fixed nonreal \(z\),
-\[
-(H_n-zI)^{-1}=(n-z)^{-1}I\longrightarrow0
-\]
-in operator norm. Thus both assumed resolvent limits exist. If the asserted self-adjoint limit \(H\) existed, its resolvent \((H-zI)^{-1}\) would be zero. A resolvent is an inverse and is injective, so this is impossible on a nonzero space. The statement therefore needs a condition preventing the limit resolvent from acquiring a kernel; existence of the two limits alone does not suffice. The printed proof passes from part (i) to part (iii), without proving (ii).
-
-A separate sign in the same section. See formula (2), p. 470. For \(\operatorname{Im}\lambda>0\), the correct formula is
-\[
-(H-\lambda I)^{-1}=i\int_{-\infty}^{0}e^{-i\lambda t}e^{itH}\,dt.
-\]
-The printed coefficient \(1/i\) has the opposite sign. Indeed, for real \(u\), direct integration gives
-\[
-\int_{-\infty}^{0}e^{i(u-\lambda)t}\,dt
-=\frac{1}{i(u-\lambda)}.
-\]
-Multiplication by \(i\) gives \((u-\lambda)^{-1}\), and the spectral calculus gives the operator formula. The integral converges in operator norm because \(e^{(\operatorname{Im}\lambda)t}\) is integrable on the negative half-line. Already \(H=0\), \(\lambda=i\) distinguishes the two signs: the resolvent is \(iI\), while the printed expression is \(-iI\).
+With \(\mathfrak D\) as suggested, \(q(\xi)=\lim_kq_k(\xi)\) is finite on \(\mathfrak D\) and the proof is the printed one. If \(\{\xi_n\}\subset\mathfrak D\) is a Cauchy sequence in the \(q\)-norm with \(\xi=\lim\xi_n\) in \(\mathfrak H\), then \(\xi\in\mathfrak D(H_k^{1/2})\) for each \(k\), and \(q_k(\xi-\xi_m)=\lim_nq_k(\xi_n-\xi_m)\le\varepsilon\) for \(m\ge n_0\) and all \(k\). Hence \(\sup_kq_k(\xi)<+\infty\), so \(\xi\in\mathfrak D\), and \(q(\xi-\xi_m)\le\varepsilon\). In the second part \(H_n\le K^{-1}-1\le H\) gives \(\mathfrak D(H^{1/2})\subset\mathfrak D((K^{-1}-1)^{1/2})\subset\mathfrak D\), hence \(K^{-1}-1=H\).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S05 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S49
-
-**Reported** · Source reading
-
-Closed ideals and compact Fourier support in the Arveson-spectrum argument · pp. 313–314
-
-*Version*  
-2003
-
-**Reading or claim**
+**Scope**
 
 ~~~~text
-Closed ideals and compact Fourier support in the Arveson-spectrum argument
+With this domain all conclusions of A.11 stand. The application in Corollary IX.3.13 (II, p. 197) is not affected: there \(H_n\le\mathrm d\varphi/\mathrm d\psi^\prime\), so that the domain with bounded values contains the dense space \(\mathfrak D((\mathrm d\varphi/\mathrm d\psi^\prime)^{1/2})\).
 ~~~~
 
-**Evidence**
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
 
-~~~~text
-Takesaki II, XI.§1, Lemma 1.3(iii)–(v), pp. 313–314. The Fourier algebra is defined on p. 312; the compact-support notation is introduced in VII.§3, p. 65.
-
-In (iii) the proof claims that all Fourier-algebra functions vanishing on a neighborhood of a compact set K form the smallest algebraic ideal with hull K. On the real line take K={0}. The compactly supported Fourier-algebra functions vanishing near zero form an ideal with precisely this hull: for each nonzero frequency take a smooth bump supported away from zero and nonzero at that frequency. Such a bump belongs to the Fourier algebra because its inverse Fourier transform is Schwartz. This ideal excludes the Schwartz function obtained by multiplying a Gaussian by a smooth function equal to zero on [−1,1] and one outside [−2,2]. That function vanishes near K and has noncompact support. The asserted algebraic minimum therefore fails even for nonempty compact K. What the proof needs is containment in the closed ideal I(x). To see it, first handle a compactly supported h vanishing on a neighborhood of K. At each point of its support there is an ideal element whose value is nonzero. Local division and finite patching put h in the ideal. For a general h vanishing near K, convolve its inverse transform with compact-spectrum approximate units in the L¹ norm, or multiply h in the Fourier algebra by those cutoff transforms. Each such product has compact support, still vanishes near K, and tends to h in norm. Closedness gives the required inclusion. Folland (1995), §4.6, Lemmas 4.60–4.62 and Corollary 4.68, pp. 112–115, supplies the relevant steps.
-
-In (iv) the proof calls J, the compactly supported Fourier-algebra functions supported inside V, a closed ideal. For V=ℝ it is dense: approximate the two square-root factors of an L¹ function in L² by inverse transforms of compactly supported functions, and multiply the approximants. The Gaussian shows that the ideal is proper. The proof only needs its hull and density of the indicated sum of ideals. One may use the norm closure throughout, since evaluation and the tested coefficient are continuous. The existence of local plateaux proves the stated hull for J itself and for its closure.
-
-In (v) nonzero membership in the weak-star closed subspace generated inside U only forces the spectrum into the closure of U. For example, let the real line act by diagonal characters on the dual Banach space ℓ∞ indexed by n≥2, with frequencies 1/n. Choose the sign of the action so the integrated multiplier at the nth coordinate is f(1/n). In U=(0,1) finitely many of these coordinates can be retained by smooth Fourier cutoffs supported in U. Thus the all-ones vector, the weak-star limit of its finite truncations, belongs to the indicated subspace. Its annihilator consists precisely of the functions vanishing at every 1/n. The spectrum includes zero by continuity and is their closure, since bumps separate every point outside the closure. The positive formulation of (v) is valid: inside a given neighborhood choose a smaller open neighborhood whose closure lies in it, then apply (iv) with that closure. A nonzero vector has nonempty spectrum, by the empty-hull theorem and nondegeneracy in (i). These repairs preserve the spectral characterizations.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S49 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S144
-
-**Reported** · Source reading
-
-Horizontal Fourier decay in the modular contour shift · printed p. 373
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-Horizontal Fourier decay in the modular contour shift
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki2003II; ConnesTakesaki1977Flow, 2003 XII §1 Lemma 1.8(ii), printed p. 373 middle paragraph, and 1977 II §5 Lemma 5.2, p. 515; official 1978 corrections pp. 653–654. The contour-shift integrand is said to decay exponentially along horizontal lines for arbitrary compactly supported smooth g. Set x=a=1 and take p=0 so the modular factor is constant one. At height zero the Fourier transform of any nonzero compact smooth bump cannot obey O(exp(−c|s|)): inverse Fourier integration would give a holomorphic extension of g to a nonempty strip, incompatible with vanishing on an open real interval. Repeated integration by parts gives uniform decay of all polynomial orders on a fixed horizontal strip, which suffices to remove the vertical sides. The official erratum fixes the strip sign, not the decay adjective.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S144 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S124
-
-**Reported** · Source reading
-
-Parameter sign in the proof of Takesaki II, Lemma 1.20 · printed p. 14
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-Parameter sign in the proof of Takesaki II, Lemma 1.20
-~~~~
-
-**Evidence**
-
-~~~~text
-For a fixed real s, the proof of Lemma 1.20 on printed p. 14 of Takesaki II, VI.§1, uses a positive sign in the parameter exponential while (36) and the two boundary integrals on p. 15 use a negative sign. Use exp(−isα) in the meromorphic integrand on p. 14. At α=t+ir its modulus is exp(sr), uniformly bounded as r ranges over the closed half-height strip. The residue at zero is unchanged. Shifting the top and bottom edges then gives the coefficients exp(±s/2) in (36). For the scalar group u(t)=exp(iat), the net oscillation must depend on a−s, as one can test with a=s≠0. The printed lemma statement, (37), and the identity in Lemma 1.21 are correct. In particular p. 15 already uses the two-sided spectral cutoff E(r)−E(1/r), which leaves a bounded logarithm on its range. Both original printed pages were compared.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S124 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S118
-
-**Reported** · Source reading
-
-The Fourier shear and the repeated character on printed page 77 · p. 77
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-The Fourier shear and the repeated character on printed page 77
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki II, VII.§3, proof of Theorem 3.16, p. 77, equations (35)–(37). Equation (12), p. 68, sends an input at (g,h) to its value at (g,gh). With the forward Fourier transform in (30) p. 74, set k=gh in the second integral. Its character q(h) splits as q(k)q(g)⁻¹, so the transformed shear sends Φ(p,q) to Φ(p−q,q). Equation (37) prints a plus. On the three-element cyclic group take p=0, q=1 and a function supported at (−1,1) to distinguish the signs. The conjugated multiplier T*(m(r)⊗1)T still acts by r(p+q). In the same proof of (ii), the two identical character labels p inside the integral should instead be q and p, giving the printed value at p+q. Distinct characters on the three-element group distinguish the two integrands.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S118 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S38
-
-**Reported** · Source reading
-
-The band-vector argument in the strip-domain proof needs conjugation · printed p. 22
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-The band-vector argument in the strip-domain proof needs conjugation
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (2003), Volume II, VI.2, Lemma 2.3, statement beginning on printed p. 22 and proof on p. 23.
-
-The band-vector map is defined by \(\eta(\zeta)=H^{i\zeta}\eta\). The forward scalar-test chain correctly reaches \((\xi\mid H^{-i\overline\omega}\eta)\), but its final conjugated pairing evaluates the map at \(-i\omega\). The correct argument is \(-\overline\omega\). Indeed,
-\[
-\overline{(\eta(-\overline\omega)\mid\xi)}
-=(\xi\mid H^{-i\overline\omega}\eta).
-\]
-With the inner product linear in the first variable, the conjugation of this antiholomorphic argument gives the holomorphic scalar test needed by the proof.
-
-The one-dimensional test \(H=eI\), \(\xi=\eta=1\), \(\alpha=1\), \(\omega=-i/2\) distinguishes the two expressions: the left side of the printed chain is \(e^{1/2}\), whereas its printed final term is \(e^{i/2}\). The corrected argument gives \(e^{1/2}\). Thus this is a printed substitution typo, not an OCR ambiguity. The lemma's statement remains valid.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S38 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S142
-
-**Reported** · Source reading
-
-The finite forward telescope in Takesaki’s off-axis approximation · p. 375
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-The finite forward telescope in Takesaki’s off-axis approximation
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki2003II, XII §1 Lemma 1.9 proof p. 375 following (13), original printed image. The single forward telescope is claimed to equal the off-axis input exactly for large n. Even convergence fails on positive support for T=eᵖ shift(q−p). The supposed remainder Tⁿ⁺¹f is nonzero for every nonzero f and every finite n because T is injective. Split f at p=0, use positive powers on p<0 and negative powers on p>0, then polynomial growth of derivatives and support weights is dominated by exponential decay in every Schwartz seminorm.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S142 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S73
-
-**Reported** · Source reading
-
-The inverse coordinate in the resolvent-circle cutoff · p. 469
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-The inverse coordinate in the resolvent-circle cutoff
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki II, Appendix A.6, proof of (i), p. 469, and III, Appendix A.6, proof of (i), p. 501. With μ=(λ₀−x)⁻¹, solving for real x gives x=λ₀−1/μ. Both printed pages use λ₀+1/μ in the function on the circle. For λ₀=i and x=0, their expression is 2i, where a function given only on ℝ need not have a value. The correct cutoff on this choice of circle is g(μ)=(fφ)(λ₀−1/μ) for μ≠0, with g(0)=0. Compact support of φ gives continuity at zero. This recovers the bounded continuous spectral calculus limit. The separate failed existence assertion A.6(ii) was recorded in S05.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S73 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S25
-
-**Reported** · Source reading
-
-The negative-parameter Laplace resolvent needs a minus sign · pp. 325–326
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-The negative-parameter Laplace resolvent needs a minus sign
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (2003), Volume II, XI.§1, Lemma 1.19, pp. 325–326. For a negative real parameter \(\lambda\), the final displayed integral is printed with a positive sign, although it is then identified with \((\lambda-\delta)^{-1}\).
-
-For the trivial group \(\alpha_t=I\), the generator is \(\delta=0\). At \(\lambda=-1\), the printed integral is \(\int_0^\infty e^{-t}I\,dt=I\), whereas \((\lambda-\delta)^{-1}=-I\). The correct formula is
-\[
-(\lambda-\delta)^{-1}=-\int_0^\infty e^{\lambda t}\alpha_{-t}\,dt,
-\qquad \lambda<0.
-\]
-Indeed the reversed group has generator \(-\delta\). Applying the positive-parameter formula to that group at \(-\lambda>0\) gives the inverse of \(-\lambda+\delta\); multiplication by −1 gives the displayed correction. The same argument applies to the two complex half-planes for a uniformly bounded group. The lemma's spectral conclusion remains valid. The group-resolvent proof derives both signs with the full generator domains and does not use the incorrectly signed integral.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S25 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S15
-
-**Reported** · Source reading
-
-The polar-cutoff bound needs a square root of the error · pp. 160–161
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-The polar-cutoff bound needs a square root of the error
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (2003), Vol.II, IX.§1, Corollary 1.23, pp. 160–161.
-
-The hypothesis is
-\[
-\|[x,\xi_\varphi]\|
-\leq\varepsilon\,\varphi(x^*x+xx^*)^{1/2}.
-\]
-The corollary's statement prints \(2\varepsilon\) as the corresponding coefficient for a nonzero polar cutoff. Its proof concludes \(2\sqrt{\varepsilon}\) on p. 161. The first intermediate equality on p. 160 also drops a factor4, which is restored in the next line.
-
-The stronger printed coefficient \(2\varepsilon\) is false, even in a finite matrix algebra with a faithful functional. The idea is to use a diagonal matrix that changes slowly along a path. Its commutator is small compared with its weighted square norm, whereas every nonzero polar cutoff has a discrete jump.
-
-Take \(M=M_{60}(\mathbb C)\) in its Hilbert–Schmidt standard form. Let \(S\) be the path shift, put \(d=2I+S+S^*\), and define \(\varphi(a)=\operatorname{Tr}(d^2a)\). The eigenvalues \(2+2\cos(k\pi/61)\), \(1\leq k\leq60\), are positive. Thus \(d=\xi_\varphi\) is a positive invertible standard-form vector and \(\varphi\) is faithful. Put
-\[
-x=\operatorname{diag}(i-30.5)_{i=1}^{60},
-\qquad \varepsilon=\sqrt{2/3601}.
-\]
-Only the two adjacent diagonals of \([x,d]\) are nonzero, each with entries of modulus one. Hence
-\[
-\|[x,d]\|_2^2=2\cdot59=118.
-\]
-The diagonal entries of \(d^2\) are5 at the endpoints and6 elsewhere. Since \(\sum_{i=1}^{60}(i-30.5)^2=17995\),
-\[
-\varphi(2x^2)
-=2\left(6\cdot17995-2\cdot29.5^2\right)
-=212459=59\cdot3601.
-\]
-Consequently the hypothesis holds with equality.
-
-Every nonzero polar cutoff \(v=\operatorname{sgn}(x)\,1_{(t,\infty)}(|x|)\), \(t>0\), is a nonconstant diagonal matrix with entries in \(\{-1,0,1\}\). At least one adjacent pair therefore differs by at least one, so \(\|[v,d]\|_2^2\geq2\). Moreover \(v^2\leq I\) and \(\operatorname{Tr}(d^2)=358\), giving
-\[
-\frac{\|[v,d]\|_2^2}{\varphi(v^*v+vv^*)}
-\geq\frac{2}{716}=\frac1{358}
->\frac8{3601}=(2\varepsilon)^2.
-\]
-The denominator is positive because \(d\) is invertible and \(v\ne0\). Thus no nonzero cutoff satisfies the printed coefficient. Rescaling \(\varphi\) to a state multiplies both relevant squared quantities by the same factor and leaves the example unchanged. The cutoff proof uses the valid \(2\sqrt{\varepsilon}\) bound, with its averaging step and zero-weight case treated explicitly.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S15 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S23
-
-**Reported** · Source reading
-
-The scalar estimate in Lemma IX.1.24 omits its spectral parameter · p. 161
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-The scalar estimate in Lemma IX.1.24 omits its spectral parameter
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (2003), Volume II, IX.§1, Lemma 1.24 and its complete printed proof, p. 161. After replacing the positive spectral variable by its logarithm, the displayed numerator is printed as \(e^{it}-1\). It must be \(e^{i\lambda t}-1\). For example, with \(t=\pi\), the printed numerator is −2 while the denominator tends to zero as \(\lambda\to0\), so the printed quotient is not bounded on the stated plane.
-
-The lemma itself is valid. The required elementary estimate is
-\[
-|e^{i\lambda t}-1|\leq4(1+|t|)|e^{\lambda/2}-1|,
-\qquad \lambda,t\in\mathbb R.
-\]
-For \(\lambda\geq0\), use \(|e^{i\lambda t}-1|\leq|\lambda t|\) and \(e^{\lambda/2}-1\geq\lambda/2\). For \(\lambda<0\), put \(u=-\lambda/2\). If \(0<u\leq\log2\), then \(1-e^{-u}\geq u/2\), so the ratio of the two absolute values is at most \(4|t|\). If \(u\geq\log2\), the denominator is at least 1/2 and the numerator at most 2, giving the bound 4. At \(\lambda=0\), the quotient has the continuous value \(2it/(1+|t|)\). Spectral integration therefore proves the stated operator estimate, and the independent proof supplies the constant 4 explicitly.
-
-This qualification concerns a missing parameter in the printed proof, separately from the incorrect constant in the preceding Corollary 1.23 recorded as S15.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S23 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S06 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S03
 
-**Reported** · Source reading
+**Documented** · a step in a proof
 
-Two errors in the printed proof of Stone's theorem · pp. 465–466
+Appendix, A.3 (Stone's Theorem), II, p. 466, proof of A.3, from "Now, suppose that \\(\\eta\\in\\mathfrak D(H^\*)\\)" to the end, and the two lines before it; the text is the same in III, p. 498
 
 *Version*  
 2003
@@ -376,69 +60,191 @@ Two errors in the printed proof of Stone's theorem · pp. 465–466
 **Reading or claim**
 
 ~~~~text
-Two errors in the printed proof of Stone's theorem
+"\(T_\varepsilon^*=-T_{-\varepsilon}\)" and \(H^*\eta=\lim T_\varepsilon H^*\eta=-\lim T_{-\varepsilon}^*H^*\eta=\lim(HT_\varepsilon)^*\eta\); then \(\frac{\mathrm d}{\mathrm dt}V(t)\xi=\mathrm iH\xi=\frac{\mathrm d}{\mathrm dt}U(t)\xi\), "Hence \(V(t)\xi-U(t)\xi\) must be constant for \(\xi\in\mathfrak M\)".
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\(T_\varepsilon^*=T_{-\varepsilon}\) and
+\[H^*\eta=\lim_{\varepsilon\to0}T_\varepsilon^*H^*\eta=\lim_{\varepsilon\to0}(HT_\varepsilon)^*\eta=\lim_{\varepsilon\to0}H_\varepsilon^*\eta=\lim_{\varepsilon\to0}H_{-\varepsilon}\eta.\]
+At the end: \(\frac{\mathrm d}{\mathrm dt}V(t)\xi=\mathrm iHV(t)\xi\) and \(\frac{\mathrm d}{\mathrm dt}U(t)\xi=\mathrm iHU(t)\xi\) for \(\xi\in\mathfrak M\). "Hence \(\zeta(t)=V(t)\xi-U(t)\xi\) satisfies \(\frac{\mathrm d}{\mathrm dt}\|\zeta(t)\|^2=2\operatorname{Re}(\mathrm iH\zeta(t)\mid\zeta(t))=0\), so that \(\|\zeta(t)\|\) is constant, namely zero by setting \(t=0\)." In the lines before: \(H_\varepsilon\xi_n=T_\varepsilon H\xi_n\), so that \(H_\varepsilon\xi=\lim_nT_\varepsilon H\xi_n=T_\varepsilon\eta\); and "Paley–Wiener Theorem".
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki (2003), Volume II, Appendix A.3, pp. 465–466. 
-The theorem itself is true.
+Since \(U(t)^*=U(-t)\), the substitution \(t\mapsto-t\) gives
+\[T_\varepsilon^*=\frac1\varepsilon\int_0^\varepsilon U(-t)\,\mathrm dt=\frac1{-\varepsilon}\int_0^{-\varepsilon}U(t)\,\mathrm dt=T_{-\varepsilon},\]
+and both sides converge strongly to \(1\) as \(\varepsilon\to0\). With \(HT_\varepsilon=H_\varepsilon\) from (9) one gets \(T_\varepsilon^*H^*\eta=(HT_\varepsilon)^*\eta=H_\varepsilon^*\eta=H_{-\varepsilon}\eta\), as wanted. (That \(H\) is symmetric follows from \(H_s^*=H_{-s}\).)
 
-With the source's definitions
-
-\[
-H_s=\frac{U(s)-I}{is},\qquad
-T_\varepsilon=\frac1\varepsilon\int_0^\varepsilon U(t)\,dt,
-\]
-
-one has \(H_s^*=H_{-s}\), but
-
-\[
-T_\varepsilon^*
-=\frac1\varepsilon\int_0^\varepsilon U(-t)\,dt
-=T_{-\varepsilon}.
-\]
-
-The extra minus sign printed in the latter identity on p. 466 is incorrect. In particular, both sides of the correct identity converge strongly to the identity, whereas the printed right side would converge to minus the identity on a nonzero space.
-
-Here is the repaired self-adjointness step. Define \(H\xi=\lim_{s\to0}H_s\xi\) wherever the limit exists. The preceding averaging argument gives a dense domain, closedness, \(T_\varepsilon H\subseteq H T_\varepsilon\), and \(H T_\varepsilon=H_\varepsilon\). The identities \(H_s^*=H_{-s}\) imply symmetry of \(H\) by taking pairings on its domain. For \(\eta\in D(H^*)\),
-
-\[
-T_\varepsilon^*H^*\eta
-=(H T_\varepsilon)^*\eta
-=H_\varepsilon^*\eta
-=H_{-\varepsilon}\eta.
-\]
-
-Because \(T_\varepsilon^*\to I\) strongly, the right side tends to \(H^*\eta\). Replacing \(-\varepsilon\) by the variable tending to zero shows \(\eta\in D(H)\) and \(H\eta=H^*\eta\). Together with symmetry this proves \(H=H^*\).
-
-The final derivative display on p. 466 also omits its evolving vectors. If \(V(t)=e^{itH}\), the correct formulas, for \(\xi\in D(H)\), are
-
-\[
-\frac{d}{dt}V(t)\xi=iH V(t)\xi,
-\qquad
-\frac{d}{dt}U(t)\xi=iH U(t)\xi.
-\]
-
-Their derivatives agree at zero; they cannot simply be replaced by the constant vector \(iH\xi\) at every time. To conclude equality, use invariance of \(D(H)\) and commutation of \(H\) with both groups. The strongly differentiable map
-
-\[
-t\longmapsto U(-t)V(t)\xi
-\]
-
-has derivative zero, by the product rule and these commutations. Its value at zero is \(\xi\). Hence \(U(t)\xi=V(t)\xi\) on the dense domain, and boundedness extends equality to the whole Hilbert space. This supplies the missing comparison without altering Stone's theorem. Bounded spectral bands still consist of entire vectors, as the ordinary uniformly convergent exponential series proves.
-
-The spectral-power row uses the true spectral formula and independently proves its band estimates. It does not import either incorrect printed equality.
+The derivative of \(V(t)\xi\) at the point \(t\) is \(\mathrm iHV(t)\xi\), and it equals \(\mathrm iH\xi\) in general only at \(t=0\): for \(H=1\) it is \(\mathrm ie^{\mathrm it}\xi\). For \(\xi\in\mathfrak M\) both \(V(t)\xi\) and \(U(t)\xi\) belong to \(\mathfrak D(H)\), the second because \(\{U(t)\}\) leaves \(\mathfrak D(H)\) invariant, and \((H\zeta(t)\mid\zeta(t))\) is real; this gives the constancy of \(\|\zeta(t)\|\).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S03 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
+**Scope**
+
+~~~~text
+The theorem and all its applications stand; the operators \(T_\varepsilon\) and \(H_\varepsilon\) are used again in A.4 with their right properties.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S03 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S05
+
+**Documented** · a statement that has to be changed
+
+Appendix, A.6 Theorem (ii), II, p. 469, A.6 (Resolvent Convergence), Theorem (ii); the text is the same in III, p. 501; the proof treats (i), (iii) and (iv)
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+"If there exist two points \(\lambda_0\) and \(\mu_0\) with \(\operatorname{Im}\lambda_0>0\) and \(\operatorname{Im}\mu_0<0\) such that \(\{(H_n-\lambda_0)^{-1}\}\) and \(\{(H_n-\mu_0)^{-1}\}\) both converge strongly, then \(\{H_n\}\) converges to a self-adjoint operator \(H\) in the strong resolvent sense."
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+"If there exist two points \(\lambda_0\) and \(\mu_0\) with \(\operatorname{Im}\lambda_0>0\) and \(\operatorname{Im}\mu_0<0\) such that \(\{(H_n-\lambda_0)^{-1}\}\) and \(\{(H_n-\mu_0)^{-1}\}\) both converge strongly, and if the limit of one of these sequences is non-singular, then \(\{H_n\}\) converges to a self-adjoint operator \(H\) in the strong resolvent sense."
+~~~~
+
+**Evidence**
+
+~~~~text
+Let \(H_n=n1\) on \(\mathfrak H\ne\{0\}\). Then \((H_n-\lambda)^{-1}=(n-\lambda)^{-1}1\) converges to \(0\) in norm for every non-real \(\lambda\), and \(0\) is not a resolvent. So the limit has to be assumed injective (non-singular).
+
+With this hypothesis the statement holds. For \(|\lambda-\lambda_0|<\operatorname{Im}\lambda_0\) the series \((H_n-\lambda)^{-1}=\sum_{k\ge0}(\lambda-\lambda_0)^k(H_n-\lambda_0)^{-k-1}\) converges in norm uniformly in \(n\); hence \(\{(H_n-\lambda)^{-1}\}\) converges strongly there, and by repetition in the whole upper half plane, and likewise in the lower one starting from \(\mu_0\). The limits \(R(\lambda)\) satisfy \(R(\lambda)-R(\mu)=(\lambda-\mu)R(\lambda)R(\mu)\) and \(R(\lambda)^*=R(\overline\lambda)\). By the first relation all \(R(\lambda)\) have the same kernel and the same range. If one of them is injective, all are, and their range is dense because its orthogonal complement is the kernel of \(R(\overline\lambda)\). By the resolvent equation \(H=R(\lambda)^{-1}+\lambda\) does not depend on \(\lambda\), and \(H^*=(R(\lambda)^*)^{-1}+\overline\lambda=R(\overline\lambda)^{-1}+\overline\lambda=H\). Thus \(H\) is self-adjoint and \((H-\lambda)^{-1}=R(\lambda)\).
+~~~~
+
+**Scope**  
+Parts (i), (iii) and (iv) stand. The references to A.6 in the text (II, pp. 19, 156, 184 and A.11) use (i), (iii) or the case in which the limit is known to be a resolvent, so nothing later is affected.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S05 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S73
+
+**Documented** · a formula
+
+Appendix, A.6, proof of (i), II, p. 469, proof of A.6 (i), "Set \\(g(\\mu)=\\ldots\\)"; the text is the same in III, p. 501
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+With the circle \(C=\{(\lambda_0-x)^{-1}:x\in\mathbf R\}\cup\{0\}\): "Set \(g(\mu)=f(\frac1\mu+\lambda_0)\varphi(\frac1\mu+\lambda_0)\), \(\mu\in C\)", and \(g((\lambda_0-H_n)^{-1})=f(H_n)\varphi(H_n)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+"Set \(g(\mu)=f(\lambda_0-\frac1\mu)\varphi(\lambda_0-\frac1\mu)\) for \(\mu\in C\), \(\mu\ne0\), and \(g(0)=0\)."
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(\mu=(\lambda_0-x)^{-1}\) one has \(x=\lambda_0-\frac1\mu\). The expression \(\frac1\mu+\lambda_0=2\lambda_0-x\) is not real, and \(f\) and \(\varphi\) are functions on \(\mathbf R\). It belongs to the other convention \(\mu=(x-\lambda_0)^{-1}\), which is used on p. 468, where \(g(\mu)=f(\lambda+\mu^{-1})\) goes with \((H_n-\lambda)^{-1}\). Since \(\varphi\) has compact support, \(g\) vanishes near \(\mu=0\) and is continuous on \(C\).
+~~~~
+
+**Scope**  
+The proof of A.6 (i) and its use for all bounded continuous functions stand with this sign.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S73 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S15
+
+**Documented** · a statement that has to be changed
+
+Chapter IX, § 1, Corollary 1.23, p. 160, second display of the corollary and second line of the first display of its proof; use on p. 432
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+If \(\|[x,\xi_\varphi]\|\le\varepsilon\varphi(x^*x+xx^*)^{1/2}\), then there is \(a>0\) with \(\|[u_{\sqrt a}(x),\xi_\varphi]\|\le2\varepsilon\,\varphi\bigl(u_{\sqrt a}(x)^*u_{\sqrt a}(x)+u_{\sqrt a}(x)u_{\sqrt a}(x)^*\bigr)^{1/2}\), \(u_a(x)\ne0\). The proof ends on p. 161 with \(2\sqrt\varepsilon\) in place of \(2\varepsilon\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+In the corollary: \[\bigl\|[u_{\sqrt a}(x),\xi_\varphi]\bigr\|\le2\sqrt\varepsilon\,\varphi\bigl(u_{\sqrt a}(x)^*u_{\sqrt a}(x)+u_{\sqrt a}(x)u_{\sqrt a}(x)^*\bigr)^{\frac12},\qquad u_{\sqrt a}(x)\ne0.\] In the second line of the first display of the proof the factor 4 is to be restored: \(=4\|[x,\xi_\varphi]\|\bigl(\int_0^\infty\cdots\,\mathrm da\bigr)^{1/2}\). On p. 432, in the proof of Lemma XII.5.18, \(4\delta\), \(8\delta\), \(12\delta\) become \(4\sqrt\delta\), \(8\sqrt\delta\), \(12\sqrt\delta\), with \(\delta<\varepsilon^2/16\) and \(\delta<1/64\) in place of \(\delta<\varepsilon/4\) and \(\delta<1/8\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The proof gives \(\|[u_{\sqrt a}(x),\xi_\varphi]\|^2\le4\varepsilon\,\varphi(\cdots)\) for some \(a\), hence \(2\sqrt\varepsilon\), and the order \(\sqrt\varepsilon\) is the right one. Let \(\mathscr M=M_{24}(\mathbf C)\) in its standard form on the Hilbert–Schmidt matrices, \(d=2+s+s^*\) with the shift \(s=\sum_{i=1}^{23}e_{i,i+1}\); \(d\) is positive and invertible, so \(\xi_\varphi=d\) for the faithful functional \(\varphi(y)=\mathrm{Tr}(d^2y)\). The diagonal of \(d^2\) is \(5,6,\dots,6,5\). Let \(x=\mathrm{diag}(i-\tfrac{25}2)_{1\le i\le24}\). Then \([x,d]\) has 46 entries of modulus 1 and no others, and \(\varphi(2x^2)=2\bigl(6\cdot1150-2(\tfrac{23}2)^2\bigr)=13271=23\cdot577\), so the hypothesis holds with \(\varepsilon^2=46/13271=2/577\). Every \(v=u_{\sqrt a}(x)\ne0\) is diagonal with entries in \(\{-1,0,1\}\), the first being \(-1\) and the last \(+1\). Hence either two neighbouring pairs of entries differ by 1 or one pair differs by 2, and \(\|[v,d]\|^2\ge4\), while \(\varphi(v^*v+vv^*)\le2\,\mathrm{Tr}(d^2)=284\). So \(\|[v,d]\|^2/\varphi(v^*v+vv^*)\ge1/71>8/577=(2\varepsilon)^2\) for every \(a\). With \(n\) in place of 24 one finds \(\varepsilon^2=2/(n^2+1)\) and the lower bound \(1/(3n-1)\), which is of the order of \(\varepsilon\).
+~~~~
+
+**Scope**
+
+~~~~text
+The proof as printed proves the statement with \(2\sqrt\varepsilon\). The corollary is used in Lemma XII.5.18, p. 432, where \(\delta\) can be taken as small as one likes, so that lemma and Theorem XII.5.12 are not affected. It is also used in Volume III, p. 363; see the entry on Lemma XVIII.4.3 there.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S15 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S23
+
+**Documented** · a formula
+
+Chapter IX, § 1, Lemma 1.24, proof, p. 161, displayed function in the proof of Lemma 1.24
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+\(f(\lambda,t)=\dfrac{\mathrm e^{\mathrm it}-1}{(1+|t|)(\mathrm e^{\frac12\lambda}-1)}\), \((\lambda,t)\in\mathbf R^2\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\[f(\lambda,t)=\frac{\mathrm e^{\mathrm i\lambda t}-1}{(1+|t|)\bigl(\mathrm e^{\frac12\lambda}-1\bigr)},\qquad(\lambda,t)\in\mathbf R^2,\] and one may add: \(|f|\le4\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The substitution \(\lambda\mapsto\mathrm e^\lambda\) turns \(\lambda^{\mathrm it}-1\) into \(\mathrm e^{\mathrm i\lambda t}-1\); the printed function at \(t=\pi\) has numerator \(-2\) and is unbounded as \(\lambda\to0\). The bound: for \(\lambda>0\), \(|\mathrm e^{\mathrm i\lambda t}-1|\le\lambda|t|\le2|t|(\mathrm e^{\lambda/2}-1)\). For \(-2\log2\le\lambda<0\) put \(u=-\lambda/2\in(0,\log2]\); by concavity \(1-\mathrm e^{-u}\ge u/(2\log2)\ge u/2\), so \(|\mathrm e^{\mathrm i\lambda t}-1|\le2u|t|\le4|t|(1-\mathrm e^{-u})\). For \(\lambda<-2\log2\) the numerator is at most 2 and \(1-\mathrm e^{\lambda/2}\ge\frac12\).
+~~~~
+
+**Scope**
+
+~~~~text
+Lemma 1.24 stands, with \(C=4\) for example, and so does its use in Volume III, p. 383.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S23 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S13
 
-**Reported** · Source reading
+**Documented** · a formula
 
-Two squared norms have unsquared spectral integrands · p. 156
+Chapter IX, § 1, Proposition 1.20 and its proof, p. 156, (24), and p. 157, first display
 
 *Version*  
 2003
@@ -446,35 +252,148 @@ Two squared norms have unsquared spectral integrands · p. 156
 **Reading or claim**
 
 ~~~~text
-Two squared norms have unsquared spectral integrands
+(24) reads \(\|f(h)\xi_\varphi-\xi_\varphi g(k)\|^2=\iint_{\mathbf R\times\mathbf R}|f(x)-g(y)|\,\mathrm d\mu(x,y)\); the first display of p. 157 reads \(\|a\xi_\varphi\|^2=\int_{\mathrm{Sp}(A)}|a(\omega)|\,\mathrm d\mu(\omega)\), \(a\in A\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\[\bigl\|f(h)\xi_\varphi-\xi_\varphi g(k)\bigr\|^2=\iint_{\mathbf R\times\mathbf R}|f(x)-g(y)|^2\,\mathrm d\mu(x,y)\qquad(24)\] and, on p. 157, \[\|a\xi_\varphi\|^2=\int_{\mathrm{Sp}(A)}|a(\omega)|^2\,\mathrm d\mu(\omega),\qquad a\in A.\]
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki (2003), Vol.II, IX.§1, Proposition 1.20, display(24), p. 156, and the first scalar spectral-measure display on p. 157.
-
-For a nonzero positive normal functional \(\varphi\), the displayed left side is a squared Hilbert norm. If the proposed formula used \(|f(s)-g(t)|\), the constant test \(f=1,g=0\) would force
-\[
-\mu(\mathbb R^2)=\|\xi_\varphi\|^2=\varphi(1).
-\]
-The test \(f=2,g=0\) would then give \(4\varphi(1)=2\varphi(1)\), which is impossible. The correct integrand is \(|f(s)-g(t)|^2\). The first display on p. 157 likewise needs \(|a(\omega)|^2\) in its scalar vector-measure identity. The next joint Borel display on that same page already contains the square and proves the intended classical statement.
-
-The corrected identity is
-\[
-\|f(h)\xi_\varphi-\xi_\varphi g(k)\|^2
-=\int_{\mathbb R^2}|f(s)-g(t)|^2\,d\mu(s,t).
-\]
-The related argument constructs the finite compactly supported Radon measure, checks the complex right-action convention and proves uniqueness by three indicator tests. Constant tests give the same conclusion by homogeneity. Zero and nonfaithful functionals remain allowed in the valid theorem; positive mass is needed only for the contradiction above.
+The exponent 2 is missing under both integrals. The left sides are homogeneous of degree 2 in \((f,g)\) and in \(a\), the printed right sides of degree 1: for \(f=c\), \(g=0\) the left side of (24) is \(c^2\varphi(1)\) and the right side is \(|c|\,\mu(\mathbf R^2)\), and \(c=1,2\) together give \(\varphi(1)=0\). The spectral measure of \(\xi_\varphi\) gives \(\|a\xi_\varphi\|^2=(a^*a\xi_\varphi\mid\xi_\varphi)=\int|a(\omega)|^2\,\mathrm d\mu(\omega)\), and \(a=f(\pi(h))-g(\pi'(k))\) gives (24).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S13 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
+**Scope**  
+The second display of p. 157 has the exponent, and the proof of Proposition 1.22 on p. 158 uses (24) with it; nothing else is affected.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S13 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S61
+
+**Documented** · a formula
+
+Chapter VI, § 1, Lemma 1.11, proof, p. 7, last sentence of the proof of Lemma 1.11
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+The proof of Lemma 1.11 ends: “The means precisely the affiliation of \(a\) to \(\mathscr M^\prime\).”
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+This means precisely the affiliation of \(a\) to \(\mathscr M\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The proof has just shown \(x\mathfrak D(a)\subset\mathfrak D(a)\) and \(xa\xi=ax\xi\) for every \(x\in\mathscr M^\prime\), \(\xi\in\mathfrak D(a)\). In particular \(a\) commutes with every unitary of \(\mathscr M^\prime\), and this is affiliation with \((\mathscr M^\prime)^\prime=\mathscr M\), as the lemma states. The two properties are different: for \(\mathscr M=\mathscr L(\mathbf C^2)\) and \(a=\operatorname{diag}(1,2)\) the condition of the lemma holds, since \(\mathscr M^\prime=\mathbf C1\), and \(a\) belongs to \(\mathscr M\) but not to \(\mathscr M^\prime\).
+~~~~
+
+**Scope**
+
+~~~~text
+The lemma and its proof are correct, and its use at the end of the proof of Lemma 1.10, with \(A=\pi_\ell(\mathfrak A)\) and \(\mathscr M=\mathscr R_\ell(\mathfrak A)^\prime\), is the right one.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S61 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S124
+
+**Documented** · a formula
+
+Chapter VI, § 1, Lemma 1.20, proof, p. 14, definition of f and the estimate of its norm
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+For fixed \(s\in\mathbf R\) the proof sets \(f(\alpha)=\dfrac{\mathrm e^{\mathrm is\alpha}}{\mathrm e^{\pi\alpha}-\mathrm e^{-\pi\alpha}}u(\alpha)\) and estimates \(\|f(\alpha)\|\le M\mathrm e^{-sr}\left|\dfrac1{\mathrm e^{\pi\alpha}-\mathrm e^{-\pi\alpha}}\right|\|u(\mathrm ir)\|\) for \(\alpha=t+\mathrm ir\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\[ f(\alpha)=\frac{\mathrm e^{-\mathrm is\alpha}}{\mathrm e^{\pi\alpha}-\mathrm e^{-\pi\alpha}}u(\alpha),\qquad \|f(\alpha)\|\le M\mathrm e^{sr}\left|\frac1{\mathrm e^{\pi\alpha}-\mathrm e^{-\pi\alpha}}\right|\|u(\mathrm ir)\| . \]
+~~~~
+
+**Evidence**
+
+~~~~text
+The computation on p. 15 evaluates \(f(t\mp\frac{\mathrm i}2)\) with the numerators \(\mathrm e^{-\mathrm is(t\mp\frac{\mathrm i}2)}\), and these belong to the exponent \(-\mathrm is\alpha\). Since \(\mathrm e^{\pi(t\mp\mathrm i/2)}-\mathrm e^{-\pi(t\mp\mathrm i/2)}=\mp\mathrm i(\mathrm e^{\pi t}+\mathrm e^{-\pi t})\), one gets \(I=\mathrm i\bigl[\mathrm e^{-\frac s2}u(-\frac{\mathrm i}2)+\mathrm e^{\frac s2}u(\frac{\mathrm i}2)\bigr]\int_{-\infty}^{\infty}\frac{\mathrm e^{-\mathrm ist}}{\mathrm e^{\pi t}+\mathrm e^{-\pi t}}u(t)\,\mathrm dt\), which is (36). With \(\mathrm e^{\mathrm is\alpha}\) the same steps give (36) with \(-s\) in place of \(s\). For \(u(\alpha)=\mathrm e^{\mathrm ia\alpha}\), \(a\in\mathbf R\), both sides of (36) are \(\bigl(2\cosh\frac{a-s}2\bigr)^{-1}\), which confirms the signs in the statement.
+~~~~
+
+**Scope**
+
+~~~~text
+The statement (36), the formulas on p. 15, (37) and Lemma 1.21 are correct as printed; the residue at \(0\) is the same for both signs.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S124 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S38
+
+**Documented** · a formula
+
+Chapter VI, § 2, Lemma 2.3, proof of (i)\\(\\Rightarrow\\)(ii), p. 23, displayed chain of equalities before "Hence the function"
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+\(\bigl(\xi(\omega)\mid\eta\bigr)=\bigl(H^{\mathrm i\omega}\xi\mid\eta\bigr)=\bigl(\xi\mid H^{-\mathrm i\omega}\eta\bigr)=\overline{\bigl(\eta(-\mathrm i\omega)\mid\xi\bigr)}\) for \(\eta\in\mathfrak M\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\[ \bigl(\xi(\omega)\mid\eta\bigr)=\bigl(H^{\mathrm i\omega}\xi\mid\eta\bigr)=\bigl(\xi\mid H^{-\mathrm i\overline\omega}\eta\bigr)=\overline{\bigl(\eta(-\overline\omega)\mid\xi\bigr)} . \]
+~~~~
+
+**Evidence**
+
+~~~~text
+We have \((H^{\mathrm i\omega})^*=H^{\overline{\mathrm i\omega}}=H^{-\mathrm i\overline\omega}\), and \(\eta(\zeta)=H^{\mathrm i\zeta}\eta\) gives \(H^{-\mathrm i\overline\omega}\eta=\eta(-\overline\omega)\). For \(H=\mathrm e\,1\) on \(\mathbf C\), \(\xi=\eta=1\), \(\alpha=1\) and \(\omega=-\frac{\mathrm i}2\) the four printed terms are \(\mathrm e^{1/2},\ \mathrm e^{1/2},\ \mathrm e^{-1/2},\ \mathrm e^{\mathrm i/2}\), while \(\overline{(\eta(-\overline\omega)\mid\xi)}=\mathrm e^{1/2}\). Since \(\omega\mapsto(\eta(-\overline\omega)\mid\xi)\) is antiholomorphic, its complex conjugate is holomorphic, as the next sentence of the proof needs.
+~~~~
+
+**Scope**
+
+~~~~text
+The lemma and the rest of its proof are correct. The second half of the proof already has the exponent \(-\mathrm i\overline\omega\).
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew; it takes the place of an earlier text of ours that was not right in every point. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S38 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S66
 
-**Reported** · Source reading
+**Documented** · an exercise
 
-VII §3, p. 87, Exercise 1(a)–(b)
+Chapter VII, § 3, Exercise VII.3, 1) (a) to (c), p. 87, Exercise 1, parts (a), (b) and (c)
 
 *Version*  
 2003
@@ -482,24 +401,225 @@ VII §3, p. 87, Exercise 1(a)–(b)
 **Reading or claim**
 
 ~~~~text
-Moving exceptional sets in a Radon–Nikodym cocycle
+For each \(g\in G\), \(\chi(g,\,\cdot\,)\) is a Borel function with \(\mu(gE)=\int_E\chi(g,h)\,\mathrm d\mu(h)\). (a) asks for \(\chi(e,k)=1\) for every \(k\in G\). (b) asks to show that \((g,k)\mapsto\chi(gk^{-1},k)/\chi(k^{-1},k)\) is almost everywhere constant in \(k\) and takes the common value as \(f(g)\). (c) asks for \(\chi(g,h)=f(gh)/f(h)\) for every \(g\) and almost every \(h\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Let \(\chi\) be a Borel function on \(G\times G\) with values in \(]0,\infty[\) such that \(\mu(gE)=\int_E\chi(g,h)\,\mathrm d\mu(h)\) for every \(g\in G\) and every Borel set \(E\). (a) Show that for each pair \(g,h\in G\) we have \(\chi(gh,k)=\chi(g,hk)\chi(h,k)\) for \(\mu\)-almost every \(k\in G\), and that \(\chi(e,k)=1\) for \(\mu\)-almost every \(k\in G\). (b) Show that \(\mu(E)=0\) implies \(\mu(E^{-1})=0\) and \(\mu(Eg)=0\), \(g\in G\). Making use of (a), show that for \(\mu\)-almost every \(k\in G\) the function \(f(g)=\chi(gk^{-1},k)\) satisfies \(\chi(g,h)=f(gh)/f(h)\) for \(\mu\times\mu\)-almost every \((g,h)\). Fix such a \(k\) and \(f\). (c) Show that the equality in (b) holds for every \(g\in G\) and \(\mu\)-almost every \(h\in G\). (Hint: consider the subgroup of those \(g\in G\) which leave the measure \(\nu\) of (d) invariant.)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The exercise allows an arbitrary Borel representative χ(g,·) for each fixed g of the derivative determined by µ(gE)=∫_E χ(g,k)dµ(k). In (a) the cocycle identity holds for almost every k at each fixed pair, by uniqueness of Radon–Nikodym derivatives. The assertion χ(e,k)=1 for every k requires choosing that version. Changing its value at one point of Lebesgue-null mass already disproves the pointwise assertion.
+The functions \(\chi(g,\,\cdot\,)\) are determined only up to a null set that depends on \(g\), while (b) evaluates them on the set \(\{(gk^{-1},k):k\in G\}\), which meets \(\{s\}\times G\) in one point for each \(s\). On \(G=\mathbf R\) with Lebesgue measure let \(\chi(s,t)=2\) if \(s+t=2\) and \(t\in[0,1]\), and \(\chi(s,t)=1\) otherwise. This is a Borel function on \(G\times G\), each \(\chi(s,\,\cdot\,)\) differs from \(1\) in at most one point, and \(\chi(0,t)=1\) for all \(t\); so all requirements and (a) are satisfied. For \(g=2\) the quotient \(\chi(2-k,k)/\chi(-k,k)\) is \(2\) for \(k\in[0,1]\) and \(1\) for the other \(k\), and the average over \(V\) depends on \(V\).
 
-Part (b) evaluates the representatives on moving sections and asserts an almost-everywhere constant function of k for each g. On the additive group ℝ take Lebesgue measure and let χ(s,t)=1+1_{s+t=2, t∈[0,1]}. This is positive and jointly Borel. Each s-section differs from 1 at at most one point, so the integral requirement and the per-pair a.e. cocycle hold, and χ(0,t)=1 even pointwise. However at g=2 the displayed ratio χ(2−k,k)/χ(−k,k) is 2 for k∈[0,1] and 1 off [0,1]. Thus averaging as proposed can give different values for the proposed f(2) with different sets V. Joint measurability alone does not fix this failure. A sufficient replacement is to assume or separately prove the existence of a jointly Borel, positive strict version satisfying the cocycle at every triple. With that choice the cocycle at (g,k⁻¹,k) gives exactly χ(g,e) for the ratio, independent of k, and f(g)=χ(g,e) gives χ(g,h)=f(gh)/f(h) pointwise. Integrating f⁻¹ against µ gives the invariant measure in (d) by the displayed Radon–Nikodym relation. The example refutes the exercise’s arbitrary-version implication, without refuting the existence of a suitable invariant measure.
-
-Further uses of the assertion. Volume II pp. 87–88 use (b) to define f in (c)–(d); Problems 2–5 start with a left-invariant measure, while Problem 6 explicitly invokes the preceding sequence for the converse Haar-class/topology assertion. The construction of a faithful weighted Borel action uses that version exclusively to obtain exact operator identities on L². The Mackey–Weil argument constructs the locally compact topology via that faithful action and positive compact overlap, then proves equivalence to left Haar m by two Tonelli comparisons. None substitutes a moving parameter into a fixed-parameter exceptional set. Under the nonzero σ-finite standard Borel hypotheses this gives a full repair with independent justification: choose a Borel version h=dµ/dm that is finite and strictly positive everywhere, changing it to 1 on the exceptional Borel null set. The left invariance of m gives µ(gE)=∫_E h(gk)/h(k) dµ(k) for every g and Borel E. Hence the explicitly selected χ₀(g,k)=h(gk)/h(k) is jointly Borel, positive and strict and validates (a)–(d) for that version. Its quotient in (b) is exactly h(g)/h(e); the resulting f gives a constant multiple of Haar in (d). This repair uses the independent unit’s proof of the Haar-class theorem; it cannot serve as an independent proof of that theorem in Problem 6.
+Proof of the suggested version. A jointly Borel \(\chi\) exists: for a probability measure \(P\) equivalent to \(\mu\), the densities of \(P(g\,\cdot\,)\) with respect to \(P\) are limits of quotients along a sequence of finite Borel partitions. If \(\mu(E)=0\), then \(\{(x,y):x^{-1}y\in E\}\) has the null sections \(xE\) for fixed \(x\); its sections \(yE^{-1}\) for fixed \(y\) are then null for almost every \(y\), hence \(\mu(E^{-1})=0\), and \(Eg=(g^{-1}E^{-1})^{-1}\) is null. By Fubini's theorem, for almost every \(k\) the identity in (a) holds for almost every \((g,h)\); replacing \(h\) by \(hk^{-1}\) we get \(\chi(ghk^{-1},k)=\chi(g,h)\chi(hk^{-1},k)\), which is (b). With \(\nu(E)=\int_Ef(h)^{-1}\,\mathrm d\mu(h)\) it follows that
+\[ \nu(gE)=\int_Ef(gh)^{-1}\chi(g,h)\,\mathrm d\mu(h)=\nu(E) \]
+for almost every \(g\). The set \(H\) of all \(g\) that leave \(\nu\) invariant is a subgroup with \(\mu(G\setminus H)=0\). If there were \(g\in G\setminus H\), then \(gH\subset G\setminus H\) would be null, so \(\mu(H)=0\) and \(\mu=0\). Hence \(H=G\), and the uniqueness of the derivative gives (c).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S66 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
+**Scope**
+
+~~~~text
+The conclusion (d), that there is an equivalent left invariant measure, is correct, and with it Exercises 2) to 6), which use only such a measure. The denominator \(\chi(k^{-1},k)\) in the printed formula is the normalization \(f(e)=1\), which has a meaning if \(\chi\) satisfies the identity in (a) for all triples.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew; it takes the place of an earlier text of ours that was not right in every point. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S66 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S118
+
+**Documented** · a formula
+
+Chapter VII, § 3, Theorem 3.16, proof of (ii) and (iii), p. 77, first display of (ii), the sentence after it, and (37)
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+In (ii): \(\int_G\overline{\langle g,q\rangle}(\mu(p)f)(g)\,\mathrm dg=\int_G\overline{\langle g,p\rangle\langle g,p\rangle}f(g)\,\mathrm dg\), and “if \(\varphi\) and \(\psi\) are in \(L^2(G)\)”. In (iii): \((\widehat W_G\xi)(p,q)=\xi(p+q,q)\), \(\xi\in L^2(\widehat G\times\widehat G)\). (37)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+In (ii): \(\int_G\overline{\langle g,q\rangle\langle g,p\rangle}f(g)\,\mathrm dg\), and \(\varphi,\psi\in L^2(\widehat G)\). In (iii): \((\widehat W_G\xi)(p,q)=\xi(p-q,q)\), \(\xi\in L^2(\widehat G\times\widehat G)\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The value \((\mathscr Ff)(p+q)\) belongs to the two characters \(q\) and \(p\) under the integral. For (37) let \(\xi=(\mathscr F\otimes\mathscr F)\zeta\). By (12), (30) and the substitution \(k=gh\), with \(\overline{\langle g^{-1}k,q\rangle}=\overline{\langle k,q\rangle}\langle g,q\rangle\),
+\[ (\widehat W_G\xi)(p,q)=\iint_{G\times G}\overline{\langle g,p\rangle\langle h,q\rangle}\,\zeta(g,gh)\,\mathrm dg\,\mathrm dh=\iint_{G\times G}\overline{\langle g,p-q\rangle\langle k,q\rangle}\,\zeta(g,k)\,\mathrm dg\,\mathrm dk=\xi(p-q,q) . \]
+Then \((\widehat W_G^*\xi)(p,q)=\xi(p+q,q)\), and for multiplication by \(m\in L^\infty(\widehat G)\) the operator \(\widehat W_G^*(m\otimes1)\widehat W_G\) is multiplication by \(m(p+q)\), which is the next display of the book.
+~~~~
+
+**Scope**
+
+~~~~text
+The display after (37), the formula for \(\pi_*(\varphi\otimes\psi)\) and the theorem are correct as printed; they correspond to the minus sign in (37).
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S118 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S25
+
+**Documented** · a formula
+
+Chapter XI, § 1, Lemma 1.19, proof, p. 326, last display of the proof of Lemma 1.19
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+For \(\lambda<0\): \(R_\lambda=\int_0^\infty\mathrm e^{\lambda t}\alpha_{-t}\,\mathrm dt\), and \(\delta R_\lambda(x)=\lambda R_\lambda(x)-x\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\[R_\lambda=-\int_0^\infty\mathrm e^{\lambda t}\alpha_{-t}\,\mathrm dt,\qquad\lambda<0.\]
+~~~~
+
+**Evidence**
+
+~~~~text
+Put \(S=\int_0^\infty\mathrm e^{\lambda t}\alpha_{-t}\,\mathrm dt\). Then \(\alpha_sS(x)=\mathrm e^{\lambda s}\int_{-s}^\infty\mathrm e^{\lambda t}\alpha_{-t}(x)\,\mathrm dt\), so \(\delta S(x)=\lambda S(x)+x\), that is \((\lambda-\delta)S(x)=-x\); the formula \(\delta R_\lambda(x)=\lambda R_\lambda(x)-x\) and \(R_\lambda=(\lambda-\delta)^{-1}\) hold for \(R_\lambda=-S\). For \(\alpha_t=\mathrm{id}\), \(\delta=0\) and \(\lambda=-1\) the integral is 1, while \((\lambda-\delta)^{-1}=-1\).
+~~~~
+
+**Scope**  
+Lemma 1.19 and the rest of its proof stand; the integral is not used again.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S25 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S49
+
+**Documented** · a step in a proof
+
+Chapter XI, § 1, Lemma 1.3, proof of (iii), (iv), (v), and formula (4), p. 314, lines 5 to 7, the sentence after the definition of J, the first sentences of (v), and (4)
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+(iii): “\(I_0(K)\) is smallest among the ideals whose zero point set is \(K\)”. (iv): “\(J=\{f\in A(\widehat G)\cap\mathscr K(\widehat G):\mathrm{supp}f\subset V\}\). Then \(J\) is a closed ideal of \(A(\widehat G)\) with zero point set \(\complement V\)”. (v): “If \(0\ne x\in X_0^\alpha(U)\), then \(\mathrm{Sp}_\alpha(x)\subset U\)”. (4): \(X^\alpha(E)=\cap\{X_0^\alpha(U):E\subset U\}\), without a condition on \(E\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(iii): “\(I_0(K)\) is contained in every closed ideal whose zero point set is \(K\); the same holds for closed \(K\), with \(I_0(K)\) defined in the same way”. (iv): “Then \(J\) is an ideal of \(A(\widehat G)\) with zero point set \(\complement V\)”. (v): “Choose an open neighborhood \(U_1\) of \(p\) with \(\overline{U_1}\subset U\). If \(0\ne x\in X_0^\alpha(U_1)\), then \(\varnothing\ne\mathrm{Sp}_\alpha(x)\subset\overline{U_1}\subset U\) by (iv), so that \(U\cap\mathrm{hull}(I(\alpha))\ne\varnothing\)”. (4): add “for every closed subset \(E\) of \(\widehat G\)”.
+~~~~
+
+**Evidence**
+
+~~~~text
+(iii) Let \(G=\mathbf T\), \(\widehat G=\mathbf Z\), \(K=\{0\}\). The finitely supported functions vanishing at 0 form an ideal with zero point set \(K\), which does not contain the function \(f(n)=2^{-n}\) for \(n\ge1\), \(f(n)=0\) for \(n\le0\), of \(I_0(K)\). For a closed ideal \(I\) with zero point set \(K\) the inclusion holds: every \(g\in A(\widehat G)\) with compact support disjoint from \(K\) belongs to \(I\), and if \(h\) vanishes near \(K\) and \(\{e_i\}\) is a bounded approximate unit of \(A(\widehat G)\) of functions with compact support, then \(e_ih\in I\) and \(e_ih\to h\). The ideals \(I(x)\) are closed. (iv) For \(V=\{1,2,\dots\}\subset\mathbf Z\) the truncations of the same \(f\) lie in \(J\) and converge to \(f\notin J\). The proof needs only the zero point set of \(J\), since \(I_0(E)+J\) is then dense and \(f\mapsto\langle\alpha_f(x),\varphi\rangle\) is continuous. (v) and (4) Let \(X=\ell^\infty=(\ell^1)^*\), \(G=\mathbf R\), \((\alpha_t(x))_n=\mathrm e^{\mathrm it/n}x_n\), \(n\ge1\). Then \((\alpha_f(x))_n=f(1/n)x_n\). For every open \(U\supset E=\{1/n:n\ge1\}\) the unit vectors, hence also their weak\(^*\) limit \(x=(1,1,\dots)\), belong to \(X_0^\alpha(U)\); but \(\mathrm{Sp}_\alpha(x)=\overline E=E\cup\{0\}\), which is not contained in \(U=\,]0,2[\) nor in \(E\). That \(\mathrm{Sp}_\alpha(x)\ne\varnothing\) for \(x\ne0\) follows from (i), since a closed ideal without zeros is \(A(\widehat G)\).
+~~~~
+
+**Scope**
+
+~~~~text
+All five statements of Lemma 1.3 stand, and so does (4) for closed \(E\), which is the only case used later in the chapter.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S49 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S144
+
+**Documented** · a step in a proof
+
+Chapter XII, § 1, Lemma 1.8(ii), proof, p. 373, the sentence before the display that begins with I
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+“The function: \(z\in\mathbf D\mapsto\mathrm e^{\mathrm izp}(Fg)(z)G(z,p)\in\mathbf C\) is holomorphic on \(\mathbf D\) and vanishes at infinity exponentially.”
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+“The function … is holomorphic on \(\mathbf D\) and vanishes at infinity faster than any power of \(|z|^{-1}\).”
+~~~~
+
+**Evidence**
+
+~~~~text
+For \(g\in C_c^\infty(\mathbf R)\), \(k\) integrations by parts give \(|(Fg)(z)|\le C_k|z|^{-k}\) on the strip, and since \(\mathrm e^{\mathrm izp}G(z,p)\) is bounded there, the vertical sides of the contour contribute nothing. Exponential decay is not available: for \(a=x=1\), \(p=0\) the function is \((Fg)(z)\), and \(|(Fg)(s)|\le C\mathrm e^{-c|s|}\) with \(c>0\) would make \(g\) the restriction of a function holomorphic on \(|\mathrm{Im}\,z|<c\), so that \(g=0\).
+~~~~
+
+**Scope**  
+The shift of the contour and Lemma 1.8 stand. The same wording is in Connes and Takesaki, The flow of weights on factors of type III, p. 515.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S144 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S142
+
+**Documented** · a step in a proof
+
+Chapter XII, § 1, Lemma 1.9, proof, p. 375, from “Put” to “Thus \\(\\operatorname{supp}H\\) is contained in \\(\\{0\\}\\times\\mathbf R\\)”
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+For \(f\in C_c^\infty(\mathbf R^2)\) with \(\mathrm{supp}f\cap(\{0\}\times\mathbf R)=\varnothing\): \(g_n(p,q)=\sum_{k=0}^n\mathrm e^{kp}f(p,q-kp)\), \([(1-T)g_n](p,q)=f(p,q)-\mathrm e^{(n+1)p}f(p,q-(n+1)p)\), and “we can choose \(n\) so large that \((1-T)g_n=f\)”.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Put \[g_n(p,q)=\begin{cases}\displaystyle\sum_{k=0}^n\mathrm e^{kp}f(p,q-kp),&p<0,\\[2ex]\displaystyle-\sum_{k=1}^{n+1}\mathrm e^{-kp}f(p,q+kp),&p>0,\end{cases}\qquad g_n(0,q)=0.\] Then \(g_n\in C_c^\infty(\mathbf R^2)\) and \[[(1-T)g_n](p,q)=\begin{cases}f(p,q)-\mathrm e^{(n+1)p}f(p,q-(n+1)p),&p<0,\\f(p,q)-\mathrm e^{-(n+1)p}f(p,q+(n+1)p),&p>0.\end{cases}\] “Hence \((1-T)g_n\to f\) in \(\mathscr S(\mathbf R^2)\), and \(\langle f,\tilde H\rangle=\lim\langle(1-T)g_n,\tilde H\rangle=0\).”
+~~~~
+
+**Evidence**
+
+~~~~text
+With the printed \(g_n\) one has \(f-(1-T)g_n=T^{n+1}f\), and \(T\) is injective, so the difference is never 0 for \(f\ne0\); for each point \((p,q)\) it vanishes for large \(n\), but not uniformly in \((p,q)\), since \(T^{n+1}\) moves the support. If \(f(p_0,q_0)\ne0\) with \(p_0>0\), then \(\|T^{n+1}f\|_\infty\ge\mathrm e^{(n+1)p_0}|f(p_0,q_0)|\), so there is no convergence for the part of \(f\) on \(p>0\) either. For the suggested \(g_n\) use \(T^{-1}f(p,q)=\mathrm e^{-p}f(p,q+p)\). If \(\mathrm{supp}f\subset\{\varepsilon\le|p|\le R,\ |q|\le R\}\), the remainder has support in \(|q|\le(n+2)R\), and each of its derivatives, multiplied by a polynomial in \(p\) and \(q\), is bounded by a power of \(n\) times \(\mathrm e^{-(n+1)\varepsilon}\). As \(\tilde H\) is tempered, the conclusion follows.
+~~~~
+
+**Scope**
+
+~~~~text
+Lemma 1.9 and Theorem 1.7 stand; the end of the proof (support on \(\{0\}\times\mathbf R\), hence a polynomial in \(s\), hence constant) is not affected. The article of Connes and Takesaki (1977), p. 516, has the two cases; see the note there.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S142 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S123
 
-**Reported** · Source reading
+**Editorial** · Source reading
 
 VIII §3, p. 106, displays (1) and (3)
 
@@ -520,43 +640,10 @@ Display (1) specifies the positive cone for the integral weight. Display (3) pri
 The target was initially introduced as another measure, with absolute continuity as the descent condition for the weight on the source L∞ quotient. If the derivative is meant to be finite almost everywhere, the target needs a corresponding finiteness assumption, for instance σ-finiteness. On a one-point probability space, a target that gives its single point infinite mass is absolutely continuous and can be represented only by the extended derivative +∞. For two σ-finite equivalent measures the derivative is finite and positive almost everywhere. The later faithful semifinite weight discussion has the additional hypotheses it needs.
 ~~~~
 
+**Scope**  
+The text can stay as it is printed: the note spells out a detail or a convention that a reader of the book supplies.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also found that nothing has to be changed. No human has checked it.
+
 [Source](../../SOURCES.md#src-b49dc88cc0b43c) · S123 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)
-
-## OA-S06
-
-**Reported** · Source reading
-
-Volume II, Appendix A.10–A.11, p. 477 and Volume III, p. 509
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-An increasing form limit needs a finite-energy domain
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki (2003, Volume II), Appendix A.11, p. 477. The printed domain is the intersection of the individual square-root domains, assumed dense; the asserted limiting form is finite on that intersection.
-
-Counterexample. Again take \(H_n=nI\) on a nonzero Hilbert space. Every square-root domain is the whole space, so their intersection is dense. But
-\[
-\lim_n\|H_n^{1/2}x\|^2=\lim_n n\|x\|^2=+\infty
-\quad(x\ne0).
-\]
-No self-adjoint operator can have this square-root energy on the whole space. The finite-energy domain relevant to the usual monotone-form result is
-\[
-D=\left\{x\in\bigcap_nD(H_n^{1/2}):
-             \sup_n\|H_n^{1/2}x\|^2<\infty\right\};
-\]
-it is this domain whose density must be checked. In the example it is \(\{0\}\). The source's proof begins by treating the limiting energy as a finite quadratic form on the larger intersection, which is exactly the missing justification. The unqualified printed statement is not used for the manuscript's sum-form arguments.
-
-Adjacent domain typo. In the closing paragraph of A.10 on the same page, the first quantified vector must belong to \(D(H_2^{1/2})\), not the printed \(D(H_1^{1/2})\). The ensuing inequality bounds the first form by the second and proves membership in \(D(H_1^{1/2})\), as the order convention requires. This is a proof-line domain error; the order/resolvent equivalence itself is unchanged.
-
-The same A.10 domain slip and A.11 unbounded-energy problem occur in Takesaki III, Appendix, p. 509. For the example Hₙ=nI all positive shifted resolvents converge to zero. With a general nondense finite-energy domain D, the limit is the resolvent on its closure K followed by the orthogonal projection onto K. This extends the source record for S06.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S06 · [Original passage or record](https://doi.org/10.1007/978-3-662-10451-4)

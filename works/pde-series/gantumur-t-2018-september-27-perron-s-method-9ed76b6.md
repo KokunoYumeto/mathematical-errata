@@ -1,6 +1,6 @@
 # Gantumur, T. (2018, September 27). Perron's method. McGill University.
 
-Not stated separately in the record
+Tsogtgerel Gantumur
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

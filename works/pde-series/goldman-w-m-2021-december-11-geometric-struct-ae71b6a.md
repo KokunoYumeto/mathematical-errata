@@ -1,6 +1,6 @@
 # Goldman, W. M. (2021, December 11). Geometric structures on manifolds \[Author draft\]. University of Maryland.
 
-Not stated separately in the record
+William M. Goldman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

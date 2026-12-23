@@ -1,6 +1,6 @@
 # Brandolini, L., Gariboldi, B., &amp; Gigante, G. (2020). On a sharp lemma of Cassels and Montgomery on manifolds (arXiv:2003.09339v1). arXiv.
 
-Not stated separately in the record
+Luca Brandolini, Bianca Gariboldi, Giacomo Gigante
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

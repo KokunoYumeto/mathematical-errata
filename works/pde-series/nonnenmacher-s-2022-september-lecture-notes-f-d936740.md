@@ -1,6 +1,6 @@
 # Nonnenmacher, S. (2022, September). Lecture notes for the course Distributions and Partial Differential Equations. Université Paris-Saclay.
 
-Not stated separately in the record
+Stéphane Nonnenmacher
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

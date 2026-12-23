@@ -1,6 +1,6 @@
 # Levenberg, N. (2011). Introduction to weighted pluripotential theory (Padova course notes).
 
-Not stated separately in the record
+Norman Levenberg
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

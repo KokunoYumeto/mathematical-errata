@@ -2,9 +2,11 @@
 
 Masamichi Takesaki
 
+The corrections to the three volumes, in the order of the pages, and extensions of their results are in one document: [PDF](../../documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf) and [LaTeX](../../documents/takesaki-theory-of-operator-algebras/takesaki_notes.tex).
+
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 reported
+6 documented · 1 editorial · 1 reported
 
 ## OA-S42
 
@@ -27,38 +29,16 @@ A subgroup section must intertwine left translations
 Takesaki III, XIII.§4, Example 4.4(iii), p. 63. Let H be a closed subgroup and let τ select a representative of each right coset Hs. Write φ(s)=sτ(Hs)⁻¹. For h∈H, the cosets Hhs and Hs coincide, so φ(hs)=hφ(s). The displayed identity that omits h on the right fails already for G=H a nontrivial two-element group, s=e and τ(H)=e. Then φ(h)=h while φ(e)=e. The corrected formula gives the translation equivariance needed in the next line of the proof. The subgroup theorem is retained. The section argument printed there is given for the separable case; the separate general argument in the reference uses a continuous cutoff.
 ~~~~
 
+**Scope**  
+This is the same place as the record OA-S26, which has the full text.
+
 [Source](../../SOURCES.md#src-b49dc88cc0b43c) · S42 · [Original passage or record](https://doi.org/10.1007/978-3-662-10453-8)
 
 ## OA-S97
 
-**Reported** · Source reading
+**Documented** · a formula
 
-Fourier coefficients of a positive rotation · printed page 7
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-Fourier coefficients of a positive rotation
-~~~~
-
-**Evidence**
-
-~~~~text
-Takesaki III, edition, XIII.§1, printed page 7, Example of (ii) immediately after Theorem 1.7. The displayed map rotates the circle positively by angle 2πθ and the nth coefficient of f pairs with ω⁻ⁿ. Normalized Haar invariance and ζ=e^{2πiθ}ω give
-(f∘T)ₙ=∫(e^{−2πiθ}ζ)⁻ⁿf(ζ)dμ(ζ)=e^{2πinθ}fₙ.
-The text gives the reciprocal factor. For n=1 and f(ω)=ω the actual coefficient is e^{2πiθ}, distinct from e^{−2πiθ} since θ is irrational. Vanishing of the nonconstant coefficients for invariant f and the stated ergodicity are unaffected.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S97 · [Original passage or record](https://doi.org/10.1007/978-3-662-10453-8)
-
-## OA-S10
-
-**Reported** · Source reading
-
-Ordered partial tensors need not have absolutely summable overlap defects · p. 85
+Chapter XIII, § 1, Example of (ii), after Theorem 1.7, p. 7, Example of (ii), fourth line after the definition of T
 
 *Version*  
 2003
@@ -66,75 +46,37 @@ Ordered partial tensors need not have absolutely summable overlap defects · p. 
 **Reading or claim**
 
 ~~~~text
-Ordered partial tensors need not have absolutely summable overlap defects
+\((f\circ T)_n=e^{-2\pi i n\theta}f_n\), where \(T\omega=e^{2\pi i\theta}\omega\) and \(f_n=\int_\Omega\omega^{-n}f(\omega)\,d\mu(\omega)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\((f\circ T)_n=e^{2\pi i n\theta}f_n\).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki (2003), III, XIV.1, the pointed inductive-limit construction on p. 85 and Lemma 1.7 with its complete proof on pp. 86–87. No positivity or phase-normalization hypothesis on the vectors is present.
-
-The lemma's absolute-overlap condition is sufficient, but it is not necessary for convergence of the ordered partial tensors. To see the distinction with the least additional structure, take every factor to be the one-dimensional space, every reference vector to be1, and
-\[
-\eta_n=\exp(i(-1)^n/n).
-\]
-The product of the vector norms is identically1. The partial tensor at stage \(N\) is the scalar \(\exp(i\sum_{n=1}^N(-1)^n/n)\) times the reference vector. The alternating series converges, so these ordered tensors converge in norm. On the other hand,
-\[
-|1-\eta_n|=2\sin(1/(2n))\geq 2/(\pi n),
-\]
-and the absolute-overlap series diverges. Conjugating the overlaps according to the inner-product convention does not change this calculation. The invalid step on p. 86 infers absolute convergence from a nonzero ordered scalar-product limit. An unordered finite-subset product would impose a different condition; it is not the sequence defined in this lemma.
-
-There is an exact replacement using the Cauchy identity printed on p. 87. Put \(p_n=\prod_{k=1}^n\|\eta_k\|\), and retain the assumption \(p_n\to p\in(0,\infty)\). For \(m>n\), that identity is
-\[
-\|\bar\eta_m-\bar\eta_n\|^2
-=p_n^2\left[(p_m/p_n)^2+1-2\operatorname{Re}
-\prod_{k=n+1}^m\langle\eta_k,\xi_k\rangle\right].
-\]
-Thus ordered convergence is equivalent to the real part of every sufficiently late overlap tail tending uniformly to1 as \(m>n\to\infty\). Indeed, \(p_n\) is bounded away from zero eventually and \(p_m/p_n\to1\) uniformly on such tails; the displayed equality then makes this condition equivalent to the norm-Cauchy condition. Completeness gives convergence. Absolute summability implies this uniform tail condition by the elementary product estimate, so the valid sufficient direction is retained. The corrected criterion and the conditional-phase example are treated explicitly in the manuscript's infinite-tensor rows; the false necessity direction is not used.
+Put \(\zeta=e^{2\pi i\theta}\omega\) and use the invariance of \(\mu\): \[(f\circ T)_n=\int\omega^{-n}f(e^{2\pi i\theta}\omega)\,d\mu(\omega)=\int(e^{-2\pi i\theta}\zeta)^{-n}f(\zeta)\,d\mu(\zeta)=e^{2\pi i n\theta}f_n.\] For \(f(\omega)=\omega\) one has \(f\circ T=e^{2\pi i\theta}f\).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S10 · [Original passage or record](https://doi.org/10.1007/978-3-662-10453-8)
-
-## OA-S27
-
-**Reported** · Source reading
-
-The Reiter and Følner proofs require precise simultaneous and intermediate scopes · pp. 65–66
-
-*Version*  
-2003
-
-**Reading or claim**
+**Scope**
 
 ~~~~text
-The Reiter and Følner proofs require precise simultaneous and intermediate scopes
+The equivalence of \(f\circ T=f\) with \(f_n=0\) for all \(n\neq0\), and the ergodicity of \(T\), hold with either sign. No later place is affected.
 ~~~~
 
-**Evidence**
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
 
-~~~~text
-Takesaki (2003), Volume III, XIII.§4, Proposition 4.5, pp. 65–66, and Theorem 4.7, pp. 68–70. Three distinct issues should not be conflated.
-
-First, Proposition 4.5 calls its list four conditions but enumerates five. The five implications are retained. In its compact-uniform smoothing step, the chosen index must make both the finitely many translated-kernel errors and the additional error \(\|h*g_i-g_i\|_1\) smaller than the prescribed third of the tolerance. The premise permits that simultaneous choice. The accepted proof explicitly includes \(h\) in the finite family.
-
-Second, the weighted-level argument on p. 69 first obtains a large set \(K_\delta\) of good translations. The displayed intermediate condition (FC*) then incorrectly writes its translation inequality for all \(s\in K\). At that intermediate stage it should say \(s\in K_\delta\). Page 70 uses precisely this smaller good set and a positive-overlap argument to obtain all required translations. The accepted proof retains that complete upgrade.
-
-Third, (FC*) is literally impossible for a Haar-null compact \(K\), because it also requires
-\[
-|K_\delta|>(1-\delta)|K|,\qquad K_\delta\subseteq K.
-\]
-If \(|K|=0\), its left side is zero and the strict inequality fails, even for the empty compact set. Thus the unqualified displayed assertion is not valid for every compact \(K\). The repair is to enlarge the original compact translation set to a compact set of positive finite Haar measure before applying this intermediate argument. Page 70 explicitly starts with a positive-measure compact set; the accepted target already makes the enlargement \(C\subseteq D\), \(0<\mu(D)<\infty\).
-
-The Fourier-algebra norm identity at the top of p. 68 has its square in the printed text. No missing-square error is asserted there.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S27 · [Original passage or record](https://doi.org/10.1007/978-3-662-10453-8)
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S97 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S43
 
-**Reported** · Source reading
+**Documented** · an exercise
 
-The compact set acts on the point in the separation argument · printed p. 12
+Chapter XIII, § 1, Exercise 5(b), p. 12, Exercise 5(b), the hint
 
 *Version*  
 2003
@@ -142,24 +84,34 @@ The compact set acts on the point in the separation argument · printed p. 12
 **Reading or claim**
 
 ~~~~text
-The compact set acts on the point in the separation argument
+\(\omega_0\notin K\omega_0\), so that there exist an open set \(V\) and a neighborhood \(U\) of \(\omega_0\) with \(V\cap U=\emptyset\) and \(K\subset V\). At the end: set \(U_0=\bigcap_{g\in F}U_g\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\(V\cap U=\emptyset\) and \(K\omega_0\subset V\). At the end: set \(U_0=U\cap\bigcap_{g\in F}U_g\).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki III, XIII.§1, Exercise 5(b), printed p. 12, following the hypotheses on p. 11 and Definition 1.3 on p. 4. Let K be a compact subset of the acting group avoiding its identity, and choose a point ω with trivial stabilizer. The disjoint open neighbourhoods in the transformation space separate ω from Kω. Thus the neighbourhood V contains Kω. Writing K⊂V mixes subsets of two different spaces. For each g in K, choose a group neighbourhood V_g and a point neighbourhood U_g with V_g U_g⊂V. From finitely many V_g covering K, take the intersection of the corresponding U_g and the neighbourhood U of ω disjoint from V. This yields U₀∩KU₀=∅. The left-translation action of ℝ on a separately labelled copy of ℝ makes the distinction between an element of K and a point of Kω explicit.
-
-The exercise assumes a finite quasi-invariant Borel measure on p. 11. A more general project statement concerning an action on L∞ must supply nonsingularity to preserve null-set equivalence classes. The wider statement and the printed hypothesis have been distinguished; the book did not omit that hypothesis.
+\(K\) lies in \(G\) and \(V\) in \(\Omega\). The point \(\omega_0\) and the compact set \(K\omega_0\) have disjoint open neighborhoods \(U\) and \(V\). For \(g\in K\) the continuity of the action at \((g,\omega_0)\) gives \(V_gU_g\subset V\), and with \(K\subset\bigcup_{g\in F}V_g\) one gets \(KU_0\subset V\). Then \(U_0\cap KU_0\subset U\cap V=\emptyset\) as soon as \(U_0\subset U\).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S43 · [Original passage or record](https://doi.org/10.1007/978-3-662-10453-8)
+**Scope**  
+The assertion of the exercise and the other parts are right as printed.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S43 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S26
 
-**Reported** · Source reading
+**Documented** · a formula
 
-The subgroup cross-section map is equivariant, not invariant · p. 63
+Chapter XIII, § 4, Example 4.4(iii), p. 63, Example 4.4 (iii), display after the definition of \\(\\varphi\\)
 
 *Version*  
 2003
@@ -167,32 +119,110 @@ The subgroup cross-section map is equivariant, not invariant · p. 63
 **Reading or claim**
 
 ~~~~text
-The subgroup cross-section map is equivariant, not invariant
+\(\varphi(s)=s\tau(\dot s)^{-1}\) is a Borel map of \(G\) onto \(H\) such that \(\varphi(hs)=\varphi(s)\), \(s\in G\), \(h\in H\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\(\varphi(hs)=h\varphi(s)\), \(s\in G\), \(h\in H\).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki (2003), Volume III, XIII.§4, Example4.4(iii), p. 63. For the quotient \(\pi:G\to H\backslash G\) and its Borel section \(\tau\), the map is
-\[
-\phi(s)=s\tau(\pi(s))^{-1}.
-\]
-The printed identity omits the factor \(h\) on its right. Since \(\pi(hs)=\pi(s)\), direct substitution instead gives
-\[
-\phi(hs)=h\phi(s).
-\]
-For a concrete counterexample to the printed invariant identity, take the two-element discrete group \(G=H=\{e,a\}\), with \(\tau(H)=e\). Then \(\phi(s)=s\), so \(\phi(ae)=a\ne e=\phi(e)\). All measurability and topological hypotheses of that example hold.
-
-The corrected equivariance is precisely what yields the following intertwining identity for pullback and left translations. This local correction does not refute closed-subgroup amenability. The accepted Reiter and Følner proofs do not use the erroneous invariant identity.
+As \(Hhs=Hs\), one has \(\varphi(hs)=hs\,\tau(\dot s)^{-1}=h\varphi(s)\). This is what the next line uses: \((\varphi^*(\lambda_hf))(s)=f(h^{-1}\varphi(s))=f(\varphi(h^{-1}s))=(\lambda_h\varphi^*(f))(s)\). For \(G=H=\{e,a\}\) with \(\tau(\dot e)=e\) one has \(\varphi(s)=s\), so that \(\varphi(ae)=a\) and \(\varphi(e)=e\).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S26 · [Original passage or record](https://doi.org/10.1007/978-3-662-10453-8)
+**Scope**  
+The amenability of closed subgroups and the rest of the argument on pp. 63–64 are right as printed.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S26 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S27
+
+**Documented** · a step in a proof
+
+Chapter XIII, § 4, Theorem 4.7, proof, (FC\*), p. 69, display (FC\*)
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+For any \(\delta>0\) and a compact subset \(K\subset G\) there exist compact sets \(L\subset G\) and \(K_\delta\subset K\) such that \(|K_\delta|>(1-\delta)|K|\); \(|L\,\triangle\,sL|<\delta|L|\), \(s\in K\), \(0<|L|<+\infty\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For any \(\delta>0\) and a compact subset \(K\subset G\) with \(|K|>0\) there exist compact sets \(L\subset G\) and \(K_\delta\subset K\) such that \(|K_\delta|>(1-\delta)|K|\); \(|L\,\triangle\,sL|<\delta|L|\), \(s\in K_\delta\), \(0<|L|<+\infty\).
+~~~~
+
+**Evidence**
+
+~~~~text
+The preceding lines give \(|L_a\,\triangle\,sL_a|<\delta^{1/2}|L_a|\) only for \(s\in K(a)=K\setminus A_a\), with \(|K(a)|>(1-\delta^{1/4})|K|\), and a compact subset of \(K(a)\) serves as \(K_\delta\). With \(s\in K\) the display would already be (FC), and the argument on p. 70, which uses the inequality for \(s\in K'_\delta\) and concludes by \(K\subset K'_\delta(K'_\delta)^{-1}\), would not be needed. If \(|K|=0\), the strict inequality \(|K_\delta|>(1-\delta)|K|\) has no solution.
+~~~~
+
+**Scope**
+
+~~~~text
+The proof of (FC) from the corrected (FC*) on p. 70 is complete; it assumes \(|K|>0\) there, which is no restriction in (FC), since \(K\) may be replaced by its union with a compact neighborhood of \(e\).
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S27 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S10
+
+**Documented** · a statement that has to be changed
+
+Chapter XIV, § 1, Lemma 1.7, p. 86, Lemma 1.7, and the sentence "This means that ..." in its proof
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+The vectors \(\overline\eta_n=\eta_1\otimes\cdots\otimes\eta_n\otimes\prod_{k>n}^{\otimes}\xi_k\) converge to a vector \(\eta\in\mathfrak H\) if and only if \(\sum_{n=1}^\infty|1-(\xi_n\mid\eta_n)|<+\infty\) (9).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+If (9) holds, then the vectors \(\overline\eta_n\) converge to a vector \(\eta\in\mathfrak H\). They converge if and only if \(\prod_{k=n+1}^m(\eta_k\mid\xi_k)\to1\) as \(m>n\to\infty\). If all \(\eta_n\) are unit vectors with \((\eta_n\mid\xi_n)\ge0\), this is equivalent to (9).
+~~~~
+
+**Evidence**
+
+~~~~text
+Let \(\mathfrak H_n=\mathbf C\), \(\xi_n=1\) and \(\eta_n=\exp(i(-1)^n/n)\). Then \(\|\eta_n\|=1\), and \(\overline\eta_n=\exp\bigl(i\sum_{k=1}^n(-1)^k/k\bigr)\) converges, whereas \(|1-(\xi_n\mid\eta_n)|=2\sin\frac1{2n}\ge\frac2{\pi n}\) has a divergent sum. In the proof the limit of \(\prod_{k=n(\varepsilon)+1}^m(\eta_k\mid\xi_k)\) exists and is not zero, but this product need not converge absolutely. The general criterion follows from the identity on p. 87, \[\|\overline\eta_m-\overline\eta_n\|^2=\prod_{j=1}^n\|\eta_j\|^2\Bigl(\prod_{k=n+1}^m\|\eta_k\|^2+1-2\operatorname{Re}\prod_{k=n+1}^m(\eta_k\mid\xi_k)\Bigr),\] because \(\prod_{k=n+1}^m\|\eta_k\|\to1\) and \(\bigl|\prod_{k=n+1}^m(\eta_k\mid\xi_k)\bigr|\le\prod_{k=n+1}^m\|\eta_k\|\). For numbers \(0\le(\eta_k\mid\xi_k)\le1\) the convergence of the tail products to 1 is the same as (9).
+~~~~
+
+**Scope**
+
+~~~~text
+The sufficiency of (9) and its proof on pp. 86–87 are right as printed. Theorem 1.13, where the numbers \(\omega_n(u_n)\) lie in \([0,1]\), is not affected, and we found no later use of the necessity of (9).
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S10 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S14
 
-**Reported** · Source reading
+**Documented** · a formula
 
-Two products in the innerness criterion · pp. 89–90
+Chapter XIV, § 1, Theorem 1.13, proof, p. 90, second display of (i) to (ii), and last line of the display in (ii) to (i)
 
 *Version*  
 2003
@@ -200,36 +230,35 @@ Two products in the innerness criterion · pp. 89–90
 **Reading or claim**
 
 ~~~~text
-Two products in the innerness criterion
+In (i) \(\Rightarrow\) (ii): \(0\neq\omega(ua)=\omega(v_na)\omega(w_n)=\prod_{k=1}^m\omega_k(u_ka_k)\prod_{k=n+1}^m\omega_k(u_k)\,\omega(w_n)\le\prod_{k=m+1}^n\omega_k(u_k)\). In (ii) \(\Rightarrow\) (i): \(\cdots\le2\|x\xi_\omega\|^2\Bigl(1-\sum_{j=m+1}^n\omega_j(u_j)\Bigr)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\(\omega(ua)=\prod_{k=1}^m\omega_k(u_ka_k)\prod_{k=m+1}^n\omega_k(u_k)\,\omega(w_n)\), hence \(0<|\omega(ua)|\le\prod_{k=m+1}^n\omega_k(u_k)\). In the second display: \(\cdots=2\|x\xi_\omega\|^2\Bigl(1-\prod_{j=m+1}^n\omega_j(u_j)\Bigr)\).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki (2003), Vol.III, XIV.§1, Theorem 1.13, pp. 89–90.
-
-The criterion itself is valid: for state-preserving factor automorphisms implemented by local unitaries, the tensor-product automorphism is inner exactly when the local automorphisms are inner and \(\sum_n(1-|\omega_n(u_n)|)<\infty\). Two formulas on p. 90 must be corrected when following its proof.
-
-In the necessity argument, after choosing a local tensor \(a=a_1\otimes\cdots\otimes a_m\) with \(\omega(ua)\ne0\), the second factor in the displayed formula for \(\omega(ua)\) is
-\[
-\prod_{k=m+1}^{n}\omega_k(u_k),
-\]
-not the printed product from \(n+1\) to \(m\). The ensuing upper bound and convergence argument use precisely this tail product.
-
-In the sufficiency argument, normalize \(\omega_j(u_j)\geq0\). The norm calculation for \(v_n=u_1\cdots u_n\), a local vector \(x\xi_\omega\), and sufficiently large \(m<n\), gives the bound
-\[
-\|(v_n-v_m)x\xi_\omega\|^2
-\leq 2\|x\xi_\omega\|^2
-\left(1-\prod_{j=m+1}^{n}\omega_j(u_j)\right).
-\]
-The printed last expression has a sum in place of this product. Taking every \(u_j=1\) and a tail containing at least two indices would make that printed upper bound negative. The product version follows from the immediately preceding squared norm and tends uniformly to zero on tails by summability of the nonnegative overlap defects. Applying the same argument to the adjoints gives a unitary strong limit implementing the automorphism. The diagonal examples use the valid criterion and their own complete scalar estimates.
+For \(a=a_1\otimes\cdots\otimes a_m\otimes1\) and \(m<n\) one has \(v_na=(u_1a_1)\cdots(u_ma_m)u_{m+1}\cdots u_n\), and \(\omega\) is a product state. For \(w=u_{m+1}\cdots u_n\) one has \(\|(w-1)\xi_\omega\|^2=2-2\operatorname{Re}\omega(w)=2\bigl(1-\prod_{j=m+1}^n\omega_j(u_j)\bigr)\), the numbers \(\omega_j(u_j)\) being chosen \(\ge0\). If all \(u_j=1\) and \(n\ge m+2\), then \(1-\sum_{j=m+1}^n\omega_j(u_j)=1-(n-m)<0\).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S14 · [Original passage or record](https://doi.org/10.1007/978-3-662-10453-8)
+**Scope**
+
+~~~~text
+The theorem is right, and both conclusions follow from the products: by (13) the tail products \(\prod_{j=m+1}^n\omega_j(u_j)\) converge to 1. Theorem 1.14 and the later uses in § 2 (pp. 104, 105, 107) are not affected.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S14 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 ## OA-S79
 
-**Reported** · Source reading
+**Editorial** · Source reading
 
 XIII §1, example (iv) preceding Lemma 1.8
 
@@ -249,5 +278,11 @@ The proportionality of equivalent invariant measures needs the competing measure
 
 Under an unrestricted reading, on any nonzero σ-finite base declare a set to have mass zero if μ-null and infinity otherwise. This is countably additive, equivalent, and invariant under every nonsingular transformation, even if some group element fails to preserve μ. Its finite sets are all μ-null, so it is not σ-finite and is never a finite scalar multiple of μ. Its integration weight is infinite on every nonzero positive class by taking a positive level set, so it cannot supply a semifinite trace. Thus the example concerns the quantifier in the standalone lemma and leaves the intended weight argument under its measured hypotheses intact. Compared the standing σ-finite standard action pp. 1–2, invariant-set and fixed-class terminology p. 4, type criteria p. 7, and affine example immediately preceding Lemma 1.8.
 ~~~~
+
+**Scope**  
+The text can stay as it is printed: the note spells out a detail or a convention that a reader of the book supplies.
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also found that nothing has to be changed. No human has checked it.
 
 [Source](../../SOURCES.md#src-b49dc88cc0b43c) · S79 · [Original passage or record](https://doi.org/10.1007/978-3-662-10453-8)

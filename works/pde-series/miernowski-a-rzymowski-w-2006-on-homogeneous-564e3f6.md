@@ -1,6 +1,6 @@
 # Miernowski, A., &amp; Rzymowski, W. (2006). On homogeneous distributions. Annales Universitatis Mariae Curie-Skłodowska, Sectio A, 60, 65--73.
 
-Not stated separately in the record
+Andrzej Miernowski, Witold Rzymowski
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

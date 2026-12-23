@@ -1,6 +1,6 @@
 # Demailly, J.-P. (2012, June 21). Complex analytic and differential geometry. Université de Grenoble.
 
-Not stated separately in the record
+Jean-Pierre Demailly
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

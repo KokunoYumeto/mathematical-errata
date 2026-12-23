@@ -1,6 +1,6 @@
 # Levenberg, N. (2017). Weighted pluripotential theory (M711 Fall2017 notes).
 
-Not stated separately in the record
+Norman Levenberg
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

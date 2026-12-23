@@ -1,6 +1,6 @@
 # arXiv:math/0608669v1,27 August2006
 
-Not stated separately in the record
+V. M. Shelkovich
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

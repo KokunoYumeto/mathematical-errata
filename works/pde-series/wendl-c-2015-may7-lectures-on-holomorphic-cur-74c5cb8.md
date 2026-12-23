@@ -1,6 +1,6 @@
 # Wendl, C. (2015, May7). Lectures on holomorphic curves in symplectic and contact geometry (Version3.3).
 
-Not stated separately in the record
+Chris Wendl
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

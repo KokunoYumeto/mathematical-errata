@@ -1,6 +1,6 @@
 # Fremlin, D. H. (2013 section version). Measure theory (Vol. 2, Chapter 26, section 265). Author manuscript. https://www1.essex.ac.uk/maths/people/fremlin/chap26.pdf
 
-Not stated separately in the record
+D. H. Fremlin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

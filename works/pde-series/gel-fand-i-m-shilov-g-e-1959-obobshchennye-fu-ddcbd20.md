@@ -1,6 +1,6 @@
 # Gel'fand, I. M., &amp; Shilov, G. E. (1959). Obobshchennye funktsii. Vypusk 1: Obobshchennye funktsii i deistviya nad nimi (2nd ed.). Fizmatgiz.
 
-Not stated separately in the record
+Israel M. Gel'fand, Georgi E. Shilov
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

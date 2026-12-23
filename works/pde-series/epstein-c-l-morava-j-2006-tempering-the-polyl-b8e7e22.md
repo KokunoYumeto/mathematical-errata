@@ -1,6 +1,6 @@
 # Epstein, C. L., &amp; Morava, J. (2006). Tempering the polylogarithm (arXiv:math/0611240v1). https://doi.org/10.48550/arXiv.math/0611240
 
-Not stated separately in the record
+Charles L. Epstein, Jack Morava
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Mironescu, P. (2010, December). Sobolev spaces. Elliptic equations \[Lecture notes\]. Université Claude Bernard Lyon 1.
 
-Not stated separately in the record
+Petru Mironescu
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

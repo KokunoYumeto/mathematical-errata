@@ -1,6 +1,6 @@
 # Simon, B. (1971). Distributions and their Hermite expansions. Journal of Mathematical Physics, 12(1), 140–148. https://doi.org/10.1063/1.1665472
 
-Not stated separately in the record
+Barry Simon
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

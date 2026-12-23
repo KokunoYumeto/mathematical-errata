@@ -1,6 +1,6 @@
 # Vu, D.-V. (2021, June 24). An introduction to pluripotential theory \[Lecture notes\].
 
-Not stated separately in the record
+Duc-Viet Vu
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

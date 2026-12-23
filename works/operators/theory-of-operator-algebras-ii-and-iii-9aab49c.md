@@ -2,15 +2,17 @@
 
 Masamichi Takesaki
 
+The corrections to the three volumes, in the order of the pages, and extensions of their results are in one document: [PDF](../../documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf) and [LaTeX](../../documents/takesaki-theory-of-operator-algebras/takesaki_notes.tex).
+
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 reported
+3 documented
 
-## OA-S129
+## OA-S58
 
-**Reported** · Source reading
+**Documented** · a step in a proof
 
-Volume II, A.16 and A.18, pp. 483–485, and Volume III, pp. 515–517
+Appendix, A.16, proof of (i), II, pp. 483–484, proof of A.16 (i) (Countable Selection Theorem), "it is enough to prove that \\(f^{-1}(X(n\_1,\\ldots,n\_k))\\) is a Borel subset" and the first equivalence on p. 484; the text is the same in III, pp. 515–516
 
 *Version*  
 2003
@@ -18,63 +20,80 @@ Volume II, A.16 and A.18, pp. 483–485, and Volume III, pp. 515–517
 **Reading or claim**
 
 ~~~~text
-Coding empty sets and descending chains in Takesaki II and III
+\(f(F)\in X(n_1,\ldots,n_k)\Longleftrightarrow\) "The least element of \(\varphi^{-1}(F)\) belongs to \(\varLambda(n_1,\ldots,n_k)\)", where \(g(F)\) is the least element of \(\varphi^{-1}(F)\) and \(f(F)=\varphi(g(F))\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+"Since \(\varphi\) is continuous and the sets \(\varLambda(n_1,\ldots,n_k)\) form a countable base of \(\varLambda\), it is enough to prove that \(g^{-1}(\varLambda(n_1,\ldots,n_k))\) is a Borel subset of \(\mathscr C_0(X)\) for every \((n_1,\ldots,n_k)\in\mathbf N^k\), \(k\in\mathbf N\). But now we have \(g(F)\in\varLambda(n_1,\ldots,n_k)\Longleftrightarrow\ldots\)", with the second and the third condition as printed.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The nonempty closed-set space is fixed in II A.16 p. 483 and III A.16 p. 515. A.18, II pp. 484–485 and III pp. 516–517, identifies this space for a countably infinite discrete finite-word alphabet with the full compact binary cube via membership coordinates. The zero code represents the empty subset, so this particular coordinate representation misses it. The distinct singleton sets {sₙ} converge coordinatewise to zero in the full cube. Equivalently, the coordinate hit opens cover the nonempty hyperspace without a finite subcover. Use the full powerset of the finite-word set, including the empty set. Downward closure is a closed condition, tested by one prefix and descendant coordinate at a time. Trees defined to contain the empty word form a clopen subfamily of that closed tree space. Under either consistent convention well-founded trees constitute a coanalytic set, since existence of an infinite branch is the projection of a closed relation.
+The implication from right to left is right. For the other direction the sets \(X(n_1,\ldots,n_k)=\varphi(\varLambda(n_1,\ldots,n_k))\) of one level would have to be disjoint, but they form an open covering, in general with overlaps. If \(p\in X(1)\cap X(2)\) and \(F=\{p\}\), then \(f(F)=p\in X(2)\), while \(\varphi^{-1}(F)\) meets \(\varLambda(1)\), so that its least element is in \(\varLambda(1)\) and not in \(\varLambda(2)\).
 
-At the start of II p. 485 and III p. 517 the formula labeled ≤KB excludes equality of a finite word with itself. A.22 subsequently uses it inside a reflexive linear-order code on all integers. Use the reflexive closure in A.22, or name the formula <KB and add equality when a reflexive order is required. A nonempty tree and a code for one of its members already exhibit the missing diagonal in the printed combination.
+For \(g\) in place of \(f\) the printed chain is right: \(\{\bar m<(n_1,\ldots,n_k,1,1,\ldots)\}\) is the union of the countably many \(\varLambda(m_1,\ldots,m_k)\) with \((m_1,\ldots,m_k)<(n_1,\ldots,n_k)\), and \(\varphi^{-1}(F)\cap\varLambda(m_1,\ldots,m_k)=\varnothing\) means \(F\cap X(m_1,\ldots,m_k)=\varnothing\). Hence \(g\) is a Borel map, and so is \(f=\varphi\circ g\).
+~~~~
 
-A.19, II pp. 485–486 and III pp. 517–518, defines the domain of an order R by the points on its diagonal. Its tree test in part (ii) allows an edge whenever (xᵢ₋₁,xᵢ)∈R. For the one-point reflexive well-order every constant finite word is allowed, giving an infinite branch. Merely excluding equal neighbors still permits the infinite ascending branch 0,1,2,… in the usual well-order of the naturals. Use the tree of finite strictly descending chains of elements in D(R), including the empty word. A child coordinate xᵢ must differ from xᵢ₋₁ and satisfy (xᵢ,xᵢ₋₁)∈R. A linear order on a countable set is well-founded exactly when this tree has no infinite branch. For a non-well-ordered subset with no least element, successively choose a smaller member using any fixed enumeration. Membership of each finite word in the tree tests finitely many coordinates of R, hence defines a Borel reduction. Including singleton words precisely for members of D(R) also recovers varying domains. The diagonal recovers the domain and two-letter words its strict order.
+**Scope**  
+A.16 (i) stands, and so does (ii).
 
-The same all-subsets repair is needed even to type the composable-triples operation in A.19. On X={0,1} the nonempty relations R={(0,0)} and S={(1,1)} have empty composable triple set. The weighted sum detecting a composite should sum over y∈X (the displayed index uses Z). A.20–21 then use prefix membership and the closed infinite-branch relation. A.22 uses the reflexive Kleene–Brouwer order on tree words followed by the natural order on the remaining integer codes. This works with the separate graph/projection and inverse-image repairs already recorded for A.22.
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S58 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OA-S129
+
+**Documented** · a step in a proof
+
+Appendix, A.19, Lemma (ii), II, p. 486, A.19 (Binary Relations on a Countable Set), proof of Lemma (ii), definition of \\(T\_R\\); the text is the same in III, p. 518
+
+*Version*  
+2003
+
+**Reading or claim**
+
+~~~~text
+"Each \(R\subset\mathscr C_0(X\times X)\) gives rise uniquely a tree \(T_R\in\mathrm{Tree}(X)\) on \(X\) by \(T_R=\{x=x_0x_1\cdots x_{n-1}\in X^{<\mathbf N}:(x_{i-1},x_i)\in R\text{ for every }i,\ 1\le i\le n-1\}\). The order \(R\) is a well-order if and only if the tree \(T_R\) is finitely terminated." The map \(R\mapsto T_R=\bigcup_{n=0}^{\infty}R^{*n}\) is called an injective Borel map.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+"Each \(R\in\mathrm{Ord}_{\mathrm L}(X)\) gives rise to a tree \(T_R\in\mathrm{Tree}(X)\) on \(X\) by
+\[T_R=\{x_0x_1\cdots x_{n-1}\in X^{<\mathbf N}:(x_i,x_{i-1})\in R\text{ and }x_i\ne x_{i-1}\text{ for every }i,\ 1\le i\le n-1\}.\]
+The linear order \(R\) is a well-order if and only if the tree \(T_R\) is finitely terminated. The map \(R\in\mathrm{Ord}_{\mathrm L}(X)\mapsto T_R\) is a Borel map."
+~~~~
+
+**Evidence**
+
+~~~~text
+In A.19 an order relation \(R\) contains the diagonal of its domain \(D(R)=\{x:(x,x)\in R\}\). For \(R=\{(x_0,x_0)\}\), a well-order on one point, all words \(x_0x_0\cdots x_0\) belong to the printed \(T_R\), which therefore has an infinite branch. Leaving out equal neighbours is not enough: for the usual order of \(\mathbf N\) the words \(1\,2\cdots n\) form an infinite branch, since the condition \((x_{i-1},x_i)\in R\) describes ascending chains.
+
+An infinite branch of the suggested tree is an infinite sequence in \(D(R)\) which is strictly descending with respect to \(R\). If \(R\) is a well-order, there is none. If the linear order \(R\) is not a well-order, a non-empty set \(E\subset D(R)\) without least element contains such a sequence. For a fixed word \(s=x_0\cdots x_{n-1}\) with \(x_i\ne x_{i-1}\) the set \(\{R:s\in T_R\}\) is given by the finitely many conditions \(\chi_R(x_i,x_{i-1})=1\), so that \(R\mapsto T_R\) is a Borel map; the injectivity is not used. In the formula \(T_R=\bigcup_nR^{*n}\) one has to replace \(R\) by \(\{(x,y):(y,x)\in R,\ x\ne y\}\) and to add the empty word.
 ~~~~
 
 **Scope**
 
 ~~~~text
-A second argument for the range and noncompactness in Volume II. The declared domain consists of nonempty closed subsets. For discrete \(D\), the characteristic-function map has exact range \(\{0,1\}^{D}\setminus\{0\}\) and the displayed set-valued inverse. For countably infinite \(D\), its cover by \(\{a:a_d=1\}\), indexed by \(d\in D\), has no finite subcover because a singleton characteristic function outside the selected coordinates is missed. The whole binary cube is obtained on \(\mathcal P(D)\), including the empty subset.
+With this tree the last sentence of the proof holds: \(\mathrm{Ord}_{\mathrm W}(X)\) is the inverse image of \(\mathrm{Tree}_{\mathrm F}(X)\) under a Borel map, hence a co-Souslin subset of \(\mathrm{Ord}_{\mathrm L}(X)\). The lemma, A.22, and the second separation theorem A.17 stand.
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S129
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S129 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 [Further observation](../../SOURCES.md#src-e1e14a1c1032dd) · A.18
 
 ## OA-S45
 
-**Reported** · Source reading
+**Documented** · a formula
 
-Volume II, Appendix A.22, p. 487 and Volume III, p. 519
-
-*Version*  
-2003
-
-**Reading or claim**
-
-~~~~text
-The graph encoding a coanalytic complement
-~~~~
-
-**Evidence**
-
-~~~~text
-Both printed pages start with a continuous g and a closed set D in Baire space with g(D)=X∖A. They form the graph on the whole domain with the input first, and claim its left projection is g(D). That projection is the whole domain. Take g to be the identity and D a singleton. The printed graph is the full diagonal, although the required projection is a singleton.
-
-Use C={(g(z),z):z∈D}. It is closed because D is closed, g is continuous, and the codomain is Hausdorff. Now the left projection is exactly g(D), so A.21 applies to the intended family. Also, near the bottom of the page, the set expression for the order R_T uses direct images where inverse images are needed. With b:ℕ→ℕ^{<ℕ} the displayed coding bijection, put J=b⁻¹(T). Use the natural order on ℕ∖J, every pair in J×(ℕ∖J), and the pullback (b×b)⁻¹ of the Kleene–Brouwer order restricted to T×T on J. The preceding casewise formula has these correct types.
-
-Takesaki II, Appendix A.22, p. 487, and III, Appendix A.22, p. 519.
-~~~~
-
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S45
-
-## OA-S58
-
-**Reported** · Source reading
-
-Volumes II and III, Appendix A.16
+Appendix, A.22, proof of the Theorem, II, p. 487, proof of A.22 (The Universality of \\(\\mathrm{Ord}\_{\\mathrm L}\\) and \\(\\mathrm{Ord}\_{\\mathrm W}\\)), definition of \\(C\\) and the last display; the text is the same in III, p. 519
 
 *Version*  
 2003
@@ -82,19 +101,31 @@ Volumes II and III, Appendix A.16
 **Reading or claim**
 
 ~~~~text
-A selector in an open image need not have its least code in the defining cylinder
+With \(\complement A=g(D)\): "Setting \(C=\{(x,g(x)):x\in\mathbf N^{\mathbf N}\}\), we obtain a closed set \(C\) in \(\mathbf N^{\mathbf N}\times\mathbf N^{\mathbf N}\) such that \(\complement A=\pi_\ell(C)\)." At the end of the page: \(R_T=(R_0\cap(\complement x(T)\times\complement x(T)))\cup(x(T)\times\complement x(T))\cup((x\times x)(R_{\mathrm{KB}}\cap(T\times T)))\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+"Setting \(C=\{(g(z),z):z\in D\}\), we obtain a closed set \(C\) … such that \(\complement A=\pi_\ell(C)\)." And
+\[R_T=\bigl(R_0\cap(\complement x^{-1}(T)\times\complement x^{-1}(T))\bigr)\cup\bigl(x^{-1}(T)\times\complement x^{-1}(T)\bigr)\cup(x\times x)^{-1}\bigl(R_{\mathrm{KB}}\cap(T\times T)\bigr).\]
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Takesaki II and III, Appendix A.16, proof of the countable selection theorem
+Here \(\pi_\ell\) is the projection to the first component (A.19 and A.21). The printed set \(C\) is the graph of \(g\) over all of \(\mathbf N^{\mathbf N}\), and its first projection is \(\mathbf N^{\mathbf N}\); the set \(D\) does not enter. The set \(\{(g(z),z):z\in D\}\) is closed because \(D\) is closed and \(g\) is continuous, and its first projection is \(g(D)=\complement A\), as A.21 requires.
 
-The two editions' pp. 483–484 and 515–516 use an open continuous surjection φ from Baire space. A prefix cylinder [s] is mapped onto an open set U_s. For a nonempty closed F, let g(F) be the least code of a point of F and f(F)=φ(g(F)). The proof equates f(F)∈U_s with g(F)∈[s]. An open cover may overlap. Even using the prescribed ball cover one can repeat a center (or take two overlapping distinct balls); repeat its subtree. For a singleton F in the repeated open child, its point lies in the images of both sibling cylinders, although its least code can use only the earlier sibling. Distinct overlapping children give the same failure by taking a point in the intersection.
-
-The intended proof works with g itself. For a fixed finite prefix s, g(F)∈[s] holds exactly when F meets U_s and misses U_t for every earlier prefix t of the same length in lexicographic order. There are countably many such t, so this is Borel for the hit-open-set σ-algebra. Cylinder tests show g is Borel and composition with continuous φ gives a Borel selector f. For selection subject to an open U, do the construction on F∩U when it is nonempty (closed relative to U), and use a Borel selector of F on misses if the map must take values in F everywhere. A countable base gives the asserted fibrewise dense family.
-
-These are distinct from the Volume I A.16 coordinate/cylinder issues.
+In the second formula \(x\) is the bijection \(n\in\mathbf N\mapsto x(n)\in\mathbf N^{<\mathbf N}\), and \(T\subset\mathbf N^{<\mathbf N}\). So \(T\) has an inverse image, as in the definition of \(R_T\) by cases, which has \(m\in x^{-1}(T)\) and \(m\notin x^{-1}(T)\).
 ~~~~
 
-[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S58
+**Scope**
+
+~~~~text
+With these two formulas the proof of A.22 stands as printed; the definition of \(R_T\) by cases and the formula for \(\chi_{R_T}\) on p. 488 are right. The second separation theorem A.17 and Theorem A.24, which rest on A.22, are not affected.
+~~~~
+
+**Attribution**  
+Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also wrote the text of this record anew. No human has checked it.
+
+[Source](../../SOURCES.md#src-b49dc88cc0b43c) · S45 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)

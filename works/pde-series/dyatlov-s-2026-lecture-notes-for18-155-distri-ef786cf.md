@@ -1,6 +1,6 @@
 # Dyatlov, S. (2026). Lecture notes for18.155: distributions, elliptic regularity, and applications to PDEs. December1,2026 version.
 
-Not stated separately in the record
+Semyon Dyatlov
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

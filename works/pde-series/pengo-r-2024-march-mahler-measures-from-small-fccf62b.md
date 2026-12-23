@@ -1,6 +1,6 @@
 # Pengo, R. (2024, March). Mahler measures: From small heights to big conjectures. Spring school Zeta functions, dynamics and analytic number theory, Göttingen.
 
-Not stated separately in the record
+Riccardo Pengo
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

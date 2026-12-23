@@ -1,6 +1,6 @@
 # Ziemer, W. P., with contributions by Torres, M. (n.d.). Modern real analysis (author manuscript).
 
-Not stated separately in the record
+William P. Ziemer, Monica Torres
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

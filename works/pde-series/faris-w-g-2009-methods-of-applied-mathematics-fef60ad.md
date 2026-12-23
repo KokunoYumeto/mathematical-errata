@@ -1,6 +1,6 @@
 # Faris, W. G. (2009). Methods of applied mathematics: Second semester assignments and solutions \[Spring 2009 assignment collection\]. University of Arizona.
 
-Not stated separately in the record
+William G. Faris
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

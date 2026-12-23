@@ -1,6 +1,6 @@
 # Lerner, N. (2017, September 18). Lecture notes on real analysis. Université Pierre et Marie Curie.
 
-Not stated separately in the record
+Nicolas Lerner
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

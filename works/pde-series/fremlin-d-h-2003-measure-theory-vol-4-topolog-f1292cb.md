@@ -1,6 +1,6 @@
 # Fremlin, D. H. (2003). Measure theory (Vol. 4, Topological measure spaces). Torres Fremlin. (Maintained Chapter43 PDF, header August21,2015.)
 
-Not stated separately in the record
+D. H. Fremlin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

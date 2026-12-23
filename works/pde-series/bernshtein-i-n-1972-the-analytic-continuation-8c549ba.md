@@ -1,6 +1,6 @@
 # Bernshtein, I. N. (1972). The analytic continuation of generalized functions with respect to a parameter. Functional Analysis and Its Applications, 6, 273--285.
 
-Not stated separately in the record
+Joseph Bernstein
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

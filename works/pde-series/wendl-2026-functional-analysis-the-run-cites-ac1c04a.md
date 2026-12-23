@@ -1,6 +1,6 @@
 # wendl-2026-functional-analysis (the run cites the work by this key; the record gives no title)
 
-Not stated separately in the record
+Chris Wendl
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

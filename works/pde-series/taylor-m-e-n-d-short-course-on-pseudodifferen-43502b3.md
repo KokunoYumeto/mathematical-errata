@@ -1,6 +1,6 @@
 # Taylor, M. E. (n.d.). Short course on pseudodifferential operators \[Author-hosted notes based on the2008 MSRI course\].
 
-Not stated separately in the record
+Michael E. Taylor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

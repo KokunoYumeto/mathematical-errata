@@ -1,6 +1,6 @@
 # van Zuijlen, W. (2020, July 22). Theory of function spaces. Lecture notes. https://www.wias-berlin.de/people/vanzuijlen/docs/LN\_theory\_of\_function\_spaces.pdf
 
-Not stated separately in the record
+Willem van Zuijlen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

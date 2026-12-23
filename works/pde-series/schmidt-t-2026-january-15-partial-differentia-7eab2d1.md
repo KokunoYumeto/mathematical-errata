@@ -1,6 +1,6 @@
 # Schmidt, T. (2026, January 15). Partial differential equations I \[Lecture notes, winter terms 2018/19 and 2025/26\]. University of Hamburg. https://www.math.uni-hamburg.de(a file of the run)
 
-Not stated separately in the record
+Thomas Schmidt
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

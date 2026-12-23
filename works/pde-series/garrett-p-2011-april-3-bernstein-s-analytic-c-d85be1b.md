@@ -1,6 +1,6 @@
 # Garrett, P. (2011, April 3). Bernstein's analytic continuation of complex powers. University of Minnesota.
 
-Not stated separately in the record
+Paul Garrett
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
