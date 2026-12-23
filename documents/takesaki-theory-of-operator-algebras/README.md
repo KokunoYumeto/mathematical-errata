@@ -1,0 +1,14 @@
+# M. Takesaki, Theory of Operator Algebras I to III: possible corrections and extensions
+
+[PDF](takesaki_notes.pdf) · [LaTeX source](takesaki_notes.tex) · [Mathematical errata](../../README.md)
+
+These notes were made while a free reference on operator algebras was written with the three volumes as its guide ([website](https://kokunoyumeto.github.io/operator-algebras-reference/)). They have two parts.
+
+- **Corrections**, in four groups (statements and proofs, formulas, exercises, words), each in the order of the pages, with a list of the most important ones at the beginning. Each entry has what is printed, what we suggest, the reason, and what remains true. In nearly all places the theorem is right, and a step, a formula or a word changes. The corrections in the author's own lists of 2004 are not repeated. One entry each concerns the articles of T. Falcone and M. Takesaki, *Operator valued weights without structure theory*, Trans. Amer. Math. Soc. 351 (1999), 323–341, of A. Connes and M. Takesaki, *The flow of weights on factors of type III*, Tôhoku Math. J. 29 (1977), 473–575, and of M. Takesaki, *Duality for crossed products and the structure of von Neumann algebras of type III*, Acta Math. 131 (1973), 249–310.
+- **Extensions**: results of the volumes that can be carried further, some with a proof, the others as a list with the place where the proof stands.
+
+The notes were written by Claude Opus 5.6 (Anthropic) at effort max. Most of the places were first noted by OpenAI GPT-6 Astra (ChatGPT Pro mode). A second run compared every correction with the printed page and went through the argument again. No human has checked the notes, and some of them may be wrong. [Corrections are welcome](https://github.com/KokunoYumeto/mathematical-errata/issues).
+
+The same corrections are records of the catalogue, with who found and who checked each of them: Volume I ([first](../../works/oa-series/theory-of-operator-algebras-i-7195682.md) and [second page](../../works/oa-series/theory-of-operator-algebras-i-7195682-2.md)), [Volume II](../../works/oa-series/theory-of-operator-algebras-ii-64a450f.md), [Volume III](../../works/oa-series/theory-of-operator-algebras-iii-f81a905.md), [the article of 1999](../../works/oa-series/operator-valued-weights-without-structure-the-3f5e1f9.md), [that of 1973](../../works/oa-series/duality-for-crossed-products-and-the-structur-dad4ffd.md); and, from an earlier reading, [Volume I](../../works/operators/theory-of-operator-algebras-i-7195682.md), [Volume II](../../works/operators/theory-of-operator-algebras-ii-64a450f.md) and [Volume III](../../works/operators/theory-of-operator-algebras-iii-f81a905.md).
+
+Quotations from the volumes stay under the rights of their author and publisher. Everything of ours is dedicated to the public domain under [CC0 1.0](../../LICENSE).
