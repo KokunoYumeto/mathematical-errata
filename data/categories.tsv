@@ -3,19 +3,19 @@ printed reading	6000
 mathematics	1765
 Reading of the English text	1735
 faithful_error	1493
+misprint in a formula	1366
 misprint of the original	1104
-misprint in a formula	956
 typography or wording	817
 corrected_in_target_not_reported	782
 copyedit	616
 ambiguity	604
+misprint	566
 source comparison	504
 markup fix	436
 recorded by the editors	406
 notation	398
 source defect correction	392
 source-content-repair	368
-misprint	357
 language	302
 printing error	281
 misprint_in_print	273
@@ -27,7 +27,7 @@ typo that changes the mathematics	203
 missing hypothesis	176
 source defect	169
 Source reading	159
-gap in a proof	141
+gap in a proof	155
 corrected formulation	127
 false as stated	124
 open doubt	120
@@ -36,6 +36,7 @@ recorded_without_target_delta	112
 substantive	109
 clarification	99
 tagged passage	94
+error in the mathematics	83
 wording	79
 mathematical source correction	64
 faithful	59
@@ -47,6 +48,7 @@ author’s notice	43
 transcription error	43
 wrong reference in the print	38
 candidate reading	34
+misprint named in the errata of the edition	32
 mathematical correction	30
 misprint in the text	30
 mathematical	26
@@ -136,6 +138,7 @@ number disagreement	5
 source_typo	5
 subject verb disagreement	5
 unmatched parenthesis	5
+wrong year in a reference	5
 Bounded primary-HTML observation; source-versus-rendering origin unresolved because PDF ink is unavailable; centrally registered after root review.	4
 Correction in the source	4
 Lettering	4
@@ -378,9 +381,9 @@ contour-orientation sign error	2
 converse requires hypotheses	2
 coordinate comparison estimate does not reach the stated quotient	2
 copied endpoints in the positive-half-line boundary bracket	2
+counterexample	2
 counterexample with complete surviving repair	2
 cutoff symbol changes inside a finite-cutoff identity	2
-definite 1897 printed formula error	2
 definition	2
 definition_consistency	2
 definition_scope	2
@@ -428,6 +431,7 @@ false intermediate analytic-radius assertion in a valid conclusion	2
 false intermediate implication at two-torsion; repaired proof	2
 false local implication	2
 false naturality claim with explicitly typed correction	2
+false statement in a proof; the main theorem is not affected	2
 false translated-orthant localization	2
 fiber-form domain misprint	2
 fiber-index misprint	2
@@ -1885,7 +1889,6 @@ countable outer approximation implicit	1
 countable parameterization	1
 countable reduction of a family	1
 countably infinite compact subsets exist	1
-counterexample	1
 counterexample and unavailable codomain in the stated proof	1
 counterexample for the full group; augmented-group repair	1
 counterexample to the literal topology parenthesis	1
@@ -1903,18 +1906,8 @@ dangling reference	1
 dangling_reference	1
 declaration name mismatch	1
 defined technical phrase	1
-definite 1897 printed error	1
-definite 1897 printed letter error	1
-definite 1897 printed sign error	1
 definite demonstrative lexeme error	1
-definite extra factor m	1
-definite incorrect page reference	1
-definite malformed affine pair	1
-definite misplaced index	1
 definite missing diacritic typographical error	1
-definite missing index separator	1
-definite repeated second index	1
-definite wrong source indices	1
 definition scope qualification	1
 definition_reference	1
 degenerate ambient space convention	1
@@ -2035,7 +2028,6 @@ duplicated equivalence node	1
 duplicated letter	1
 duplicated noun phrase	1
 duplicated preposition	1
-duplicated representative and omitted projective point	1
 duplicated space	1
 duplicated vowel	1
 earlier count corrected by later source	1
@@ -2045,7 +2037,6 @@ edition-specific transcription correction	1
 editorial placeholder and dangling conjunction	1
 editorial proof completion	1
 editorial slips	1
-editorial word substitution attested by 1846 and 1908 collation	1
 editorial_case_scope_note	1
 editorial_geometric_scope_note	1
 editorial_scope_note	1
@@ -2488,7 +2479,6 @@ incomplete minimal prime product range	1
 incomplete monoid-object datum and axioms	1
 incomplete participial modifier	1
 incomplete proof missing gcd bezout step	1
-incomplete squarefree method in characteristic p	1
 incomplete systems	1
 incomplete wording	1
 inconsistent coefficient symbol	1
@@ -3553,7 +3543,6 @@ projective_geometry_error	1
 pronoun	1
 pronoun in the introduction to the Riesz theorem	1
 proof circularity error	1
-proof gap selected resolvent can vanish	1
 proof labels and scalar order of the ultraweak tests	1
 proof repair, conclusion retained	1
 proof slip	1
@@ -3565,7 +3554,6 @@ proof-scope limit	1
 proof-step identification defect	1
 proof_gap	1
 proof_scope	1
-proper subfield factors not removed	1
 proposition: A nonlinear automorphism of a resonant diagonal Hopf surface	1
 proposition: Real structures on parabolic Inoue surfaces	1
 prose in the frame comparison	1
@@ -4072,6 +4060,7 @@ standing separability	1
 state comparison does not imply projection order	1
 state names changed between definition and use	1
 statement/proof convention qualification; fixed-value-line parity correction	1
+statements of an exercise that need a change	1
 stationary sequence convention	1
 stray editorial fragment	1
 stray noun phrase	1
@@ -4117,13 +4106,7 @@ subsection: Zhubr's rank convention and a surgery dimension	1
 subspace label instead of the bounded set in a Minkowski-functional definition	1
 subspace letter	1
 substantive (minor proof gap)	1
-substantive 1897 false mathematical claim	1
-substantive 1897 false modular impossibility	1
-substantive 1897 invalid inference	1
-substantive 1897 missing hypothesis	1
 substantive 1897 missing nonvanishing hypothesis	1
-substantive 1897 missing regularity hypothesis	1
-substantive 1897 too restrictive classification	1
 substantive component-domain error	1
 substantive composition typing	1
 substantive definition gap	1
@@ -4604,6 +4587,7 @@ wrong trace centers	1
 wrong trace index	1
 wrong transition-map symbol	1
 wrong union	1
+wrong values in a theorem of our own	1
 wrong vanishing sign	1
 wrong variable	1
 wrong variable in extension conditions	1
@@ -4642,7 +4626,6 @@ zero operator	1
 zero outer measure case	1
 zero product	1
 zero reference case	1
-zero residue omitted	1
 zero ring counterexample to quotient claim	1
 zero scalar in the dense sequence	1
 zero source factor in the norm formula	1
