@@ -4,7 +4,39 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+1 documented · 1 reported
+
+## CANTOR-PRINT-0078
+
+**Reported** · misprint in a formula
+
+p. 355
+
+*Version*  
+Mathematische Annalen 17 (1880), pp. 355–358; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $P_2$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$P_3$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … Menge ist, die aus allen verschiedenen Punkten von $P_1$, $P_2$, $P_2$, $\cdots$ besteht und sonst keine anderen Punkte …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0078 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-S18
 

@@ -4,7 +4,71 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 editorial
+1 editorial · 2 reported
+
+## CANTOR-PRINT-0048
+
+**Reported** · misprint in a formula
+
+p. 133
+
+*Version*  
+Journal für die reine und angewandte Mathematik 72 (1870), pp. 130–138; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $w$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$v$
+~~~~
+
+**Evidence**
+
+~~~~text
+His own correction (vol. 73, p. 296). The place in the text: $\left(\Omega - \frac{2g+1}{v}\right) \leqq \frac{1}{w} + \frac{1}{x} + \cdots, \text{ also } (\Omega w - 2g - 1) < \frac{1}{4};\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0048 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0049
+
+**Reported** · misprint in a formula
+
+p. 133
+
+*Version*  
+Journal für die reine und angewandte Mathematik 72 (1870), pp. 130–138; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $x$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$w$
+~~~~
+
+**Evidence**
+
+~~~~text
+His own correction (vol. 73, p. 296). The place in the text: $(\Omega x - (2h+1)) < \frac{1}{8} \text{ u. s. f.}\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0049 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-M23
 

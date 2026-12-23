@@ -4,7 +4,193 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+2 documented · 6 reported
+
+## CANTOR-PRINT-0149
+
+**Reported** · misprint in a word
+
+p. 109
+
+*Version*  
+Acta Mathematica 7 (1885), pp. 105–124; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: a semicolon
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+a colon
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0149 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0150
+
+**Reported** · misprint in a word
+
+p. 111
+
+*Version*  
+Acta Mathematica 7 (1885), pp. 105–124; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: das
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+dass
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Es soll nun bewiesen werden, »das wenn $P$ eine separirte Menge ist, alsdann eine der ersten oder zweiten Zahlenclasse angehörige kleinste Zahl $\alpha$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0150 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0151
+
+**Reported** · misprint in a formula
+
+p. 115
+
+*Version*  
+Acta Mathematica 7 (1885), pp. 105–124; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $\alpha$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … sie von der ersten Mächtigkeit und es giebt eine kleinste Zahl der ersten oder zweiten Zahlenclasse, …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0151 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0152
+
+**Reported** · misprint in a word
+
+p. 118
+
+*Version*  
+Acta Mathematica 7 (1885), pp. 105–124; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: Gewissen
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+gewissen
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … Zahlen ist aber leicht zu zeigen, dass ihre Glieder von einem Gewissen $\nu = \nu_0$ an alle einander gleich …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0152 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0153
+
+**Reported** · misprint in a formula
+
+p. 120
+
+*Version*  
+Acta Mathematica 7 (1885), pp. 105–124; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $U +$
+~~~~
+
+**Evidence**
+
+~~~~text
+By (14) and (17). The place in the text: … $\geqq \alpha'$, wie auch aller Ordnungspuncte von $P$; $Pi = V = Pc^{\Omega}$ ist der Inbegriff aller Ordnungspuncte von $P$.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0153 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0154
+
+**Reported** · misprint in a word
+
+p. 124
+
+*Version*  
+Acta Mathematica 7 (1885), pp. 105–124; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: derselben
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+desselben
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … Weltraume $G_3$, sei es in irgend einem abgegrenzten Theil $H_3$ derselben) unter dem Bilde einer Punctmenge $P$ von der ersten Mächtigkeit, die Aethermaterie in demselben Raume unter dem Bilde einer daneben bestehenden Punctmenge $Q$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0154 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-S36
 

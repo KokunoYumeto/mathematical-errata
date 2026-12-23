@@ -4,7 +4,7 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+2 documented · 2 reported
 
 ## CANTOR-PAPERS-S16
 
@@ -78,3 +78,67 @@ Theorem (III) must not be used as printed. The theorem with which the paper begi
 E. Zermelo doubted the theorem in this form in his notes to Cantor, Gesammelte Abhandlungen (Berlin: Springer, 1932), p. 138, without giving an example. Noted by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a second reader of the translation (Anthropic Claude Opus 5.6 at effort high), and worked out by hand by Claude Opus 5.6 at effort max, 23 December 2026. Later literature was not searched. No human has checked it.
 
 [Source](../../SOURCES.md#src-2792472c182ed9) · CANTOR-PAPERS-S15 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/reader/Cantor_Papers_1867-1899_Original_English_Reader.pdf)
+
+## CANTOR-PRINT-0066
+
+**Reported** · misprint in a formula
+
+p. 130
+
+*Version*  
+Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen 1879, pp. 127–135; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $-$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place of the minus sign is empty. The place in the text: … den Theil, für welchen $F = 0$ ist, der daher nichts anderes als $K_{\mu 1}$ selbst ist.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0066 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0067
+
+**Reported** · misprint in a formula
+
+p. 133
+
+*Version*  
+Nachrichten von der Königl. Gesellschaft der Wissenschaften zu Göttingen 1879, pp. 127–135; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $-$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place of the minus sign is empty. The place in the text: … außerhalb $K_{\mu-1}$ fallen, 2) daß auch das der Kugel $K_{\mu 1}$ entsprechende Bild $G$ in $M_n$ ganz innerhalb der Kugel $K_{n-1}$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0067 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)

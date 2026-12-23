@@ -4,7 +4,7 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented · 1 editorial
+1 documented · 1 editorial · 3 reported
 
 ## CANTOR-PAPERS-S19
 
@@ -43,6 +43,102 @@ As an upper bound the number is right for every $n$, and the proof that the set 
 Corrected by Cantor himself at the end of the next part of the series, Mathematische Annalen 21 (1883), pp. 57–58, and noted again by E. Zermelo in Cantor, Gesammelte Abhandlungen (Berlin: Springer, 1932), p. 157. The number was worked out by Anthropic Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-2792472c182ed9) · CANTOR-PAPERS-S19 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/reader/Cantor_Papers_1867-1899_Original_English_Reader.pdf)
+
+## CANTOR-PRINT-0085
+
+**Reported** · misprint in a formula
+
+p. 118
+
+*Version*  
+Mathematische Annalen 20 (1882), pp. 113–121; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $A$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$A'$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … reciproker Radii vectores auf ein innerhalb eines $\overline{n+1}$-dimensionalen unendlichen Raumes $A$ verlaufendes $n$-fach ausgedehntes Gebilde $B$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0085 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0086
+
+**Reported** · misprint in a word
+
+p. 120
+
+*Version*  
+Mathematische Annalen 20 (1882), pp. 113–121; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: Kreischaar
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Kreisschaar
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Die Mittelpunkte derjenigen Kreise unserer Kreischaar, welche durch die Punkte:
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0086 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0087
+
+**Reported** · misprint in a word
+
+p. 120
+
+*Version*  
+Mathematische Annalen 20 (1882), pp. 113–121; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: geraden
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Geraden
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: der Menge $(M)$ gehen, bilden auf der geraden $g$ eine abzählbare Punktmenge:
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0087 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-M24
 

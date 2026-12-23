@@ -4,7 +4,7 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented
+2 documented · 4 reported
 
 ## CANTOR-PAPERS-S43
 
@@ -75,3 +75,125 @@ Theorem C, that every transfinite cardinal number is an aleph, and the comparabi
 Pointed out by E. Zermelo, who calls this step the weak point of the proof, in his notes to Cantor, Gesammelte Abhandlungen (Berlin: Springer, 1932), p. 451. The passage and the note were read and the argument worked out by Anthropic Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-2792472c182ed9) · CANTOR-PAPERS-S44 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/reader/Cantor_Papers_1867-1899_Original_English_Reader.pdf)
+
+## CANTOR-PRINT-0266
+
+**Reported** · misprint in a word
+
+p. 444
+
+*Version*  
+Letters of July and August 1899, after the collected edition of 1932, pp. 443–450; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: ‘
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+“
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Zwei äquivalente Vielheiten sind entweder beide „Mengen‘, oder beide inkonsistent.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0266 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0267
+
+**Reported** · misprint in a formula
+
+p. 446
+
+*Version*  
+Letters of July and August 1899, after the collected edition of 1932, pp. 443–450; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\bar{\Omega}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\bar{\bar{\Omega}}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0267 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0268
+
+**Reported** · misprint in a word
+
+p. 450
+
+*Version*  
+Letters of July and August 1899, after the collected edition of 1932, pp. 443–450; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: Korrolare
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Korollare
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … Hilfsmitteln auch den Hauptsatz A (aus dem die übrigen B, C, D, E als Korrolare leicht folgen) beweisen würden.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0268 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0269
+
+**Reported** · misprint in a word
+
+p. 450
+
+*Version*  
+Letters of July and August 1899, after the collected edition of 1932, pp. 443–450; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: von
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Bezeichnet man mit $\mathfrak{a}$ und $\mathfrak{b}$ die Kardinalzahlen $M$ und $N$, so ist nach der von mir aufgestellten …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0269 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)

@@ -4,7 +4,785 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 documented · 7 reported
+8 documented · 33 reported
+
+## CANTOR-PRINT-0009
+
+**Reported** · misprint in a formula
+
+p. 10
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\mathfrak{b}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\mathfrak{b}^2$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $\frac{a''}{\nu^2}$ metitur, ex eo quod $\frac{aa'}{\lambda^2\mu^2\mathfrak{c}^2}$, $\frac{a'a''}{\mu^2\nu^2\mathfrak{a}^2}$, $\frac{a''a}{\nu^2\lambda^2\mathfrak{b}}$ integri sunt, sequitur:
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0009 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0010
+
+**Reported** · misprint in a formula
+
+p. 10
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\psi_0$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\chi_0$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $\varphi=\mu\nu\varphi_0, \psi=\nu\lambda\psi_0, \chi=\lambda\mu\psi_0,\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0010 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0011
+
+**Reported** · misprint in a formula
+
+p. 11
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $-$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0011 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0012
+
+**Reported** · misprint in a word
+
+p. 12
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: a comma
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $a''$ metitur, semper ex illis praeterea duo systemata $(\varphi',\psi',\chi')$ $(-\varphi'-\psi'-\chi')$ deducere potes, quae ad eandem combinationem …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0012 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0013
+
+**Reported** · misprint in a word
+
+p. 12
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: a comma
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $a''$ metitur, semper ex illis praeterea duo systemata $(\varphi',\psi',\chi')$ $(-\varphi'-\psi'-\chi')$ deducere potes, quae ad eandem combinationem …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0013 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0014
+
+**Reported** · misprint in a word
+
+p. 13
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: primitivam
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+primitivum
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $(\varphi',\psi',\chi')$, tali modo definitam, primitivam adeoque systema $(\varphi',\psi',\chi')$ primitivam esse et ad eandem combinationem $(w,w',w'')$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0014 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0015
+
+**Reported** · misprint in a formula
+
+p. 14
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\varphi_1$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\psi_1$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0015 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0016
+
+**Reported** · misprint in a formula
+
+p. 14
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\eta''\zeta_1$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\lambda''\xi_1$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0016 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0017
+
+**Reported** · misprint in a formula
+
+p. 14
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $P$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$Pw$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $P\equiv a'a''(\gamma''Y_1-\beta''Z_1)\text{ mod }a;\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0017 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0018
+
+**Reported** · misprint in a word
+
+p. 15
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: parapraphi
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+paragraphi
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Si $D$ non est $\equiv 0\text{ mod }4$, e definitionibus parapraphi 5, solutionem $(\varphi_1,\psi_1,\chi_1)$ in systemate $(\varphi',\psi',\chi')$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0018 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0019
+
+**Reported** · misprint in a word
+
+p. 16
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: determinanten
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+determinantem
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Designemus per $\omega$ multitudinem numerorum primorum imparium, inter se differentium, qui determinanten $D=-aa'a''$ formae primariae $[a,a',a'']$ metiuntur. …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0019 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0020
+
+**Reported** · misprint in a formula
+
+p. 18
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $Aa'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$Aa$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $2Aa'=\mu''\nu-\nu''\mu; 2Ba'=\nu''\lambda-\lambda''\nu; 2Ca''=\lambda''\mu-\mu''\lambda\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0020 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0021
+
+**Reported** · misprint in a formula
+
+p. 19
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\varphi$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\psi$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0021 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0022
+
+**Reported** · misprint in a formula
+
+p. 19
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\psi$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\varphi$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0022 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0023
+
+**Reported** · misprint in a formula
+
+p. 19
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $-$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be left out.
+~~~~
+
+**Evidence**
+
+~~~~text
+A stroke at the end of the line and another at the beginning of the next.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0023 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0024
+
+**Reported** · misprint in a formula
+
+p. 23
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $0$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0024 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0025
+
+**Reported** · misprint in a formula
+
+p. 23
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $0$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0025 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0026
+
+**Reported** · misprint in a formula
+
+p. 23
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $0$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0026 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0001
+
+**Reported** · misprint in a formula
+
+p. 5
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\gamma'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\bar{\gamma}'$
+~~~~
+
+**Evidence**
+
+~~~~text
+No stroke over $\gamma'$ is to be seen in the copy in Ghent.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0001 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0002
+
+**Reported** · misprint in a word
+
+p. 5
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: substutione
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+substitutione
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0002 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0003
+
+**Reported** · misprint in a formula
+
+p. 6
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $F$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$G$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … quandoquidem $F$ et $G$ sunt formae indefinitae, $\sigma''$, $\tau''$, $\vartheta''$ ita accipere licet, ut $F(\sigma'',\tau'',\vartheta'')<0$ fiat et ut hi tres numeri nullum divisorem …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0003 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0004
+
+**Reported** · misprint in a formula
+
+p. 6
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\beta xy$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\beta xx$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $\varphi=\alpha xx+2\alpha'xy+\alpha''yy; \psi=\beta xy+2\beta'xy+\beta''yy.\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0004 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0005
+
+**Reported** · misprint in a formula
+
+p. 7
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $>$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\geqq$
+~~~~
+
+**Evidence**
+
+~~~~text
+Only the upper part of the sign has printed in the copy in Ghent. The place in the text: $\frac{4}{3}\frac{Da}{H_0^2}\geqq-d''\left(\beta-\frac{e}{d''}\gamma\right)^2; \frac{4}{3}\frac{Da}{H_0^2}>-d''\left(\alpha-\frac{e'}{d''}\gamma\right)^2\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0005 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0006
+
+**Reported** · misprint in a formula
+
+p. 8
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $a''$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$a'$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $a'$ et $a''$ communi per $hgg$, ips. $a''$ et $a$ per $h'g'g'$, ips. $a''$ et $a$ per $h''g''g''$, ubi $h$, $h'$, $h''$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0006 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0007
+
+**Reported** · misprint in a formula
+
+p. 9
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $-1$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+1$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … esset, ex eodem systemate aliam solutionem promere liceret, in qua $H=-1$ esset. ---
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0007 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0008
+
+**Reported** · misprint in a word
+
+p. 9
+
+*Version*  
+Doctoral thesis, Berlin, defended on 14 December 1867, printed by Carl Schultze, 26 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: nullos
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+nullus
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $n^2$ metiuntur resp. numeros $a'a''$, $a''a$, $aa'$; quos tres numeros nullos communis divisor metitur, quia $[a,a',a'']$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0008 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-M01
 

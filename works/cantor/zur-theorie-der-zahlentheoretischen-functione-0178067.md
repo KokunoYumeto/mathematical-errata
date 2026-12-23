@@ -4,7 +4,161 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+1 documented · 5 reported
+
+## CANTOR-PRINT-0073
+
+**Reported** · misprint in a word
+
+p. 584
+
+*Version*  
+Mathematische Annalen 16 (1880), pp. 583–588; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: Gleichnng
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Gleichung
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Die Gleichnng (3) lässt sich in folgender Form schreiben:
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0073 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0074
+
+**Reported** · misprint in a word
+
+p. 584
+
+*Version*  
+Mathematische Annalen 16 (1880), pp. 583–588; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: welcher
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+welche
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: wo die Summation über alle Zahlen $\nu$ auszudehnen ist, welcher der Gleichung $\nu\mu = n$ genügen, d. h. über alle Divisoren $\nu$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0074 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0075
+
+**Reported** · misprint in a formula
+
+p. 584
+
+*Version*  
+Mathematische Annalen 16 (1880), pp. 583–588; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\varrho_1^{\varrho-2}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\nu_1^{\varrho-2}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0075 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0076
+
+**Reported** · misprint in a formula
+
+p. 585
+
+*Version*  
+Mathematische Annalen 16 (1880), pp. 583–588; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $a$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\alpha$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $\Theta_{\varrho-1}(p^\alpha) = \frac{(a+1)(\alpha+2)\cdots(a+\varrho) - (\alpha-1)(\alpha-2)\cdots(\alpha-\varrho)}{1 \cdot 2 \cdot 3 \cdots \varrho}.\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0076 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0077
+
+**Reported** · misprint in a formula
+
+p. 585
+
+*Version*  
+Mathematische Annalen 16 (1880), pp. 583–588; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $a$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\alpha$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $\Theta_{\varrho-1}(p^\alpha) = \frac{(a+1)(\alpha+2)\cdots(a+\varrho) - (\alpha-1)(\alpha-2)\cdots(\alpha-\varrho)}{1 \cdot 2 \cdot 3 \cdots \varrho}.\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0077 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-S17
 

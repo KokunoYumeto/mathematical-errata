@@ -4,7 +4,289 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented · 1 reported
+3 documented · 10 reported
+
+## CANTOR-PRINT-0039
+
+**Reported** · misprint in a formula
+
+p. 1
+
+*Version*  
+Habilitation thesis, Halle, defended on 23 April 1869, printed by Gustav Schade in Berlin, 12 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $B$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$S$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0039 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0045
+
+**Reported** · misprint in a formula
+
+p. 11
+
+*Version*  
+Habilitation thesis, Halle, defended on 23 April 1869, printed by Gustav Schade in Berlin, 12 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\nu''$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$r''$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: \right\}\text{
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0045 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0046
+
+**Reported** · misprint in a formula
+
+p. 11
+
+*Version*  
+Habilitation thesis, Halle, defended on 23 April 1869, printed by Gustav Schade in Berlin, 12 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\nu''$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$r''$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: \right\}\text{
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0046 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0047
+
+**Reported** · misprint in a formula
+
+p. 11
+
+*Version*  
+Habilitation thesis, Halle, defended on 23 April 1869, printed by Gustav Schade in Berlin, 12 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\nu''$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$r''$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: \right\}\text{
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0047 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0040
+
+**Reported** · misprint in a formula
+
+p. 2
+
+*Version*  
+Habilitation thesis, Halle, defended on 23 April 1869, printed by Gustav Schade in Berlin, 12 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\xi$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\zeta$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $F(x, y, z) = 4D(\eta\eta - \xi\xi)\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0040 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0041
+
+**Reported** · misprint in a formula
+
+p. 3
+
+*Version*  
+Habilitation thesis, Halle, defended on 23 April 1869, printed by Gustav Schade in Berlin, 12 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $wu$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$ww$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $G(u, v, w) = duu + d'vv + d''wu + 2evw + 2e'wu + 2e''uv\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0041 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0042
+
+**Reported** · misprint in a formula
+
+p. 3
+
+*Version*  
+Habilitation thesis, Halle, defended on 23 April 1869, printed by Gustav Schade in Berlin, 12 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\xi$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\zeta$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $x = \alpha\xi + 2\alpha'\eta + \alpha''\zeta, y = \beta\xi + 2\beta'\eta + \beta''\zeta, z = \gamma\xi + 2\gamma'\eta + \gamma''\xi\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0042 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0043
+
+**Reported** · misprint in a formula
+
+p. 5
+
+*Version*  
+Habilitation thesis, Halle, defended on 23 April 1869, printed by Gustav Schade in Berlin, 12 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\nu'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\mu''$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $\mu = 2\varepsilon pq, \mu' = \varepsilon(ps + qr), \nu' = 2\varepsilon rs.\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0043 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0044
+
+**Reported** · misprint in a word
+
+p. 9
+
+*Version*  
+Habilitation thesis, Halle, defended on 23 April 1869, printed by Gustav Schade in Berlin, 12 pp.; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: inventorum
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+inventarum
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $r$, $s$ numeri valent in $t$, $u$, $v$, $w$, formularum in § 1 inventorum ratione habita, substituimus, haec …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0044 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-S11
 

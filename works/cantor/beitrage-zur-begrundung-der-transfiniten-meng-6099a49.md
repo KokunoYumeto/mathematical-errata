@@ -4,7 +4,187 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented · 1 reported
+1 documented · 7 reported
+
+## CANTOR-PRINT-0234
+
+**Reported** · misprint in a formula
+
+p. 490
+
+*Version*  
+Mathematische Annalen 46 (1895), pp. 481–512; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $E$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$E'$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: 1) $E'$ enthält $e_\nu$ nicht als Element, dann ist $E$ entweder $E_{\nu-1}$ oder ein Theil von …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0234 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0235
+
+**Reported** · misprint in a word
+
+p. 491
+
+*Version*  
+Mathematische Annalen 46 (1895), pp. 481–512; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: a semicolon
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0235 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0236
+
+**Reported** · misprint in a word
+
+p. 501
+
+*Version*  
+Mathematische Annalen 46 (1895), pp. 481–512; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: Géometrie
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Géométrie
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … höchst absurden „unendlichen Zahlen“ Fontenelle's in dessen „Géometrie de L'Infini, Paris 1727“ anhaftet.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0236 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0237
+
+**Reported** · misprint in a word
+
+p. 507
+
+*Version*  
+Mathematische Annalen 46 (1895), pp. 481–512; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: a comma
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $\eta + \eta$, $\eta\eta$, $(1 + \eta)\eta$, $(\eta + 1)\eta$, $(1 + \eta + 1)\eta$ so finden sich auch bei ihnen jene …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0237 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0238
+
+**Reported** · misprint in a word
+
+p. 510
+
+*Version*  
+Mathematische Annalen 46 (1895), pp. 481–512; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: .“
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+‘.
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … Elemente ein Hauptelement ist, so nennen wir sie eine ‚insichdichte Menge.“
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0238 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0239
+
+**Reported** · misprint in a word
+
+p. 512
+
+*Version*  
+Mathematische Annalen 46 (1895), pp. 481–512; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: welch ein
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+welche in
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0239 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-S40
 

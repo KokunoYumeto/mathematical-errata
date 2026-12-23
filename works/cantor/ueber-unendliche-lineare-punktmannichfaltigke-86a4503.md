@@ -4,7 +4,541 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 documented · 2 reported
+8 documented · 20 reported
+
+## CANTOR-PRINT-0112
+
+**Reported** · misprint in a number
+
+p. 454
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: 1)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+1))
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $P$ zerfällt, muss wenigstens eine die Beschaffenheit $\Upsilon$ haben (wegen der Voraussetzung 1), man wähle in gesetzmässiger Weise …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0112 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0113
+
+**Reported** · misprint in a formula
+
+p. 455
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $H_\nu$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$H_{(\nu)}$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … jedes in den vorhergehenden enthalten ist und wo sämmtliche in $H_\nu$ vorkommenden Distanzen kleiner sind als $\frac{1}{\nu}$; gleichzeitig haben wir eine gesetzmässige …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0113 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0114
+
+**Reported** · misprint in a word
+
+p. 456
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: a comma
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … unterscheiden, ich habe aber in Nr. 5 (Bd. XXI, pag. 550) gezeigt und hervorgehoben dass man strenggenommen auch von den …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0114 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0115
+
+**Reported** · misprint in a formula
+
+p. 460
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $i_1 < i_2 < \cdots$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$i_2 < i_3 < \cdots$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $1 < i_1 < i_2 < \cdots < i_\nu < i_{\nu+1} < \cdots\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0115 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0116
+
+**Reported** · misprint in a formula
+
+p. 461
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $p_{i_{\nu-1}}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$p_{i_\nu-1}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0116 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0117
+
+**Reported** · misprint in a formula
+
+p. 463
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $P^{(\gamma'}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$P^{(\gamma')}$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $P^{(1)} \equiv \sum_{\gamma'} (P^{(\gamma'} - P^{(\gamma'+1)}) + P^{(\gamma)},\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0117 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0118
+
+**Reported** · misprint in a word
+
+p. 466
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: a comma
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0118 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0119
+
+**Reported** · misprint in a word
+
+p. 470
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: a comma
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … geschlossen werden kann, dass $P_1$ mit keiner der übrigen $P_2, P_3 \ldots$ gemeinsame Punkte hat.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0119 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0120
+
+**Reported** · misprint in a word
+
+p. 474
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: a semicolon
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+a colon
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0120 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0121
+
+**Reported** · misprint in a formula
+
+p. 475
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $Q_1$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$Q$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … wollen die Menge dieser in endlicher Anzahl vorkommenden Punkte mit $Q_1$ bezeichnen.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0121 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0122
+
+**Reported** · misprint in a word
+
+p. 477
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: beweisende
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+beweisender
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Da aber unser zu beweisende Satz als richtig vorausgesetzt wird …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0122 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0123
+
+**Reported** · misprint in a word
+
+p. 479
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: E
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+F
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Denn nach Theorem E in § 16 giebt es eine perfecte Menge …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0123 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0124
+
+**Reported** · misprint in a word
+
+p. 481
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: Mächtigket
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Mächtigkeit
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0124 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0125
+
+**Reported** · misprint in a formula
+
+p. 482
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\varphi_2$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\varphi_{\varkappa_2}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0125 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0126
+
+**Reported** · misprint in a word
+
+p. 483
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: a full stop
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+a comma
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0126 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0127
+
+**Reported** · misprint in a formula
+
+p. 484
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\alpha_\nu$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$a_\nu$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $(a_1 \ldots b_1), (a_2 \ldots b_2), \ldots, (\alpha_\nu \ldots b_\nu), \ldots\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0127 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0128
+
+**Reported** · misprint in a word
+
+p. 485
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: a full stop
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+a comma
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0128 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0129
+
+**Reported** · misprint in a word
+
+p. 487
+
+*Version*  
+Mathematische Annalen 23 (1884), pp. 453–488; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: ist
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Falls die abgeschlossene lineare Menge $P$ nicht von der ersten Mächtigkeit, d. h. in dem Falle, dass sie irreductibel ist, zerfällt sie nach dem Theorem E' in § 17 in eine bestimmte Menge $R$ von der ersten Mächtigkeit und in …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0129 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-S27
 

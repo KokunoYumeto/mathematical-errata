@@ -4,7 +4,7 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented · 2 reported
+1 documented · 8 reported
 
 ## CANTOR-PAPERS-S10
 
@@ -116,3 +116,183 @@ With the printed number in the fourth factor the product is not $\sqrt3$. The la
 Read on photographs of the first printing, and worked out or looked up, by Anthropic Claude Opus 5.6 at effort max, 23 December 2026. The misprint is also in the collected edition of 1932. No human has checked it.
 
 [Source](../../SOURCES.md#src-2792472c182ed9) · CANTOR-PAPERS-M09 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/reader/Cantor_Papers_1867-1899_Original_English_Reader.pdf)
+
+## CANTOR-PRINT-0033
+
+**Reported** · misprint in a formula
+
+p. 152
+
+*Version*  
+Zeitschrift für Mathematik und Physik 14 (1869), pp. 152–158; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $x^2)^{\lambda}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$x^{2^{\lambda}})$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $(1 + x)(1 + x^2) \ldots (1 + x^2)^{\lambda} \ldots,\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0033 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0034
+
+**Reported** · misprint in a formula
+
+p. 152
+
+*Version*  
+Zeitschrift für Mathematik und Physik 14 (1869), pp. 152–158; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $8,$
+~~~~
+
+**Evidence**
+
+~~~~text
+The edition of 1932 has 18.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0034 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0035
+
+**Reported** · misprint in a formula
+
+p. 153
+
+*Version*  
+Zeitschrift für Mathematik und Physik 14 (1869), pp. 152–158; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $2\lambda$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$2^{\lambda}$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $A \leqq \left(1 + \frac{1}{a}\right)\left(1 + \frac{1}{aa}\right) \ldots \left(1 + \frac{1}{a^{2\lambda}}\right) \ldots\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0035 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0036
+
+**Reported** · misprint in a formula
+
+p. 154
+
+*Version*  
+Zeitschrift für Mathematik und Physik 14 (1869), pp. 152–158; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $A - 1$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$a + 1$
+~~~~
+
+**Evidence**
+
+~~~~text
+As at the top of the page. The place in the text: $b = E\left(\frac{B}{B - 1}\right) \text{ und } B = \frac{Aa}{A - 1};\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0036 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0037
+
+**Reported** · misprint in a formula
+
+p. 156
+
+*Version*  
+Zeitschrift für Mathematik und Physik 14 (1869), pp. 152–158; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $2\lambda$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$2^{\lambda}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0037 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0038
+
+**Reported** · misprint in a formula
+
+p. 157
+
+*Version*  
+Zeitschrift für Mathematik und Physik 14 (1869), pp. 152–158; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $2\lambda$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$2^{\lambda}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0038 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)

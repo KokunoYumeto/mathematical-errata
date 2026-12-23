@@ -4,7 +4,483 @@ Georg Cantor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented · 2 reported
+1 documented · 18 reported
+
+## CANTOR-PRINT-0250
+
+**Reported** · misprint in a word
+
+p. 208
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: a comma
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Folgt also $f'$ (nach II) zunächst auf $F'$ so gehört es nothwendig zu $F_1$ und …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0250 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0251
+
+**Reported** · misprint in a word
+
+p. 209
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: wohlgeordnete
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+wohlgeordneten
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: E. „Werden in einer wohlgeordnete Menge $G$ an Stelle ihrer Elemente $g$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0251 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0252
+
+**Reported** · misprint in a word
+
+p. 209
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: znsammengenommen
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+zusammengenommen
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … Theilmenge $H_1$ von $H$, so gehören ihre Elemente zu bestimmten Mengen $F_g$, die znsammengenommen eine Theilmenge der aus den Elementen $F_g$ bestehenden, der Menge $G$ ähnlichen wohlgeordneten Menge $\{F_g\}$ …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0252 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0253
+
+**Reported** · misprint in a word
+
+p. 212
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: uud
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+und
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: E. „Zwei ähnliche wohlgeordnete Mengen $F$ uud $G$ lassen sich nur auf eine einzige …
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0253 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0254
+
+**Reported** · misprint in a word
+
+p. 213
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: “
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $B'$ ihnen ähnliche Abschnitte einer wohlgeordneten Menge $G$, und ist $A' < A$, so ist $B' < B$.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0254 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0255
+
+**Reported** · misprint in a formula
+
+p. 215
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $B$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$G$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: Nach Satz L giebt es im zweiten Falle einen bestimmten Abschnitt $B_1$ von $B$, so dass
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0255 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0256
+
+**Reported** · misprint in a word
+
+p. 223
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: a comma
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0256 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0257
+
+**Reported** · misprint in a formula
+
+p. 223
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $f_\nu$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$f_\nu,$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: $\nu_0 + \omega = \overline{(g_1, g_2, \ldots g_{\nu_0}, f_1, f_2, \ldots f_\nu \ldots)} = \omega.\text{}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0257 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0258
+
+**Reported** · misprint in a word
+
+p. 223
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: a full stop
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+a comma
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0258 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0259
+
+**Reported** · misprint in a formula
+
+p. 224
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $+$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0259 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0260
+
+**Reported** · misprint in a formula
+
+p. 224
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $+$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0260 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0261
+
+**Reported** · misprint in a formula
+
+p. 226
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: $'$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $\alpha_{\varrho_\nu}'$. Setzen wir daher $\alpha_1' = \alpha_1$, $\alpha_{\varrho_{\nu+1}} = \alpha_{\nu+1}$, so ist
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0261 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0262
+
+**Reported** · misprint in a word
+
+p. 228
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+Something is missing in the print at this place.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+To be inserted: “
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: … $\aleph_0$ oder die Cardinalzahl $\overline{\overline{\{\alpha\}}}$ der zweiten Zahlenclasse.
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0262 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0263
+
+**Reported** · misprint in a formula
+
+p. 228
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\overline{\overline{\alpha_0 - \omega}}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\overline{\alpha_0 - \omega}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0263 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0264
+
+**Reported** · misprint in a formula
+
+p. 228
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\overline{\overline{\alpha_0 - \omega}}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\overline{\alpha_0 - \omega}$
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0264 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
+
+## CANTOR-PRINT-0265
+
+**Reported** · misprint in a formula
+
+p. 242
+
+*Version*  
+Mathematische Annalen 49 (1897), pp. 207–246; read on photographs of the first printing
+
+**Reading or claim**
+
+~~~~text
+The print has: $\gamma$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\gamma_\nu$
+~~~~
+
+**Evidence**
+
+~~~~text
+The place in the text: A. „Ist $\gamma$ irgend eine, der Gleichung (2) nicht genügende Zahl der ersten oder zweiten Zahlenclasse, so bestimmt sie eine Fundamentalreihe $\{\gamma\}$ durch die Gleichungen
+~~~~
+
+**Attribution**  
+Read on photographs of the print by Anthropic Claude Opus 5.6 at effort low, and decided by the same model at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-a990b55419364d) · CANTOR-PRINT-0265 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/main/editions/cantor/proofreading/misprints_of_the_first_printings.tsv)
 
 ## CANTOR-PAPERS-M21
 
