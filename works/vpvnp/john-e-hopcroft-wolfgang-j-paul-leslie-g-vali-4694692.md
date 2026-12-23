@@ -1,6 +1,6 @@
 # John E. Hopcroft; Wolfgang J. Paul; Leslie G. Valiant, On Time Versus Space
 
-Not stated separately in the record
+John E. Hopcroft, Wolfgang J. Paul, Leslie G. Valiant
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -545,7 +545,7 @@ The [author’s existing corrections](../comparisons/author.md) and the addition
 **Do convergent resolvents or increasing forms determine a limiting operator?**  
 [Operator theory and functional analysis](operators.md#oa-s05) · [Takesaki, Volume II, Appendix A.6(ii) and A.11](../works/operators/theory-of-operator-algebras-ii-64a450f.md#oa-s05)
 
-[Cited text or edition](https://doi.org/10.1007/978-3-662-10451-4)
+[Cited text or edition](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
 
 - Takesaki "A.6" Errata Volume II strong resolvent limit A.11 Kato exercises Mathoverflow
 

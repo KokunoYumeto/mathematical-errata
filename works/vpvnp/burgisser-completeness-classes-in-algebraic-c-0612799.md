@@ -1,6 +1,6 @@
 # Bürgisser, Completeness classes in algebraic complexity theory
 
-Not stated separately in the record
+Peter Bürgisser
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

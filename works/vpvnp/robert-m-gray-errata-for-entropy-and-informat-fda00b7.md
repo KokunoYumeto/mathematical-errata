@@ -1,6 +1,6 @@
 # Robert M. Gray, Errata for Entropy and Information Theory: Second Edition
 
-Not stated separately in the record
+Robert M. Gray
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

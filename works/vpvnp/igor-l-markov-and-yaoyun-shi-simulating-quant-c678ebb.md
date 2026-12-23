@@ -1,6 +1,6 @@
 # Igor L.Markov and Yaoyun Shi, Simulating Quantum Computation by Contracting Tensor Networks
 
-Not stated separately in the record
+Igor L. Markov, Yaoyun Shi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # David J. C. MacKay, Information Theory, Inference, and Learning Algorithms
 
-Not stated separately in the record
+David J. C. MacKay
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

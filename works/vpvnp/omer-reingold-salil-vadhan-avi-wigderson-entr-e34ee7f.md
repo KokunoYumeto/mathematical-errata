@@ -1,6 +1,6 @@
 # Omer Reingold; Salil Vadhan; Avi Wigderson, Entropy waves, the zig-zag graph product, and new constant-degree expanders
 
-Not stated separately in the record
+Omer Reingold, Salil Vadhan, Avi Wigderson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

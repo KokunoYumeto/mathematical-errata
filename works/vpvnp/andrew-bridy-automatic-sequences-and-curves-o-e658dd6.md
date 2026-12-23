@@ -1,6 +1,6 @@
 # Andrew Bridy, Automatic Sequences and Curves over Finite Fields
 
-Not stated separately in the record
+Andrew Bridy
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

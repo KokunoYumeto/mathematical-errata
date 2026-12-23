@@ -1,6 +1,6 @@
 # Shlomo Hoory; Nathan Linial; Avi Wigderson, Expander graphs and their applications
 
-Not stated separately in the record
+Shlomo Hoory, Nathan Linial, Avi Wigderson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

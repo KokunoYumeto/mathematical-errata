@@ -1,6 +1,6 @@
 # Cornut, On Harder-Narasimhan filtrations
 
-Not stated separately in the record
+Christophe Cornut
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

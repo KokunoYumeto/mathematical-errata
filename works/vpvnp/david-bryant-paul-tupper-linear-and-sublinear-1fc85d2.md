@@ -1,6 +1,6 @@
 # David Bryant; Paul Tupper, Linear and Sublinear Diversities
 
-Not stated separately in the record
+David Bryant, Paul Tupper
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

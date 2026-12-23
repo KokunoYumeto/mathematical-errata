@@ -1,6 +1,6 @@
 # Leslie G. Valiant, Completeness Classes in Algebra
 
-Not stated separately in the record
+Leslie G. Valiant
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

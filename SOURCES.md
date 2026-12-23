@@ -60,6 +60,22 @@ The credit of each record names the readers and what they compared. No human has
 
 e2178f9f70ba158fa7b8d814e7ebec98e9eb814b690c4662ccba46061f306394
 
+## src-96ad261c09db97
+
+[Bianchi, Lezioni di geometria differenziale, volume II · errors in the mathematics, December 2026](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+96ad261c09db9700702cc14accaadd427b4977b074fb9492aafc3f691ecfb2a5
+
+## src-268a0f25230cf6
+
+[Bianchi, Lezioni di geometria differenziale, volume III · errors in the mathematics, December 2026](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+268a0f25230cf6f0e5956e7a8686f7b1d36496695ded190a987a5ce98cfcec3a
+
 ## src-9a02f5e170cc93
 
 [Bianchi, Teoria dei gruppi continui finiti di trasformazioni (1903) · errors in the mathematics, December 2026](https://github.com/KokunoYumeto/bianchi-lezioni/blob/02c4fb3e5aa2a7bc6ccc765820a81087eda89a64/gruppi-continui/proofreading/errors_in_the_mathematics.tsv)
@@ -290,6 +306,14 @@ Seminar of I. M. Gelʹfand. The speakers and writers of the individual seminar r
 
 4bef34007cee75584d6c94d5e45034579accff39d55e890a9bd9f071c8a82569
 
+## src-2792472c182ed9
+
+[Georg Cantor, papers of 1867 to 1899 · errors and gaps in the mathematics, and slips of print, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+2792472c182ed9dfbee5bb5baf1f0ca9c20f0dbb604d9c20322c3d71f3c5dd74
+
 ## src-8d0a3745fb9ddc
 
 [Gordan, De linea geodetica (1862) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex)
@@ -298,13 +322,13 @@ Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole tex
 
 8d0a3745fb9ddc10406c12acdb2a31879ee7a93a14391b0ad0856c229fe5c62c
 
-## src-173595f6aeda4c
+## src-b3130ad97ef84e
 
 [Gordan, Ueber das Formensystem binaerer Formen (1875) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex)
 
 Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
 
-173595f6aeda4c8d6c2d83e50ac0fb8877b22bc189b8fe9bb62696264dc26148
+b3130ad97ef84ee6ae02c0608ef19374401e514f3dbada21820535fe97394d53
 
 ## src-9724022f46db52
 
@@ -314,13 +338,13 @@ Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole tex
 
 9724022f46db5268e4635c735378648271bcb63d25aa59336ac1aa54bbfc5bf2
 
-## src-ea8d1ee5cb01bc
+## src-df4d33672bfe36
 
 [Gordan, Vorlesungen über Invariantentheorie I (1885) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_I/appendix.tex)
 
 Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
 
-ea8d1ee5cb01bc9895fdd20b7eec187cb8cb75dddcf656021a480097e8f20a37
+df4d33672bfe363ba16f56a643ba4530bca2cb106feebd898128263d32f8b6c9
 
 ## src-6aa1925becd50d
 
@@ -393,6 +417,14 @@ Grothendieck archive series · four findings of December 2026 on works that the 
 The credit of each record names the readers and what they compared. No human has checked the list.
 
 c704f5c1c687525bcc5775c2d6987cd222ac15d57ed91622046621e717b825d8
+
+## src-725f1bdddb2a2b
+
+Grothendieck archive series · six findings on works that Tome II.A uses, December 2026
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+725f1bdddb2a2bca74afbd07ffc67b7d67d15ad8927664c4148a87137ead9cd4
 
 ## src-7e282997e10b2a
 
@@ -592,13 +624,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-96617cd4c7661f
+## src-e9ebbbaba91d18
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-96617cd4c7661f1e8205cf8cef027f72c576f423fbcf2ab86b984017df9e8290
+e9ebbbaba91d186d63e27cd2ab6feb86f4b358f419b77e4507933403c18a7ab9
 
 ## src-34af52516347a1
 
@@ -775,6 +807,14 @@ Resolution of singularities, the human proof · Codex thread on the human proof 
 Source findings recorded by OpenAI GPT-6.2 Astra in Codex at reasoning effort ultra in Codex thread on the human proof of resolution. Each entry states its check level.
 
 a4cd945fb28c12e1982b259c499f93eec79925cfcb60e0d19b701182275cb0c1
+
+## src-141ff1cdb98e4d
+
+[Richard Dedekind, works on ideals, fields and modules, 1863 to 1905 · errors and gaps in the mathematics, and misprints, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-ideals)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+141ff1cdb98e4d6aea2a3d59d51ef19fadb84af2dd77238335cd69348f556d24
 
 ## src-23c3fc8eea576a
 
@@ -1699,6 +1739,14 @@ The exotic four-sphere construction, the readable monograph · the run writing t
 Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable monograph on the four-sphere construction. Each entry states its check level.
 
 24ab0b39c9048bb886e6c9fe5444023a5bf86a22feac433dc1d2e5e425e91607
+
+## src-870328b2a9cb66
+
+[Theory of Operator Algebras I to III · possible corrections and extensions, December 2026](https://github.com/KokunoYumeto/mathematical-errata/tree/main/documents/takesaki-theory-of-operator-algebras)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+870328b2a9cb6668353d106724959157e19f43246f66ac7ecc8bc2a76e5f4315
 
 ## src-ff5ee0242c1c82
 

@@ -1,6 +1,6 @@
 # Fritz, A generalization of Strassen's Positivstellensatz
 
-Not stated separately in the record
+Tobias Fritz
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

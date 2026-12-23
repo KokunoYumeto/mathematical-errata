@@ -16,7 +16,7 @@ For Hₙ=nI the resolvents converge strongly to zero, which cannot be the resolv
 
 The examples concern the stated sufficiency tests. In applications, check the range of the limit and the finite-energy domain.
 
-**[Takesaki, Volume II, Appendix A.6(ii) and A.11](https://doi.org/10.1007/978-3-662-10451-4)**  
+**[Takesaki, Volume II, Appendix A.6(ii) and A.11](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)**  
 [Passage 1](../works/operators/theory-of-operator-algebras-ii-64a450f.md#oa-s05) · [Passage 2](../works/operators/theory-of-operator-algebras-ii-64a450f.md#oa-s06) · [Prior notice search](notices.md#oa-s05)
 
 ## Proof steps and local repairs
@@ -40,7 +40,7 @@ On the diagonal family (t,1,1,…), nullity and cokernel dimension both jump at 
 
 This is the classical distinction between index and nullity. The note applies it to the exercise.
 
-**[Takesaki, Volume I, Chapter I, exercise 1(f)](https://doi.org/10.1007/978-1-4612-6188-9)**  
+**[Takesaki, Volume I, Chapter I, exercise 1(f)](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)**  
 [Argument and source](../works/operators/theory-of-operator-algebras-i-7195682.md#oa-s01)
 
 ## Further passages

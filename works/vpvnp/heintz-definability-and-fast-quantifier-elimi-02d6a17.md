@@ -1,6 +1,6 @@
 # Heintz, Definability and fast quantifier elimination in algebraically closed fields
 
-Not stated separately in the record
+Joos Heintz
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

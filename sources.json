@@ -101,17 +101,17 @@
     "title": "The (3,4,∞) family of complex six-spheres · Paper I, v5, TeX as released on 15 December 2026",
     "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/I/v5/S6_series_I.tex"
   },
+  "src-141ff1cdb98e4d": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "141ff1cdb98e4d6aea2a3d59d51ef19fadb84af2dd77238335cd69348f556d24",
+    "title": "Richard Dedekind, works on ideals, fields and modules, 1863 to 1905 · errors and gaps in the mathematics, and misprints, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-ideals"
+  },
   "src-14dbc76345807f": {
     "attribution": "",
     "sha256": "14dbc76345807f2c785622c88737b31d920cea071f92392d516a8b114e81fdf8",
     "title": "Stacks Project · Schemes",
     "url": ""
-  },
-  "src-173595f6aeda4c": {
-    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
-    "sha256": "173595f6aeda4c8d6c2d83e50ac0fb8877b22bc189b8fe9bb62696264dc26148",
-    "title": "Gordan, Ueber das Formensystem binaerer Formen (1875) · misprints and slips of the print, from the bilingual edition of 2026",
-    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex"
   },
   "src-177ec9f424310e": {
     "attribution": "Alexander Grothendieck. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
@@ -209,11 +209,23 @@
     "title": "Stacks Project · correction proposals 49",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r49/source-map.jsonl"
   },
+  "src-268a0f25230cf6": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "268a0f25230cf6f0e5956e7a8686f7b1d36496695ded190a987a5ce98cfcec3a",
+    "title": "Bianchi, Lezioni di geometria differenziale, volume III · errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/bianchi-lezioni"
+  },
   "src-2746780359373b": {
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing readable papers on AI-produced results. Each entry states its check level.",
     "sha256": "2746780359373b0f33a41894e35248bf06166678ce7a0d0f58881c27867433ec",
     "title": "Readable papers on AI-produced results · the run writing readable papers on AI-produced results, checkpoint 34 · SOURCE_FINDINGS.tsv",
     "url": ""
+  },
+  "src-2792472c182ed9": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "2792472c182ed9dfbee5bb5baf1f0ca9c20f0dbb604d9c20322c3d71f3c5dd74",
+    "title": "Georg Cantor, papers of 1867 to 1899 · errors and gaps in the mathematics, and slips of print, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor"
   },
   "src-2bda7679d04a15": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -563,6 +575,12 @@
     "title": "Probability and stochastic processes · Indonesian edition",
     "url": "https://github.com/KokunoYumeto/measure-theoretic-probability-stochastic-processes-id/blob/c1e622ae0c5e459dde89e0278bbe02304144850f/backend/corrections.csv"
   },
+  "src-725f1bdddb2a2b": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "725f1bdddb2a2bca74afbd07ffc67b7d67d15ad8927664c4148a87137ead9cd4",
+    "title": "Grothendieck archive series · six findings on works that Tome II.A uses, December 2026",
+    "url": ""
+  },
   "src-7302ec1a62be38": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "7302ec1a62be38fca1fa9df8f87212be3ea65f7a930574b329dda0860f3169a1",
@@ -695,6 +713,12 @@
     "title": "Stacks Project · correction proposals 51",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl"
   },
+  "src-870328b2a9cb66": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "870328b2a9cb6668353d106724959157e19f43246f66ac7ecc8bc2a76e5f4315",
+    "title": "Theory of Operator Algebras I to III · possible corrections and extensions, December 2026",
+    "url": "https://github.com/KokunoYumeto/mathematical-errata/tree/main/documents/takesaki-theory-of-operator-algebras"
+  },
   "src-872c048ec565e3": {
     "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
     "sha256": "872c048ec565e361cd08d2755bfdfa4dd671feb02117811db80d93a49b091b51",
@@ -767,17 +791,17 @@
     "title": "Sur quelques points d’algèbre homologique · review of the printed original",
     "url": ""
   },
-  "src-96617cd4c7661f": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "96617cd4c7661f1e8205cf8cef027f72c576f423fbcf2ab86b984017df9e8290",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
-  },
   "src-969649f7b3acc4": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "969649f7b3acc4b991b8e8c8b0fb9b4303e1b655ef41974aa2edccc64b4abb1f",
     "title": "Stacks Project · correction proposals 14",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r14/source-map.jsonl"
+  },
+  "src-96ad261c09db97": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "96ad261c09db9700702cc14accaadd427b4977b074fb9492aafc3f691ecfb2a5",
+    "title": "Bianchi, Lezioni di geometria differenziale, volume II · errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/bianchi-lezioni"
   },
   "src-9724022f46db52": {
     "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
@@ -922,6 +946,12 @@
     "sha256": "b2d3327695eb730401e42382c11a67d67e6873df3c8a65839a03405113994fd6",
     "title": "CLP-3 · Multivariable Calculus · Indonesian edition",
     "url": ""
+  },
+  "src-b3130ad97ef84e": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
+    "sha256": "b3130ad97ef84ee6ae02c0608ef19374401e514f3dbada21820535fe97394d53",
+    "title": "Gordan, Ueber das Formensystem binaerer Formen (1875) · misprints and slips of the print, from the bilingual edition of 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex"
   },
   "src-b49dc88cc0b43c": {
     "attribution": "AI-produced mathematical notes, including earlier observations and corrections by authors of the works cited. The source notes credit OpenAI GPT-6 Astra in ChatGPT Pro mode among the readers. The work, edition and passage are given separately for each item.",
@@ -1121,6 +1151,12 @@
     "title": "Linear PDE and microlocal analysis · the PDE series run 10, checkpoint 14 of 13 December 2026 · SOURCE_FINDINGS.tsv",
     "url": ""
   },
+  "src-df4d33672bfe36": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
+    "sha256": "df4d33672bfe363ba16f56a643ba4530bca2cb106feebd898128263d32f8b6c9",
+    "title": "Gordan, Vorlesungen über Invariantentheorie I (1885) · misprints and slips of the print, from the bilingual edition of 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_I/appendix.tex"
+  },
   "src-df54477bde55ca": {
     "attribution": "Alexander Grothendieck. English transcription, annotations and preface by “the scrivener”. The source archive includes a CC0 1.0 notice. AI-produced observations from the Chinese, Japanese and Korean editions distinguish suggestions from corrections in the source itself.",
     "sha256": "df54477bde55ca4246955c7afcc48114e9a8b6ac639906e3b9f42c207f026a1e",
@@ -1199,11 +1235,11 @@
     "title": "CLP-2 · Integral Calculus · Indonesian edition",
     "url": ""
   },
-  "src-ea8d1ee5cb01bc": {
-    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
-    "sha256": "ea8d1ee5cb01bc9895fdd20b7eec187cb8cb75dddcf656021a480097e8f20a37",
-    "title": "Gordan, Vorlesungen über Invariantentheorie I (1885) · misprints and slips of the print, from the bilingual edition of 2026",
-    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_I/appendix.tex"
+  "src-e9ebbbaba91d18": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "e9ebbbaba91d186d63e27cd2ab6feb86f4b358f419b77e4507933403c18a7ab9",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
   },
   "src-eb715ed46cff87": {
     "attribution": "Ledger by OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.",

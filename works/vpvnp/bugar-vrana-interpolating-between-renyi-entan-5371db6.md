@@ -1,6 +1,6 @@
 # Bugár--Vrana, Interpolating between Rényi entanglement entropies for arbitrary bipartitions via operator geometric means
 
-Not stated separately in the record
+Dávid Bugár, Péter Vrana
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

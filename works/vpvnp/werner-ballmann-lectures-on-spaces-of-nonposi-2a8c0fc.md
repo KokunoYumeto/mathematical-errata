@@ -1,6 +1,6 @@
 # Werner Ballmann, Lectures on Spaces of Nonpositive Curvature
 
-Not stated separately in the record
+Werner Ballmann
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

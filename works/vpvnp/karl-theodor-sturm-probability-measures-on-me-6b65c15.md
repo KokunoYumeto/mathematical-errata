@@ -1,6 +1,6 @@
 # Karl-Theodor Sturm, Probability Measures on Metric Spaces of Nonpositive Curvature
 
-Not stated separately in the record
+Karl-Theodor Sturm
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

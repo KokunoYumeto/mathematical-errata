@@ -1,6 +1,6 @@
 # Victor G. Kac; Weiqiang Wang, Vertex Operator Superalgebras and Their Representations
 
-Not stated separately in the record
+Victor G. Kac, Weiqiang Wang
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -49,6 +49,10 @@ Within each field we start with entries that, if they hold, change what you can 
 
 [Browse additional mathematical notes by subject](fields/further.md) for hypotheses, calculations and proof steps whose earlier publication has yet to be checked systematically.
 
+## Documents
+
+[M. Takesaki, *Theory of Operator Algebras* I to III: possible corrections and extensions](documents/takesaki-theory-of-operator-algebras/README.md) (December 2026, PDF and LaTeX). The corrections stand in the order of the pages, each with the reason and with what remains true; a second part shows how results of the volumes can be carried further.
+
 ## Reading a record
 
 A counterexample may concern one implication or a single auxiliary claim. Each field note explains the consequence and links to the argument, the exact version and the passage, and each record says what it rests on and how it was checked, so that its weight can be judged. The [archive](CATALOGUE.md#reading-a-record) also includes typographical and editorial notes, historical corrections, open questions and rejected suggestions. Those stay outside the field guide.

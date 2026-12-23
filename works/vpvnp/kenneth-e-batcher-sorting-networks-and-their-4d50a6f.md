@@ -1,6 +1,6 @@
 # Kenneth E. Batcher, Sorting networks and their applications
 
-Not stated separately in the record
+Kenneth E. Batcher
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

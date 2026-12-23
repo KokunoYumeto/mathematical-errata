@@ -1,6 +1,6 @@
 # Leslie Valiant; Sven Skyum; Stuart Berkowitz; Charles Rackoff, Fast parallel computation of polynomials using few processors
 
-Not stated separately in the record
+Leslie G. Valiant, Sven Skyum, Stuart Berkowitz, Charles Rackoff
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

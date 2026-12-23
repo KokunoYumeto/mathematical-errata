@@ -1,6 +1,6 @@
 # Wigderson–Zuiddam, Asymptotic spectra: Theory, applications and extensions
 
-Not stated separately in the record
+Avi Wigderson, Jeroen Zuiddam
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
