@@ -4,7 +4,7 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-31 proposed
+31 proposed · 2 reported
 
 ## MC-STK-ERR-1217
 
@@ -795,3 +795,61 @@ reopened_prior_rejection_after_independent_context_replay
 [Source](../../SOURCES.md#src-97fa0d3600b9be) · MC-STK-ERR-1287 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r31/source-map.jsonl#L1)
 
 [Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/sites-modules.tex#L7967) · The passage has the earlier wording.
+
+## STX-20261223-007
+
+**Reported** · wrong reference
+
+Tag 04BJ, section-differentials, sites-modules.tex, line 5960
+
+*Version*  
+Source at revision c304430680 of 17 December 2026
+
+**Reading or claim**
+
+~~~~text
+the reference reads "Algebra, Definition \ref{definition-derivation}", but the chapter named has no such label
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\ref{algebra-definition-derivation}
+~~~~
+
+**Scope**  
+The reader is sent to the wrong place.
+
+**Attribution**  
+Found while the changes of December 2026 were translated (Claude Opus 5.6 at effort high); compared with the lines of the source by Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-168f4bf1eb5c7c) · STX-20261223-007 · [Original passage or record](https://stacks.math.columbia.edu/tag/04BJ)
+
+## STX-20261223-008
+
+**Reported** · misprint
+
+Tag 093J, lemma-constant-exact (proof), sites-modules.tex, line 8242
+
+*Version*  
+Source at revision c304430680 of 17 December 2026
+
+**Reading or claim**
+
+~~~~text
+a section \underline{s} : \underline{C} \to \underline{B} is called left inverse to the surjection \underline{B} \to \underline{C}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+right inverse
+~~~~
+
+**Scope**  
+A slip; the argument stands.
+
+**Attribution**  
+Found while the changes of December 2026 were translated (Claude Opus 5.6 at effort high); compared with the lines of the source by Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-168f4bf1eb5c7c) · STX-20261223-008 · [Original passage or record](https://stacks.math.columbia.edu/tag/093J)

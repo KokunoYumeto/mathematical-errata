@@ -100,6 +100,14 @@ AI-translated edition and AI-produced editorial annotations. The original author
 
 23a2f4afa6955ecd729e1716dfa19610b7c0b728668b694f27af5aad409242b7
 
+## src-e51233e1dba0bc
+
+[Classical works · the lists of misprints that stand in our LaTeX editions, 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts)
+
+The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
+
+e51233e1dba0bc7a1edcda466a20607f61cb0174326ed2daa457a30a8ce0d46e
+
 ## src-c71d7d0886939d
 
 [Clebsch and Gordan, Theorie der Abelschen Functionen (1866) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/reader/appendix.tex)
@@ -212,6 +220,14 @@ AI-produced mathematical comparison of the cited passage. The authors of the wor
 
 c860a29ebf34b360eeccb457e9f7ec6a060bc7fa6c5c787be1e40dcb84fc3831
 
+## src-9f4cd3e89a6c21
+
+[Enriques, Le superficie algebriche (1949) · corrections of the corrected text, December 2026](https://github.com/KokunoYumeto/enriques-superficie-algebriche)
+
+The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
+
+9f4cd3e89a6c211dda0a26720cdea096af480f0c44260094e7f3a46a977f9063
+
 ## src-eb715ed46cff87
 
 Erdman · comparison with the source of 4 October 2015
@@ -313,6 +329,14 @@ Seminar of I. M. Gelʹfand. The speakers and writers of the individual seminar r
 The credit of each record names the readers and what they compared. No human has checked the list.
 
 2792472c182ed9dfbee5bb5baf1f0ca9c20f0dbb604d9c20322c3d71f3c5dd74
+
+## src-a990b55419364d
+
+[Georg Cantor, papers of 1867 to 1899 · misprints of the first printings, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor)
+
+The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
+
+a990b55419364d5c4cd1ad1561dd078c456503a98db84ed8ee48bc8c28ec9ef5
 
 ## src-8d0a3745fb9ddc
 
@@ -624,13 +648,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-e9ebbbaba91d18
+## src-bb119f137109c4
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-e9ebbbaba91d186d63e27cd2ab6feb86f4b358f419b77e4507933403c18a7ab9
+bb119f137109c4ea720afbd18239f6b63e3a8bcb50d0fb02c9b850c351dd1352
 
 ## src-34af52516347a1
 
@@ -744,6 +768,14 @@ AI-translated edition and AI-produced annotations. Source-specific readings iden
 
 f263fa90d8e903c8084ef7abdb3146cc65c901086a2970e5ee5e10c63f1d46d1
 
+## src-936ab30cf3927e
+
+[Pierre Deligne, Théorie de Hodge I to III, La conjecture de Weil I and II · corrections found while the papers were set in LaTeX, 2026](https://github.com/KokunoYumeto/pierre-deligne/tree/main/corrections)
+
+The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
+
+936ab30cf3927e7dfeeb8534fbe2cd852c83f6d9c244f0797d570cef43f72c3d
+
 ## src-7130ce5c55ac84
 
 [Probability and stochastic processes · Indonesian edition](https://github.com/KokunoYumeto/measure-theoretic-probability-stochastic-processes-id/blob/c1e622ae0c5e459dde89e0278bbe02304144850f/backend/corrections.csv)
@@ -807,6 +839,14 @@ Resolution of singularities, the human proof · Codex thread on the human proof 
 Source findings recorded by OpenAI GPT-6.2 Astra in Codex at reasoning effort ultra in Codex thread on the human proof of resolution. Each entry states its check level.
 
 a4cd945fb28c12e1982b259c499f93eec79925cfcb60e0d19b701182275cb0c1
+
+## src-c0da4d82298091
+
+[Richard Dedekind, Stetigkeit und irrationale Zahlen, Was sind und was sollen die Zahlen? and other pieces · misprints, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind)
+
+The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
+
+c0da4d82298091f50a57f643e1af7482eddafcbd4087e4d91bb7dff526f5968b
 
 ## src-141ff1cdb98e4d
 
@@ -1739,6 +1779,14 @@ The exotic four-sphere construction, the readable monograph · the run writing t
 Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable monograph on the four-sphere construction. Each entry states its check level.
 
 24ab0b39c9048bb886e6c9fe5444023a5bf86a22feac433dc1d2e5e425e91607
+
+## src-168f4bf1eb5c7c
+
+[The Stacks Project, revision of 17 December 2026 · slips noted by the translators, December 2026](https://github.com/stacks/stacks-project)
+
+The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
+
+168f4bf1eb5c7c04ec16786d4fe2858fb7437c96e55209e7aa661365117b6631
 
 ## src-870328b2a9cb66
 

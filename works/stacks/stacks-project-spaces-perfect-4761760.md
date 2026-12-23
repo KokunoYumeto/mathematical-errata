@@ -4,7 +4,7 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-20 proposed
+1 documented · 20 proposed
 
 ## MC-STK-ERR-1545
 
@@ -639,3 +639,32 @@ Quantify over the actual input object in the algebraic-space adjoint criterion.
 [Source](../../SOURCES.md#src-be0d646bed422c) · MC-STK-ERR-2569 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r61/source-map.jsonl#L64)
 
 [Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/spaces-perfect.tex) · The location needs a fresh comparison.
+
+## STX-20261223-180
+
+**Documented** · a step in a proof
+
+Tag 0CSR, lemma-direct-image-coherator (proof), spaces-perfect.tex, line 2495
+
+*Version*  
+Source at revision c304430680 of 17 December 2026
+
+**Reading or claim**
+
+~~~~text
+from "X and Y have affine diagonal over \mathbf{Z}" the proof concludes that they are separated. The affine line with doubled origin has affine diagonal and is not separated
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+they are quasi-separated, which is what the proof uses
+~~~~
+
+**Scope**  
+The step has to be put as corrected; the statement stands.
+
+**Attribution**  
+Found while the changes of December 2026 were translated (Claude Opus 5.6 at effort high); compared with the lines of the source by Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-168f4bf1eb5c7c) · STX-20261223-180 · [Original passage or record](https://stacks.math.columbia.edu/tag/0CSR)

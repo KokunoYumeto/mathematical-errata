@@ -113,6 +113,12 @@
     "title": "Stacks Project · Schemes",
     "url": ""
   },
+  "src-168f4bf1eb5c7c": {
+    "attribution": "The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.",
+    "sha256": "168f4bf1eb5c7c04ec16786d4fe2858fb7437c96e55209e7aa661365117b6631",
+    "title": "The Stacks Project, revision of 17 December 2026 · slips noted by the translators, December 2026",
+    "url": "https://github.com/stacks/stacks-project"
+  },
   "src-177ec9f424310e": {
     "attribution": "Alexander Grothendieck. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
     "sha256": "177ec9f424310e8f88d7a585e73b0f5d6d7e9ccea2f2aa79777efb828802ab4e",
@@ -779,6 +785,12 @@
     "title": "Grothendieck archive series · Tome VI.A, The Pursuit of Stacks · Chapter 10",
     "url": "https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/c25cb8c1547c64608ebe15ee2ab03cd2a0ee7615/series/tomes/TOME_VI_A/WORKING_VERSION_20261222/chapters/10_abelianization.tex"
   },
+  "src-936ab30cf3927e": {
+    "attribution": "The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.",
+    "sha256": "936ab30cf3927e7dfeeb8534fbe2cd852c83f6d9c244f0797d570cef43f72c3d",
+    "title": "Pierre Deligne, Théorie de Hodge I to III, La conjecture de Weil I and II · corrections found while the papers were set in LaTeX, 2026",
+    "url": "https://github.com/KokunoYumeto/pierre-deligne/tree/main/corrections"
+  },
   "src-94999b180ae371": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",
     "sha256": "94999b180ae37163fb4df9a57f8df94d584d22aba2eb729d28ff7f6b59375f4e",
@@ -869,6 +881,12 @@
     "title": "Bianchi, Teoria dei gruppi continui finiti di trasformazioni (1903) · slips of the manuscript, December 2026",
     "url": "https://github.com/KokunoYumeto/bianchi-lezioni/blob/02c4fb3e5aa2a7bc6ccc765820a81087eda89a64/gruppi-continui/proofreading/slips_of_the_manuscript.tsv"
   },
+  "src-9f4cd3e89a6c21": {
+    "attribution": "The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.",
+    "sha256": "9f4cd3e89a6c211dda0a26720cdea096af480f0c44260094e7f3a46a977f9063",
+    "title": "Enriques, Le superficie algebriche (1949) · corrections of the corrected text, December 2026",
+    "url": "https://github.com/KokunoYumeto/enriques-superficie-algebriche"
+  },
   "src-9f7e66adc435a4": {
     "attribution": "AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.",
     "sha256": "9f7e66adc435a49c0901f64907cb50219b415495bf17737a5e02693006153d31",
@@ -910,6 +928,12 @@
     "sha256": "a4cd945fb28c12e1982b259c499f93eec79925cfcb60e0d19b701182275cb0c1",
     "title": "Resolution of singularities, the human proof · Codex thread on the human proof of resolution, round 617 (12 December 2026) · source_findings.tsv",
     "url": ""
+  },
+  "src-a990b55419364d": {
+    "attribution": "The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.",
+    "sha256": "a990b55419364d5c4cd1ad1561dd078c456503a98db84ed8ee48bc8c28ec9ef5",
+    "title": "Georg Cantor, papers of 1867 to 1899 · misprints of the first printings, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor"
   },
   "src-aac2329bf2e8ae": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -1007,6 +1031,12 @@
     "title": "Stacks Project · correction proposals 10",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl"
   },
+  "src-bb119f137109c4": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "bb119f137109c4ea720afbd18239f6b63e3a8bcb50d0fb02c9b850c351dd1352",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
+  },
   "src-bd3472669dc12f": {
     "attribution": "Pierre Deligne, Nicholas Katz and collaborators. AI-produced comparison with the French printing.",
     "sha256": "bd3472669dc12f988a3d3feecec38c062acdb3169b5d1ee6d746224590f68347",
@@ -1030,6 +1060,12 @@
     "sha256": "bf356494a08028443bd44eb59e68d9f3181ace710bb710023fae102b53b07f87",
     "title": "The (3,4,∞) family of complex six-spheres · the S6 proof-and-provenance run, checkpoint 10, review of Paper III (baseline reading) · SOURCE_FINDINGS.tsv",
     "url": ""
+  },
+  "src-c0da4d82298091": {
+    "attribution": "The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.",
+    "sha256": "c0da4d82298091f50a57f643e1af7482eddafcbd4087e4d91bb7dff526f5968b",
+    "title": "Richard Dedekind, Stetigkeit und irrationale Zahlen, Was sind und was sollen die Zahlen? and other pieces · misprints, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind"
   },
   "src-c15f3261ab7167": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -1199,6 +1235,12 @@
     "title": "Resolution of singularities · source findings and Appendix B, the C8 edition of 12 December 2026 (747 notes)",
     "url": ""
   },
+  "src-e51233e1dba0bc": {
+    "attribution": "The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.",
+    "sha256": "e51233e1dba0bc7a1edcda466a20607f61cb0174326ed2daa457a30a8ce0d46e",
+    "title": "Classical works · the lists of misprints that stand in our LaTeX editions, 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts"
+  },
   "src-e804a72b9b6095": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",
     "sha256": "e804a72b9b6095ef04afc3b1d9abece7ab315b254a5fc5dc12b6438caa5b1384",
@@ -1233,12 +1275,6 @@
     "attribution": "Joel Feldman, Andrew Rechnitzer and Elyse Yeager. AI-translated edition and AI-produced editorial annotations.",
     "sha256": "e9d2cafc1df364c000fadbb9058b5cb37254a348a3c2e4b8c176aa3921116f5a",
     "title": "CLP-2 · Integral Calculus · Indonesian edition",
-    "url": ""
-  },
-  "src-e9ebbbaba91d18": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "e9ebbbaba91d186d63e27cd2ab6feb86f4b358f419b77e4507933403c18a7ab9",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
     "url": ""
   },
   "src-eb715ed46cff87": {
