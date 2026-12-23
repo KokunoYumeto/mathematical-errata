@@ -52,6 +52,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 1111.0702	1111.0702v2	William F. Sawin, arXiv:1111.0702v2	AIR-f048-completion, AIR-f048-dedekind, AIR-f048-divdegree, AIR-f048-negative, AIR-f048-zeroorder	no ID match	https://arxiv.org/abs/1111.0702	
 1111.4914	1111.4914v1	Perfectoid spaces	RES-WIN2, RES-WIN3	no ID match	https://arxiv.org/abs/1111.4914	
 1112.1790	1112.1790v4	Dykema, Heister and Juschenko, arXiv:1112.1790v4	AIR-f197-dhjFor	no ID match	https://arxiv.org/abs/1112.1790	
+1112.1850	1112.1850v1	Pseudodifferential extension and Todd class	MA-REF-PERROT-B	no ID match	https://arxiv.org/abs/1112.1850	
 1203.2484	1203.2484v2	Characteristic polyhedra of singularities without completion	RES-CP1, RES-CP2	no ID match	https://arxiv.org/abs/1203.2484	
 1204.0265	1204.0265v3	Chakrabarti, D., & Verma, K. (2013). Condition R and proper holomorphic maps between equidimensional product domains (arXiv:1204.0265v3, August 16).	PDE9-S9_FP222_CV_01, PDE9-S9_FP222_CV_02, PDE9-S9_FP222_CV_03, PDE9-S9_FP222_CV_04, PDE9-S9_FP222_CV_05, PDE9-S9_FP222_CV_06, PDE9-S9_FP222_CV_07	no ID match	https://arxiv.org/abs/1204.0265	
 1206.0955	1206.0955	MasudaTomatsu2012RohlinFlows (the run cites the work by this key; the record gives no title)	OA7-C6-2052-17, OA7-C6-2052-18	no ID match	https://arxiv.org/abs/1206.0955	
@@ -138,6 +139,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 1707.04075	1707.04075v1	Jiang, Lim and Wang, arXiv:1707.04075v1	AIR-f208-stableword	no ID match	https://arxiv.org/abs/1707.04075	
 1707.09712	1707.09712v2	Gross-Zagier Type CM Value Formulas on $X_{0}^{*}(p)$	ART-36	no ID match	https://arxiv.org/abs/1707.09712	
 1708.04213	1708.04213v1	Cameron Franc, Terry Gannon and Geoffrey Mason, On unbounded denominators and hypergeometric series	T5-BV-SF-0036, T5-IN17-FRANC-GANNON-MASON2018-THM-4.2-CASE-B	no ID match	https://arxiv.org/abs/1708.04213	
+1708.08206	1708.08206v1	Optimal balance via adiabatic invariance of approximate slow manifolds	MA-REF-GMO-LEMMA11	no ID match	https://arxiv.org/abs/1708.08206	
 1708.08773	1708.08773, 1708.08773v1	"Sa\""idi and Tamagawa, \emph{A refined version of Grothendieck\textquotesingle s anabelian conjecture for hyperbolic curves over finite fields} \cite{SaidiTamagawa2018}"	T3B-sf-saidi-tamagawa-complementary-field, T3B-sf-saidi-tamagawa-density	no ID match	https://arxiv.org/abs/1708.08773	
 1709.03185	1709.03185v1	Principalization of ideals on toroidal orbifolds	RES-FRT10, RES-FRT11, RES-FRT12, RES-FRT13, RES-FRT14, RES-FRT15, RES-FRT16, RES-FRT9	no ID match	https://arxiv.org/abs/1709.03185	
 1709.07185	1709.07185v5	Antonio Aviles and Jose M. Zapata, Boolean-valued models as a foundation for locally \(L^0\)-convex analysis and conditional set theory	T1-C5-SF-AVILES-COIN-TRUTH-VALUES, T1-C5-SN-AVILES-CANONICAL-NAME-DOMAIN	no ID match	https://arxiv.org/abs/1709.07185	
@@ -242,7 +244,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2303.10764	2303.10764v1	Complex surfaces with many algebraic structures	S6-IE02, S6-IE03, S6B-AD2023-AUT, S6B-AD2023-SIGN	no ID match	https://arxiv.org/abs/2303.10764	
 2303.13728	2303.13728v4	Kawauchi 2303.13728v4 and journal 2024	AIR-f256-cone	no ID match	https://arxiv.org/abs/2303.13728	
 2304.09806	2304.09806v2	$p$-adic Waldspurger formula for non-split primes and converse of Gross–Zagier and Kolyvagin theorem	S6-IE18, S6A-I-SA-027, S6A-I-SA-028, S6A-I-SA-029, S6A-I-SA-030, S6A-I-SA-031, S6A-I-SA-032, S6A-I-SA-033, S6A-I-SA-041, S6A-I-SA-042, S6A-I-SA-043, S6A-I-SA-044	no ID match	https://arxiv.org/abs/2304.09806	
-2305.04765	2305.04765v1	Notes on unique continuation properties for Partial Differential Equations -- Introduction to the stability estimates for inverse problems	ART-5208ea12760	no ID match	https://arxiv.org/abs/2305.04765	
+2305.04765	2305.04765v1	Notes on unique continuation properties for Partial Differential Equations -- Introduction to the stability estimates for inverse problems	ART-5208ea12760, MA-REF-VESSELLA-4-3-6	no ID match	https://arxiv.org/abs/2305.04765	
 2305.07720	2305.07720v1	Amy et al. 2305.07720v1	AIR-f279-acomp, AIR-f279-aid, AIR-f279-amin	no ID match	https://arxiv.org/abs/2305.07720	
 2305.09213	2305.09213v2	Wang, Wang and Zhu, arXiv:2305.09213v2	AIR-f342-wwz	no ID match	https://arxiv.org/abs/2305.09213	
 2305.19646	2305.19646v3	Lutz and Siskind, arXiv:2305.19646v3	AIR-f241-freeze, AIR-f241-target	listed in Google’s catalogue; this update did not compare the passages	https://arxiv.org/abs/2305.19646	
@@ -254,11 +256,13 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2309.16762	2309.16762, 2309.16762v3	A short proof of Tomita’s theorem	OA-BOOK2-SORCE-2024-THM-3.3	no ID match	https://arxiv.org/abs/2309.16762	
 2309.16766	2309.16766, 2309.16766v2	An intuitive construction of modular flow	OA-BOOK2-SORCE-2023-THM-21	no ID match	https://arxiv.org/abs/2309.16766	
 2312.04196	2312.04196v3	On the kernels of the pro-p outer Galois representations associated to once-punctured CM elliptic curves	ART-ISHII-2312-04196-1, ART-ISHII-2312-04196-2	no ID match	https://arxiv.org/abs/2312.04196	
+2312.12953	2312.12953, 2312.12953v3	Frieze patterns and Farey complexes	TT-IN23-SHORT-VAN-SON-ZABOLOTSKII-5.1	no ID match	https://arxiv.org/abs/2312.12953	
 2312.13263	2312.13263v2	Jeffrey D. Achter and Sebastian Casalaina-Martin, Putting the p back in Prym	TT-C6-SF-ACMMATSUSAKASIGN	no ID match	https://arxiv.org/abs/2312.13263	
 2401.12749	2401.12749v1	Gejza Jenca, N-free posets and orthomodularity; Correction: N-free posets and orthomodularity	T5-BV-SF-0041	no ID match	https://arxiv.org/abs/2401.12749	
 2403.05998	2403.05998v1	Phung, arXiv:2403.05998v1	AIR-f197-background, AIR-f197-decoder, AIR-f197-labels	no ID match	https://arxiv.org/abs/2403.05998	
 2404.08357	2404.08357v2	A topological approach to key polynomials	RES-NNP1, RES-NNP10, RES-NNP2, RES-NNP3, RES-NNP4, RES-NNP5, RES-NNP6, RES-NNP7, RES-NNP8, RES-NNP9	no ID match	https://arxiv.org/abs/2404.08357	
 2404.09915	2404.09915v1	Kissinger, Ross and van de Wetering 2404.09915v1	AIR-f279-csign	no ID match	https://arxiv.org/abs/2404.09915	
+2404.17197	2404.17197v1	Lecture notes on martingale inequalities	OA-REF-ZORIN-1-4	no ID match	https://arxiv.org/abs/2404.17197	
 2405.08678	2405.08678, 2405.08678v2	Wiener’s Tauberian theorem in classical and quantum harmonic analysis	OA-S100, OA-S101, OA7-C6-2104-08, OA7-C6-2104-09, OA7-C6-2104-10	no ID match	https://arxiv.org/abs/2405.08678	
 2405.16603	2405.16603v2	Borel fields and measured fields of Polish spaces, Banach spaces, von Neumann algebras and C*-algebras	OA7-C6-2051-04, OA7-C6-2051-05, OA7-C6-2051-06, OA7-C6-2051-07, OA7-C6-2051-08, OA7-C6-2051-09, OA7-C6-2051-10, OA7-C6-2051-11, OA7-C6-2051-12, OA7-C6-2051-16, OA7-C6-2051-17, OA7-C6-2051-18	no ID match	https://arxiv.org/abs/2405.16603	
 2405.19506	2405.19506v2	Coulembier and Flake 2405.19506v2	AIR-f208-HFcutoff, AIR-f208-HFdimension, AIR-f208-HFhalf, AIR-f208-HFlabel, AIR-f208-HFprojtest, AIR-f208-HFsurj, AIR-f208-HFweight, AIR-f208-product, AIR-f208-scalar, AIR-f208-zero	no ID match	https://arxiv.org/abs/2405.19506	
@@ -314,6 +318,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2511.14731	2511.14731v1	Filtrations and cohomology II: the Gauss-Manin connection	NOTE-DR, TT-E09-sf-scaled-derived-de-rham	no ID match	https://arxiv.org/abs/2511.14731	
 2511.22614	2511.22614v4	Differential graded algebras with divided powers and homotopy Lie algebras	ART-55625b1c06e	no ID match	https://arxiv.org/abs/2511.22614	
 2512.04902	2512.04902v1	Engel–de Gaay Fortman–Schreieder, Optimality of the Prym–Tyurin construction for A_6; Engel–Schreieder, On the degree of subvarieties on abelian varieties; Engel–de Gaay Fortman–Schreieder, Matroids and the integral Hodge conjecture for abelian varieties	TT-C6-SF-ODDPRIME-GEOMETRIC-BRIDGE	no ID match	https://arxiv.org/abs/2512.04902	
+2512.12451	2512.12451, 2512.12451v1	The Bloch conjecture	TT-IN23-GULETSKII-2512.12451-THM-A	no ID match	https://arxiv.org/abs/2512.12451	
 2601.07933	2601.07933v1	p-Curvature and Non-Abelian Cohomology	NOTE-BRACKET, NOTE-CHERN, NOTE-GAUGE, NOTE-TAYLOR	no ID match	https://arxiv.org/abs/2601.07933	
 2601.10298	2601.10298	Asayama, \emph{Kummer-faithful fields with finitely generated absolute Galois group} \cite{ReconAsayama}	T3B-sf-asayama-radical-roots-unity	no ID match	https://arxiv.org/abs/2601.10298	
 2601.14920	2601.14920v1	Diagonals and algebraicity modulo $p$: a sharper degree bound	RES-ABC1	no ID match	https://arxiv.org/abs/2601.14920	

@@ -17,6 +17,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [A piece of Victor Katsnelson’s mathematical biography](a-piece-of-victor-katsnelsons-mathematical-bi-cf80b8a.md) | Mikhail Sodin | [1](a-piece-of-victor-katsnelsons-mathematical-bi-cf80b8a.md) |
 | [A short proof of Tomita’s theorem](a-short-proof-of-tomitas-theorem-d4e5ad1.md) | Jonathan Sorce | [1](a-short-proof-of-tomitas-theorem-d4e5ad1.md) |
 | [A short proof of the existence of the injective envelope of an operator space](a-short-proof-of-the-existence-of-the-injecti-0ec5b8c.md) | Thomas Sinclair | [2](a-short-proof-of-the-existence-of-the-injecti-0ec5b8c.md) |
+| [A survey of foliations and operator algebras](a-survey-of-foliations-and-operator-algebras-08db6de.md) | Alain Connes | [1](a-survey-of-foliations-and-operator-algebras-08db6de.md) |
 | [A survey on lifting in measure theory](a-survey-on-lifting-in-measure-theory-2297f15.md) | Siegfried Graf | [4](a-survey-on-lifting-in-measure-theory-2297f15.md) |
 | [Abstrakte Integrale und fastperiodische Funktionen](abstrakte-integrale-und-fastperiodische-funkt-9fea0de.md) | Franz Wecken | [2](abstrakte-integrale-und-fastperiodische-funkt-9fea0de.md) |
 | [Algebraic Tensor Products Revisited: Axiomatic Approach](algebraic-tensor-products-revisited-axiomatic-e5533e7.md) | Carlos S. Kubrusly | [11](algebraic-tensor-products-revisited-axiomatic-e5533e7.md) |
@@ -100,6 +101,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Krieger’s finite generator theorem for actions of countable groups I](kriegers-finite-generator-theorem-for-actions-e0bdaec.md) | Brandon Seward | [1](kriegers-finite-generator-theorem-for-actions-e0bdaec.md) |
 | [Lecture notes for Math 205A](lecture-notes-for-math-205a-9de4a44.md) | Lenya Ryzhik | [9](lecture-notes-for-math-205a-9de4a44.md) |
 | [Lecture notes for Math55a: Honors Abstract Algebra, Fall2016](lecture-notes-for-math55a-honors-abstract-alg-d72a1cd.md) | Noam D. Elkies | [4](lecture-notes-for-math55a-honors-abstract-alg-d72a1cd.md) |
+| [Lecture notes on martingale inequalities](lecture-notes-on-martingale-inequalities-ee144b5.md) | Pavel Zorin-Kranich | [1](lecture-notes-on-martingale-inequalities-ee144b5.md) |
 | [Lectures on Analysis](lectures-on-analysis-c7e5898.md) | John Roe | [3](lectures-on-analysis-c7e5898.md) |
 | [Lectures on Banach Algebras](lectures-on-banach-algebras-0dfbf3c.md) | Michael E. Taylor | [2](lectures-on-banach-algebras-0dfbf3c.md) |
 | [Lectures on Functional Calculus](lectures-on-functional-calculus-f3cfc38.md) | Markus Haase | [3](lectures-on-functional-calculus-f3cfc38.md) |
@@ -123,7 +125,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Measurable functions and almost continuous functions](measurable-functions-and-almost-continuous-fu-88bbc7a.md) | D. H. Fremlin | [2](measurable-functions-and-almost-continuous-fu-88bbc7a.md) |
 | [Measure Theory, Vol. 3, Chapter 33, Maharam’s theorem](measure-theory-vol-3-chapter-33-maharams-theo-58fc546.md) | D. H. Fremlin | [2](measure-theory-vol-3-chapter-33-maharams-theo-58fc546.md) |
 | [Measure Theory, Vol. 4, Chapter 47, Geometric measure theory](measure-theory-vol-4-chapter-47-geometric-mea-747a3d5.md) | D. H. Fremlin | [3](measure-theory-vol-4-chapter-47-geometric-mea-747a3d5.md) |
-| [Measure Theory, Volume 2: Broad Foundations](measure-theory-volume-2-broad-foundations-67ad6a2.md) | D. H. Fremlin | [7](measure-theory-volume-2-broad-foundations-67ad6a2.md) |
+| [Measure Theory, Volume 2: Broad Foundations](measure-theory-volume-2-broad-foundations-67ad6a2.md) | D. H. Fremlin | [9](measure-theory-volume-2-broad-foundations-67ad6a2.md) |
 | [Measure Theory, Volume 3, Measure Algebras, Chapter 34](measure-theory-volume-3-measure-algebras-chap-5afea5e.md) | D. H. Fremlin | [4](measure-theory-volume-3-measure-algebras-chap-5afea5e.md) |
 | [Measure Theory, Volume 3: Measure Algebras](measure-theory-volume-3-measure-algebras-89cbcdd.md) | D. H. Fremlin | [17](measure-theory-volume-3-measure-algebras-89cbcdd.md) |
 | [Measure Theory, Volume 4: Topological Measure Spaces](measure-theory-volume-4-topological-measure-s-a0e43f3.md) | D. H. Fremlin | [1](measure-theory-volume-4-topological-measure-s-a0e43f3.md) |

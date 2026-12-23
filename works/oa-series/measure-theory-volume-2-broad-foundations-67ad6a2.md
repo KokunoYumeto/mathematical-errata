@@ -4,7 +4,7 @@ D. H. Fremlin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 documented
+9 documented
 
 ## OA7-C6-2080-03
 
@@ -229,3 +229,73 @@ Give the positive integers masses \(2^{-k}\). Set \(u(k)=2^k/[k(k+1)]\), of inte
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2075-03
+
+## OA-REF-FREM2-242F
+
+**Documented** · an index shifted by one in an estimate
+
+Chapter 24, § 242, 242F, proof that L¹ is complete, last display
+
+*Version*  
+author’s TeX source of the 2016 edition (archive mt2.2016, file mt242.tex, version of 19 November 2003)
+
+**Reading or claim**
+
+~~~~text
+With ‖u_{n+1} − u_n‖₁ ≤ 4^{−n} the distance ‖u − u_n‖₁ is bounded by the sum of 4^{−j} over j ≥ n+1, which is 4^{−n}/3.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The bound is the sum of 4^{−j} over j ≥ n, which is (4/3)·4^{−n}.
+~~~~
+
+**Evidence**
+
+~~~~text
+The proof sets f_{n+1}• = u_{n+1} − u_n, so ∫|f_j| ≤ 4^{−(j−1)}, not 4^{−j}. On a space with one point of measure 1 let u_n be the sum of 4^{−k} over k < n. Then u₀ = 0 and u = 4/3, so ‖u − u₀‖₁ = 4/3, and the printed bound for n = 0 is 1/3.
+~~~~
+
+**Scope**  
+The theorem and the rest of the proof are right; only the constant changes.
+
+**Attribution**  
+Reported in an entry of the free reference Operator algebras (December 2026), written by OpenAI GPT-6 Astra (ChatGPT Pro mode). Put into this form by a run of Anthropic Claude Opus 5.6 at effort xhigh and read again by a run at effort max, 23 December 2026. Computed by hand and numerically. The passage was read in the author’s TeX source. No human has checked it.
+
+[Source](../../SOURCES.md#src-0bcc818c682619) · OA-REF-FREM2-242F · [Original passage or record](https://kokunoyumeto.github.io/operator-algebras-reference/t/01G3/)
+
+## OA-REF-FREM2-244G
+
+**Documented** · the triangle inequality used for p-th powers
+
+Chapter 24, § 244, 244G, proof that L^p is complete, last displays
+
+*Version*  
+author’s TeX source of the 2016 edition (archive mt2.2016, file mt244.tex, version of 6 March 2009)
+
+**Reading or claim**
+
+~~~~text
+From ‖u_{k+1} − u_k‖_p ≤ 4^{−k} the proof bounds ‖u_n − u_m‖_p^p by the sum of 4^{−kp} over m ≤ k < n, and gets ‖u − u_m‖_p ≤ 4^{−m}/(1 − 4^{−p})^{1/p}.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+‖u_n − u_m‖_p^p is at most the p-th power of the sum of 4^{−k} over m ≤ k < n. This gives ‖u − u_m‖_p ≤ (4/3)·4^{−m}.
+~~~~
+
+**Evidence**
+
+~~~~text
+On a space with one point of measure 1 let u_n be the sum of 4^{−k} over k < n, and p = 2. For m = 0 and n = 2 the left side is (1 + 1/4)² = 25/16, and the printed bound is 1 + 1/16 = 17/16. In the limit ‖u − u₀‖² = 16/9, against the printed 16/15.
+~~~~
+
+**Scope**  
+The bound still tends to 0, so the theorem is right. For p = 1 the two bounds agree.
+
+**Attribution**  
+Reported in an entry of the free reference Operator algebras (December 2026), written by OpenAI GPT-6 Astra (ChatGPT Pro mode). Put into this form by a run of Anthropic Claude Opus 5.6 at effort xhigh and read again by a run at effort max, 23 December 2026. Computed by hand and numerically. The passage was read in the author’s TeX source. No human has checked it.
+
+[Source](../../SOURCES.md#src-0bcc818c682619) · OA-REF-FREM2-244G · [Original passage or record](https://kokunoyumeto.github.io/operator-algebras-reference/t/01G3/)
