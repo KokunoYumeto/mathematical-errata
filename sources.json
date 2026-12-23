@@ -83,6 +83,12 @@
     "title": "CLP-4 · Vector Calculus · Indonesian edition",
     "url": ""
   },
+  "src-12bf897332d032": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max, 22 December 2026. No human has checked it.",
+    "sha256": "12bf897332d0322595f1f36e75e3ca8ca0f1a243b388134d300963976af8471b",
+    "title": "Operator algebras reference, second book · note on the sharp cut-off in a proof of Tomita’s theorem",
+    "url": ""
+  },
   "src-12e99fab130e68": {
     "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
     "sha256": "12e99fab130e684808e35d76062ae806fa5f3c7143383c124368c9b0de00398f",
@@ -329,12 +335,6 @@
     "title": "SGA 7II · Groupes de monodromie en géométrie algébrique II · decisions about printed readings",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7_misprint_pass/MISPRINT_PASS_LOG_7II.jsonl"
   },
-  "src-40230268ba5a60": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "40230268ba5a605dbbed273c4516d1075d6db3fede065fe4a839811e42851b12",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
-  },
   "src-419ccb11e4bcb2": {
     "attribution": "Anthropic Claude Opus 5.5 at effort max.",
     "sha256": "419ccb11e4bcb28f0b9e3be64879a32de99758478e718acf338629f83e42848a",
@@ -467,6 +467,12 @@
     "title": "Stacks Project · correction proposals 27",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r27/source-map.jsonl"
   },
+  "src-65351a6b2f1587": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.",
+    "sha256": "65351a6b2f1587fdf836977eb26c37ca33e5506de97171c33ba85db415e6b4b6",
+    "title": "Operator algebras reference, second book · note on an exercise about convergence nearly everywhere",
+    "url": ""
+  },
   "src-65f1ce7cd5c39d": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "65f1ce7cd5c39df836c059eeb48279a2686a7ae36777914323504b8ca6186f1c",
@@ -508,6 +514,12 @@
     "sha256": "6bd5fbc75e4e9abd607170c8b22ce995ebfad7ddeb0695d64c726c79eeb40aea",
     "title": "SGA 7I · additional printed reading on page 316",
     "url": ""
+  },
+  "src-6bdcbe9af70c3b": {
+    "attribution": "The authors of the change are named in the paper’s record of changes.",
+    "sha256": "6bdcbe9af70c3b266862026464329285e2846329948b67b13890232ff9edc696",
+    "title": "The (3,4,∞) family of complex six-spheres · Paper IV, version 3, part 1",
+    "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/933f0c6d/papers/IV/v3"
   },
   "src-6c1b96351e9551": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
@@ -677,6 +689,12 @@
     "title": "Stacks Project · correction proposals 51",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r51/source-map.jsonl"
   },
+  "src-872c048ec565e3": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "872c048ec565e361cd08d2755bfdfa4dd671feb02117811db80d93a49b091b51",
+    "title": "Abel, Œuvres complètes (1881) · findings of the French and English edition of 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/2a0bfba6d27237449048cfd87c2dbcbffc3fcb28/editions/abel/reader/Abel_Oeuvres_completes_1881_French_English_Reader.pdf"
+  },
   "src-889242fb816eb1": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "889242fb816eb167ae0c7ec1b06abeec0e0e6b7510b866c96abdf66677d4c861",
@@ -820,6 +838,12 @@
     "sha256": "9fce00ce299d140fce2b0a41292dbea34001b559e989e7db631b0810f0a46e49",
     "title": "Linear PDE and microlocal analysis · the PDE series run 9, checkpoint 27 of 13 December 2026 · SOURCE_FINDINGS.tsv",
     "url": ""
+  },
+  "src-a0d12b484d50c4": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "a0d12b484d50c43f2584b8ccd26c08dfb33e9a7e5d6251c35c010c5afd34bdd5",
+    "title": "Galois, the volumes of 1897 and 1908 · misprints of the print, December 2026",
+    "url": "https://github.com/KokunoYumeto/evariste-galois-en/blob/2bd30a088bc00f3944d799a7512beb1694e8d513/proofreading/misprints_of_the_print.tsv"
   },
   "src-a1281ed5952076": {
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome VI. Each entry states its check level.",
@@ -977,6 +1001,12 @@
     "title": "Stacks Project · correction proposals 18",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl"
   },
+  "src-c47f71d3855abd": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "c47f71d3855abdf6208a79d5cdb6c391fe61329e222cbc4026cb2019ad136172",
+    "title": "Galois, the volumes of 1897 and 1908 · critical notes, December 2026",
+    "url": "https://github.com/KokunoYumeto/evariste-galois-en/blob/2bd30a088bc00f3944d799a7512beb1694e8d513/critical_notes/Galois_Critical_Notes.pdf"
+  },
   "src-c5e4ba0e1694d7": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.",
     "sha256": "c5e4ba0e1694d7cf8f95179bee543dea240b639d50120e0fcb1fe95935410e19",
@@ -1037,6 +1067,12 @@
     "title": "Grothendieck archive series · the run on tome I, checkpoint 7 of 14 December 2026 · SOURCE_FINDINGS.tsv",
     "url": ""
   },
+  "src-d766ba13ee6239": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "d766ba13ee62396da372d3efcaa0ba1e59188048539571d11dd23d6ac971fdb6",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
+  },
   "src-d77c273a32c361": {
     "attribution": "",
     "sha256": "d77c273a32c3619a98696e157f19ab8ce9260b62520a715115e7c6ccc6162fc4",
@@ -1084,6 +1120,12 @@
     "sha256": "e1e14a1c1032ddbf2e42a350b3448089966d28a8fb563c8e87f1f54ca71206d9",
     "title": "Operator algebras · probability, metric spaces and measurable structures",
     "url": ""
+  },
+  "src-e2178f9f70ba15": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "e2178f9f70ba158fa7b8d814e7ebec98e9eb814b690c4662ccba46061f306394",
+    "title": "Bianchi, Lezioni di geometria differenziale I (1902) · misprints of the print, December 2026",
+    "url": "https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv"
   },
   "src-e3ef042873e7ab": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -1192,6 +1234,12 @@
     "sha256": "f263fa90d8e903c8084ef7abdb3146cc65c901086a2970e5ee5e10c63f1d46d1",
     "title": "Partial differential equations · course notes and Indonesian text",
     "url": ""
+  },
+  "src-f2706fabc97fbb": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "f2706fabc97fbb72f0271855c80c0a64b6f0df93ec1731bd8cecdd518f7a28f9",
+    "title": "Hausdorff, Grundzüge der Mengenlehre (1914) · findings of the German and English edition of 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/2a0bfba6d27237449048cfd87c2dbcbffc3fcb28/editions/hausdorff/reader/Hausdorff_Grundzuege_der_Mengenlehre_1914_German_English_Reader.pdf"
   },
   "src-f3601eb708aef2": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode) found the results and wrote the text; Anthropic Claude Opus 5.5 at effort max prepared the posted version. No human has checked it.",
