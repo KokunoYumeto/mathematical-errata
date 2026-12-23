@@ -17,6 +17,7 @@ notation	398
 source defect correction	392
 source-content-repair	368
 language	302
+slip of the pen in a formula	300
 printing error	281
 misprint_in_print	273
 provenance	265
@@ -26,8 +27,8 @@ resolved doubt	206
 typo that changes the mathematics	203
 missing hypothesis	176
 source defect	169
+gap in a proof	160
 Source reading	159
-gap in a proof	155
 corrected formulation	127
 false as stated	124
 open doubt	120
@@ -35,8 +36,9 @@ corrected	118
 recorded_without_target_delta	112
 substantive	109
 clarification	99
+error in the mathematics	97
+slip of the pen	96
 tagged passage	94
-error in the mathematics	83
 wording	79
 mathematical source correction	64
 faithful	59
@@ -69,6 +71,7 @@ Bounded source formula or hypothesis correction	16
 schema_structure	16
 typographical error	16
 normalized	15
+counterexample	13
 counterexample to a statement	13
 cross-reference	13
 formula	13
@@ -381,7 +384,6 @@ contour-orientation sign error	2
 converse requires hypotheses	2
 coordinate comparison estimate does not reach the stated quotient	2
 copied endpoints in the positive-half-line boundary bracket	2
-counterexample	2
 counterexample with complete surviving repair	2
 cutoff symbol changes inside a finite-cutoff identity	2
 definition	2
@@ -740,6 +742,7 @@ wrong ambient dimension	2
 wrong boundary signs in integration by parts	2
 wrong boundary-value factor	2
 wrong center in the regular-function rescaling sentence	2
+wrong citation	2
 wrong differential degree	2
 wrong distribution-space symbol	2
 wrong equation cross-reference	2
@@ -1551,7 +1554,9 @@ Zero vector exception	1
 Zero vector omitted	1
 Zero-dimensional normalization qualification	1
 Zero-order endpoint	1
+a constant that depends on the domain is missing	1
 a countable cover does not suffice	1
+a proportionality that fails when the Hessian is semidefinite	1
 abbreviation for the domain algebra	1
 absent spectral points	1
 absolute double summability	1
@@ -1615,6 +1620,9 @@ ambiguous footnote attachment	1
 ambiguous hypothesis	1
 ambiguous ill typed colimit parentheses	1
 ambiguous relative clause chain	1
+an argument is missing	1
+an index shifted by one in an estimate	1
+an inverse power printed by mistake	1
 analysis range for a redundant complex frame	1
 approximating-operator label changes after its definition	1
 arbitrary-output raw-integral scope failure	1
@@ -2228,6 +2236,8 @@ false scaling	1
 false section assertion	1
 false selection predicate	1
 false separability-to-Radon–Nikodym assertion	1
+false statement in a remark (counterexample)	1
+false statement in a theorem (counterexample)	1
 false unconditional assertion missing kummer normality context	1
 false universal assertion and missing-modulus misprint	1
 false unmarked count and bounded marking ambiguity	1
@@ -3042,6 +3052,7 @@ missing complex bullet	1
 missing complex component grouping	1
 missing component index in a norm bound	1
 missing component subscripts on the measure in the direct-sum calculation	1
+missing condition in a theorem (counterexample)	1
 missing congruence hypothesis	1
 missing connective	1
 missing continuity or neighborhood hypothesis	1
@@ -4165,7 +4176,9 @@ text and index slips in the preliminary version	1
 textual slips	1
 the chosen intervals can overlap	1
 the induced map in the quotient criterion	1
+the length of the circle of integration is left out	1
 the local justification names the descended map instead of the quotient map	1
+the triangle inequality used for p-th powers	1
 theorem-name cross-reference	1
 three compact-support Euler notation slips	1
 time-domain formula error	1
@@ -4200,6 +4213,7 @@ two missing supremum symbols in the separation proof	1
 two pair-inequality readings with distinct polynomial differences	1
 two sigma-algebras with different underlying sets	1
 two typographical cohomological-degree omissions	1
+two vectors interchanged	1
 two weight exponents assigned to opposite factors	1
 two word forms	1
 two-space typing omission in a local proof line	1
