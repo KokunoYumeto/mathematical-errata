@@ -4,7 +4,7 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-19 editorial · 101 proposed
+18 editorial · 101 proposed · 1 reported
 
 ## MC-STK-ERR-1987
 
@@ -3585,6 +3585,35 @@ Load the exact AMS relation symbols and define the support operator used by the 
 
 [Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L1) · The passage has the earlier wording.
 
+## STX-20261223-002
+
+**Reported** · wrong reference
+
+Tag 037D, lemma-colimit-normal-ring, algebra.tex, line 8321
+
+*Version*  
+Source at revision c304430680 of 17 December 2026
+
+**Reading or claim**
+
+~~~~text
+the reference reads "Categories, Definition \ref{definition-directed-system}", but the chapter named has no such label
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\ref{categories-definition-directed-system}
+~~~~
+
+**Scope**  
+The reader is sent to the wrong place.
+
+**Attribution**  
+Found while the changes of December 2026 were translated (Claude Opus 5.6 at effort high); compared with the lines of the source by Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-168f4bf1eb5c7c) · STX-20261223-002 · [Original passage or record](https://stacks.math.columbia.edu/tag/037D)
+
 ## MC-STK-ERR-0624
 
 **Editorial** · unfinished editorial placeholder
@@ -4175,34 +4204,3 @@ The verb construction requires for to name the displayed map.
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1923 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L18)
 
 [Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L5780) · The passage has the earlier wording.
-
-## MC-STK-ERR-1925
-
-**Editorial** · copyedit
-
-algebra.tex · 6038
-
-*Version*  
-Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbfffa4f3
-
-**Reading or claim**
-
-~~~~text
-For each integer
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-For each nonnegative integer
-~~~~
-
-**Evidence**
-
-~~~~text
-Formal power-series exponents here range over nonnegative integers.
-~~~~
-
-[Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1925 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L20)
-
-[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L6045) · The passage has the earlier wording.

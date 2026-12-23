@@ -21,4 +21,4 @@ Rev. Mat. Complut. 34 (2021); arXiv:1906.00718v2 (May 2021)
 Bounded proof-step slip: proposed trivializing map phi(x,y) = (x, f(x,y)) need not have invertible derivative when f is submersive (e.g. first projection on S^3 x S^3). Lemma 2.6's conclusion and main theorem are not refuted, and Hexagon 2612.00410v2 does not use this proof step.
 ~~~~
 
-[Source](../../SOURCES.md#src-e9ebbbaba91d18) · ERR-26 · [Original passage or record](https://arxiv.org/abs/1906.00718v2)
+[Source](../../SOURCES.md#src-bb119f137109c4) · ERR-26 · [Original passage or record](https://arxiv.org/abs/1906.00718v2)

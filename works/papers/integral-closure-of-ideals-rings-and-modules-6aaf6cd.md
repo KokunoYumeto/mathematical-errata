@@ -24,4 +24,4 @@ Nine points with counterexamples and repairs: 5.2.5's converse needs T_0, ..., T
 **Attribution**  
 Found by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the resolution run. Anthropic Claude Opus 5.5 at effort max read the statements and proofs concerned and recomputed the counterexamples of points 1 to 6, 8 and 9; point 7 rests on one reading by Anthropic Claude Opus 5.5 at effort max. No human expert has checked it.
 
-[Source](../../SOURCES.md#src-e9ebbbaba91d18) · ERR-45
+[Source](../../SOURCES.md#src-bb119f137109c4) · ERR-45

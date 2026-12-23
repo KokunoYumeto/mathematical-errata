@@ -4,7 +4,38 @@ The Stacks Project Authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-68 editorial
+69 editorial
+
+## MC-STK-ERR-2370
+
+**Editorial** · copyedit
+
+algebra.tex · 39891
+
+*Version*  
+Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbfffa4f3
+
+**Reading or claim**
+
+~~~~text
+\prod\nolimits_{i = 1}^n A_i
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\prod\nolimits_{i = 1}^n A_i,
+~~~~
+
+**Evidence**
+
+~~~~text
+Punctuate the displayed decomposition before its citation.
+~~~~
+
+[Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2370 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L465)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex) · The location needs a fresh comparison.
 
 ## MC-STK-ERR-2371
 

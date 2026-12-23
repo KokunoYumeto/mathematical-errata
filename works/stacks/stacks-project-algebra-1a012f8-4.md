@@ -6,6 +6,37 @@ The Stacks Project Authors
 
 120 editorial
 
+## MC-STK-ERR-1925
+
+**Editorial** · copyedit
+
+algebra.tex · 6038
+
+*Version*  
+Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbfffa4f3
+
+**Reading or claim**
+
+~~~~text
+For each integer
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For each nonnegative integer
+~~~~
+
+**Evidence**
+
+~~~~text
+Formal power-series exponents here range over nonnegative integers.
+~~~~
+
+[Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-1925 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L20)
+
+[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L6045) · The passage has the earlier wording.
+
 ## MC-STK-ERR-1926
 
 **Editorial** · copyedit
@@ -3908,34 +3939,3 @@ Single proposal with 3 linked edits. Evidence in https://github.com/KokunoYumeto
 [Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2094 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L189)
 
 [Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L23434) · The passage has the earlier wording.
-
-## MC-STK-ERR-2095
-
-**Editorial** · copyedit
-
-algebra.tex · 23569
-
-*Version*  
-Pinned source SHA-256 fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbfffa4f3
-
-**Reading or claim**
-
-~~~~text
-By descending induction
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-By induction
-~~~~
-
-**Evidence**
-
-~~~~text
-Describe the finite-length proof by its actual induction direction.
-~~~~
-
-[Source](../../SOURCES.md#src-b73350f2f88f63) · MC-STK-ERR-2095 · [Original passage or record](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r58/source-map.jsonl#L190)
-
-[Stacks Project source](https://github.com/stacks/stacks-project/blob/895c80a8361c2e8d7cb4a3a4499cb7a8404edee0/algebra.tex#L23576) · The passage has the earlier wording.

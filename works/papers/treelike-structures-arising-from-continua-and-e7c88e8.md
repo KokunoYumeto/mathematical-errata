@@ -21,4 +21,4 @@ Mem. Amer. Math. Soc. 139 (1999), no. 662, viii+86 pp.; DOI 10.1090/memo/0662
 Unjustified infinite-edge-stabilizer gap in dendrite quotient proof; proposed repair removing torsion hypothesis entirely.
 ~~~~
 
-[Source](../../SOURCES.md#src-e9ebbbaba91d18) · ERR-02 · [Original passage or record](https://doi.org/10.1090/memo/0662)
+[Source](../../SOURCES.md#src-bb119f137109c4) · ERR-02 · [Original passage or record](https://doi.org/10.1090/memo/0662)
