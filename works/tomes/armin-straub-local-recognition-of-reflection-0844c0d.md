@@ -1,6 +1,6 @@
 # Armin Straub, Local recognition of reflection graphs on Coxeter groups
 
-Not stated separately in the record
+Armin Straub
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

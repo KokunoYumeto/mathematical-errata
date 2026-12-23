@@ -1,6 +1,6 @@
 # Timothy B. P. Clark and Alexandre Tchernev, Regular CW-complexes and poset resolutions of monomial ideals
 
-Not stated separately in the record
+Timothy B. P. Clark, Alexandre Tchernev
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Alexandre Grothendieck, \\emph{Les D\\'erivateurs}, Chapter VII, electronic edition of Montpellier II and Paris VII. \\url{https://webusers.imj-prg.fr/~georges.maltsiniotis/groth/ps/Der-ChVII-456.pdf}.
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

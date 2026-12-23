@@ -1,6 +1,6 @@
 # Max Lieblich, arXiv:math/0702240v4
 
-Not stated separately in the record
+Max Lieblich
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

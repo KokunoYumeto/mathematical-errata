@@ -1,6 +1,6 @@
 # Dario Spirito, Localizations of integer-valued polynomials and of their Picard group
 
-Not stated separately in the record
+Dario Spirito
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # The Stacks Project, Lemma25.5.3
 
-Not stated separately in the record
+The Stacks Project authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

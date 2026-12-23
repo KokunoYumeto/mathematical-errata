@@ -1,6 +1,6 @@
 # Melanie Matchett Wood, supplied Gauss-composition text and bounded arXivv1 digital primary comparison
 
-Not stated separately in the record
+Melanie Matchett Wood
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

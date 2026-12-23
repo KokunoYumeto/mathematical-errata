@@ -1,6 +1,6 @@
 # Jacques Velu, English translation by Alexandru Ghitza
 
-Not stated separately in the record
+Jacques Vélu
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

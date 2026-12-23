@@ -1,6 +1,6 @@
 # Hossein Movasati, A Differential Introduction to Modular Forms and Elliptic Curves
 
-Not stated separately in the record
+Hossein Movasati
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

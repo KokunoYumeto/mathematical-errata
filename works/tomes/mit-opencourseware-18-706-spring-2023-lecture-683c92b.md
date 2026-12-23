@@ -1,6 +1,6 @@
 # MIT OpenCourseWare, 18.706, Spring 2023, Lecture 4, \\cite{MIT18706LectureFour2023}. Instructor Roman Bezrukavnikov; the course credits Serina Hu and Vasily Krylov for note taking.
 
-Not stated separately in the record
+Roman Bezrukavnikov, Serina Hu, Vasily Krylov
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

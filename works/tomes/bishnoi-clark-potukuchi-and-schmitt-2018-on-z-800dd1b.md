@@ -1,6 +1,6 @@
 # Bishnoi, Clark, Potukuchi, and Schmitt (2018), On zeros of a polynomial in a finite grid
 
-Not stated separately in the record
+Anurag Bishnoi, Pete L. Clark, Aditya Potukuchi, John R. Schmitt
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

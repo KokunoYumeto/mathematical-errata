@@ -1,6 +1,6 @@
 # Joël Riou, Classes de Chern, morphismes de Gysin, pureté absolue, Exposé XVI
 
-Not stated separately in the record
+Joël Riou
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

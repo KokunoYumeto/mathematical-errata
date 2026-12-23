@@ -1,6 +1,6 @@
 # Cheng, Ji, Larson and Olander, Theorem of the base
 
-Not stated separately in the record
+Raymond Cheng, Lena Ji, Matt Larson, Noah Olander
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

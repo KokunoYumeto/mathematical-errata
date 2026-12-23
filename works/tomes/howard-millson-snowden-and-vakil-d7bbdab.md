@@ -1,6 +1,6 @@
 # Howard, Millson, Snowden and Vakil
 
-Not stated separately in the record
+Benjamin Howard, John Millson, Andrew Snowden, Ravi Vakil
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

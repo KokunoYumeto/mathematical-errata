@@ -1,6 +1,6 @@
 # Grothendieck and SGA2 contributors, Cohomologie locale et théorèmes de Lefschetz
 
-Not stated separately in the record
+Alexander Grothendieck, Michèle Raynaud
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

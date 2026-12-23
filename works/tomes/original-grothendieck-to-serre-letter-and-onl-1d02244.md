@@ -1,6 +1,6 @@
 # Original Grothendieck-to-Serre letter and online English GS.pdf
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # John Ewing; C6AEwing1979
 
-Not stated separately in the record
+John Ewing
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

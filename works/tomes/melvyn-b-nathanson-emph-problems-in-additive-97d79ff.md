@@ -1,6 +1,6 @@
 # Melvyn B. Nathanson, \\emph{Problems in Additive Number Theory, VI: Sizes of Sumsets of Finite Sets}; \\url{https://arxiv.org/pdf/2411.02365v5}. See also \\cite{Nathanson2025SumsetSizesV5}.
 
-Not stated separately in the record
+Melvyn B. Nathanson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

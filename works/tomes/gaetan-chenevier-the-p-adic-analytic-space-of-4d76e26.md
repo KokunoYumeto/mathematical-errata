@@ -1,6 +1,6 @@
 # Gaetan Chenevier, The p-adic analytic space of pseudocharacters of a profinite group and pseudorepresentations over arbitrary rings
 
-Not stated separately in the record
+Gaëtan Chenevier
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

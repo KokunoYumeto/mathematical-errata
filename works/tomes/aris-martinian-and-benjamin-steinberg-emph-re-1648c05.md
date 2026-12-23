@@ -1,6 +1,6 @@
 # Aris Martinian and Benjamin Steinberg, \\emph{Realizing wedges of Moore spaces as classifying spaces of finite semigroups}; \\url{https://arxiv.org/abs/2511.12657v1}.
 
-Not stated separately in the record
+Aris Martinian, Benjamin Steinberg
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

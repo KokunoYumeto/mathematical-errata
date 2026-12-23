@@ -1,6 +1,6 @@
 # Istrati et al., Toric Kato manifolds
 
-Not stated separately in the record
+Nicolina Istrati, Alexandra Otiman, Massimiliano Pontecorvo, Matteo Ruggiero
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Stefan Schwede, \\emph{Symmetric spectra}; \\url{https://www.math.uni-bonn.de/people/schwede/SymSpec-v3.pdf}.
 
-Not stated separately in the record
+Stefan Schwede
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

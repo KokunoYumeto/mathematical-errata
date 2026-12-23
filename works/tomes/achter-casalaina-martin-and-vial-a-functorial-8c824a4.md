@@ -1,6 +1,6 @@
 # Achter, Casalaina-Martin and Vial, A functorial approach to regular homomorphisms
 
-Not stated separately in the record
+Jeffrey D. Achter, Sebastian Casalaina-Martin, Charles Vial
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

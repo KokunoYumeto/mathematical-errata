@@ -1,6 +1,6 @@
 # Yongzhong Xu and Claude (Anthropic) AI agents, reading copy for mathematicians
 
-Not stated separately in the record
+Yongzhong Xu, Claude (Anthropic)
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

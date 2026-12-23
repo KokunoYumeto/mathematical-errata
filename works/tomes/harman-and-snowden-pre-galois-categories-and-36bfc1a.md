@@ -1,6 +1,6 @@
 # Harman and Snowden, Pre-Galois categories and Fraisse theorem
 
-Not stated separately in the record
+Nate Harman, Andrew Snowden
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

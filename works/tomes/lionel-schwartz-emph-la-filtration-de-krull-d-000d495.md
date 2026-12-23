@@ -1,6 +1,6 @@
 # Lionel Schwartz, \\emph{La filtration de Krull de la cat\\'egorie U et la cohomologie des espaces}, Algebraic \\&amp; Geometric Topology 1 (2001), 519--548; \\url{https://msp.org/agt/2001/1-1/agt-v1-n1-p27-p.pdf}.
 
-Not stated separately in the record
+Lionel Schwartz
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

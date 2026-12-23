@@ -1,6 +1,6 @@
 # Milne, \\emph{Class Field Theory} \\cite{AnalyticMilneCFT2020}
 
-Not stated separately in the record
+James S. Milne
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

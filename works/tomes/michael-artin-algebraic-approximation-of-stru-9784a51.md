@@ -1,6 +1,6 @@
 # Michael Artin, Algebraic approximation of structures over complete local rings (1969)
 
-Not stated separately in the record
+Michael Artin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

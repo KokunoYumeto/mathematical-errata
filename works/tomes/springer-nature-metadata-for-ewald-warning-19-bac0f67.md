@@ -1,6 +1,6 @@
 # Springer Nature metadata for Ewald Warning (1935), DOI10.1007/BF02940715
 
-Not stated separately in the record
+Ewald Warning
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

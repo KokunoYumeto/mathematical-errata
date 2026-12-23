@@ -1,6 +1,6 @@
 # Haiman Varieties as schemes,2019-05-14 author PDF
 
-Not stated separately in the record
+Mark Haiman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

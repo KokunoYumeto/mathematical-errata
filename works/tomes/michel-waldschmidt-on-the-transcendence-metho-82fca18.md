@@ -1,6 +1,6 @@
 # Michel Waldschmidt, On the transcendence methods of Gel'fond and Schneider in several variables
 
-Not stated separately in the record
+Michel Waldschmidt
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

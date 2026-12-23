@@ -1,6 +1,6 @@
 # Jacob Lurie, \\emph{Derived Algebraic Geometry II: Noncommutative Algebra}; \\url{https://people.math.harvard.edu/~lurie/papers/DAG-II.pdf}.
 
-Not stated separately in the record
+Jacob Lurie
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

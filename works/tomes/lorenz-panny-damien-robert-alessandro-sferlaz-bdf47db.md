@@ -1,6 +1,6 @@
 # Lorenz Panny, Damien Robert, Alessandro Sferlazza, Hensel-lifting black-box algorithms and fast trace computation for elliptic-curve endomorphisms
 
-Not stated separately in the record
+Lorenz Panny, Damien Robert, Alessandro Sferlazza
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

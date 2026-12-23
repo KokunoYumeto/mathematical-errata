@@ -1,6 +1,6 @@
 # Jeffrey Yelton; C6AYelton2019
 
-Not stated separately in the record
+Jeffrey Yelton
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

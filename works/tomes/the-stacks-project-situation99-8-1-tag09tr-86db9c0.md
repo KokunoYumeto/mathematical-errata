@@ -1,6 +1,6 @@
 # The Stacks Project, Situation99.8.1,Tag09TR
 
-Not stated separately in the record
+The Stacks Project authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Steven L. Kleiman, The Picard scheme
 
-Not stated separately in the record
+Steven L. Kleiman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

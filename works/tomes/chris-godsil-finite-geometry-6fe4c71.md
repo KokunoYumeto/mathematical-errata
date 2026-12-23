@@ -1,6 +1,6 @@
 # Chris Godsil, Finite Geometry
 
-Not stated separately in the record
+Chris Godsil
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

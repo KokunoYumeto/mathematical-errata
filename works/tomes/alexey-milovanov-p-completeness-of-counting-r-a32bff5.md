@@ -1,6 +1,6 @@
 # Alexey Milovanov, #P-completeness of counting roots of a sparse polynomial
 
-Not stated separately in the record
+Alexey Milovanov
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

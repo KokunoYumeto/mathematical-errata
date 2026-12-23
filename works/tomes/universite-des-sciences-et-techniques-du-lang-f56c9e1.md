@@ -1,6 +1,6 @@
 # Université des sciences et techniques du Languedoc, personnel circular in cote74
 
-Not stated separately in the record
+Université des sciences et techniques du Languedoc
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

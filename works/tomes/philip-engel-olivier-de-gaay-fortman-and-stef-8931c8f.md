@@ -1,6 +1,6 @@
 # Philip Engel, Olivier de Gaay Fortman and Stefan Schreieder, Combinatorics and Hodge theory of degenerations of abelian varieties: A survey of the Mumford construction
 
-Not stated separately in the record
+Philip Engel, Olivier de Gaay Fortman, Stefan Schreieder
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Antonio M. Cegarra, Cohomology of Homotopy Colimits of Simplicial Sets and Small Categories, Mathematics 8(6), 981 (2020), DOI 10.3390/math8060981
 
-Not stated separately in the record
+Antonio M. Cegarra
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

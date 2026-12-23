@@ -1,6 +1,6 @@
 # Engel–de Gaay Fortman–Schreieder, Optimality of the Prym–Tyurin construction for A\_6; Engel–Schreieder, On the degree of subvarieties on abelian varieties; Engel–de Gaay Fortman–Schreieder, Matroids and the integral Hodge conjecture for abelian varieties
 
-Not stated separately in the record
+Philip Engel, Olivier de Gaay Fortman, Stefan Schreieder
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

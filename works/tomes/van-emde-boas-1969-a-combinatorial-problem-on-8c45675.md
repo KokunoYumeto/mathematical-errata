@@ -1,6 +1,6 @@
 # van Emde Boas (1969), A combinatorial problem on finite Abelian groups II
 
-Not stated separately in the record
+Peter van Emde Boas
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

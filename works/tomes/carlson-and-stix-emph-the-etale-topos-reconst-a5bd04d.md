@@ -1,6 +1,6 @@
 # Carlson and Stix, \\emph{The étale topos reconstructs varieties over sub-\\(p\\)-adic fields} \\cite{ReconCS}
 
-Not stated separately in the record
+Magnus Carlson, Jakob Stix
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Rolf Farnsteiner, Homological Algebra, Assignment 12: Solutions
 
-Not stated separately in the record
+Rolf Farnsteiner
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

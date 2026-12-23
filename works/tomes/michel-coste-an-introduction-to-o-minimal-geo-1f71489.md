@@ -1,6 +1,6 @@
 # Michel Coste, An Introduction to O-minimal Geometry
 
-Not stated separately in the record
+Michel Coste
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

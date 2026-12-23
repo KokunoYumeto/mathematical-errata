@@ -1,6 +1,6 @@
 # Kenichi Bannai and Shinichi Kobayashi, Algebraic theta functions and p-adic interpolation of Eisenstein-Kronecker numbers
 
-Not stated separately in the record
+Kenichi Bannai, Shinichi Kobayashi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

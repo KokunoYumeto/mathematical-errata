@@ -1,6 +1,6 @@
 # Pierre Albin, Markus Banagl and Paolo Piazza, Smooth atlas stratified spaces, K-homology orientations, and Gysin maps. Part 1
 
-Not stated separately in the record
+Pierre Albin, Markus Banagl, Paolo Piazza
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

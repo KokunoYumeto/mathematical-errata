@@ -1,6 +1,6 @@
 # Jeffrey D. Achter and Sebastian Casalaina-Martin, Putting the p back in Prym
 
-Not stated separately in the record
+Jeffrey D. Achter, Sebastian Casalaina-Martin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

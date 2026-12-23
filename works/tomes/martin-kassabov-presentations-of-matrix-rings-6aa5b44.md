@@ -1,6 +1,6 @@
 # Martin Kassabov, Presentations of matrix rings
 
-Not stated separately in the record
+Martin Kassabov
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

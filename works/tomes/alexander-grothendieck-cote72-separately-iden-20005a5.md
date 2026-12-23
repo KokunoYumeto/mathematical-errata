@@ -1,6 +1,6 @@
 # Alexander Grothendieck, cote72; separately identified supplied assessment and retained corrections
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

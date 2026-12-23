@@ -1,6 +1,6 @@
 # Thomas Mordant, Griffiths heights and pencils of hypersurfaces
 
-Not stated separately in the record
+Thomas Mordant
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

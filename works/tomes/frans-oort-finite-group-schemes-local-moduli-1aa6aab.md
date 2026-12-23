@@ -1,6 +1,6 @@
 # Frans Oort, Finite group schemes, local moduli for abelian varieties, and lifting problems
 
-Not stated separately in the record
+Frans Oort
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

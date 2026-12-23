@@ -1,6 +1,6 @@
 # Gerard van der Geer and Ben Moonen, Abelian varieties, Chapter IX
 
-Not stated separately in the record
+Gerard van der Geer, Ben Moonen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

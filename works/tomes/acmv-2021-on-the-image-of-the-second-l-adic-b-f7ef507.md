@@ -1,6 +1,6 @@
 # ACMV 2021, On the image of the second l-adic Bloch map
 
-Not stated separately in the record
+Jeffrey D. Achter, Sebastian Casalaina-Martin, Charles Vial
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

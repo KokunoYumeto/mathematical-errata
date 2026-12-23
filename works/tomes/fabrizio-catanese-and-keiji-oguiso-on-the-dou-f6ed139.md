@@ -1,6 +1,6 @@
 # Fabrizio Catanese and Keiji Oguiso, On the double point formula (inspected author-proof)
 
-Not stated separately in the record
+Fabrizio Catanese, Keiji Oguiso
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

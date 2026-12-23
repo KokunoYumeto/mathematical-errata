@@ -1,6 +1,6 @@
 # Robert F. Coleman, Classical and overconvergent modular forms
 
-Not stated separately in the record
+Robert F. Coleman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Michael C. McCord, Singular homology groups and homotopy groups of finite topological spaces
 
-Not stated separately in the record
+Michael C. McCord
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

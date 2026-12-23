@@ -1,6 +1,6 @@
 # Boggi and Zalesskii; IVBZMagnus
 
-Not stated separately in the record
+Marco Boggi, Pavel Zalesskii
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

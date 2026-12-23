@@ -1,6 +1,6 @@
 # Hironori Matsuue
 
-Not stated separately in the record
+Hironori Matsuue
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

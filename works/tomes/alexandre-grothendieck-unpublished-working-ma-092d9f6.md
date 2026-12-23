@@ -1,6 +1,6 @@
 # Alexandre Grothendieck, unpublished working manuscript, Montpellier cote~158. Primary photographs: \\url{https://grothendieck.umontpellier.fr/158.pdf}; supplied French transcription.
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

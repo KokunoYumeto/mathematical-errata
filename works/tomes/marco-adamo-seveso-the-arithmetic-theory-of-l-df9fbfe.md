@@ -1,6 +1,6 @@
 # Marco Adamo Seveso, The arithmetic theory of local constants for abelian varieties
 
-Not stated separately in the record
+Marco Adamo Seveso
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

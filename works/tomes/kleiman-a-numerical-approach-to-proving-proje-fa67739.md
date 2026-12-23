@@ -1,6 +1,6 @@
 # Kleiman, A numerical approach to proving projectivity (1966)
 
-Not stated separately in the record
+Steven L. Kleiman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Gao and Zhao, \\emph{Murmurations of Quadratic Hecke \\(L\\)-functions of the Gaussian Field} \\cite{AnalyticGaoZhao2026}
 
-Not stated separately in the record
+Peng Gao, Liangyi Zhao
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

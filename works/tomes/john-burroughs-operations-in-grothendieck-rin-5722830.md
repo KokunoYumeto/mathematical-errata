@@ -1,6 +1,6 @@
 # John Burroughs, Operations in Grothendieck rings and the symmetric group
 
-Not stated separately in the record
+John Burroughs
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

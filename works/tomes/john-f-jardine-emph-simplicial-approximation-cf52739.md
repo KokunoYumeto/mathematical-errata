@@ -1,6 +1,6 @@
 # John F. Jardine, \\emph{Simplicial Approximation}, Theory and Applications of Categories 12 (2004), 34--72; \\url{https://tac.mta.ca/tac/volumes/12/2/12-02.pdf}.
 
-Not stated separately in the record
+John F. Jardine
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

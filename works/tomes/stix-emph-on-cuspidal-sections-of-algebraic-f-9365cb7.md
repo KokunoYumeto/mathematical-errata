@@ -1,6 +1,6 @@
 # Stix, \\emph{On cuspidal sections of algebraic fundamental groups} \\cite{StixCuspidal2008}
 
-Not stated separately in the record
+Jakob Stix
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

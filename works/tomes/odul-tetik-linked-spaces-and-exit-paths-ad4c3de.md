@@ -1,6 +1,6 @@
 # Odul Tetik, Linked spaces and exit paths
 
-Not stated separately in the record
+Ödül Tetik
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

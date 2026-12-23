@@ -1,6 +1,6 @@
 # Cameron Franc, Terry Gannon and Geoffrey Mason, On unbounded denominators and hypergeometric series
 
-Not stated separately in the record
+Cameron Franc, Terry Gannon, Geoffrey Mason
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

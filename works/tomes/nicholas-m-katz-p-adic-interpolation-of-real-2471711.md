@@ -1,6 +1,6 @@
 # Nicholas M. Katz, p-adic interpolation of real analytic Eisenstein series
 
-Not stated separately in the record
+Nicholas M. Katz
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

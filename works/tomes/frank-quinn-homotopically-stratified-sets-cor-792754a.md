@@ -1,6 +1,6 @@
 # Frank Quinn, Homotopically stratified sets; correction credited to Bruce Hughes
 
-Not stated separately in the record
+Frank Quinn
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

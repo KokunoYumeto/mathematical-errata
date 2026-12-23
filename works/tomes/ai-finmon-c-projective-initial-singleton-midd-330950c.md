@@ -1,6 +1,6 @@
 # AI FINMON C:projective-initial-singleton-middle; explicit survivor CP2:A-eleven-projective-singleton
 
-Not stated separately in the record
+FINMON Results Library (AI-authored)
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

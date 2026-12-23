@@ -1,6 +1,6 @@
 # C7KlivansSpielman2001
 
-Not stated separately in the record
+Adam R. Klivans, Daniel A. Spielman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

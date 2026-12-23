@@ -1,6 +1,6 @@
 # Grothendieck primary manuscript: final weakened Mag4-prime and Mag div3 lists
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

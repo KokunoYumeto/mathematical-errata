@@ -1,6 +1,6 @@
 # William M. Goldman, An exposition of results of Fricke and Vogt
 
-Not stated separately in the record
+William M. Goldman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Michel Hua, Decoding and Formalizing Grothendieck
 
-Not stated separately in the record
+Michel Hua
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

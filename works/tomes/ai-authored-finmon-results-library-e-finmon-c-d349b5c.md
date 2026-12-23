@@ -1,6 +1,6 @@
 # AI-authored FINMON Results Library, E:FINMON:C:small-ends-singleton-long; FinArchiveTwenty; https://kokunoyumeto.github.io/results-library/c/0592/7/index.html#e-finmon-c-small-ends-singleton-long
 
-Not stated separately in the record
+FINMON Results Library (AI-authored)
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

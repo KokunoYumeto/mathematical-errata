@@ -1,6 +1,6 @@
 # Ribes, \\emph{Introduction to Profinite Groups}, Lecture~1 \\cite{ResidualRibes2012}
 
-Not stated separately in the record
+Luis Ribes
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

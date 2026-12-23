@@ -1,6 +1,6 @@
 # Michel Hua, Énoncés des notes de travail de Grothendieck démontrés en Lean 4, et questions ouvertes
 
-Not stated separately in the record
+Michel Hua
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

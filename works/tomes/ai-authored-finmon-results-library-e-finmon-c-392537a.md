@@ -1,6 +1,6 @@
 # AI-authored FINMON Results Library, E:FINMON:C:graph-action-image-low-homology
 
-Not stated separately in the record
+FINMON Results Library (AI-authored)
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

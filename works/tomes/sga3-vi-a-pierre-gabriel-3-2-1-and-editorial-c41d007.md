@@ -1,6 +1,6 @@
 # SGA3 VI A, Pierre Gabriel,3.2.1 and editorial note39
 
-Not stated separately in the record
+Pierre Gabriel
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

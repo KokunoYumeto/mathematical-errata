@@ -1,6 +1,6 @@
 # Polygon memoir, uncertain Carlos C./E. Contou-/Coutou-Carrere byline
 
-Not stated separately in the record
+Carlos Contou-Carrère (the byline is uncertain)
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

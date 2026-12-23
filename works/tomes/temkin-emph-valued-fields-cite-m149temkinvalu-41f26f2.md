@@ -1,6 +1,6 @@
 # Temkin, \\emph{Valued Fields} \\cite{M149TemkinValuedFields}
 
-Not stated separately in the record
+Michael Temkin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

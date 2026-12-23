@@ -1,6 +1,6 @@
 # Bruce Hughes, Stratified path spaces and fibrations
 
-Not stated separately in the record
+Bruce Hughes
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

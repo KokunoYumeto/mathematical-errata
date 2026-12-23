@@ -1,6 +1,6 @@
 # Bruno Kahn, Divided powers on abelian varieties
 
-Not stated separately in the record
+Bruno Kahn
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

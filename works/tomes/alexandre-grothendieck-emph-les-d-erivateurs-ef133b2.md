@@ -1,6 +1,6 @@
 # Alexandre Grothendieck, \\emph{Les D\\'erivateurs}, Chapter VIII; Montpellier II and Paris VII electronic edition, transcribed by M.~K\\"unzer and edited by M.~K\\"unzer, J.~Malgoire and G.~Maltsiniotis. \\url{https://webusers.imj-prg.fr/~georges.maltsiniotis/groth/Derivateurs.html}.
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

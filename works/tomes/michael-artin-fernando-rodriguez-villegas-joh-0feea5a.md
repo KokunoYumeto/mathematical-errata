@@ -1,6 +1,6 @@
 # Michael Artin; Fernando Rodriguez-Villegas; John Tate, On the Jacobians of Plane Cubics
 
-Not stated separately in the record
+Michael Artin, Fernando Rodriguez-Villegas, John Tate
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

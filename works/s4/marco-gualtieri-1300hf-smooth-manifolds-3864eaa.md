@@ -1,6 +1,6 @@
 # Marco Gualtieri, 1300HF: Smooth manifolds
 
-Not stated separately in the record
+Marco Gualtieri
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

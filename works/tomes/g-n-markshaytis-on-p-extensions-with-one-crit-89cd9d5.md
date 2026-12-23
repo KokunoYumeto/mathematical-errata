@@ -1,6 +1,6 @@
 # G. N. Markshaytis, On p-extensions with one critical number
 
-Not stated separately in the record
+G. N. Markshaitis
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

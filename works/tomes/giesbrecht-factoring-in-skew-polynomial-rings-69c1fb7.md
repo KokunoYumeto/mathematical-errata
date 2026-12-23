@@ -1,6 +1,6 @@
 # Giesbrecht, Factoring in skew-polynomial rings over finite fields
 
-Not stated separately in the record
+Mark Giesbrecht
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

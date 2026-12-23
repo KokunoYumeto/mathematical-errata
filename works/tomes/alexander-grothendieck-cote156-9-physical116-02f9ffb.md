@@ -1,6 +1,6 @@
 # Alexander Grothendieck,cote156-9,physical116,Corollary1 and final admissible-family definition
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Rosenschon and Srinivas, The Griffiths group of the generic abelian 3-fold
 
-Not stated separately in the record
+Andreas Rosenschon, V. Srinivas
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Eike Lau, Relations between Dieudonne displays and crystalline Dieudonne theory
 
-Not stated separately in the record
+Eike Lau
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

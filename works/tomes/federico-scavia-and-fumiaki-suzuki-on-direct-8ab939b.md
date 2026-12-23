@@ -1,6 +1,6 @@
 # Federico Scavia and Fumiaki Suzuki, On direct summands of products of Jacobians over arbitrary fields
 
-Not stated separately in the record
+Federico Scavia, Fumiaki Suzuki
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

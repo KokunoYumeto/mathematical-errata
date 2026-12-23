@@ -1,6 +1,6 @@
 # Grothendieck, written by Deligne, La classe de cohomologie associée à un cycle, SGA 4½ (1977)
 
-Not stated separately in the record
+Alexander Grothendieck, Pierre Deligne
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Frans Oort and Kenji Ueno, Principally polarized abelian varieties of dimension two or three are Jacobian varieties
 
-Not stated separately in the record
+Frans Oort, Kenji Ueno
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

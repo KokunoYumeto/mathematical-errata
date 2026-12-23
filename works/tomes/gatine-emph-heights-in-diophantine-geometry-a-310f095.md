@@ -1,6 +1,6 @@
 # Gatine, \\emph{Heights in diophantine geometry: An introduction} \\cite{C5GatineNorthcottNotes}
 
-Not stated separately in the record
+François Gatine
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

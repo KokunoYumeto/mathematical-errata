@@ -1,6 +1,6 @@
 # Kalle Kaarli and Sandor Radeleczki, Atoms of the lattices of residuated mappings
 
-Not stated separately in the record
+Kalle Kaarli, Sándor Radeleczki
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

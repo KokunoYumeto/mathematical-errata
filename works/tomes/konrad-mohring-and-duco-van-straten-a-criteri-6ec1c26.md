@@ -1,6 +1,6 @@
 # Konrad Möhring and Duco van Straten, A Criterion for the Equivalence of Formal Singularities (2002)
 
-Not stated separately in the record
+Konrad Möhring, Duco van Straten
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

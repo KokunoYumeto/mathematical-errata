@@ -1,6 +1,6 @@
 # Denis-Charles Cisinski, \\emph{Th\\'eories homotopiques dans les topos}, Journal of Pure and Applied Algebra 174 (2002), 43--82, DOI \\texttt{10.1016/S0022-4049(01)00176-1}; \\url{https://www.math.univ-toulouse.fr/~dcisinsk/tht.pdf}.
 
-Not stated separately in the record
+Denis-Charles Cisinski
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

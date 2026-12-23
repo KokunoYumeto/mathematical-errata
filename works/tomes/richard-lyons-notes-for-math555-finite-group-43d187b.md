@@ -1,6 +1,6 @@
 # Richard Lyons, Notes for Math555: Finite group theory
 
-Not stated separately in the record
+Richard Lyons
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

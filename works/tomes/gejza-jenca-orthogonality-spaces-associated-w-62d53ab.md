@@ -1,6 +1,6 @@
 # Gejza Jenca, Orthogonality spaces associated with posets
 
-Not stated separately in the record
+Gejza Jenča
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

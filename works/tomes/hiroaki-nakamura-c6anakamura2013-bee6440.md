@@ -1,6 +1,6 @@
 # Hiroaki Nakamura; C6ANakamura2013
 
-Not stated separately in the record
+Hiroaki Nakamura
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Crédit Lyonnais, Montpellier manuscript; separately identified supplied dossier
 
-Not stated separately in the record
+Crédit Lyonnais
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

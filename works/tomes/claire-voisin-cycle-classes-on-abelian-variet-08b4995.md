@@ -1,6 +1,6 @@
 # Claire Voisin, Cycle classes on abelian varieties and the geometry of the Abel–Jacobi map
 
-Not stated separately in the record
+Claire Voisin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

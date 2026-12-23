@@ -1,6 +1,6 @@
 # James F. Davis and Paul Kirk, \\emph{Lecture Notes in Algebraic Topology}, Graduate Studies in Mathematics 35, AMS (2001); (the address of the copy read is not printed).
 
-Not stated separately in the record
+James F. Davis, Paul Kirk
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

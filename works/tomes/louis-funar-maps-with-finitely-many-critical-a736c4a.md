@@ -1,6 +1,6 @@
 # Louis Funar, Maps with finitely many critical points into high dimensional manifolds
 
-Not stated separately in the record
+Louis Funar
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

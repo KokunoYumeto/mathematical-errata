@@ -1,6 +1,6 @@
 # Kollar, Maps between local Picard groups (2016)
 
-Not stated separately in the record
+János Kollár
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

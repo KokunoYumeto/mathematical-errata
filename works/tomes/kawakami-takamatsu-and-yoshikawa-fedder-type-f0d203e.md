@@ -1,6 +1,6 @@
 # Kawakami, Takamatsu and Yoshikawa, Fedder type criteria for quasi-F-splitting I
 
-Not stated separately in the record
+Tatsuro Kawakami, Teppei Takamatsu, Shou Yoshikawa
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

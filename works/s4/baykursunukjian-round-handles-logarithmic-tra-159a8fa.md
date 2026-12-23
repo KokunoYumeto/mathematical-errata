@@ -1,6 +1,6 @@
 # Baykur–Sunukjian, Round handles, logarithmic transforms, and smooth 4-manifolds
 
-Not stated separately in the record
+R. İnanç Baykur, Nathan Sunukjian
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

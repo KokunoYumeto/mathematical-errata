@@ -1,6 +1,6 @@
 # Dennis Sweeney, \\emph{Homotopy Types of Small Semigroups}.
 
-Not stated separately in the record
+Dennis Sweeney
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

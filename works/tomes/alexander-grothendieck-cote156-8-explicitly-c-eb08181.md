@@ -1,6 +1,6 @@
 # Alexander Grothendieck, cote156-8, explicitly cancelled branching-example calculation
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

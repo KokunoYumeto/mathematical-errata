@@ -1,6 +1,6 @@
 # Brion, Some structure theorems for algebraic groups (2017)
 
-Not stated separately in the record
+Michel Brion
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

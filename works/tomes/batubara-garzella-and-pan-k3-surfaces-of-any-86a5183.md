@@ -1,6 +1,6 @@
 # Batubara, Garzella and Pan, K3 surfaces of any Artin–Mazur height over finite fields
 
-Not stated separately in the record
+Ryan Batubara, Jack J. Garzella, Alex Pan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

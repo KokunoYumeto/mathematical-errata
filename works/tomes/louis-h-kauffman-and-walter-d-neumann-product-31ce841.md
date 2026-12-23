@@ -1,6 +1,6 @@
 # Louis H. Kauffman and Walter D. Neumann, Products of knots, branched fibrations and sums of singularities
 
-Not stated separately in the record
+Louis H. Kauffman, Walter D. Neumann
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

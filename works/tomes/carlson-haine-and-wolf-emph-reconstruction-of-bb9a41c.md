@@ -1,6 +1,6 @@
 # Carlson, Haine, and Wolf, \\emph{Reconstruction of schemes from their étale topoi} \\cite{ReconCHW}
 
-Not stated separately in the record
+Magnus Carlson, Peter J. Haine, Sebastian Wolf
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

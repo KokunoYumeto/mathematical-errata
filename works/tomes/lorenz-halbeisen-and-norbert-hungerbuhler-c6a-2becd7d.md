@@ -1,6 +1,6 @@
 # Lorenz Halbeisen and Norbert Hungerbühler; C6AHalbeisenHungerbuhler2023
 
-Not stated separately in the record
+Lorenz Halbeisen, Norbert Hungerbühler
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

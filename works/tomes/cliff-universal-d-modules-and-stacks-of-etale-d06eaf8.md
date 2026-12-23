@@ -1,6 +1,6 @@
 # Cliff, Universal D-modules and stacks of etale germs
 
-Not stated separately in the record
+Emily Cliff
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

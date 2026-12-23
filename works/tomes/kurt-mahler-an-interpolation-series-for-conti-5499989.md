@@ -1,6 +1,6 @@
 # Kurt Mahler, An interpolation series for continuous functions of a p-adic variable
 
-Not stated separately in the record
+Kurt Mahler
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

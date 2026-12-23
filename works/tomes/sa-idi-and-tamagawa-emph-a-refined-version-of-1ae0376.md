@@ -1,6 +1,6 @@
 # Sa\\"idi and Tamagawa, \\emph{A refined version of Grothendieck\\textquotesingle s anabelian conjecture for hyperbolic curves over finite fields} \\cite{SaidiTamagawa2018}
 
-Not stated separately in the record
+Mohamed Saïdi, Akio Tamagawa
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

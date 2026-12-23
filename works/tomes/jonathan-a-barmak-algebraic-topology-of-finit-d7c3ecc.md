@@ -1,6 +1,6 @@
 # Jonathan A. Barmak, Algebraic Topology of Finite Topological Spaces and Applications
 
-Not stated separately in the record
+Jonathan A. Barmak
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

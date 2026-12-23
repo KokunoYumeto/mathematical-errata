@@ -1,6 +1,6 @@
 # Grothendieck primary156-4 Cont2 Corollaire: residuals partition the full support
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

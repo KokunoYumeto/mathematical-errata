@@ -1,6 +1,6 @@
 # Paul G. Goerss and John F. Jardine, Simplicial Homotopy Theory
 
-Not stated separately in the record
+Paul G. Goerss, John F. Jardine
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # A.H.M.Levelt, Foncteurs exacts a gauche,1969, with published1970 correction
 
-Not stated separately in the record
+A. H. M. Levelt
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

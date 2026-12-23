@@ -1,6 +1,6 @@
 # Dan Haran, 1988 paper recorded in the existing bibliography
 
-Not stated separately in the record
+Dan Haran
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

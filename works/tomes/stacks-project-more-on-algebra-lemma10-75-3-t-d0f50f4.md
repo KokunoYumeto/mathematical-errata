@@ -1,6 +1,6 @@
 # Stacks Project, More on Algebra, Lemma10.75.3 (Tag00M1)
 
-Not stated separately in the record
+The Stacks Project authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

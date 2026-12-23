@@ -1,6 +1,6 @@
 # Honda–Viaclovsky, Fibrations on the six-sphere and Clemens theorem
 
-Not stated separately in the record
+Nobuhiro Honda, Jeff Viaclovsky
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # J. Peter May, Finite spaces and larger contexts
 
-Not stated separately in the record
+J. Peter May
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

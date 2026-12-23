@@ -1,6 +1,6 @@
 # Pavel Etingof, Oleg Golberg, Sebastian Hensel, Tiankai Liu, Alex Schwendner, Dmitry Vaintrob and Elena Yudovina, \\emph{Introduction to Representation Theory}, AMS, 2011; \\url{https://math.mit.edu/~etingof/representationtheorybook.pdf}.
 
-Not stated separately in the record
+Pavel Etingof, Oleg Golberg, Sebastian Hensel, Tiankai Liu, Alex Schwendner, Dmitry Vaintrob, Elena Yudovina
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

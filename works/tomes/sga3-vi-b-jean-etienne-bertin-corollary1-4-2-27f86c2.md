@@ -1,6 +1,6 @@
 # SGA3 VI B, Jean-Étienne Bertin, Corollary1.4.2
 
-Not stated separately in the record
+Jean-Étienne Bertin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

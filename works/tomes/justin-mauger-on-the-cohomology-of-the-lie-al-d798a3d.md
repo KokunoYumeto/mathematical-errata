@@ -1,6 +1,6 @@
 # Justin Mauger, On the cohomology of the Lie algebra arising from the lower central series of a p-group
 
-Not stated separately in the record
+Justin Mauger
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

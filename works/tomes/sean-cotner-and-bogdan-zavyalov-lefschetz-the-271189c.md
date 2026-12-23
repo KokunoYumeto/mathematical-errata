@@ -1,6 +1,6 @@
 # Sean Cotner and Bogdan Zavyalov, Lefschetz theorems in flat cohomology and applications (2024)
 
-Not stated separately in the record
+Sean Cotner, Bogdan Zavyalov
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

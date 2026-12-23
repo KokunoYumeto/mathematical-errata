@@ -1,6 +1,6 @@
 # Antonio Aviles and Jose M. Zapata, Boolean-valued models as a foundation for locally \\(L^0\\)-convex analysis and conditional set theory
 
-Not stated separately in the record
+Antonio Avilés, José Miguel Zapata
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Jonathan A. Barmak and Elias G. Minian, One-point reductions of finite spaces, h-regular CW-complexes and collapsibility
 
-Not stated separately in the record
+Jonathan A. Barmak, Elias G. Minian
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

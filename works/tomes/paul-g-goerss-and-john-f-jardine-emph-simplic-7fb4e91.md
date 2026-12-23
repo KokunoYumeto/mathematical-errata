@@ -1,6 +1,6 @@
 # Paul G. Goerss and John F. Jardine, \\emph{Simplicial Homotopy Theory}; (the address of the copy read is not printed).
 
-Not stated separately in the record
+Paul G. Goerss, John F. Jardine
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Hajir--Maire, Prime decomposition and the Iwasawa \\(\\mu\\)-invariant
 
-Not stated separately in the record
+Farshid Hajir, Christian Maire
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

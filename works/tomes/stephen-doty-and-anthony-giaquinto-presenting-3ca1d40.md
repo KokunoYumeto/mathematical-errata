@@ -1,6 +1,6 @@
 # Stephen Doty and Anthony Giaquinto, Presenting Schur algebras as quotients of the universal enveloping algebra of \\(\\mathfrak{gl}\_2\\)
 
-Not stated separately in the record
+Stephen Doty, Anthony Giaquinto
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

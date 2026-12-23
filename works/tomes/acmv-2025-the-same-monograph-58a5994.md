@@ -1,6 +1,6 @@
 # ACMV 2025, the same monograph
 
-Not stated separately in the record
+Jeffrey D. Achter, Sebastian Casalaina-Martin, Charles Vial
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

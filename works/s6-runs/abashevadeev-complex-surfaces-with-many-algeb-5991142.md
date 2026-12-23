@@ -1,6 +1,6 @@
 # Abasheva–Déev, Complex surfaces with many algebraic structures
 
-Not stated separately in the record
+Anna Abasheva, Rodion Déev
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

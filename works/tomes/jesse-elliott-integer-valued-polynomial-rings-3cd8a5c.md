@@ -1,6 +1,6 @@
 # Jesse Elliott, Integer-valued polynomial rings, t-closure, and associated primes
 
-Not stated separately in the record
+Jesse Elliott
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Ramis–Ruget1970 original; published correction Ramis–Ruget–Verdier1971
 
-Not stated separately in the record
+Jean-Pierre Ramis, Gabriel Ruget, Jean-Louis Verdier
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

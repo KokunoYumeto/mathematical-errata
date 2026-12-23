@@ -1,6 +1,6 @@
 # SutherlandGenus1Web
 
-Not stated separately in the record
+Andrew V. Sutherland
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

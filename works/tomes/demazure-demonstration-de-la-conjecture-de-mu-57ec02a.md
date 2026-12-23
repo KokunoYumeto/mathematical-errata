@@ -1,6 +1,6 @@
 # Demazure, Demonstration de la conjecture de Mumford
 
-Not stated separately in the record
+Michel Demazure
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

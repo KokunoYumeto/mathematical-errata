@@ -1,6 +1,6 @@
 # Bojanczyk,Klin,Lasota, Automata theory in nominal sets
 
-Not stated separately in the record
+Mikołaj Bojańczyk, Bartek Klin, Sławomir Lasota
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

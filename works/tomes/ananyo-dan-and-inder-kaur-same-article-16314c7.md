@@ -1,6 +1,6 @@
 # Ananyo Dan and Inder Kaur, same article
 
-Not stated separately in the record
+Ananyo Dan, Inder Kaur
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

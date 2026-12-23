@@ -1,6 +1,6 @@
 # Alexander Grothendieck, cote72; separately bounded Hua68.1 and supplied assessment
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

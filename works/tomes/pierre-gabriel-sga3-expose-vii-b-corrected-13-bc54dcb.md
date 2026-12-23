@@ -1,6 +1,6 @@
 # Pierre Gabriel, SGA3 Expose VII B, corrected 13 October 2024 edition
 
-Not stated separately in the record
+Pierre Gabriel
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

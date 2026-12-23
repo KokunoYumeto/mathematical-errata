@@ -1,6 +1,6 @@
 # AI-authored FINMON Results Library, E:FINMON:C:seventeen-four-large-corner; FinArchiveTwenty
 
-Not stated separately in the record
+FINMON Results Library (AI-authored)
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

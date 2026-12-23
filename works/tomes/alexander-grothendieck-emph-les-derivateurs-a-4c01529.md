@@ -1,6 +1,6 @@
 # Alexander Grothendieck, \\emph{Les Dérivateurs}, Appendix to Chapter~XII; Montpellier cote~157-3 and the Montpellier~II--Paris~VII electronic edition.
 
-Not stated separately in the record
+Alexander Grothendieck
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

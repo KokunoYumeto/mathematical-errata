@@ -1,6 +1,6 @@
 # Gabriel, SGA3 Expose VII A, in the Gille–Polo re-edition
 
-Not stated separately in the record
+Pierre Gabriel
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

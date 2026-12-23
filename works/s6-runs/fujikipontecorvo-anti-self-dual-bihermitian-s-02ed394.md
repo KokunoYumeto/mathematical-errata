@@ -1,6 +1,6 @@
 # Fujiki–Pontecorvo, Anti-self-dual bihermitian structures on Inoue surfaces
 
-Not stated separately in the record
+Akira Fujiki, Massimiliano Pontecorvo
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

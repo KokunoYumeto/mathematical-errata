@@ -1,6 +1,6 @@
 # Tien-Cuong Dinh; Viet-Anh Nguyen
 
-Not stated separately in the record
+Tien-Cuong Dinh, Viet-Anh Nguyen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

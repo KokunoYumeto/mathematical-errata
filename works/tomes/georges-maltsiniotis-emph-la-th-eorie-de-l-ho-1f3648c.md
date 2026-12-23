@@ -1,6 +1,6 @@
 # Georges Maltsiniotis, \\emph{La th\\'eorie de l'homotopie de Grothendieck}; \\url{https://webusers.imj-prg.fr/~georges.maltsiniotis/ps/prstnewprov2020.pdf}.
 
-Not stated separately in the record
+Georges Maltsiniotis
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

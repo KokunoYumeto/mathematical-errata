@@ -1,6 +1,6 @@
 # The Stacks Project Authors; Isaac Martin (prior source comment on a different occurrence)
 
-Not stated separately in the record
+The Stacks Project authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

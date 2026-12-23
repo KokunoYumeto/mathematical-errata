@@ -1,6 +1,6 @@
 # Ozman and Pries, \\emph{Ordinary and almost ordinary Prym varieties} \\cite{ThetaOP}
 
-Not stated separately in the record
+Ekin Ozman, Rachel Pries
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

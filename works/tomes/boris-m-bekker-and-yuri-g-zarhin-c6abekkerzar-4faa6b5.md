@@ -1,6 +1,6 @@
 # Boris M. Bekker and Yuri G. Zarhin; C6ABekkerZarhin2017
 
-Not stated separately in the record
+Boris M. Bekker, Yuri G. Zarhin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

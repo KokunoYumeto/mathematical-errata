@@ -1,6 +1,6 @@
 # J. S. Milne; MilneCM2020; C5AMilneANT2020 for unit rank
 
-Not stated separately in the record
+James S. Milne
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

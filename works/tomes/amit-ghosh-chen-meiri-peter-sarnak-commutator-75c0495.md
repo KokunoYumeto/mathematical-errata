@@ -1,6 +1,6 @@
 # Amit Ghosh, Chen Meiri, Peter Sarnak, Commutators in \\(\\mathrm{SL}\_2\\) and Markoff surfaces I
 
-Not stated separately in the record
+Amit Ghosh, Chen Meiri, Peter Sarnak
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

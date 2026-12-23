@@ -1,6 +1,6 @@
 # Mumford and Oda, Algebraic geometry II, penultimate draft
 
-Not stated separately in the record
+David Mumford, Tadao Oda
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

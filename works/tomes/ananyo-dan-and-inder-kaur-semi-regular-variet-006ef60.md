@@ -1,6 +1,6 @@
 # Ananyo Dan and Inder Kaur, Semi-regular varieties and variational Hodge conjecture
 
-Not stated separately in the record
+Ananyo Dan, Inder Kaur
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

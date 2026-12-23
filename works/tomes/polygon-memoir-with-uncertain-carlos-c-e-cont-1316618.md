@@ -1,6 +1,6 @@
 # Polygon memoir with uncertain Carlos C./E. Contou-/Coutou-Carrère byline; annotation hands not individually assigned
 
-Not stated separately in the record
+Carlos Contou-Carrère (the byline is uncertain)
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

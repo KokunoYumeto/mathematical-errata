@@ -1,6 +1,6 @@
 # Stacks0D28 official HTML retrieved2026-12-12
 
-Not stated separately in the record
+The Stacks Project authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

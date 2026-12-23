@@ -1,6 +1,6 @@
 # Boris Ischi, Orthocomplemented weak tensor products
 
-Not stated separately in the record
+Boris Ischi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

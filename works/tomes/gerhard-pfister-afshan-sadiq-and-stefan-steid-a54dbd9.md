@@ -1,6 +1,6 @@
 # Gerhard Pfister, Afshan Sadiq and Stefan Steidel, arXiv1008.2074v3
 
-Not stated separately in the record
+Gerhard Pfister, Afshan Sadiq, Stefan Steidel
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

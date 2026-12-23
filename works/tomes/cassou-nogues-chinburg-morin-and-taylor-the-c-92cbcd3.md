@@ -1,6 +1,6 @@
 # Cassou-Noguès, Chinburg, Morin and Taylor, The classifying topos of a group scheme and invariants of symmetric bundles
 
-Not stated separately in the record
+Philippe Cassou-Noguès, Ted Chinburg, Baptiste Morin, Martin J. Taylor
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Yunqing Tang, Cycles in the de Rham cohomology of abelian varieties over number fields
 
-Not stated separately in the record
+Yunqing Tang
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

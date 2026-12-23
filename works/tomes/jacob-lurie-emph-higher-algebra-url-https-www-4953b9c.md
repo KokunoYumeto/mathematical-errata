@@ -1,6 +1,6 @@
 # Jacob Lurie, \\emph{Higher Algebra}; \\url{https://www.math.ias.edu/~lurie/papers/HA2012.pdf}.
 
-Not stated separately in the record
+Jacob Lurie
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

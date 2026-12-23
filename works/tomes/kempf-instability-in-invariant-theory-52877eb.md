@@ -1,6 +1,6 @@
 # Kempf, Instability in invariant theory
 
-Not stated separately in the record
+George R. Kempf
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Morris W. Hirsch, Differential Topology
 
-Not stated separately in the record
+Morris W. Hirsch
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

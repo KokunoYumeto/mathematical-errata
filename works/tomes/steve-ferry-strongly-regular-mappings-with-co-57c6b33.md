@@ -1,6 +1,6 @@
 # Steve Ferry, Strongly regular mappings with compact ANR fibers are Hurewicz fiberings
 
-Not stated separately in the record
+Steve Ferry
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

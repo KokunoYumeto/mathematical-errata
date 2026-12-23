@@ -1,6 +1,6 @@
 # Catanese2002v2 and2004
 
-Not stated separately in the record
+Catanese
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

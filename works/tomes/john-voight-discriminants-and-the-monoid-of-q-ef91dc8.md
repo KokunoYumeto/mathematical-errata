@@ -1,6 +1,6 @@
 # John Voight, Discriminants and the monoid of quadratic rings
 
-Not stated separately in the record
+John Voight
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # John Harding, Gejza Jenca and Bert Lindenhovius, From orthoposets to orthomodular posets
 
-Not stated separately in the record
+John Harding, Gejza Jenča, Bert Lindenhovius
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Joseph H. Silverman, The Arithmetic of Elliptic Curves, second edition
 
-Not stated separately in the record
+Joseph H. Silverman
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

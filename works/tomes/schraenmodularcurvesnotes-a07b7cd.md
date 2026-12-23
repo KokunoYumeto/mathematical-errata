@@ -1,6 +1,6 @@
 # SchraenModularCurvesNotes
 
-Not stated separately in the record
+Benjamin Schraen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

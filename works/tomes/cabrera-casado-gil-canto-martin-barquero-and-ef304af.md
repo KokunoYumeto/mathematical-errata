@@ -1,6 +1,6 @@
 # Cabrera Casado, Gil Canto, Martín Barquero, and Martín González, Simultaneous Orthogonalization of Inner Products over Arbitrary Fields
 
-Not stated separately in the record
+Yolanda Cabrera Casado, Cristóbal Gil Canto, Dolores Martín Barquero, Cándido Martín González
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

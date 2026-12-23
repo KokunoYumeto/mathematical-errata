@@ -1,6 +1,6 @@
 # CDP2020 original journal
 
-Not stated separately in the record
+Frédéric Campana, Jean-Pierre Demailly, Thomas Peternell
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

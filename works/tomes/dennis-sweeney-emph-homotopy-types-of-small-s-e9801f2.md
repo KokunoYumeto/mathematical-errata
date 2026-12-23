@@ -1,6 +1,6 @@
 # Dennis Sweeney, \\emph{Homotopy Types of Small Semigroups}; \\cite{Sweeney2026vTwo}, with the classified release \\cite{SweeneySemisearch2026}.
 
-Not stated separately in the record
+Dennis Sweeney
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

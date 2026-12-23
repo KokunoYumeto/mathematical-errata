@@ -1,6 +1,6 @@
 # The Stacks Project Authors, Tag~09EV \\cite{C4StacksKummerTame2026}
 
-Not stated separately in the record
+The Stacks Project authors
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
