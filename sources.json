@@ -65,6 +65,12 @@
     "title": "Discrete Mathematics · author’s errata for edition 2",
     "url": "https://github.com/KokunoYumeto/discrete-mathematics-open-introduction-id/blob/47497b6f257972eb99f6095fba2577c65b460015/errata2.md"
   },
+  "src-0bcc818c682619": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "0bcc818c6826196f27a66fbe8307b36f746db1d1df1e092ef3a300d8ca63c2e1",
+    "title": "Operator algebras, and Linear PDE and microlocal analysis, two free references · errors in printed sources that their entries report, December 2026",
+    "url": "https://github.com/KokunoYumeto/operator-algebras-reference"
+  },
   "src-0c46881ad7d19f": {
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the Gauss commentary run. Each entry states its check level.",
     "sha256": "0c46881ad7d19f3308d0ee7ee0185c4e5102d800b7cbf8ca2e9eb196214902cf",
@@ -761,6 +767,12 @@
     "title": "Sur quelques points d’algèbre homologique · review of the printed original",
     "url": ""
   },
+  "src-96617cd4c7661f": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "96617cd4c7661f1e8205cf8cef027f72c576f423fbcf2ab86b984017df9e8290",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
+  },
   "src-969649f7b3acc4": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "969649f7b3acc4b991b8e8c8b0fb9b4303e1b655ef41974aa2edccc64b4abb1f",
@@ -784,6 +796,12 @@
     "sha256": "98b746e770df1636b1b843708914c283d1c6f7ea987a67d1a00f25d1eca42e53",
     "title": "Grothendieck archive series · the run on tome II, checkpoint 09 · SOURCE_FINDINGS.tsv",
     "url": ""
+  },
+  "src-9a02f5e170cc93": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "9a02f5e170cc93b4f6e91ecf85db8344b935ecef7a0bbc979edae97bb11a174d",
+    "title": "Bianchi, Teoria dei gruppi continui finiti di trasformazioni (1903) · errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/bianchi-lezioni/blob/02c4fb3e5aa2a7bc6ccc765820a81087eda89a64/gruppi-continui/proofreading/errors_in_the_mathematics.tsv"
   },
   "src-9b2dd65725c422": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -820,6 +838,12 @@
     "sha256": "9eb1b60529acd1027c976932d7ba455473bd6e50a68d169788ac5fbc20531cd0",
     "title": "Stacks Project · correction proposals 24",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r24/source-map.jsonl"
+  },
+  "src-9ec28a02c42745": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "9ec28a02c427455c7f6db9068a2a1c7636639ec7db39b5150bb3d649da1bf281",
+    "title": "Bianchi, Teoria dei gruppi continui finiti di trasformazioni (1903) · slips of the manuscript, December 2026",
+    "url": "https://github.com/KokunoYumeto/bianchi-lezioni/blob/02c4fb3e5aa2a7bc6ccc765820a81087eda89a64/gruppi-continui/proofreading/slips_of_the_manuscript.tsv"
   },
   "src-9f7e66adc435a4": {
     "attribution": "AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.",
@@ -1013,6 +1037,12 @@
     "title": "Source and proof comparisons · algebraic geometry · dga-additions",
     "url": ""
   },
+  "src-c704f5c1c68752": {
+    "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
+    "sha256": "c704f5c1c687525bcc5775c2d6987cd222ac15d57ed91622046621e717b825d8",
+    "title": "Grothendieck archive series · four findings of December 2026 on works that the tomes use",
+    "url": ""
+  },
   "src-c71d7d0886939d": {
     "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
     "sha256": "c71d7d0886939d0486cac767db5eb69a3a5e5973fbe6dde0be0ef28407d3964a",
@@ -1065,12 +1095,6 @@
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome I. Each entry states its check level.",
     "sha256": "d1a3eb302a229570a3032b1eab3b1144c54ff45bcd633d3880ae79a2f51a973a",
     "title": "Grothendieck archive series · the run on tome I, checkpoint 7 of 14 December 2026 · SOURCE_FINDINGS.tsv",
-    "url": ""
-  },
-  "src-d766ba13ee6239": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "d766ba13ee62396da372d3efcaa0ba1e59188048539571d11dd23d6ac971fdb6",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
     "url": ""
   },
   "src-d77c273a32c361": {

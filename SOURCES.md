@@ -60,6 +60,22 @@ The credit of each record names the readers and what they compared. No human has
 
 e2178f9f70ba158fa7b8d814e7ebec98e9eb814b690c4662ccba46061f306394
 
+## src-9a02f5e170cc93
+
+[Bianchi, Teoria dei gruppi continui finiti di trasformazioni (1903) · errors in the mathematics, December 2026](https://github.com/KokunoYumeto/bianchi-lezioni/blob/02c4fb3e5aa2a7bc6ccc765820a81087eda89a64/gruppi-continui/proofreading/errors_in_the_mathematics.tsv)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+9a02f5e170cc93b4f6e91ecf85db8344b935ecef7a0bbc979edae97bb11a174d
+
+## src-9ec28a02c42745
+
+[Bianchi, Teoria dei gruppi continui finiti di trasformazioni (1903) · slips of the manuscript, December 2026](https://github.com/KokunoYumeto/bianchi-lezioni/blob/02c4fb3e5aa2a7bc6ccc765820a81087eda89a64/gruppi-continui/proofreading/slips_of_the_manuscript.tsv)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+9ec28a02c427455c7f6db9068a2a1c7636639ec7db39b5150bb3d649da1bf281
+
 ## src-23a2f4afa6955e
 
 [Brenner · Algebraische Kurven and Bündel, Garben und Kohomologie · source readings and Indonesian edition](https://github.com/KokunoYumeto/algebraic-geometry-bridge-id/blob/e331b0add51a05adf32608c636d9331b773ccc12/00_control/CORRECTIONS.csv)
@@ -370,6 +386,14 @@ Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book V (D
 
 6edbb601f44d4e1c5050322bef7e90e0920887b3c2c6dc767bb9121829046a49
 
+## src-c704f5c1c68752
+
+Grothendieck archive series · four findings of December 2026 on works that the tomes use
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+c704f5c1c687525bcc5775c2d6987cd222ac15d57ed91622046621e717b825d8
+
 ## src-7e282997e10b2a
 
 Grothendieck archive series · the first run on tome III, checkpoint 10 of 13 December 2026 · SOURCE\_FINDINGS.tsv
@@ -568,13 +592,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-d766ba13ee6239
+## src-96617cd4c7661f
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-d766ba13ee62396da372d3efcaa0ba1e59188048539571d11dd23d6ac971fdb6
+96617cd4c7661f1e8205cf8cef027f72c576f423fbcf2ab86b984017df9e8290
 
 ## src-34af52516347a1
 
@@ -663,6 +687,14 @@ Operator algebras, analysis and related literature · S01–S156
 AI-produced mathematical notes, including earlier observations and corrections by authors of the works cited. The source notes credit OpenAI GPT-6 Astra in ChatGPT Pro mode among the readers. The work, edition and passage are given separately for each item.
 
 b49dc88cc0b43c625dda1e8c8b094d4cfefe1704a6d13df27fb407800553a150
+
+## src-0bcc818c682619
+
+[Operator algebras, and Linear PDE and microlocal analysis, two free references · errors in printed sources that their entries report, December 2026](https://github.com/KokunoYumeto/operator-algebras-reference)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+0bcc818c6826196f27a66fbe8307b36f746db1d1df1e092ef3a300d8ca63c2e1
 
 ## src-1c4ff32a43c755
 
