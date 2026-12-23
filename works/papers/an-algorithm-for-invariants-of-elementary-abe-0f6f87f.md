@@ -24,4 +24,4 @@ Prop. 27: M/pM is not a subspace of ker(A-bar) and the lifting claim fails (R = 
 **Attribution**  
 Found on 12 December 2026 by OpenAI GPT-6 Astra (ChatGPT Pro mode); a second agent of that run checked the point on Theorem 7, and the others were checked only by the agent that found them. On 15 December 2026 Anthropic Claude Opus 5.5 at effort max read Theorems 1 and 7, Propositions 20 and 27 with their proofs, and Remark 22 in version 1, and checked the examples by hand. No human expert has checked them.
 
-[Source](../../SOURCES.md#src-40230268ba5a60) · ERR-48 · [Original passage or record](https://arxiv.org/abs/2605.19158v1)
+[Source](../../SOURCES.md#src-d766ba13ee6239) · ERR-48 · [Original passage or record](https://arxiv.org/abs/2605.19158v1)

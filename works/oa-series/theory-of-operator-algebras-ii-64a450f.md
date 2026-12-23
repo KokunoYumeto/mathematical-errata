@@ -4,7 +4,7 @@ Masamichi Takesaki
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-29 documented · 1 editorial
+30 documented · 1 editorial
 
 ## OA7-C6-1977-03
 
@@ -261,6 +261,41 @@ The comparison is between two settings. The singular subject “section” gover
 The record names 2 model readers of the run, the finder among them. Recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode). The record names no human check.
 
 [Source](../../SOURCES.md#src-333b8b348ef11c) · C6-2131-13
+
+## OA-BOOK2-TAKESAKI2-IX2-EX6
+
+**Documented** · statements of an exercise that need a change
+
+Chapter IX, § 2, Exercise 6, pp. 183–184
+
+*Version*  
+Springer, 2003, Encyclopaedia of Mathematical Sciences 125
+
+**Reading or claim**
+
+~~~~text
+A sequence of τ-measurable operators A_n converges τ-nearly everywhere if the vectors ξ with a limit of A_nξ contain a τ-dense subspace. The exercise says that the limit operator on the space of all these vectors is τ-measurable, hence closed; that for a projection e of finite trace the operators converge uniformly on one projection p ≤ e with τ(e−p) small, for the whole sequence; and that for functions the convergence almost everywhere implies this convergence.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The limit operator is closable, and its closure is τ-measurable; it need not be closed. A fixed projection on which the convergence is uniform exists for a subsequence; for the whole sequence the projection depends on n. For functions f_n that converge almost everywhere the convergence is τ-nearly everywhere if and only if sup|f_n| is τ-measurable. This is always so if the measure is finite.
+~~~~
+
+**Evidence**
+
+~~~~text
+Take L^∞(0,1) with the Lebesgue measure. (1) For f_n = n on (0, n^{−3}) and 0 elsewhere the closure of the limit is 0, but f_n ξ does not converge for ξ(s) = s^{−1/3}. (2) The indicator functions of the intervals ((j−1)/k, j/k), in one sequence, converge strongly to 0, but on no set of positive measure uniformly. (3) On (0,∞) the functions f_n(s) = s for s < n and 0 for s ≥ n converge everywhere but not τ-nearly everywhere.
+~~~~
+
+**Scope**  
+The parts of the exercise on self-adjoint operators and on the convergence of the resolvents are right.
+
+**Attribution**  
+Found for the lesson “Convergence on large domains” of the open mathematics courses of 2026, which goes through the nine parts of the exercise. The counterexamples were worked out again by Anthropic Claude Opus 5.6 at effort max on 23 December 2026, for the book Modular Theory and Noncommutative Integration; the printed page was not at hand for this second check. No human has checked it.
+
+[Source](../../SOURCES.md#src-65351a6b2f1587) · Exercise 6
 
 ## OA7-C7-2181-01
 

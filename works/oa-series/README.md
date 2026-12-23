@@ -15,6 +15,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [A Proof of L²-Boundedness for Magnetic Pseudodifferential Super Operators via Matrix Representations With Respect to Parseval Frames](a-proof-of-l2-boundedness-for-magnetic-pseudo-b9b7d86.md) | Gihyun Lee and Max Lein | [4](a-proof-of-l2-boundedness-for-magnetic-pseudo-b9b7d86.md) |
 | [A counterexample to the approximation problem in Banach spaces](a-counterexample-to-the-approximation-problem-c3bb32d.md) | Per Enflo | [3](a-counterexample-to-the-approximation-problem-c3bb32d.md) |
 | [A piece of Victor Katsnelson’s mathematical biography](a-piece-of-victor-katsnelsons-mathematical-bi-cf80b8a.md) | Mikhail Sodin | [1](a-piece-of-victor-katsnelsons-mathematical-bi-cf80b8a.md) |
+| [A short proof of Tomita’s theorem](a-short-proof-of-tomitas-theorem-d4e5ad1.md) | Jonathan Sorce | [1](a-short-proof-of-tomitas-theorem-d4e5ad1.md) |
 | [A short proof of the existence of the injective envelope of an operator space](a-short-proof-of-the-existence-of-the-injecti-0ec5b8c.md) | Thomas Sinclair | [2](a-short-proof-of-the-existence-of-the-injecti-0ec5b8c.md) |
 | [A survey on lifting in measure theory](a-survey-on-lifting-in-measure-theory-2297f15.md) | Siegfried Graf | [4](a-survey-on-lifting-in-measure-theory-2297f15.md) |
 | [Abstrakte Integrale und fastperiodische Funktionen](abstrakte-integrale-und-fastperiodische-funkt-9fea0de.md) | Franz Wecken | [2](abstrakte-integrale-und-fastperiodische-funkt-9fea0de.md) |
@@ -25,6 +26,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [An elementary proof of the lifting theorem](an-elementary-proof-of-the-lifting-theorem-459c0e6.md) | Tim Eden Traynor | [11](an-elementary-proof-of-the-lifting-theorem-459c0e6.md) |
 | [An introduction to Banach algebras and operator algebras](an-introduction-to-banach-algebras-and-operat-3834ca5.md) | Laurent W. Marcoux | [4](an-introduction-to-banach-algebras-and-operat-3834ca5.md) |
 | [An introduction to II1 factors](an-introduction-to-ii1-factors-fd521a8.md) | Claire Anantharaman; Sorin Popa | [29](an-introduction-to-ii1-factors-fd521a8.md) |
+| [An intuitive construction of modular flow](an-intuitive-construction-of-modular-flow-13970cf.md) | Jonathan Sorce | [1](an-intuitive-construction-of-modular-flow-13970cf.md) |
 | [An uncountable Moore--Schmidt theorem](an-uncountable-moore-schmidt-theorem-2f0d407.md) | Asgar Jamneshan and Terence Tao | [1](an-uncountable-moore-schmidt-theorem-2f0d407.md) |
 | [Analysis Tools with Applications](analysis-tools-with-applications-78a6f29.md) | Bruce K. Driver | [11](analysis-tools-with-applications-78a6f29.md) |
 | [Applications of Vector Measures with Tensor Products of Banach Spaces](applications-of-vector-measures-with-tensor-p-561ee3d.md) | Philip Ludwig Scheberan | [33](applications-of-vector-measures-with-tensor-p-561ee3d.md) |
@@ -222,7 +224,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [The optimal differentiation basis and liftings of L-infinity](the-optimal-differentiation-basis-and-lifting-a8ec940.md) | Jürgen Bliedtner and Peter A. Loeb | [8](the-optimal-differentiation-basis-and-lifting-a8ec940.md) |
 | [The theory of integration in a space of an infinite number of dimensions](the-theory-of-integration-in-a-space-of-an-in-06b0c37.md) | Børge Jessen | [1](the-theory-of-integration-in-a-space-of-an-in-06b0c37.md) |
 | [Theory of Operator Algebras I](theory-of-operator-algebras-i-7195682.md) | Masamichi Takesaki | [107](theory-of-operator-algebras-i-7195682.md) |
-| [Theory of Operator Algebras II](theory-of-operator-algebras-ii-64a450f.md) | Masamichi Takesaki | [30](theory-of-operator-algebras-ii-64a450f.md) |
+| [Theory of Operator Algebras II](theory-of-operator-algebras-ii-64a450f.md) | Masamichi Takesaki | [31](theory-of-operator-algebras-ii-64a450f.md) |
 | [Theory of Operator Algebras III](theory-of-operator-algebras-iii-f81a905.md) | Masamichi Takesaki | [28](theory-of-operator-algebras-iii-f81a905.md) |
 | [TolandWilliams1998preprint (the run cites the work by this key; the record gives no title)](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) | Not stated separately in the record | [6](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) |
 | [Topics in the theory of Pettis integration](topics-in-the-theory-of-pettis-integration-8a70c16.md) | Kazimierz Musiał | [6](topics-in-the-theory-of-pettis-integration-8a70c16.md) |

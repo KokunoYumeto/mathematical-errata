@@ -12,6 +12,14 @@ Anthropic Claude Opus 5.5 at effort max.
 
 e95106bba9e5a11fbfe51053cba66c1b5f47736d8f333cb4c30e25d1231aeb31
 
+## src-872c048ec565e3
+
+[Abel, Œuvres complètes (1881) · findings of the French and English edition of 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/2a0bfba6d27237449048cfd87c2dbcbffc3fcb28/editions/abel/reader/Abel_Oeuvres_completes_1881_French_English_Reader.pdf)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+872c048ec565e361cd08d2755bfdfa4dd671feb02117811db80d93a49b091b51
+
 ## src-839946b7810ace
 
 Analysis · printed readings from the operator algebra study
@@ -43,6 +51,14 @@ Arithmetic dynamics · source comparisons and local repairs
 OpenAI GPT-6 Astra (ChatGPT Pro mode).
 
 7672d402780207a6cfdbb57a6f80699d4e9fbe30b1501b34537b132a6847fe04
+
+## src-e2178f9f70ba15
+
+[Bianchi, Lezioni di geometria differenziale I (1902) · misprints of the print, December 2026](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+e2178f9f70ba158fa7b8d814e7ebec98e9eb814b690c4662ccba46061f306394
 
 ## src-23a2f4afa6955e
 
@@ -217,6 +233,22 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produ
 [Galois · critical catalogue of the 1897 edition](https://github.com/KokunoYumeto/evariste-galois-fr/blob/c66b6dda49009b2dd7c388d1aa54ba384f909cae/evidence/post_p13/r2_authority/ledgers/CRITICAL_ERRATA_CATALOGUE.csv)
 
 8918133bccf7e54e446e5589bb78e49f80907b68b6634ceb3e18428e57a3dd83
+
+## src-c47f71d3855abd
+
+[Galois, the volumes of 1897 and 1908 · critical notes, December 2026](https://github.com/KokunoYumeto/evariste-galois-en/blob/2bd30a088bc00f3944d799a7512beb1694e8d513/critical_notes/Galois_Critical_Notes.pdf)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+c47f71d3855abdf6208a79d5cdb6c391fe61329e222cbc4026cb2019ad136172
+
+## src-a0d12b484d50c4
+
+[Galois, the volumes of 1897 and 1908 · misprints of the print, December 2026](https://github.com/KokunoYumeto/evariste-galois-en/blob/2bd30a088bc00f3944d799a7512beb1694e8d513/proofreading/misprints_of_the_print.tsv)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+a0d12b484d50c43f2584b8ccd26c08dfb33e9a7e5d6251c35c010c5afd34bdd5
 
 ## src-04f53cde2f1a3d
 
@@ -458,6 +490,14 @@ Jean-Pierre Serre. AI-produced readings from the French and English edition revi
 
 419dcc496216b22ad62fca5b84dcc5e7f99905a5e4eec9284129d0aa6ffdfb5d
 
+## src-f2706fabc97fbb
+
+[Hausdorff, Grundzüge der Mengenlehre (1914) · findings of the German and English edition of 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/2a0bfba6d27237449048cfd87c2dbcbffc3fcb28/editions/hausdorff/reader/Hausdorff_Grundzuege_der_Mengenlehre_1914_German_English_Reader.pdf)
+
+The credit of each record names the readers and what they compared. No human has checked the list.
+
+f2706fabc97fbb72f0271855c80c0a64b6f0df93ec1731bd8cecdd518f7a28f9
+
 ## src-fe3754be9e3c3b
 
 Jiří Lebl · Basic Analysis and Guide to Cultivating Complex Analysis · review of 4 December 2026
@@ -528,13 +568,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-40230268ba5a60
+## src-d766ba13ee6239
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-40230268ba5a605dbbed273c4516d1075d6db3fede065fe4a839811e42851b12
+d766ba13ee62396da372d3efcaa0ba1e59188048539571d11dd23d6ac971fdb6
 
 ## src-34af52516347a1
 
@@ -575,6 +615,22 @@ Operator algebras and analysis · the operator algebras series run, checkpoint 1
 Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the operator algebras series run. Each entry states its check level.
 
 333b8b348ef11cba830f1bb42488924dd978b17564d95165b9c334af4269d642
+
+## src-65351a6b2f1587
+
+Operator algebras reference, second book · note on an exercise about convergence nearly everywhere
+
+Written by Anthropic Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.
+
+65351a6b2f1587fdf836977eb26c37ca33e5506de97171c33ba85db415e6b4b6
+
+## src-12bf897332d032
+
+Operator algebras reference, second book · note on the sharp cut-off in a proof of Tomita’s theorem
+
+Written by Anthropic Claude Opus 5.6 at effort max, 22 December 2026. No human has checked it.
+
+12bf897332d0322595f1f36e75e3ca8ca0f1a243b388134d300963976af8471b
 
 ## src-fcc664601eec95
 
@@ -1539,6 +1595,14 @@ c311a6b5b61ce0b80180ef64dd8ed50da4c43b0695382836aacbeaa4edb4d256
 Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.
 
 4a8b5a6a4383dac77b83e0458e408ec05c8c3e9f05418ed96dd8cbedcf48aabd
+
+## src-6bdcbe9af70c3b
+
+[The (3,4,∞) family of complex six-spheres · Paper IV, version 3, part 1](https://github.com/KokunoYumeto/s6-complex-structure-workbench/tree/933f0c6d/papers/IV/v3)
+
+The authors of the change are named in the paper’s record of changes.
+
+6bdcbe9af70c3b266862026464329285e2846329948b67b13890232ff9edc696
 
 ## src-4c3f29914f5977
 
