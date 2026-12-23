@@ -2,11 +2,11 @@
 
 [Field guide](../README.md) · [Licence](../LICENSE) · [Sources](../SOURCES.md)
 
-Every record of the catalogue is a JSON object with the same 17 fields; some records carry further fields, listed below. There are 30,679 records in 52 collections. The data are free to use for any purpose: see [LICENSE](../LICENSE) (CC0 1.0; short quotations from published works stay under their rights).
+Every record of the catalogue is a JSON object with the same 17 fields; some records carry further fields, listed below. There are 34,065 records in 53 collections. The data are free to use for any purpose: see [LICENSE](../LICENSE) (CC0 1.0; short quotations from published works stay under their rights).
 
 ## Files
 
-- [all.jsonl](all.jsonl): all 30,679 records, one JSON object per line, in the order of the collections' files, each with two derived fields, arxiv_id and doi.
+- [all.jsonl](all.jsonl): all 34,065 records, one JSON object per line, in the order of the collections' files, each with two derived fields, arxiv_id and doi.
 
 - [all.csv](all.csv): the same records with the scalar fields only (the 17 fields, the two derived ones and decision_source, decision_key, other_source, other_key, argument_source, parallel_review); the list- and object-valued fields (comparison, edition_reading, argument_lines) are in all.jsonl.
 
@@ -20,23 +20,23 @@ These four files are made by a script at each release from the per-collection fi
 
 | Field | Type | Records | Meaning |
 | --- | --- | --- | --- |
-| id | string | 30,679 | The record's identifier, unique in the catalogue; also the anchor of its entry (lower case). |
-| collection | string | 30,679 | The collection the record belongs to; the per-collection file is data/<collection>.jsonl. |
-| work | string | 30,679 | The title of the work the record is about. |
-| authors | string | 30,679 | The work's authors, as recorded. |
-| version | string | 30,679 | The edition, version or commit of the work that was read. |
-| locator | string | 30,679 | Where in that version: section, page, line, equation or file. |
-| category | string | 30,679 | The kind of point, in the words of the source that recorded it (free text; see data/categories.tsv). |
-| status | string | 30,679 | One of seven values, defined below. |
-| reading | string | 30,679 | The passage as printed, or the claim as read ("Reading or claim" on the entry page). |
-| correction | string | 30,679 | The correction or proposed change; empty where none is proposed. |
-| evidence | string | 30,679 | The reasons given and how the point was checked. |
-| source | string | 30,679 | The key (src-...) of the record's source file in sources.json and SOURCES.md, which give its title, link, attribution and SHA-256. |
-| source_key | string | 30,679 | The record's own key inside that source file. |
-| url | string | 30,679 | A link to the original passage or record, at a fixed version where one exists; may be empty. |
-| credit | string | 30,679 | Attribution: who found the point and who checked it, including the AI systems named by the record. |
-| scope | string | 30,679 | What the record applies to (edition, assumptions, extent). |
-| entry | string | 30,679 | The record's page and anchor in this repository (works/<collection>/<page>.md#<id>). |
+| id | string | 34,065 | The record's identifier, unique in the catalogue; also the anchor of its entry (lower case). |
+| collection | string | 34,065 | The collection the record belongs to; the per-collection file is data/<collection>.jsonl. |
+| work | string | 34,065 | The title of the work the record is about. |
+| authors | string | 34,065 | The work's authors, as recorded. |
+| version | string | 34,065 | The edition, version or commit of the work that was read. |
+| locator | string | 34,065 | Where in that version: section, page, line, equation or file. |
+| category | string | 34,065 | The kind of point, in the words of the source that recorded it (free text; see data/categories.tsv). |
+| status | string | 34,065 | One of seven values, defined below. |
+| reading | string | 34,065 | The passage as printed, or the claim as read ("Reading or claim" on the entry page). |
+| correction | string | 34,065 | The correction or proposed change; empty where none is proposed. |
+| evidence | string | 34,065 | The reasons given and how the point was checked. |
+| source | string | 34,065 | The key (src-...) of the record's source file in sources.json and SOURCES.md, which give its title, link, attribution and SHA-256. |
+| source_key | string | 34,065 | The record's own key inside that source file. |
+| url | string | 34,065 | A link to the original passage or record, at a fixed version where one exists; may be empty. |
+| credit | string | 34,065 | Attribution: who found the point and who checked it, including the AI systems named by the record. |
+| scope | string | 34,065 | What the record applies to (edition, assumptions, extent). |
+| entry | string | 34,065 | The record's page and anchor in this repository (works/<collection>/<page>.md#<id>). |
 | comparison | list | 111 | A list of comparisons with other notices of the same point, each with result, reference and comparison (text). |
 | decision_source | string | 3,495 | The source file (src-...) of the review that decided the record's status. |
 | decision_key | string | 3,495 | The record's key in that review. |
@@ -55,8 +55,8 @@ All 17 fields are strings in every record; an empty string means the record has 
 
 | status | Records | Meaning |
 | --- | --- | --- |
-| reported | 15,210 | The reader has identified a passage and explained a concern. The proposed reading is open to discussion. |
-| documented | 5,548 | The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited. |
+| reported | 18,590 | The reader has identified a passage and explained a concern. The proposed reading is open to discussion. |
+| documented | 5,554 | The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited. |
 | proposed | 3,815 | A proposed change to a specific text. It may concern exposition or typography. |
 | unresolved | 2,960 | An ambiguity, uncertain reading or open question. |
 | editorial | 2,689 | Style, notation, interpretation or clarification. Kept apart from claims of mathematical error. |
@@ -65,21 +65,22 @@ All 17 fields are strings in every record; an empty string means the record has 
 
 ## Category
 
-category is free text, in the words of each source: there are 4,596 distinct values. The thirty most frequent are below; [categories.tsv](categories.tsv) has all of them with their counts.
+category is free text, in the words of each source: there are 4,598 distinct values. The thirty most frequent are below; [categories.tsv](categories.tsv) has all of them with their counts.
 
 | category | Records |
 | --- | --- |
 | printed reading | 6,000 |
+| misprint in a formula | 3,554 |
 | mathematics | 1,765 |
 | Reading of the English text | 1,735 |
 | faithful_error | 1,493 |
-| misprint in a formula | 1,449 |
 | misprint of the original | 1,104 |
+| misprint in a word | 956 |
 | typography or wording | 817 |
 | corrected_in_target_not_reported | 782 |
+| misprint | 722 |
 | copyedit | 616 |
 | ambiguity | 604 |
-| misprint | 566 |
 | source comparison | 504 |
 | markup fix | 436 |
 | recorded by the editors | 406 |
@@ -98,7 +99,6 @@ category is free text, in the words of each source: there are 4,596 distinct val
 | missing hypothesis | 175 |
 | gap in a proof | 171 |
 | source defect | 169 |
-| a formula | 144 |
 
 ## Derived identifiers
 
@@ -115,16 +115,17 @@ arxiv_id is the first arXiv identifier found by regular expression in url, then 
 | [brenner](brenner.jsonl) | 190 |
 | [brin](brin.jsonl) | 318 |
 | [calculus](calculus.jsonl) | 905 |
-| [cantor](cantor.jsonl) | 69 |
+| [cantor](cantor.jsonl) | 338 |
+| [classics](classics.jsonl) | 2,652 |
 | [collatz](collatz.jsonl) | 156 |
-| [dedekind](dedekind.jsonl) | 117 |
+| [dedekind](dedekind.jsonl) | 132 |
 | [ega](ega.jsonl) | 221 |
 | [ega-i](ega-i.jsonl) | 52 |
 | [ega-readings](ega-readings.jsonl) | 1,233 |
-| [enriques](enriques.jsonl) | 1,086 |
+| [enriques](enriques.jsonl) | 1,157 |
 | [erdman](erdman.jsonl) | 267 |
 | [fremlin](fremlin.jsonl) | 420 |
-| [french](french.jsonl) | 4,399 |
+| [french](french.jsonl) | 4,600 |
 | [galois](galois.jsonl) | 91 |
 | [gauss-c3](gauss-c3.jsonl) | 15 |
 | [gelfand](gelfand.jsonl) | 2,416 |
@@ -153,7 +154,7 @@ arxiv_id is the first arXiv identifier found by regular expression in url, then 
 | [sga5](sga5.jsonl) | 117 |
 | [sga6](sga6.jsonl) | 78 |
 | [sga7](sga7.jsonl) | 2,281 |
-| [stacks](stacks.jsonl) | 2,304 |
+| [stacks](stacks.jsonl) | 2,482 |
 | [stacks-studies](stacks-studies.jsonl) | 94 |
 | [stratifications](stratifications.jsonl) | 3 |
 | [studies](studies.jsonl) | 51 |

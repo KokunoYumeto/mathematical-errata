@@ -1,15 +1,16 @@
 category	count
 printed reading	6000
+misprint in a formula	3554
 mathematics	1765
 Reading of the English text	1735
 faithful_error	1493
-misprint in a formula	1449
 misprint of the original	1104
+misprint in a word	956
 typography or wording	817
 corrected_in_target_not_reported	782
+misprint	722
 copyedit	616
 ambiguity	604
-misprint	566
 source comparison	504
 markup fix	436
 recorded by the editors	406
@@ -40,13 +41,15 @@ substantive	109
 clarification	99
 slip of the pen	96
 tagged passage	94
+misprint in a number	90
 wording	79
+wrong reference or number	70
 mathematical source correction	64
 an exercise	63
+a step in a proof	61
 faithful	59
 argument or statement	57
 source-link-repair	56
-a step in a proof	55
 spelling or wording of the print	52
 editorial or notational clarification	48
 author’s notice	43
@@ -77,6 +80,7 @@ pretext_structure	17
 Bounded source formula or hypothesis correction	16
 schema_structure	16
 typographical error	16
+wrong reference	16
 normalized	15
 counterexample to a statement	13
 formula	13
@@ -97,7 +101,6 @@ symbol	10
 word	10
 agreement	9
 exact proof or source comparison	9
-misprint in a word	9
 number	9
 source reading	9
 bounded source statement, formula or proof-reference correction	8
@@ -176,7 +179,6 @@ mathematical-wrong-terminal-index	4
 mathematical-wrong-underlying-set-symbol	4
 mathematical_containment	4
 minor prose misprint	4
-misprint in a number	4
 missing definite article	4
 missing terminal punctuation	4
 retained qualified source theorem with exact map comparison	4
