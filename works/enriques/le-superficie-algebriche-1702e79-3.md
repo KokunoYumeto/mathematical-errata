@@ -4,7 +4,1959 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-69 editorial · 41 reported · 10 unresolved
+8 editorial · 112 reported
+
+## ENRIQUES-1949-0057
+
+**Reported** · misprint in a formula
+
+p. 397
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $f(xy)=0\quad(p_a=3,\quad p_g=4);$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$f(xy)=0\quad(p_a=2,\quad p_g=3);$
+~~~~
+
+**Evidence**
+
+~~~~text
+For the example exactly as specified (four horizontal cubics and six vertical generators of branching) the invariants are uniquely p_g=3 and p_a=2 (χ=3, q=1, the 24 crossings being rational double points), so only the two miscomputed numbers change.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0057 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENR-0080
+
+**Reported** · printing error
+
+p. 397 · s211R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+cilindro cubico ... contratto tripunto lungo tre generatrici ... tangente lungo una quarta ... una quinta semplice
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Review number of triple contacts or degree of the auxiliary cylinder; no unique emendation proposed.
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected mathematical error] For two cubic plane sections the stated intersection multiplicities would total 3×3+2+1=12, exceeding 9. Two triple contacts would total 9; a quartic auxiliary cylinder would total12. Source scan unavailable; preserve text.
+~~~~
+
+**Scope**  
+0.88
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 80
+
+## ENR-0479
+
+**Reported** · printing error
+
+p. 397 · s211R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+contratto
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+contatto, an extra r is printed in the contact term.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0164: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 479
+
+## ENR-0081
+
+**Reported** · printing error
+
+p. 400 · s213L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+le curve L ... dovendo segare su una K gruppi
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+... su una C gruppi
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected printing error] K is the family that this argument is constructing, while C is the trajectory along which the group acts. Internal variable-reference concern; scan unavailable, no text change.
+~~~~
+
+**Scope**  
+0.8
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 81
+
+## ENR-0482
+
+**Reported** · printing error
+
+p. 400 · s213L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+13-12p_a-p^{(1)}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+13+12p_a-p^{(1)}, the following lower bound on p_a requires a plus sign.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0165: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 482
+
+## ENR-0484
+
+**Reported** · printing error
+
+p. 405 · s215R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+(z-a)^{r_1}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(z-a_1)^{r_1}, the preceding formula indexes the first branch value by 1.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0166: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 484
+
+## ENR-0485
+
+**Reported** · printing error
+
+p. 405 · s215R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+2n-2\pi-2
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+2n+2\pi-2, compare the corresponding equality on printed p. 404.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0167: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 485
+
+## ENR-0082
+
+**Reported** · printing error
+
+p. 406 · s216L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+0\leq k_s<s-1
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+0\leq k_s\leq s-1
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected mathematical error] From k_s=s-1-h_s with 0<=h_s<=s-1, equality k_s=s-1 is possible when h_s=0. The printed strict inequality is visible; retain in edition.
+~~~~
+
+**Scope**  
+0.86
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 82
+
+## ENR-0489
+
+**Reported** · printing error
+
+p. 408 · s217L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+\Sigma n(s-1)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\Sigma\frac{n}{s}(s-1), the corresponding equality on page 410 contains the factor n/s.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0168: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 489
+
+## ENR-0490
+
+**Reported** · printing error
+
+p. 408 · s217L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+\geq1
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\geq2, the equality with 2n gives the stronger bound used below for t=3.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0169: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 490
+
+## ENR-0491
+
+**Reported** · printing error
+
+p. 408 · s217L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+\geq1
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\geq2, the apparently intended bound is the one used in the following t=3 calculation.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0170: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 491
+
+## ENR-0492
+
+**Reported** · printing error
+
+p. 408 · s217L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+t-1
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+t-2, the next displayed calculation gives a bound of 1 when t=3.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0171: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 492
+
+## ENR-0083
+
+**Reported** · printing error
+
+p. 409 · s217R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+nel primo e terzo caso P_4=0; nel primo e terzo caso P_6=1; nel secondo caso P_6=0; nel quarto P_6=2
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The displayed case values need further subdivision or inequalities; no single textual emendation proposed.
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected mathematical error] They are not constant across the stated ranges. For example (s1,s2,s3)=(3,4,12) satisfies the reciprocal inequality and each-index-divides-lcm condition, but the printed general formula gives P4=1 and P6=2, not the stated third-case values 0 and1. (2,8,8) gives P6=2 rather than the second-case0. These are printed assertions, not transcription changes.
+~~~~
+
+**Scope**  
+0.99
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 83
+
+## ENR-0493
+
+**Reported** · printing error
+
+p. 409 · s217R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+s_1\geq3
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+s_1=3, the following fourth case separately treats s_1\geq4.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0172: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 493
+
+## ENRIQUES-1949-0058
+
+**Reported** · misprint in a formula
+
+p. 411
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\Sigma\left[\frac{s_i+11}{s_i}\right]\leq24$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\Sigma\left[\frac{s_i+11}{s_i}\right]\leq6t$
+~~~~
+
+**Evidence**
+
+~~~~text
+There are t summands each at most 6, so the sum is bounded by 6t, not 24 (six indices equal to 2 already give 36).
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0058 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENR-0495
+
+**Reported** · printing error
+
+p. 411 · s218R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+s=2
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+s_1=2, the other two multiplicities in this example are indexed 2 and 3.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0173: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 495
+
+## ENR-0496
+
+**Reported** · printing error
+
+p. 411 · s218R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+\Sigma\frac{s+11}{s}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\Sigma\left[\frac{s+11}{s}\right], the integer-part brackets used in the general formula and subsequent calculations are absent here.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0174: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 496
+
+## ENR-0497
+
+**Reported** · printing error
+
+p. 411 · s218R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+24
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+6t, the preceding bound is 6 for each of t summands.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0175: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 497
+
+## ENR-0498
+
+**Reported** · printing error
+
+p. 411 · s218R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+P_{12}\geq12t-47\geq12(t-4)+1>1
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+P_{12}\geq6t-23=6(t-4)+1>1, using the preceding per-term bound with t summands.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0176: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 498
+
+## ENRIQUES-1949-0059
+
+**Reported** · misprint in a formula
+
+p. 412
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $s_1&>4,& s_2&\geq s_1,$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$s_1&\geq4,& s_2&\geq s_1,$
+~~~~
+
+**Evidence**
+
+~~~~text
+The enumeration otherwise omits the admissible s_1=4, e.g. (4,4,4), so the strict sign becomes ≥ as in the case s_1≥4 on p. 409.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0059 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENR-0084
+
+**Reported** · printing error
+
+p. 412 · s219L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+s_1=2, s_2=4, s_3=8
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Review or omit this row; no unique emendation proposed.
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected mathematical error] 8 does not divide lcm(2,4)=4, contrary to the explicit condition immediately preceding the list. p412 scan unavailable. Keep text.
+~~~~
+
+**Scope**  
+0.99
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 84
+
+## ENR-0499
+
+**Reported** · printing error
+
+p. 412 · s219L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+s_1>4
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+s_1\geq4, the displayed enumeration otherwise omits s_1=4.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0177: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 499
+
+## ENR-0085
+
+**Reported** · printing error
+
+p. 413 · s219R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+ammettenti un gruppo ... infine K di genere ... C, la caratterizzazione
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+K di genere ... C, ammettenti un gruppo ... infine la caratterizzazione
+~~~~
+
+**Evidence**
+
+~~~~text
+[printing error: transposed printed line] The first two printed lines appear transposed. The scan confirms the supplied ordering, which breaks the sentence continued from p412. A coherent proposal swaps those two complete lines; do not change edition text.
+~~~~
+
+**Scope**  
+0.98
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 85
+
+## ENR-0501
+
+**Reported** · printing error
+
+p. 415 · s220R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+pluricanonice
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+pluricanoniche, the h is absent in print.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0178: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 501
+
+## ENR-0502
+
+**Reported** · printing error
+
+p. 415 · s220R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+prima serie
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+prima specie, the preceding discussion calls these transformations "di prima specie".
+~~~~
+
+**Evidence**
+
+~~~~text
+S0179: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 502
+
+## ENR-0504
+
+**Reported** · printing error
+
+p. 416 · s221L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+(x-b)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(z-b), the other factors and the subsequent equations use z.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0180: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 504
+
+## ENR-0086
+
+**Reported** · printing error
+
+p. 420–421 · s223L–s223R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+square root of (z-a)(z-b)^3 and fourth root of a degree-two z polynomial
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Review assignment of z factors and radical indices against the formula on p419; no single emendation applied.
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected mathematical/printing error] On p419 the degree-four polynomial is under the fourth root and the degree-two polynomial under the square root. In II_b on p421 these pairings are reversed, giving an additional branch point at infinity and different genus; the prose and footnote describe the original elliptic branch pattern. Neither page scan is supplied.
+~~~~
+
+**Scope**  
+0.98
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 86
+
+## ENR-0508
+
+**Reported** · printing error
+
+p. 422 · s224L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+\pi\omega=\pi
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\tau\omega=\pi, the same left-hand side already equals \omega_1 in this row and the reverse composition is listed above.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0181: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 508
+
+## ENRIQUES-1949-0060
+
+**Reported** · misprint in a formula
+
+p. 424
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: rispondono a curve ellittiche \(C\) di \textit{modulo generale}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+rispondono a curve ellittiche \(K\) di \textit{modulo generale}
+~~~~
+
+**Evidence**
+
+~~~~text
+The moduli classified in §§ 17–18 belong to the curves K carrying the g_n^1, while the C are translation orbits of unrestricted modulus, so the letter must be K.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0060 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENR-0087
+
+**Reported** · printing error
+
+p. 424–425 · s225L–s225R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+I_a and I_b correspond to curve C of general modulus; II_a and II_b to harmonic C; III types to equianharmonic C
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Use K instead of C in these descriptions
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected printing error] The construction in §§16–18 classifies the modulus of K, whereas the modulus of C is supplied independently by the auxiliary elliptic cover of f. p425 scan confirms C is printed; no emendation.
+~~~~
+
+**Scope**  
+0.98
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 87
+
+## ENRIQUES-1949-0061
+
+**Reported** · misprint in a formula
+
+p. 425
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: a curve \(C\) \textit{armoniche}, ed infine \(III_a\) e \(III_b\) a un tipo \textit{ciclico} con \(C\) \textit{equianarmoniche}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+a curve \(K\) \textit{armoniche}, ed infine \(III_a\) e \(III_b\) a un tipo \textit{ciclico} con \(K\) \textit{equianarmoniche}
+~~~~
+
+**Evidence**
+
+~~~~text
+The harmonic and equianharmonic curves are the K of §§ 17–18 (curva K equianarmonica, p. 422), so both letters continue the wrong C of p. 424 and are corrected to K.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0061 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENRIQUES-1949-0062
+
+**Reported** · misprint in a formula
+
+p. 425
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $P_3=1,\qquad P_4=1,\qquad P_{12}=1,$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$P_3=1,\qquad P_4=0,\qquad P_{12}=1,$
+~~~~
+
+**Evidence**
+
+~~~~text
+With multiple fibres of multiplicities (3,3,3) the formula of § 14, which Enriques cites for these values, gives P_4=0, so the printed 1 is a miscalculation.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0062 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENRIQUES-1949-0063
+
+**Reported** · misprint in a formula
+
+p. 425
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $P_3=0,\qquad P_4=1,\qquad P_{12}=1.$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$P_3=0,\qquad P_4=0,\qquad P_{12}=1.$
+~~~~
+
+**Evidence**
+
+~~~~text
+The formula of § 14 gives P_4=0 for both III_b and III_c (canonical orders 6 and 3, neither dividing 4), so the digit in the shared row is corrected.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0063 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENR-0088
+
+**Reported** · printing error
+
+p. 425 · s225R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+III_a: P4=1; III_b and III_c: P3=0, P4=1
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+III_a: P4=0; III_b: P3=0, P4=0; III_c: P3=1, P4=0
+~~~~
+
+**Evidence**
+
+~~~~text
+[mathematical error] The general formula Pm=max(0,1+m(t-2)-sum ceil(m/s)), with the truncation at zero expressly stated on p. 408, gives these values for branching orders (3,3,3), (2,3,6), and (3,3,3), respectively. The scan visibly prints the conflicting values. Retain printed mathematics; report proposal separately.
+~~~~
+
+**Scope**  
+0.99
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 88
+
+## ENR-0089
+
+**Reported** · printing error
+
+p. 426 · s226L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+\varphi_{2n-8}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\varphi_{2m-8}
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected printing error] The surface is F_m of order m, so a biadjoint has degree 2m-8. The radical occurrence visibly uses n; the earlier occurrence remains graphically uncertain (D0227). Proposal only.
+~~~~
+
+**Scope**  
+0.98
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 89
+
+## ENR-0012
+
+**Reported** · printing error
+
+p. 43 · s031R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+Libro XV, cap. IV, § 39, vol. II, pag. 634
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Verify Libro XV; possibly Libro IV (proposal only).
+~~~~
+
+**Evidence**
+
+~~~~text
+The scan clearly prints XV, but this appears inconsistent with the book numbers elsewhere assigned to the second volume of Enriques-Chisini in this chapter. The bibliographic volume itself is not supplied, so no emendation is made.
+~~~~
+
+**Scope**  
+0.7
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 12
+
+## ENR-0513
+
+**Reported** · printing error
+
+p. 431 · s228R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+Schwartz
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Schwarz, the running text on this page spells the same name Schwarz.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0182: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 513
+
+## ENR-0514
+
+**Reported** · printing error
+
+p. 431 · s228R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+f
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+F, the surface is otherwise denoted by capital F in this paragraph.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0183: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 514
+
+## ENR-0515
+
+**Reported** · printing error
+
+p. 432 · s229L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+birationelles
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+birationnelles, apparent missing n in the French adjective.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0184: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 515
+
+## ENR-0518
+
+**Reported** · printing error
+
+p. 434 · s230L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+è possiede
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+e possiede, the conjunction is printed with an accent.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0185: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 518
+
+## ENR-0519
+
+**Reported** · printing error
+
+p. 435 · s230R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+eccezio. i
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+eccezioni, the printed word has a point and a gap where n is expected.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0186: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 519
+
+## ENRIQUES-1949-0064
+
+**Reported** · misprint in a formula
+
+p. 437
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: sottogruppo $\infty^p$ del gruppo $\infty^q$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+sottogruppo $\infty^q$ del gruppo $\infty^p$
+~~~~
+
+**Evidence**
+
+~~~~text
+Since V_q lies in V_p with q<p, the subgroup is ∞^q inside the group ∞^p of V_p, as the next paragraph states with Γ_q in Γ_p.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0064 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENR-0520
+
+**Reported** · printing error
+
+p. 437 · s231R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+subgroup \infty^p and group \infty^q
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+subgroup \infty^q and group \infty^p, the dimensions are reversed relative to the surrounding notation.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0187: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 520
+
+## ENR-0090
+
+**Reported** · printing error
+
+p. 438 · s232L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+Ma (Cap. X, \S~9) qualunque superficie iperellittica
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Ma (Cap. IX, \S~9) qualunque superficie iperellittica
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected cross-reference error] The construction of abelian varieties and their relation to Jacobians is in IX§9, explicitly cited on p436; X§9 addresses the earlier elliptic-surface construction. Proposal only.
+~~~~
+
+**Scope**  
+0.98
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 90
+
+## ENR-0091
+
+**Reported** · printing error
+
+p. 438 · s232L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+Cap. V; \S~28
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Cap. V; \S~8
+~~~~
+
+**Evidence**
+
+~~~~text
+[cross-reference printing error] The scan clearly prints28. Chapter V§8 is Formule di corrispondenza (line6040), and p445 cites that same section for the Severi formula; Chapter V has no§28.
+~~~~
+
+**Scope**  
+0.99
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 91
+
+## ENR-0145
+
+**Reported** · printing error
+
+p. 44 · s032L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+(\partial\varphi\varphi_3)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\partial(\varphi\varphi_3), the opening parenthesis is printed before the derivative symbol.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0013: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 145
+
+## ENR-0522
+
+**Reported** · printing error
+
+p. 440 · s233L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+sopra F
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+sopra \Phi, the following sentence explicitly places the curves L on \Phi.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0188: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 522
+
+## ENR-0092
+
+**Reported** · printing error
+
+p. 441 · s233R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+L_{I'}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+L_{P'}
+~~~~
+
+**Evidence**
+
+~~~~text
+The scan confirms I' (D0234), but the paired curves correspond to P and P', so the internally intended subscript is P'. Restore the scan reading in the text and keep this proposal separate.
+~~~~
+
+**Scope**  
+0.99
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 92
+
+## ENRIQUES-1949-0065
+
+**Reported** · wrong reference or number
+
+p. 442
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\Delta-4+8(\pi-1)=12p_a-p^{(1)}+9$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\Delta-4+4(\pi-1)=12p_a-p^{(1)}+9$
+~~~~
+
+**Evidence**
+
+~~~~text
+For a genus-two pencil with fibres of genus π the Euler number gives Δ−4+4(π−1), so the coefficient 8 is a calculation error, and the deductions p^(1)=1, Δ=0, π=1 still follow.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0065 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENR-0093
+
+**Reported** · printing error
+
+p. 442 · s234L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+(s-1)C_s where sC_s=C is a multiple curve of (C)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(s-1)K_s where sK_s=K is a multiple curve of (K)
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected variable-reference error] In the preceding setup K are the elliptic fibres and C are the directrices. Fixed canonical components arise from multiple K fibres. The scan confirms the supplied C notation, so it remains unchanged.
+~~~~
+
+**Scope**  
+0.94
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 93
+
+## ENR-0094
+
+**Reported** · printing error
+
+p. 443 · s234R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+ellittiche ... p_g>1 ovvero p_g=1 e P_4>1
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Include the p_g=0 elliptic cases; possibly p_g\ne1 in place of p_g>1.
+~~~~
+
+**Evidence**
+
+~~~~text
+[suspected omission in theorem summary] The summary claims to cover all surfaces with p_a=-1,p^(1)=1, but p440 explicitly includes p_g=0 and Chapter X establishes these elliptic surfaces. The p443 scan is unavailable; proposal only.
+~~~~
+
+**Scope**  
+0.98
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 94
+
+## ENR-0526
+
+**Reported** · printing error
+
+p. 443 · s234R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+aventi
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+avente, apparent agreement error with the singular “un sistema bicanonico”.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0189: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 526
+
+## ENR-0528
+
+**Reported** · printing error
+
+p. 444 · s235L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+dalla
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+della, apparent preposition error after “conseguenza”.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0190: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 528
+
+## ENR-0532
+
+**Reported** · printing error
+
+p. 446 · s236L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+Picard, ha
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Picard ha, apparently intrusive comma between subject and verb.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0191: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 532
+
+## ENRIQUES-1949-0066
+
+**Reported** · misprint in a formula
+
+p. 449
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\Delta-4&\ge12p_a-p^{(1)}+9,$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\Delta-4&\le12p_a-p^{(1)}+9,$
+~~~~
+
+**Evidence**
+
+~~~~text
+The base term is non-negative, so the relation must read Δ−4 ≤ 12p_a−p^(1)+9 for the chain to give p_a ≥ −1, and the reversed sign is corrected.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0066 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENR-0534
+
+**Reported** · printing error
+
+p. 449 · s237R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+\le0
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\ge0, apparently reversed inequality in view of the bound asserted on the next line.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0192: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 534
+
+## ENR-0535
+
+**Reported** · printing error
+
+p. 449 · s237R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+p_a=1
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+p_a=-1, a minus sign apparently omitted in the limiting case.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0193: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 535
+
+## ENR-0147
+
+**Reported** · printing error
+
+p. 45 · s032R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+-\partial f/\partial x_3
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\partial f/\partial x_3, if the stroke is type, the preceding derivative column has no minus.
+~~~~
+
+**Evidence**
+
+~~~~text
+S0014: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+~~~~
+
+**Scope**  
+0.75
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 147
+
+## ENR-0095
+
+**Reported** · printing error
+
+p. 450 · s239L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+III_e
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+III_c
+~~~~
+
+**Evidence**
+
+~~~~text
+The scan has e (D0241); the seven types defined in Chapter X end in III_c, and the final table on p463 also gives III_c. Restore e in the reading and log c only as a proposal.
+~~~~
+
+**Scope**  
+0.99
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 95
+
+## ENRIQUES-1949-0067
+
+**Reported** · misprint in a word
+
+p. 451
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\textit{Lezioni.} L. V. Cap. III$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\textit{Lezioni.} L. VI. Cap. III$
+~~~~
+
+**Evidence**
+
+~~~~text
+Volume IV of the Lezioni is Libro VI, as in the book's other citations of cap. III §§35–39, so the book number is corrected to VI.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0067 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENRIQUES-1949-0068
+
+**Reported** · misprint in a formula
+
+p. 451
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\S~40 (Vol. IV pag. 24).}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\S~40 (Vol. IV pag. 246).}$
+~~~~
+
+**Evidence**
+
+~~~~text
+Section 40 opens on p. 246 of Vol. IV (after §38 on p. 234 and §39 on p. 242), so the printed pag. 24 has lost its final digit.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0068 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0537
 
@@ -197,6 +2149,70 @@ S0198: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 0.75
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 543
+
+## ENRIQUES-1949-0069
+
+**Reported** · misprint in a formula
+
+p. 457
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: Invece le superficie \(B')\) danno luogo
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Invece le superficie \(B'')\) danno luogo
+~~~~
+
+**Evidence**
+
+~~~~text
+The eight finite families (the regular sextic type and the seven elliptic types) form class B'' as defined above, so the label needs a second prime.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0069 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENRIQUES-1949-0070
+
+**Reported** · misprint in a formula
+
+p. 457
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: le superficie \(B')\) contengono sempre fasci di curve ellittiche e perciò si ravvicinano alle superficie \(C)\), in confronto alle \(B'')\)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+le superficie \(B'')\) contengono sempre fasci di curve ellittiche e perciò si ravvicinano alle superficie \(C)\), in confronto alle \(B')\)
+~~~~
+
+**Evidence**
+
+~~~~text
+By the definitions above, the B'' surfaces always contain elliptic pencils while the B' surfaces in general do not, so the two labels are interchanged.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0070 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0544
 
@@ -421,6 +2437,38 @@ P_4+P_6>0 or P_{12}>0
 0.99
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 99
+
+## ENRIQUES-1949-0071
+
+**Reported** · misprint in a formula
+
+p. 463
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\qquad P_3=0,1,\ P_4=0,1).$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\qquad P_3=0,1,\ P_6=0,1).$
+~~~~
+
+**Evidence**
+
+~~~~text
+The plurigenera that distinguish the seven types are P_2, P_3, P_4 and P_6, so the repeated final P_4 is corrected to P_6.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0071 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0100
 
@@ -677,6 +2725,38 @@ The immediately preceding formula |(rC)'|=|C'+(r-1)C| restricts to a canonical s
 0.95
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 14
+
+## ENRIQUES-1949-0012
+
+**Reported** · misprint in a formula
+
+p. 71
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: dello \(r\)-plo della serie caratteristica, ma tranne
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+dello \((r-1)\)-plo della serie caratteristica, ma tranne
+~~~~
+
+**Evidence**
+
+~~~~text
+Second occurrence of the same off-by-one wording: the degree 2π−2+(r−1)n printed in the same sentence requires the (r−1)-plo of the characteristic series.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0012 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0015
 
@@ -966,6 +3046,70 @@ S0025: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 177
 
+## ENRIQUES-1949-0013
+
+**Reported** · misprint in a formula
+
+p. 87
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: il grado \(-\nu\) della curva \(\theta\)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+il grado \(\nu\) della curva \(\theta\)
+~~~~
+
+**Evidence**
+
+~~~~text
+The degree of θ is the signed quantity ν=θθ=−1 (p. 86, −θθ=−ν=1 and the closing ν=−1), so the minus in grado −ν is a slip, while the ν_i keep their own convention.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0013 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENRIQUES-1949-0014
+
+**Reported** · misprint in a formula
+
+p. 87
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\pi&=(\pi-1)'+\varrho+x-1,$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\pi&=(\pi-1)+\varrho+x-1,$
+~~~~
+
+**Evidence**
+
+~~~~text
+For |C|=|C_1+θ| the genus formula needs the genus π−1 of C_1 and no primed quantity is defined, so the printed stroke (recorded as a prime for doubt N49 in task 1) is dropped.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0014 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0181
 
 **Reported** · printing error
@@ -1029,6 +3173,102 @@ S0027: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 0.75
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 183
+
+## ENRIQUES-1949-0002
+
+**Reported** · misprint in a word
+
+p. 9
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: determinato-dalla curva infinitamente vicina
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+determinato dalla curva infinitamente vicina
+~~~~
+
+**Evidence**
+
+~~~~text
+A stray intraline hyphen joins two complete words, and the parallel da essa determinato in the same sentence makes determinato dalla certain.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0002 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENRIQUES-1949-0015
+
+**Reported** · misprint in a word
+
+p. 91
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: per proiezione del punto all’infinito
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+per proiezione dal punto all’infinito
+~~~~
+
+**Evidence**
+
+~~~~text
+The double plane arises by projecting F_4 from the point O at infinity, so del is a one-letter error for dal.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0015 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENRIQUES-1949-0016
+
+**Reported** · misprint in a formula
+
+p. 91
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: le \(\psi_{2n-8}\) avranno in quel punto
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+le \(\psi_{4n-8}\) avranno in quel punto
+~~~~
+
+**Evidence**
+
+~~~~text
+The surface z²=f(xy) has order 2n, so its biadjoints have order 2·2n−8=4n−8 (a surface of order 2n−8 cannot have a (2n−2)-fold point), and only the index is corrected while the multiplicity 2n−2 stands.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0016 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0186
 
@@ -1318,6 +3558,38 @@ S0002: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 110
 
+## ENRIQUES-1949-0017
+
+**Reported** · misprint in a word
+
+p. none
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: curve d’ordine \(m-3+s\) che debbono contenerle
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+curve d’ordine \(m-3+s\) che debbono contenerli
+~~~~
+
+**Evidence**
+
+~~~~text
+The pronoun refers to the masculine plural i punti doppi, so contenerle is a one-letter error for contenerli.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0017 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0621
 
 **Editorial** · markup fix
@@ -1570,2182 +3842,3 @@ Audit A3-008: Enlarged scan shows italic subscript n; degree-n surfaces are alre
 ~~~~
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 1025
-
-## ENR-0565
-
-**Editorial** · markup fix
-
-p. 104 · s063L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-n={} =m-2
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-n=m-2
-~~~~
-
-**Evidence**
-
-~~~~text
-Use one equality in the continuous inline formula.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 565
-
-## ENR-0566
-
-**Editorial** · markup fix
-
-p. 106 · s064L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-x=mn-{}-6t-2\tau
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-x=mn-6t-2\tau
-~~~~
-
-**Evidence**
-
-~~~~text
-Use one minus before 6t. This removes a repeated continuation sign and does not change the subtraction.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 566
-
-## ENR-0742
-
-**Editorial** · markup fix
-
-p. 106 · s064L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 106
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 742
-
-## ENR-0202
-
-**Editorial** · resolved doubt
-
-p. 107 · s064R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the subscript of the second N in the prose difference -- w-1 or m-1.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-N_m-N_{w-1}
-~~~~
-
-**Evidence**
-
-~~~~text
-D0063: The second subscript in the prose has the two lower bowls and no upright initial stem of w. The displayed formula immediately below instead clearly has m-1.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 202
-
-## ENR-0567
-
-**Editorial** · markup fix
-
-p. 107 · s064R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-m=n-{}-4+s
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-m=n-4+s
-~~~~
-
-**Evidence**
-
-~~~~text
-Use one minus before 4. This removes a repeated continuation sign and does not change the subtraction.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 567
-
-## ENR-1026
-
-**Editorial** · transcription error
-
-p. 107 · s064R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-la differenza \(N_m-N_{w-1}\)
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-la differenza \(N_m-N_{m-1}\)
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-012: Scan shows m, matching the next displayed finite difference. Resolve % ??; high confidence.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1026
-
-## ENR-0203
-
-**Editorial** · resolved doubt
-
-p. 108 · s065L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the short stroke after “delle” at the printed line end -- a hyphen or a scanning mark.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-delle-
-~~~~
-
-**Evidence**
-
-~~~~text
-D0064: A clear short horizontal hyphen is printed immediately after delle at the end of the line.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 203
-
-## ENR-0568
-
-**Editorial** · markup fix
-
-p. 109 · s065R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-N_{n-4+s}&=\binom{n-1+s}{3}-(n-4+s)d+2t+\tau+\varrho-1=\\
-&=p_a+\binom{n-1+s}{3}-\binom{n-1}{3}-sd.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-N_{n-4+s}&=\binom{n-1+s}{3}-(n-4+s)d+2t+\tau+\varrho-1\\
-&=p_a+\binom{n-1+s}{3}-\binom{n-1}{3}-sd.
-~~~~
-
-**Evidence**
-
-~~~~text
-Remove the equality repeated at the end and start of the two aligned rows; retain the equality starting the continuation row.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 568
-
-## ENR-0569
-
-**Editorial** · markup fix
-
-p. 109 · s065R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-\pi_s&=s\left[\frac{(n-1)(n-2)}{2}-d\right]+\frac{s(s-1)}{2}n-s+1=\\
-&=\frac{s(n-1)(n-2)}{2}+\frac{s(s-1)}{2}n-s+1-sd.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\pi_s&=s\left[\frac{(n-1)(n-2)}{2}-d\right]+\frac{s(s-1)}{2}n-s+1\\
-&=\frac{s(n-1)(n-2)}{2}+\frac{s(s-1)}{2}n-s+1-sd.
-~~~~
-
-**Evidence**
-
-~~~~text
-Remove the equality repeated at the end and start of the two aligned rows; retain the equality starting the continuation row.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 569
-
-## ENR-0570
-
-**Editorial** · markup fix
-
-p. 109 · s065R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-\frac{s(n-1)(n-2)}{2}-\frac{s(s-1)}{2}n-s+1&=\\ % [sic] -\frac{s(s-1)}{2}n -> +\frac{s(s-1)}{2}n, the sign disagrees with the preceding expression and the stated equality.
-&=\binom{n-1+s}{3}-\binom{n-1}{3}-\binom{s-1}{3},
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\frac{s(n-1)(n-2)}{2}-\frac{s(s-1)}{2}n-s+1&{}\\ % [sic] -\frac{s(s-1)}{2}n -> +\frac{s(s-1)}{2}n, the sign disagrees with the preceding expression and the stated equality.
-&=\binom{n-1+s}{3}-\binom{n-1}{3}-\binom{s-1}{3},
-~~~~
-
-**Evidence**
-
-~~~~text
-Remove the equality at the end of the first row and retain the equality starting the next row. Keep the printed minus in -s(s-1)n/2 and preserve its original sic comment verbatim; the latter is a separate mathematical/printing issue.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 570
-
-## ENR-0743
-
-**Editorial** · markup fix
-
-p. 109 · s065R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 109
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 743
-
-## ENR-0001
-
-**Editorial** · transcription error
-
-p. 11 · s013R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-che la tocchino, pure
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-che la tocchino. pure
-~~~~
-
-**Evidence**
-
-~~~~text
-D0013: la scansione mostra un punto, non una virgola; si riproduce la punteggiatura della stampa.
-~~~~
-
-**Scope**  
-0.93
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1
-
-## ENR-0118
-
-**Editorial** · resolved doubt
-
-p. 11 · s013R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: punteggiatura dopo «tocchino» -- virgola / punto.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-tocchino. pure
-~~~~
-
-**Evidence**
-
-~~~~text
-D0013: Il segno dopo «tocchino» è un punto senza coda, non una virgola; la punteggiatura della trascrizione è adeguata alla stampa.
-~~~~
-
-**Scope**  
-0.93
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 118
-
-## ENR-0673
-
-**Editorial** · markup fix
-
-p. 11 · s013R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 11
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 673
-
-## ENR-0744
-
-**Editorial** · markup fix
-
-p. 110 · s066L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 110
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 744
-
-## ENR-1027
-
-**Editorial** · resolved doubt
-
-p. 111
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-mark between \textbackslash{}\allowbreak delta(L+C) and = -- full stop or stray ink.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-018: La scansione mostra un punto stampato subito dopo δ(L+C) e prima del segno =, non una macchia d’inchiostro.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1027
-
-## ENR-0207
-
-**Unresolved** · open doubt
-
-p. 111 · s066R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: mark between \delta(L+C) and = -- full stop or stray ink.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-La lettura \delta(L+C).= è conservata.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0065: Il piccolo segno basso fra la parentesi e l’uguale è visibile, ma la densità e la posizione non bastano a distinguere punteggiatura stampata da inchiostro estraneo o difetto della scansione. Il dubbio resta aperto; l’eventuale soppressione è soltanto una proposta.
-~~~~
-
-**Scope**  
-0.5
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 207
-
-## ENR-0208
-
-**Editorial** · resolved doubt
-
-p. 113 · s067R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: apparent prime on the final n in the second equation -- n' or n.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-4\pi-5-n'+p^{(1)}
-~~~~
-
-**Evidence**
-
-~~~~text
-D0066: The upper-right stroke on the final n is distinct and strongly inked, compatible with a printed prime rather than a scanning fleck.
-~~~~
-
-**Scope**  
-0.7
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 208
-
-## ENR-0628
-
-**Editorial** · markup fix
-
-p. 113 · s067R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-\textsc{Enriques F.} - \textit{Superficie algebriche.}\hfill 8
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\textsc{Enriques F.} - \textit{Superficie algebriche.}\quad 8
-~~~~
-
-**Evidence**
-
-~~~~text
-Segnatura tipografica conservata nel margine documentario, fuori dal periodo corrente; rimosso il contenitore di pagina che interrompeva il testo.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 628
-
-## ENR-0745
-
-**Editorial** · markup fix
-
-p. 113 · s067R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 113
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 745
-
-## ENR-0746
-
-**Editorial** · markup fix
-
-p. 114 · s068L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 114
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 746
-
-## ENR-0747
-
-**Editorial** · markup fix
-
-p. 115 · s068R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-larità della superficie \(F\). Indi | cheremo in ogni caso con \(n\) l’or
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-larità della superficie \(F\). Indicheremo in ogni caso con \(n\) l’or
-~~~~
-
-**Evidence**
-
-~~~~text
-Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 747
-
-## ENR-0748
-
-**Editorial** · markup fix
-
-p. 115 · s068R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 115
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 748
-
-## ENR-1029
-
-**Editorial** · resolved doubt
-
-p. 116
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-punctuation after \textbackslash{}\allowbreak delta\_\allowbreak 1\textbackslash{}\allowbreak geq0 -- semicolon or comma with a stray dot.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-023: La scansione mostra dopo δ_1≥0 una virgola sormontata da una macchiolina, come le altre virgole dell’elenco, e non un punto e virgola.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1029
-
-## ENR-0210
-
-**Unresolved** · open doubt
-
-p. 116 · s069L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: punctuation after \delta_1\geq0 -- semicolon or comma with a stray dot.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\delta_1\geq0; retained
-~~~~
-
-**Evidence**
-
-~~~~text
-D0067: The lower comma is clear, but the separate tiny upper dot is unusually high and weak, so a comma plus speck cannot be distinguished confidently from a semicolon.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 210
-
-## ENR-0749
-
-**Editorial** · markup fix
-
-p. 116 · s069L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-ve aggiunte non completo, con la de | ficienza \(\delta_{h-1}>0\). Per \(
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-ve aggiunte non completo, con la deficienza \(\delta_{h-1}>0\). Per \(
-~~~~
-
-**Evidence**
-
-~~~~text
-Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 749
-
-## ENR-0750
-
-**Editorial** · markup fix
-
-p. 116 · s069L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 116
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 750
-
-## ENR-1028
-
-**Editorial** · transcription error
-
-p. 116 · s069L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-\quad \delta_1\geq0;\quad \ldotp
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\quad \delta_1\geq0,\quad \ldotp
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-023: Enlarged mark is a comma with a stray higher speck, matching commas elsewhere in the list. Resolve % ??; moderate visual confidence, no mathematical effect.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1028
-
-## ENR-0751
-
-**Editorial** · markup fix
-
-p. 118 · s070L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 118
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 751
-
-## ENR-0752
-
-**Editorial** · markup fix
-
-p. 119 · s070R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 119
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 752
-
-## ENR-1003
-
-**Editorial** · resolved doubt
-
-p. 12
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-segno dopo K\_\allowbreak 1 nell’ultima frase -- nessuna virgola / virgola.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A1-023: La scansione mostra «la K_1 varia» senza virgola: presso il pedice resta soltanto un minuscolo segno isolato, senza coda e di origine non determinabile, che non giustifica una virgola.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1003
-
-## ENR-1005
-
-**Editorial** · resolved doubt
-
-p. 12
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-segno dopo K\_\allowbreak 1 nell’ultima frase -- nessuna virgola / virgola.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A2-018: La scansione mostra «la K_1 varia» senza virgola: presso il pedice resta soltanto un minuscolo segno isolato, senza coda e di origine non determinabile, che non giustifica una virgola.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1005
-
-## ENR-0122
-
-**Unresolved** · open doubt
-
-p. 12 · s014L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: segno dopo K_1 nell’ultima frase -- nessuna virgola / virgola.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-K_1 varia
-~~~~
-
-**Evidence**
-
-~~~~text
-D0014: Il piccolo segno accanto al pedice 1 non consente di distinguere una virgola da un difetto di stampa/scansione.
-~~~~
-
-**Scope**  
-0.6
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 122
-
-## ENR-0753
-
-**Editorial** · markup fix
-
-p. 120 · s071L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 120
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 753
-
-## ENR-1030
-
-**Editorial** · resolved doubt
-
-p. 121
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-the small dot following the footnote label -- printed full stop (read), scan speck.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-032: La scansione mostra un punto fermo stampato subito dopo il richiamo della nota, ben distinto dalle macchie isolate della scansione.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1030
-
-## ENR-0215
-
-**Unresolved** · open doubt
-
-p. 121 · s071R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the small dot following the footnote label -- printed full stop (read), scan speck.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Il punto dopo il richiamo di nota, prima di On, è conservato.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0068: Il segno isolato è visibile alla base della riga, ma il suo aspetto non permette di escludere un difetto della scansione. La trascrizione è conservata e il dubbio resta aperto.
-~~~~
-
-**Scope**  
-0.5
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 215
-
-## ENR-0216
-
-**Editorial** · resolved doubt
-
-p. 122 · s072L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: damaged letters in "superficie" and "appartenenti" -- i and r (read), apostrophe-like and dot-like marks.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-superficie; appartenenti
-~~~~
-
-**Evidence**
-
-~~~~text
-D0069: The damaged i in superficie retains its dot and remnants at the stem position. The r of appartenenti is severely broken, but its position and surviving upper stroke support the ordinary letters read in the transcription.
-~~~~
-
-**Scope**  
-0.7
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 216
-
-## ENR-0217
-
-**Editorial** · resolved doubt
-
-p. 122 · s072L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: number of dots in this point-list ellipsis -- four (read), three.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-four ellipsis dots
-~~~~
-
-**Evidence**
-
-~~~~text
-D0070: The magnified list distinctly contains four evenly spaced dots between the comma after A_2 and the comma before A_8.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 217
-
-## ENR-0754
-
-**Editorial** · markup fix
-
-p. 122 · s072L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 122
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 754
-
-## ENR-1031
-
-**Editorial** · resolved doubt
-
-p. 124
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-punctuation after 3 -- semicolon (read), comma with a speck above it.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-037: La scansione mostra dopo 3 un punto e virgola, con il punto superiore e la virgola inferiore nettamente separati.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1031
-
-## ENR-1032
-
-**Editorial** · resolved doubt
-
-p. 124
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-faint stroke over the left-hand pi -- overbar (read), stray scan mark.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-042: La scansione mostra un vero tratto orizzontale stampato sopra il π di sinistra, non una macchia della scansione.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1032
-
-## ENR-0218
-
-**Unresolved** · open doubt
-
-p. 124 · s074L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: punctuation after 3 -- semicolon (read), comma with a speck above it.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\nu\geq3; retained
-~~~~
-
-**Evidence**
-
-~~~~text
-D0071: The lower comma is distinct; the isolated tiny stroke above it may be the damaged upper dot of a semicolon or a scan blemish. The scan does not decisively distinguish them.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 218
-
-## ENR-0220
-
-**Unresolved** · open doubt
-
-p. 124 · s074L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: small marks after nu -- scan speckles with no punctuation (read), comma or full stop.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-n=\bar n-\nu without punctuation retained
-~~~~
-
-**Evidence**
-
-~~~~text
-D0072: Two tiny separated marks follow nu at different heights. They are compatible with a full stop plus speck, but cannot reliably be identified as intended punctuation.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 220
-
-## ENR-0221
-
-**Unresolved** · open doubt
-
-p. 124 · s074L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: faint stroke over the left-hand pi -- overbar (read), stray scan mark.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\bar\pi on the left retained
-~~~~
-
-**Evidence**
-
-~~~~text
-D0073: A short faint horizontal stroke occurs above the left-hand pi, but is considerably weaker and shorter than the right-hand overbar; the scan cannot settle whether it is a damaged bar or a blemish.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 221
-
-## ENR-0755
-
-**Editorial** · markup fix
-
-p. 125 · s074R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 125
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 755
-
-## ENR-0756
-
-**Editorial** · markup fix
-
-p. 127 · s075R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 127
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 756
-
-## ENR-0223
-
-**Editorial** · resolved doubt
-
-p. 128 · s076L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the degree letter in both occurrences -- Greek \nu or italic v.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\nu in both occurrences
-~~~~
-
-**Evidence**
-
-~~~~text
-D0074: Both magnified degree letters have the same short left entry stroke and pointed right branch as the nu used on pp. 86–87, supporting the retained Greek-letter encoding.
-~~~~
-
-**Scope**  
-0.7
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 223
-
-## ENR-0224
-
-**Editorial** · resolved doubt
-
-p. 129 · s076R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the subscript in |L_1| in the footnote -- 1 or s.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-|L_1|
-~~~~
-
-**Evidence**
-
-~~~~text
-D0075: The footnote subscript is a clearly formed numeral 1 with a foot, not the curved s used elsewhere in the text.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 224
-
-## ENR-0629
-
-**Editorial** · markup fix
-
-p. 129 · s076R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-\vadjust{\hbox to \linewidth{\textsc{Enriques F.} - \textit{Superficie algebriche.}\hfil 9}}
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\textsc{Enriques F.} - \textit{Superficie algebriche.}\quad 9
-~~~~
-
-**Evidence**
-
-~~~~text
-Segnatura tipografica conservata nel margine documentario, fuori dal periodo corrente; rimosso il contenitore di pagina che interrompeva il testo.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 629
-
-## ENR-0757
-
-**Editorial** · markup fix
-
-p. 129 · s076R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 129
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 757
-
-## ENR-0674
-
-**Editorial** · markup fix
-
-p. 13 · s014R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 13
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 674
-
-## ENR-1033
-
-**Editorial** · resolved doubt
-
-p. 130
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-the bracket-like mark between “almeno” and “un” -- a non-text mark or a printed right square bracket.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-051: La scansione mostra tra «almeno» e «un» un segno irregolare rialzato, senza parentesi d’apertura né funzione testuale, dunque inchiostro non testuale: si conserva «almeno un».
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1033
-
-## ENR-0226
-
-**Unresolved** · open doubt
-
-p. 130 · s077L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the bracket-like mark between “almeno” and “un” -- a non-text mark or a printed right square bracket.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-almeno un retained without a bracket
-~~~~
-
-**Evidence**
-
-~~~~text
-D0076: The mark is unmistakably bracket-shaped, but its broken vertical stroke and thin uneven form do not establish whether it is typeset punctuation or an extraneous annotation/scan artefact. Omission remains provisional.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 226
-
-## ENR-0571
-
-**Editorial** · markup fix
-
-p. 130 · s077L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-|DD|={}=(L_sL_s)
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-|DD|=(L_sL_s)
-~~~~
-
-**Evidence**
-
-~~~~text
-Use one equality in the continuous inline formula.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 571
-
-## ENR-0758
-
-**Editorial** · markup fix
-
-p. 130 · s077L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 130
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 758
-
-## ENR-0759
-
-**Editorial** · markup fix
-
-p. 131 · s077R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-nde dal difetto della serie caratte | ristica \(DD\) e quindi dal suo ind
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-nde dal difetto della serie caratteristica \(DD\) e quindi dal suo ind
-~~~~
-
-**Evidence**
-
-~~~~text
-Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 759
-
-## ENR-0760
-
-**Editorial** · markup fix
-
-p. 131 · s077R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 131
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 760
-
-## ENR-0761
-
-**Editorial** · markup fix
-
-p. 134 · s079L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 134
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 761
-
-## ENR-1034
-
-**Editorial** · resolved doubt
-
-p. 136
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-a faint high mark after the first p -- a scan speck or a printed prime.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-059: La scansione mostra dopo la prima p un segno alto, tenue e irregolare, che non è un apice (nessun genere geometrico con apice è qui definito): si conserva p_g.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1034
-
-## ENR-0228
-
-**Unresolved** · open doubt
-
-p. 136 · s080L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: a faint high mark after the first p -- a scan speck or a printed prime.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-p_g retained without a prime
-~~~~
-
-**Evidence**
-
-~~~~text
-D0077: Several faint disconnected marks occur above and to the right of p; their shape does not securely identify a prime, and the subscript itself is also damaged.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 228
-
-## ENR-0650
-
-**Editorial** · markup fix
-
-p. 136 · s080L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Note marginali associate al cambio di pagina entro un capoverso lungo.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Note rilasciate dopo il primo capoverso o display completo della pagina originale.
-~~~~
-
-**Evidence**
-
-~~~~text
-Evitato che il compositore collochi le note nella pagina di lettura precedente alla relativa ancora; testo e ancore invariati.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 650
-
-## ENR-0229
-
-**Editorial** · resolved doubt
-
-p. 139 · s081R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the genus symbol before > 0 -- \varrho (transcribed) or \rho.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\varrho
-~~~~
-
-**Evidence**
-
-~~~~text
-D0078: The magnified glyph has the loop and visibly curled lower terminal of varrho, matching the genus symbol elsewhere in the supplied pages.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 229
-
-## ENR-0762
-
-**Editorial** · markup fix
-
-p. 139 · s081R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 139
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 762
-
-## ENR-0763
-
-**Editorial** · markup fix
-
-p. 140 · s082L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 140
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 763
-
-## ENR-0764
-
-**Editorial** · markup fix
-
-p. 141 · s082R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 141
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 764
-
-## ENR-1035
-
-**Editorial** · transcription error
-
-p. 141 · s082R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-assai piccolo rispetto al sistema $|D'_s|$
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-assai piccolo rispetto al sistema $|D_s|$
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-064: 300-dpi crop p141_actual shows D_s without a prime. The tiny mark mistaken for a prime is not present as a character; the argument also concerns the original D_s, not its adjoint. Correct to |D_s|; high confidence.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1035
-
-## ENR-0765
-
-**Editorial** · markup fix
-
-p. 142 · s083L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 142
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 765
-
-## ENR-0572
-
-**Editorial** · markup fix
-
-p. 143 · s083R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-|A|= =|B+iK|
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-|A|=|B+iK|
-~~~~
-
-**Evidence**
-
-~~~~text
-Use one equality in the continuous inline formula.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 572
-
-## ENR-0766
-
-**Editorial** · markup fix
-
-p. 143 · s083R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 143
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 766
-
-## ENR-1036
-
-**Editorial** · resolved doubt
-
-p. 144
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-the mark after "grande" -- printed full stop (retained) or scan speck.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A3-066: La scansione mostra un punto fermo distinto dopo «grande», che si conserva come stampato.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1036
-
-## ENR-0231
-
-**Unresolved** · open doubt
-
-p. 144 · s084L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the mark after "grande" -- printed full stop (retained) or scan speck.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-grande. viene retained
-~~~~
-
-**Evidence**
-
-~~~~text
-D0079: A small low point follows grande, but it is unusually close to the e and cannot confidently be distinguished from a printing/scanning blemish.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 231

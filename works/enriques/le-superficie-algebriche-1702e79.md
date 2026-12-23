@@ -6,6 +6,38 @@ Federigo Enriques
 
 120 reported
 
+## ENRIQUES-1949-0001
+
+**Reported** · misprint in a word
+
+p.
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: da conferire alla teoria-stessa
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+da conferire alla teoria stessa
+~~~~
+
+**Evidence**
+
+~~~~text
+The scan confirms a spurious line-end hyphen after the complete word teoria, and the same preface later prints alla teoria stessa, so replacing the hyphen with a space restores the certain reading.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0001 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0194
 
 **Reported** · printing error
@@ -326,6 +358,70 @@ S0039: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 205
 
+## ENRIQUES-1949-0003
+
+**Reported** · misprint in a formula
+
+p. 11
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: possiede soltanto $\infty^1$ e non $\infty^3$ iperpiani
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+possiede soltanto $\infty^2$ e non $\infty^3$ iperpiani
+~~~~
+
+**Evidence**
+
+~~~~text
+A non-planar developable of S4 has ∞¹ tangent planes, each lying in a pencil of hyperplanes that touch the surface along a generator, so these hyperplanes form an ∞² family; the exponent 1 is a certain slip, and correcting it leaves the contradiction with ∞³ intact.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0003 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENRIQUES-1949-0004
+
+**Reported** · misprint in a formula
+
+p. 11
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: triplo per la curva doppia $C$ di $\Phi$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+triplo per la curva doppia $\bar{C}$ di $\Phi$
+~~~~
+
+**Evidence**
+
+~~~~text
+In the adjacent lines the double curve of Φ is C̄ while C denotes curves on F, so the bare C is a certain missing-bar error.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0004 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0002
 
 **Reported** · printing error
@@ -518,6 +614,38 @@ Use unprimed n in the final right-hand side: 4pi-5-n+p^{(1)}.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 24
 
+## ENRIQUES-1949-0018
+
+**Reported** · misprint in a formula
+
+p. 115
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: p_a+\pi_s-1, \] che a sua volta sega
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+p_a+\pi_{s+1}-1, \] che a sua volta sega
+~~~~
+
+**Evidence**
+
+~~~~text
+The adjoints Φ_{n−3+s} cut the adjoint of the (s+1)-fold system, whose dimension is p_a+π_{s+1}−1 by the formula of §3 (as the stated order 2π−2+sn and the ratio π+sn+s(s−3)/2 confirm), so the index must be s+1.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0018 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0022
 
 **Reported** · printing error
@@ -581,6 +709,38 @@ S0041: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 0.75
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 209
+
+## ENRIQUES-1949-0019
+
+**Reported** · misprint in a formula
+
+p. 116
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\text{per}\qquad s=1,2,....$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\text{per}\qquad s=0,1,2,....$
+~~~~
+
+**Evidence**
+
+~~~~text
+The sum just displayed begins with δ_0, the deficiency of the adjoints of order n−3, so the range must start at s=0.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0019 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0025
 
@@ -806,6 +966,70 @@ S0045: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 214
 
+## ENRIQUES-1949-0005
+
+**Reported** · misprint in a formula
+
+p. 12
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\bar{K}_3$ della $C$ per cui
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\bar{K}_3$ della $\bar{C}$ per cui
+~~~~
+
+**Evidence**
+
+~~~~text
+The components K̄1, K̄2, K̄3 belong to the double curve C̄ of Φ named in a) and b) just above, so the bar is certainly missing.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0005 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
+## ENRIQUES-1949-0006
+
+**Reported** · misprint in a formula
+
+p. 12
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: la curva $\bar{K}_1$ proiettata nella medesima curva, bisogna che ogni retta congiungente un punto di $\bar{K}_1$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+la curva $K_1$ proiettata nella medesima curva, bisogna che ogni retta congiungente un punto di $K_1$
+~~~~
+
+**Evidence**
+
+~~~~text
+The curve that must keep the same projection, and whose points are joined to the line P2P3 so as to meet it again, is K1 on F as the surrounding clauses say, so both bars in this sentence are spurious and are removed together.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0006 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0120
 
 **Reported** · printing error
@@ -869,6 +1093,38 @@ S0006: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 0.75
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 121
+
+## ENRIQUES-1949-0020
+
+**Reported** · misprint in a formula
+
+p. 120
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: \(n=0\) sia di genere
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\(d=0\) sia di genere
+~~~~
+
+**Evidence**
+
+~~~~text
+In the postulation formulas d is the order of the double curve and n the order of the surface, so the empty double curve of formal genus ϱ=1 has d=0.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0020 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0028
 
@@ -1158,6 +1414,38 @@ Use the always sufficient bound i <= degree(residual series)+1, when the residua
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 33
 
+## ENRIQUES-1949-0021
+
+**Reported** · misprint in a word
+
+p. 133
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: i caratteri, genere e grado, del primo sistema
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+i caratteri, grado e genere, del primo sistema
+~~~~
+
+**Evidence**
+
+~~~~text
+In every adjacent formula, and in the author's usual order, n_1 is the degree and π_1 the genus, so the two swapped words are restored as 'grado e genere'.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0021 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0227
 
 **Reported** · printing error
@@ -1189,6 +1477,38 @@ S0049: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 0.75
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 227
+
+## ENRIQUES-1949-0022
+
+**Reported** · misprint in a formula
+
+p. 136
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: \textit{Courbes et surfaces réglées.} Math. Annalen, 1892.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\textit{Courbes et surfaces réglées.} Math. Annalen, 1889.
+~~~~
+
+**Evidence**
+
+~~~~text
+Segre's work on ruled surfaces cited here (part II of the Recherches générales) appeared in Math. Annalen 34 in 1889, so the wrong year of the bibliographic reference is corrected.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0022 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0034
 
@@ -1381,6 +1701,38 @@ Check whether the stated hypothesis should be r>p_g-p_a, or supply an argument f
 0.7
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 36
+
+## ENRIQUES-1949-0023
+
+**Reported** · misprint in a formula
+
+p. 149
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $m=st+2\varrho-2-r>\varrho-\nu$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$m=st+2\varrho-2-\nu>\varrho-\nu$
+~~~~
+
+**Evidence**
+
+~~~~text
+The degree of L is ν throughout and adjunction gives K·L=2ρ−2−ν, so the printed r is a certain misprint for ν.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0023 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0236
 
@@ -1638,6 +1990,38 @@ S0058: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 246
 
+## ENRIQUES-1949-0024
+
+**Reported** · misprint in a formula
+
+p. 160
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $n<\pi-1;$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$n\leq\pi-1;$
+~~~~
+
+**Evidence**
+
+~~~~text
+From p+n−π+1≤1 with p≥1 only n≤π−1 follows (as in the parallel deduction on p. 158), and this one-symbol correction leaves the ensuing argument intact.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0024 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0248
 
 **Reported** · printing error
@@ -1798,6 +2182,38 @@ S0062: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 256
 
+## ENRIQUES-1949-0025
+
+**Reported** · misprint in a formula
+
+p. 170
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: il numero delle intersezioni \((C_2L)\)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+il numero delle intersezioni \((C_2L_1)\)
+~~~~
+
+**Evidence**
+
+~~~~text
+M₂=2s+2π₂−2−σ counts the intersections of C₂ with the residual curve L₁ (the σ points on χ having been removed), so the missing index 1 is supplied.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0025 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0257
 
 **Reported** · printing error
@@ -1893,6 +2309,38 @@ S0065: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 0.75
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 260
+
+## ENRIQUES-1949-0026
+
+**Reported** · wrong reference or number
+
+p. 173
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $I=\Delta+(\pi-2)(2n+2\varrho-2)-4\Pi$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$I=\Delta+(2\pi-2)(2n+2\varrho-2)-4\Pi$
+~~~~
+
+**Evidence**
+
+~~~~text
+Each doubled C counts for 2π−2 nodal curves, as the preceding sentence states, and only with 2π−2 does the expression reduce to Δ+4(ϱ−1)(π−1)−4 once Π=nπ−n+1 is substituted.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0026 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0262
 
@@ -2182,6 +2630,38 @@ WITHDRAWN: the scan shows this is a transcription error, corrected (see the tran
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 124
 
+## ENRIQUES-1949-0027
+
+**Reported** · misprint in a formula
+
+p. 182
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $3(n+6\pi-k)$ e $24\pi-i$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$3(n+6\pi)-k$ e $24\pi-i$
+~~~~
+
+**Evidence**
+
+~~~~text
+By the fourth formula A) the invariant is 3(n+6π)−k = 12p_a−3p(1)+33, whereas 3(n+6π−k) still depends on n and π, so the closing parenthesis is moved to follow 6π.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0027 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0273
 
 **Reported** · printing error
@@ -2246,6 +2726,38 @@ S0074: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 274
 
+## ENRIQUES-1949-0028
+
+**Reported** · misprint in a formula
+
+p. 185
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: diramazione $D$ della corrispondenza sopra $f$. Essa sarà in generale dotata di un certo numero di nodi a cui rispondono sopra $F$ gruppi di $n$ punti con due coincidenze distinte. Inoltre la $D$ possiederà
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+diramazione $d$ della corrispondenza sopra $f$. Essa sarà in generale dotata di un certo numero di nodi a cui rispondono sopra $F$ gruppi di $n$ punti con due coincidenze distinte. Inoltre la $d$ possiederà
+~~~~
+
+**Evidence**
+
+~~~~text
+In this paragraph and its footnote the branch curve on f is d while D is the coincidence curve on F, so the two capitals naming the branch curve are certain slips for d.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0028 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0277
 
 **Reported** · printing error
@@ -2277,6 +2789,38 @@ S0075: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 0.75
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 277
+
+## ENRIQUES-1949-0029
+
+**Reported** · misprint in a formula
+
+p. 187
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $12\varrho-12+6\varepsilon+4\chi-3.$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$12\varrho-12+6\varepsilon+4\chi-3\nu.$
+~~~~
+
+**Evidence**
+
+~~~~text
+Substituting s = 2(ϱ+ε+χ)−2−ν into 24(P_a+1) = 24n(p_a+1)+6ϱ−6+3s−2χ gives the final term −3ν, confirmed by −3N² on p. 188, so the dropped ν is restored.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0029 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0282
 
@@ -2437,6 +2981,38 @@ S0079: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 0.75
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 287
+
+## ENRIQUES-1949-0030
+
+**Reported** · misprint in a formula
+
+p. 194
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: $\pi = \frac{m}{2} - n + 1;$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\pi = m - n + 1;$
+~~~~
+
+**Evidence**
+
+~~~~text
+By Riemann–Hurwitz an n-sheeted line with 2m simple branch points has genus π = m − n + 1, the value formula B) gives for N = 2m, so the extra division by 2 is removed.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0030 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0289
 
@@ -2694,6 +3270,38 @@ S0084: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 298
 
+## ENRIQUES-1949-0031
+
+**Reported** · misprint in a word
+
+p. 212
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: sulla su \(K_j\) dalle curva di \(|5K|\)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+sulla \(K_j\) dalle curve di \(|5K|\)
+~~~~
+
+**Evidence**
+
+~~~~text
+The duplicated preposition and the singular curva are plain misprints, and deleting su (as the Stampa note proposes) and restoring curve is the smallest change to the evident reading.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0031 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0302
 
 **Reported** · printing error
@@ -2758,6 +3366,38 @@ S0086: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 305
 
+## ENRIQUES-1949-0032
+
+**Reported** · misprint in a formula
+
+p. 214
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: per \(\omega = 0\) si riduce a quella di Noether
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+per \(\omega' = 0\) si riduce a quella di Noether
+~~~~
+
+**Evidence**
+
+~~~~text
+The formula being specialized is written with ω′, so the condition is certainly ω′ = 0 and only the prime is missing.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0032 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0306
 
 **Reported** · printing error
@@ -2789,6 +3429,38 @@ S0087: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 0.75
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 306
+
+## ENRIQUES-1949-0007
+
+**Reported** · misprint in a formula
+
+p. 22
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: e sarà di grado \(mn\), designando
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+e sarà di grado \(mn^2\), designando
+~~~~
+
+**Evidence**
+
+~~~~text
+Two cone sections of order n meet on a surface of order m in mn² points, so the printed degree mn is a wrong calculation corrected by restoring the square.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0007 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
 
 ## ENR-0126
 
@@ -2918,6 +3590,38 @@ S0090: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 313
 
+## ENRIQUES-1949-0033
+
+**Reported** · misprint in a formula
+
+p. 228
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: ed equivale ad una parte \((n-1)\)-ma di \(L\)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+ed equivale ad una parte \(n\)-ma di \(L\)
+~~~~
+
+**Evidence**
+
+~~~~text
+Since the canonical curve is the fixed elliptic component counted n−1 times and the bicanonical curves are L plus that component counted n−2 times, L is n times the component, so the single wrong number n−1 is certainly n.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0033 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0317
 
 **Reported** · printing error
@@ -3014,6 +3718,38 @@ S0093: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 319
 
+## ENRIQUES-1949-0008
+
+**Reported** · misprint in a word
+
+p. 24
+
+*Version*  
+Bologna, Zanichelli, 1949
+
+**Reading or claim**
+
+~~~~text
+The print has: E. Barber e di O. Zariski
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+S. F. Barber e di O. Zariski
+~~~~
+
+**Evidence**
+
+~~~~text
+The 1935 article cited in the footnote is by S. F. Barber and O. Zariski, so the initial E. is a wrong letter with a certain correction.
+~~~~
+
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0008 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)
+
 ## ENR-0130
 
 **Reported** · printing error
@@ -3078,770 +3814,34 @@ S0094: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 322
 
-## ENR-0328
+## ENRIQUES-1949-0034
 
-**Reported** · printing error
+**Reported** · misprint in a formula
 
-p. 248 · s137L
+p. 244
 
 *Version*  
-1949
+Bologna, Zanichelli, 1949
 
 **Reading or claim**
 
 ~~~~text
-sisema
+The print has: della \(D_6\) con 4 punti doppi assegnati
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-sistema, the printed word omits "t".
+della \(D_6\) con 5 punti doppi assegnati
 ~~~~
 
 **Evidence**
 
 ~~~~text
-S0095: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+The assigned double points are O, the two tacnodes and their two infinitely near double points, five in all, as the formula 6·9/2 − 5·3 = 12 and the five double points of D_6 named on p. 245 confirm.
 ~~~~
 
-**Scope**  
-0.75
+**Attribution**  
+Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of the edition on the scan, December 2026. No human has checked it.
 
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 328
-
-## ENR-0054
-
-**Reported** · printing error
-
-p. 250 · s138L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-Siccome l’imposizione di un punto triplo ad una superficie $F_n$, importa 6 condizioni (e non più)
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Consider whether the first 6 should be 7; retain the printed 6 in the edition. The later 6, for making an existing double point triple, is a different assertion and should not automatically be changed.
-~~~~
-
-**Evidence**
-
-~~~~text
-[suspected_mathematical_printing_error] The same paragraph gives 12 moduli for the triple-point locus and 19 for the full family, suggesting codimension 7. The scan visibly prints 6 in both places. This is a mathematical inconsistency to discuss, not a transcription correction.
-~~~~
-
-**Scope**  
-0.7
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 54
-
-## ENR-0331
-
-**Reported** · printing error
-
-p. 251 · s138R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-siano
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-siamo, the printed verb is inconsistent with the first-person plural construction "ci ... valsi".
-~~~~
-
-**Evidence**
-
-~~~~text
-S0096: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 331
-
-## ENR-0334
-
-**Reported** · printing error
-
-p. 256 · s141L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-auf der Flaechen
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-auf den Flaechen, apparent German agreement error.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0097: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 334
-
-## ENR-0335
-
-**Reported** · printing error
-
-p. 257 · s141R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-algebraics Varieties.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-algebraic Varieties »., apparent extra s and missing closing guillemet.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0098: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 335
-
-## ENR-0056
-
-**Reported** · printing error
-
-p. 258 · s142L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-si è visto (Cap. VI, \S\ 2) che è per $p>1$
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Consider p>=1 (or p>0) in this particular statement preceding P>=2; retain p>1 in the text.
-~~~~
-
-**Evidence**
-
-~~~~text
-[suspected_mathematical_printing_error] The dichotomy which follows treats p=0 but omits p=1, although the preceding discussion includes positive-order canonical curves with p=1 and P>=2. The scan confirms p>1. This is a possible omitted equality, not a transcription error.
-~~~~
-
-**Scope**  
-0.7
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 56
-
-## ENR-0055
-
-**Reported** · printing error
-
-p. 259 · s142R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-crescerà su quella di $|L|$ di $2d>d>1$
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-The Riemann–Roch increment should be d, so consider di d>1. Retain the scan-confirmed expression 2d>d>1 in the text.
-~~~~
-
-**Evidence**
-
-~~~~text
-[suspected_mathematical_printing_error] The preceding sentence gives degree increment 2d and genus increment d. In the Riemann–Roch dimension n-pi+p_a+1 these yield increment d, not 2d. The scan clearly prints 2d>d>1.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 55
-
-## ENR-0339
-
-**Reported** · printing error
-
-p. 260 · s143L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-OP and P
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-OB and B, the point is called B in the preceding description of type II.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0099: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 339
-
-## ENR-0340
-
-**Reported** · printing error
-
-p. 262 · s144L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-+s-1
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-+s+1, the same relation is printed with +1 on page 263.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0100: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 340
-
-## ENR-0341
-
-**Reported** · printing error
-
-p. 263 · s144R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-P=2(p-1)
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-P=2(p-1)+1, an apparent omitted +1 when compared with the plurigenus formulas.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0101: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 341
-
-## ENR-0342
-
-**Reported** · printing error
-
-p. 263 · s144R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-p-1=n-3
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-p-1=n-3-s, inconsistent with p=n-2-s printed above.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0102: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 342
-
-## ENR-0344
-
-**Reported** · printing error
-
-p. 263 · s144R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-2s-3
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-2(s-3), the contribution is written as 2(s-3) in the following total.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0103: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 344
-
-## ENR-0057
-
-**Reported** · printing error
-
-p. 265 · s145R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-un punto $A$ di $C$ risponde su $c$ un punto $A'$ per cui il gruppo $A'+G_{d-1}$ appartiene alla serie $g_d^{d-1}$ omologa ad $A$
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Consider A+G_{d-1} and omologa ad A' in the final two occurrences; preserve the printed A' and A in the edition.
-~~~~
-
-**Evidence**
-
-~~~~text
-[suspected_mathematical_printing_error] A is defined as a point of C, whereas A' is a point of c parametrizing a linear series on C. Therefore the divisor on C uses A, and the series is the one indexed by A'. The scan confirms the apparent reversal.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 57
-
-## ENR-0131
-
-**Reported** · printing error
-
-p. 27 · s023R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-contenuti
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-contenute, agreement with "esse" (the curves).
-~~~~
-
-**Evidence**
-
-~~~~text
-S0011: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 131
-
-## ENR-0058
-
-**Reported** · printing error
-
-p. 274 · s150L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-superficie (canonica). \(F_7\)
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Omit the full stop after (canonica), as an editorial proposal only.
-~~~~
-
-**Evidence**
-
-~~~~text
-[suspected_printing_error] If the visible dot is printed punctuation, it interrupts the noun phrase identifying the surface F_7 and may be a misplaced full stop. D0142 remains open because the supplied scan does not securely distinguish print from an accidental mark. The punctuation is retained; removal is only a conditional proposal.
-~~~~
-
-**Scope**  
-0.5
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 58
-
-## ENR-0347
-
-**Reported** · printing error
-
-p. 274 · s150L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-C_7(O^5O_1^2)
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-C'_7(O^5O_1^2), the preceding plane-image notation uses a prime.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0104: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 347
-
-## ENR-0350
-
-**Reported** · printing error
-
-p. 275 · s150R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-fuori di esso
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-fuori di essa, apparent agreement error with "curva doppia".
-~~~~
-
-**Evidence**
-
-~~~~text
-S0105: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 350
-
-## ENR-0353
-
-**Reported** · printing error
-
-p. 277 · s151R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-dal
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-del, the preposition appears erroneous after "fa parte".
-~~~~
-
-**Evidence**
-
-~~~~text
-S0106: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 353
-
-## ENR-0060
-
-**Reported** · printing error
-
-p. 280 · s153L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-completate dalla retta eccezionale $AA_1D$
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Consider AA_1B for the exceptional line, preserving AA_1D pending a source check.
-~~~~
-
-**Evidence**
-
-~~~~text
-[suspected_mathematical_printing_error] The immediately preceding definition says r contains A,A_1 and B, while D is the other [3,3] point. Thus AA_1D conflicts with the stated incidence of r. The supplied doubt-scan PDF does not include p280.
-~~~~
-
-**Scope**  
-0.7
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 60
-
-## ENR-0059
-
-**Reported** · printing error
-
-p. 281 · s153R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-Occorre considerare le $F_9$ che passano triplamente per i 4 punti doppi di $\Phi_3$
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Consider F_8 in place of F_9. Retain F_9 pending a source check; the doubt-scan PDF does not supply p281.
-~~~~
-
-**Evidence**
-
-~~~~text
-[suspected_mathematical_printing_error] The passage concerns the double curve of an F_8, of degree 12. The bisected intersection with Phi_3 must have degree 24=8·3; F_9 would give degree27, which cannot be halved to an integral curve degree. The subsequent plane image C_9 has spatial degree12, confirming the expected degree.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 59
-
-## ENR-0358
-
-**Reported** · printing error
-
-p. 286 · s155L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-varietà cubiche S_4
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-varietà cubiche di S_4, a preposition before the ambient-space symbol appears to be omitted.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0107: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 358
-
-## ENR-0360
-
-**Reported** · printing error
-
-p. 287 · s155R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-delle
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-dalle, the surfaces appear to be the agents of "segato".
-~~~~
-
-**Evidence**
-
-~~~~text
-S0108: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 360
-
-## ENR-0362
-
-**Reported** · printing error
-
-p. 290 · s157L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-F after "contenuto in"
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-|F|, apparently missing system bars in a sentence about subsystems.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0109: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 362
-
-## ENR-0365
-
-**Reported** · printing error
-
-p. 293 · s158R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-F
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-|F|, apparently missing system bars, unlike the preceding analogous display.
-~~~~
-
-**Evidence**
-
-~~~~text
-S0110: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
-~~~~
-
-**Scope**  
-0.75
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 365
+[Source](../../SOURCES.md#src-9f4cd3e89a6c21) · ENRIQUES-1949-0034 · [Original passage or record](https://github.com/KokunoYumeto/enriques-superficie-algebriche/blob/main/corrections_corretto.csv)

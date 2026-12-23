@@ -4,7 +4,2234 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-101 editorial · 19 unresolved
+102 editorial · 18 unresolved
+
+## ENR-0266
+
+**Editorial** · resolved doubt
+
+p. 175 · s099R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: the intersection-count symbol, transcribed as Latin a throughout this page -- a or \alpha.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\alpha throughout the intersection-count passage
+~~~~
+
+**Evidence**
+
+~~~~text
+D0095: Enlargement shows the Greek alpha form consistently in both prose occurrences and both displayed formulas. The corresponding Latin-a transcription should be changed in these four places.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 266
+
+## ENR-0782
+
+**Editorial** · markup fix
+
+p. 175 · s099R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 175
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 782
+
+## ENR-0270
+
+**Editorial** · resolved doubt
+
+p. 176 · s100L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: the exponent on the first n in the formula for t -- 3 or 2.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+n^3
+~~~~
+
+**Evidence**
+
+~~~~text
+D0096: The enlarged superscript has two rounded right lobes and no diagonal/base of a 2: the scan prints n cubed.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 270
+
+## ENR-0632
+
+**Editorial** · markup fix
+
+p. 177 · s100R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+{\small\noindent \textsc{Enriques F.} - \textit{Superficie algebriche.}\hfill 12\par}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\textsc{Enriques F.} - \textit{Superficie algebriche.}\quad 12
+~~~~
+
+**Evidence**
+
+~~~~text
+Segnatura tipografica conservata nel margine documentario, fuori dal periodo corrente; rimosso il contenitore di pagina che interrompeva il testo.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 632
+
+## ENR-1041
+
+**Editorial** · resolved doubt
+
+p. 178 (PDF 13)
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+the small mark after F in row 2, column 4 -- a prime; an ink blemish.
+~~~~
+
+**Evidence**
+
+~~~~text
+Audit A4-018: La scansione mostra dopo la F soltanto macchioline staccate e ad altezze diverse, non un apice ben formato, sicché si legge F senza apice come in tutte le altre derivate dello hessiano.
+~~~~
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 1041
+
+## ENR-0271
+
+**Unresolved** · open doubt
+
+p. 178 · s101L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: the small mark after F in row 2, column 4 -- a prime; an ink blemish.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+F'
+~~~~
+
+**Evidence**
+
+~~~~text
+D0097: There is a faint short diagonal mark to the upper right of F and another nearby speck; the scan does not establish whether the upper mark is a printed prime. Keep the supplied prime provisionally.
+~~~~
+
+**Scope**  
+0.45
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 271
+
+## ENR-0783
+
+**Editorial** · markup fix
+
+p. 178 · s101L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+te paragrafo. Le formule stabilite ci permet- | tono di determinare i caratteri appartenenti
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+te paragrafo. Le formule stabilite ci permettono di determinare i caratteri appartenenti
+~~~~
+
+**Evidence**
+
+~~~~text
+Ricongiunta una parola divisa dalla fine della pagina; eliminato soltanto il trattino di a capo.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 783
+
+## ENR-0784
+
+**Editorial** · markup fix
+
+p. 178 · s101L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 178
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 784
+
+## ENR-1040
+
+**Editorial** · transcription error
+
+p. 178 · s101L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+\dfrac{\partial^2 F'}{\partial y\partial u}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\dfrac{\partial^2 F}{\partial y\partial u}
+~~~~
+
+**Evidence**
+
+~~~~text
+Audit A4-018: Resolves % ??. At 5× the extra marks are disconnected flecks at different heights, not a securely formed prime. Every entry differentiates the same polynomial F and symmetry also requires F. Remove the conjectural prime; exact origin of the flecks (print versus scan) cannot be determined from this image.
+~~~~
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 1040
+
+## ENR-0993
+
+**Editorial** · transcription error
+
+p. 18 · s018L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+dalle
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+delle
+~~~~
+
+**Evidence**
+
+~~~~text
+The scan prints «componenti fisse delle C»; the inherited [sic] S0007 does not apply. Checked against the scan by Claude (Anthropic), 6 Nov 2026.
+~~~~
+
+**Scope**  
+0.98
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 993
+
+## ENR-0272
+
+**Editorial** · resolved doubt
+
+p. 180 · s102L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: the accent in Painlevè -- grave (Painlevè); acute (Painlevé).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Painlevè
+~~~~
+
+**Evidence**
+
+~~~~text
+D0098: The enlarged small-cap E carries a grave accent (sloping down to the right), so retain the printed spelling Painlevè.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 272
+
+## ENR-0785
+
+**Editorial** · markup fix
+
+p. 181 · s102R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 181
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 785
+
+## ENR-1043
+
+**Editorial** · resolved doubt
+
+p. 183 (PDF 18)
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+the punctuation at the end of the footnote -- ecc..; ecc.
+~~~~
+
+**Evidence**
+
+~~~~text
+Audit A4-022: La scansione mostra dopo ecc. un solo punto regolare, seguito da una piccola macchia irregolare più in basso, sicché la nota termina con un solo punto.
+~~~~
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 1043
+
+## ENR-0275
+
+**Unresolved** · open doubt
+
+p. 183 · s103R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: the punctuation at the end of the footnote -- ecc..; ecc.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+ecc..
+~~~~
+
+**Evidence**
+
+~~~~text
+D0099: The enlarged footnote has one clear stop after ecc and a smaller lower mark farther right. Their image does not securely establish whether the second mark is printed punctuation or a speck; retain the supplied double stop provisionally.
+~~~~
+
+**Scope**  
+0.45
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 275
+
+## ENR-1042
+
+**Editorial** · transcription error
+
+p. 183 · s103R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Cfr. \textsc{Enriques}, \textit{Ricerche ecc.}.}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Cfr. \textsc{Enriques}, \textit{Ricerche ecc.}}
+~~~~
+
+**Evidence**
+
+~~~~text
+Audit A4-022: Resolves % ??. At 6× only the period attached to ecc is a normal punctuation glyph; a small irregular lower fleck follows. The LaTeX period outside textit creates an unsupported duplicate full stop. Retain one period; origin of the fleck is undetermined.
+~~~~
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 1042
+
+## ENR-0276
+
+**Unresolved** · open doubt
+
+p. 185 · s104R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: the final vowel of delle before biaggiunte -- delle; dello.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+delle
+~~~~
+
+**Evidence**
+
+~~~~text
+D0100: The final vowel is damaged: its curved outline is visible, but the internal horizontal stroke distinguishing e from o is not secure. Retain delle provisionally without grammatical emendation.
+~~~~
+
+**Scope**  
+0.45
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 276
+
+## ENR-0786
+
+**Editorial** · markup fix
+
+p. 185 · s104R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 185
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 786
+
+## ENR-0278
+
+**Unresolved** · open doubt
+
+p. 186 · s105L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: the page number -- 184 is visible in the overlapped area; the underlying page number is not securely readable.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+186 (pagination by sequence; visible overlaid number 184)
+~~~~
+
+**Evidence**
+
+~~~~text
+D0101: The scan confirms the white occlusion and an overlaid 184; it does not reveal an underlying printed page number. Retain the already corrected 186 for citation as supplied, with the source limitation recorded. Confidence detail: high for the damage; underlying numeral unreadable.
+~~~~
+
+**Scope**  
+0.5
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 278
+
+## ENR-0279
+
+**Unresolved** · open doubt
+
+p. 186 · s105L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: covered beginnings, continuations after cor- and dirama-, and the first footnote mark -- no reliable reading of the covered portions is possible; only visible fragments are retained, and the note is attached here provisionally.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Only supplied visible fragments; no reconstruction
+~~~~
+
+**Evidence**
+
+~~~~text
+D0102: Large white occlusion hides the beginnings and continuations of the first paragraph, including the continuations of cor- and dirama- and the first footnote call. The attached scan cannot settle the missing text.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 279
+
+## ENR-0280
+
+**Unresolved** · open doubt
+
+p. 186 · s105L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: the clipped suffix before si può -- mente; uente; the preceding text and the beginning of the line containing numerici are covered.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+mente ... numerici (partial damaged fragments)
+~~~~
+
+**Evidence**
+
+~~~~text
+D0103: The initial strokes of the suffix before si può and the beginning of the numerici line are clipped by the same occlusion. Neither the original word nor whether the surviving first form is m/u can be securely established. Confidence detail: high for lacuna; low for fragment reading.
+~~~~
+
+**Scope**  
+0.5
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 280
+
+## ENR-0281
+
+**Unresolved** · open doubt
+
+p. 186 · s105L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: clipped word beginnings -- po (possibly uopo); urve (possibly curve); esti (possibly questi); other covered text cannot be read.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+po / urve / esti, as supplied fragments
+~~~~
+
+**Evidence**
+
+~~~~text
+D0104: White occlusion removes the left portions of these line beginnings. Possible completions are conjectural and must not be introduced.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 281
+
+## ENR-0618
+
+**Editorial** · markup fix
+
+p. 186 · s105L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Passaggio danneggiato o non verificabile senza avviso locale visibile.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+La parte superiore sinistra della scansione è coperta. Nei tre capoversi seguenti si conservano soltanto i frammenti leggibili, senza integrare le lacune. Il richiamo della prima nota è collocato provvisoriamente. Il testo continuo riprende con «Si designi dunque».
+~~~~
+
+**Evidence**
+
+~~~~text
+Aggiunto un avviso editoriale distinto dal testo di Enriques; nessuna ricostruzione o correzione del passo.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 618
+
+## ENR-0284
+
+**Editorial** · resolved doubt
+
+p. 188 · s106L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: sign before 3/2 -- minus or division sign; a dot is visible above the stroke.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+-\frac{3}{2}
+~~~~
+
+**Evidence**
+
+~~~~text
+D0105: Enlargement shows a minus bar and a small isolated upper speck, with no lower dot of a division sign. Preserve the minus reading.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 284
+
+## ENR-0787
+
+**Editorial** · markup fix
+
+p. 188 · s106L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 188
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 787
+
+## ENR-0788
+
+**Editorial** · markup fix
+
+p. 189 · s106R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+un suo punto doppio. Ora si conside | rino 3 piani tangenti doppi della \
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+un suo punto doppio. Ora si considerino 3 piani tangenti doppi della \
+~~~~
+
+**Evidence**
+
+~~~~text
+Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 788
+
+## ENR-0789
+
+**Editorial** · markup fix
+
+p. 189 · s106R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 189
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 789
+
+## ENR-0676
+
+**Editorial** · markup fix
+
+p. 19 · s018R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 19
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 676
+
+## ENR-0285
+
+**Editorial** · resolved doubt
+
+p. 190 · s107L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: punctuation after "hyperelliptiques" -- ".,", ",", or ".".
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+hyperelliptiques.,
+~~~~
+
+**Evidence**
+
+~~~~text
+D0106: Enlargement shows a full stop after the final s followed by a smaller descending comma before Acta. The existing period-plus-comma transcription is retained.
+~~~~
+
+**Scope**  
+0.7
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 285
+
+## ENR-0579
+
+**Editorial** · markup fix
+
+p. 191 · s107R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+N = 2 \cdot 6 = {}= 2\pi - 2
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+N = 2 \cdot 6 = 2\pi - 2
+~~~~
+
+**Evidence**
+
+~~~~text
+Remove only the repeated mathematical operator carried over at an original printed line break. Preserve all existing explanatory comments and all numerical values.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 579
+
+## ENR-0790
+
+**Editorial** · markup fix
+
+p. 191 · s107R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 191
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 790
+
+## ENR-1044
+
+**Editorial** · transcription error
+
+p. 191 · s107R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+24(P_a + 1) = 2 : 24(p_a + 1) = 48
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+24(P_a + 1) = 2 \cdot 24(p_a + 1) = 48
+~~~~
+
+**Evidence**
+
+~~~~text
+Audit A4-031: A 6× crop shows a raised multiplication dot and a much smaller faint speck underneath, not two comparable dots of a clearly formed colon. Best reading is multiplication, agreeing with =48. The original [sic] accusation of a source division-sign misprint is therefore not secure.
+~~~~
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 1044
+
+## ENR-0791
+
+**Editorial** · markup fix
+
+p. 192 · s108L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 192
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 791
+
+## ENR-0633
+
+**Editorial** · markup fix
+
+p. 193 · s108R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+\vadjust{\hbox to \linewidth{\textsc{Enriques F.} - \textit{Superficie algebriche.}\hfil 13}}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\textsc{Enriques F.} - \textit{Superficie algebriche.}\quad 13
+~~~~
+
+**Evidence**
+
+~~~~text
+Segnatura tipografica conservata nel margine documentario, fuori dal periodo corrente; rimosso il contenitore di pagina che interrompeva il testo.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 633
+
+## ENR-0792
+
+**Editorial** · markup fix
+
+p. 193 · s108R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 193
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 792
+
+## ENR-1045
+
+**Editorial** · resolved doubt
+
+p. 194 (PDF 28)
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+mark above the first C -- unmarked C with a speck, C', or \textbackslash{}\allowbreak bar\{C\}.
+~~~~
+
+**Evidence**
+
+~~~~text
+Audit A4-032: La scansione mostra sopra la prima C soltanto macchioline irregolari staccate, senza una barra continua né un apice a destra, sicché si conserva la C senza segni, come nel richiamo successivo della stessa pagina.
+~~~~
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 1045
+
+## ENR-0288
+
+**Unresolved** · open doubt
+
+p. 194 · s109L
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: mark above the first C -- unmarked C with a speck, C', or \bar{C}.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+C
+~~~~
+
+**Evidence**
+
+~~~~text
+D0107: A faint broken oblique stroke occurs above/right of C. It is not a clear full overbar, but the scan does not securely distinguish a prime from a speck; keep unmarked C provisionally.
+~~~~
+
+**Scope**  
+0.45
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 288
+
+## ENR-0793
+
+**Editorial** · markup fix
+
+p. 194 · s109L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 194
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 793
+
+## ENR-0794
+
+**Editorial** · markup fix
+
+p. 195 · s109R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 195
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 794
+
+## ENR-0290
+
+**Editorial** · resolved doubt
+
+p. 197 · s110R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: subscript in the final OA -- i or 1.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+OA_i
+~~~~
+
+**Evidence**
+
+~~~~text
+D0108: The enlarged final subscript matches the dotted i in the nearby A_i occurrences, rather than the digit 1.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 290
+
+## ENR-0795
+
+**Editorial** · markup fix
+
+p. 198 · s111L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 198
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 795
+
+## ENR-0291
+
+**Editorial** · resolved doubt
+
+p. 199 · s111R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: journal abbreviation and punctuation in footnote 1 -- "Mat." or "Nat."; comma or period after "Springer".
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Proc. Mat. Accad. Sc. U. S. A.; Springer, 1935
+~~~~
+
+**Evidence**
+
+~~~~text
+D0109: The enlarged note clearly prints an M with a central valley (Mat.), and a comma after Springer. Preserve both printed readings; Mat. is likely a bibliographic misprint, recorded separately.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 291
+
+## ENR-0111
+
+**Editorial** · resolved doubt
+
+p. 2 · s009L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: carattere della «o» in «proprie o infinitesime» -- «o» tonda / «o» corsiva.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\textit{proprie} o \textit{infinitesime}
+~~~~
+
+**Evidence**
+
+~~~~text
+D0007: La «o» è in tondo fra le due parole corsive, come già trascritto.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 111
+
+## ENR-0664
+
+**Editorial** · markup fix
+
+p. 2 · s009L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 2
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 664
+
+## ENR-0677
+
+**Editorial** · markup fix
+
+p. 20 · s020L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 20
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 677
+
+## ENR-0796
+
+**Editorial** · markup fix
+
+p. 200 · s112L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 200
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 796
+
+## ENR-0580
+
+**Editorial** · markup fix
+
+p. 201 · s112R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+C_6+2C_2+{}+2C_1
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+C_6+2C_2+2C_1
+~~~~
+
+**Evidence**
+
+~~~~text
+Remove only the repeated mathematical operator carried over at an original printed line break. Preserve all existing explanatory comments and all numerical values.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 580
+
+## ENR-0797
+
+**Editorial** · markup fix
+
+p. 201 · s112R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+_{10}+2C_1$, sussiste ancora nei ri | guardi della $C_{10}$ degenerante i
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+_{10}+2C_1$, sussiste ancora nei riguardi della $C_{10}$ degenerante i
+~~~~
+
+**Evidence**
+
+~~~~text
+Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 797
+
+## ENR-0798
+
+**Editorial** · markup fix
+
+p. 201 · s112R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 201
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 798
+
+## ENR-0581
+
+**Editorial** · markup fix
+
+p. 202 · s113L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+k(\pi)=k(3)={}=24
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+k(\pi)=k(3)=24
+~~~~
+
+**Evidence**
+
+~~~~text
+Remove only the repeated mathematical operator carried over at an original printed line break. Preserve all existing explanatory comments and all numerical values.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 581
+
+## ENR-0582
+
+**Editorial** · markup fix
+
+p. 202 · s113L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+C_{3n}={}=C_{6\pi-6}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+C_{3n}=C_{6\pi-6}
+~~~~
+
+**Evidence**
+
+~~~~text
+Remove only the repeated mathematical operator carried over at an original printed line break. Preserve all existing explanatory comments and all numerical values.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 582
+
+## ENR-0799
+
+**Editorial** · markup fix
+
+p. 202 · s113L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 202
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 799
+
+## ENR-0800
+
+**Editorial** · markup fix
+
+p. 203 · s113R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 203
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 800
+
+## ENR-0801
+
+**Editorial** · markup fix
+
+p. 204 · s114L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 204
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 801
+
+## ENR-1046
+
+**Editorial** · resolved doubt
+
+p. 205 (PDF 39)
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+degree symbol \textbackslash{}\allowbreak nu -- Greek nu; italic Latin v.
+~~~~
+
+**Evidence**
+
+~~~~text
+Audit A4-041: La scansione mostra per il grado lo stesso segno ricurvo che indica il grado nelle pagine 187-189 e nel capitolo VI, sicché la lettura come \(\nu\) greca è confermata.
+~~~~
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 1046
+
+## ENR-0294
+
+**Editorial** · resolved doubt
+
+p. 205 · s114R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: sign before d -- minus sign with a speck above it; division sign.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+-d
+~~~~
+
+**Evidence**
+
+~~~~text
+D0110: The scan shows a minus bar with one tiny off-axis upper speck and no lower dot; it is not a complete division sign.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 294
+
+## ENR-0295
+
+**Editorial** · resolved doubt
+
+p. 205 · s114R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: sign before 8 -- minus sign with a speck above it; division sign.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+-8
+~~~~
+
+**Evidence**
+
+~~~~text
+D0111: Enlargement shows only an upper speck over the minus bar, not the paired dots of division. The minus reading is retained.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 295
+
+## ENR-0296
+
+**Unresolved** · open doubt
+
+p. 205 · s114R
+
+*Version*  
+1949
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: degree symbol \nu -- Greek nu; italic Latin v.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\nu
+~~~~
+
+**Evidence**
+
+~~~~text
+D0112: The small italic glyph is v-shaped, and this scan does not distinguish Latin v from the historical Greek nu type with sufficient certainty. Retain nu provisionally.
+~~~~
+
+**Scope**  
+0.45
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 296
+
+## ENR-0802
+
+**Editorial** · markup fix
+
+p. 205 · s114R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 205
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 802
+
+## ENR-0652
+
+**Editorial** · markup fix
+
+p. 206 · s115L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Note marginali associate al cambio di pagina entro un capoverso lungo.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Note rilasciate dopo il primo capoverso o display completo della pagina originale.
+~~~~
+
+**Evidence**
+
+~~~~text
+Evitato che il compositore collochi le note nella pagina di lettura precedente alla relativa ancora; testo e ancore invariati.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 652
+
+## ENR-0803
+
+**Editorial** · markup fix
+
+p. 206 · s115L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+ttere una serie continua di trasfor | mazioni birazionali in se stessa; g
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+ttere una serie continua di trasformazioni birazionali in se stessa; g
+~~~~
+
+**Evidence**
+
+~~~~text
+Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 803
+
+## ENR-0804
+
+**Editorial** · markup fix
+
+p. 206 · s115L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 206
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 804
+
+## ENR-0805
+
+**Editorial** · markup fix
+
+p. 207 · s115R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+ietà caratteristica di queste super | ficie, che stabiliremo più avanti,
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+ietà caratteristica di queste superficie, che stabiliremo più avanti,
+~~~~
+
+**Evidence**
+
+~~~~text
+Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 805
+
+## ENR-0806
+
+**Editorial** · markup fix
+
+p. 207 · s115R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 207
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 806
+
+## ENR-0299
+
+**Editorial** · resolved doubt
+
+p. 208 · s116L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: punctuation after 3k -- semicolon or comma.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+semicolon after 3k
+~~~~
+
+**Evidence**
+
+~~~~text
+D0113: Enlargement shows an upper dot and a lower comma-shaped stroke: the punctuation is a semicolon.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 299
+
+## ENR-0807
+
+**Editorial** · markup fix
+
+p. 208 · s116L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 208
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 807
+
+## ENR-0300
+
+**Editorial** · resolved doubt
+
+p. 209 · s116R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: mark after "certo" -- printed comma or scan speck.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+certo, ordine
+~~~~
+
+**Evidence**
+
+~~~~text
+D0114: A comma-shaped mark sits at the normal baseline immediately after certo. Preserve this printed punctuation, despite the unusual syntax.
+~~~~
+
+**Scope**  
+0.7
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 300
+
+## ENR-0634
+
+**Editorial** · markup fix
+
+p. 209 · s116R
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+\vadjust{\hbox to \linewidth{\small\textsc{Enriques F.} - \textit{Superficie algebriche.}\hfil 14}}
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\textsc{Enriques F.} - \textit{Superficie algebriche.}\quad 14
+~~~~
+
+**Evidence**
+
+~~~~text
+Segnatura tipografica conservata nel margine documentario, fuori dal periodo corrente; rimosso il contenitore di pagina che interrompeva il testo.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 634
+
+## ENR-0043
+
+**Editorial** · transcription error
+
+p. 210 · s117L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+detta \(\overline{C}_j\), la sezione
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+detta \(\overline{C}_j\) la sezione
+~~~~
+
+**Evidence**
+
+~~~~text
+The scan shows only the subscript j descender and no following comma; D0115.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 43
+
+## ENR-0301
+
+**Editorial** · resolved doubt
+
+p. 210 · s117L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+% ?? uncertain: punctuation after the first \overline{C}_j -- comma or only the subscript descender.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\overline{C}_j la sezione (no comma)
+~~~~
+
+**Evidence**
+
+~~~~text
+D0115: Enlargement shows only the descender of the subscript j; no separate comma follows it before la. Remove the transcription's extra comma.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 301
+
+## ENR-0583
+
+**Editorial** · markup fix
+
+p. 210 · s117L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+|L| = {}= |4C + K|
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+|L| = |4C + K|
+~~~~
+
+**Evidence**
+
+~~~~text
+Remove only the repeated mathematical operator carried over at an original printed line break. Preserve all existing explanatory comments and all numerical values.
+~~~~
+
+**Scope**  
+0.95
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 583
+
+## ENR-0808
+
+**Editorial** · markup fix
+
+p. 210 · s117L
+
+*Version*  
+Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
+
+**Reading or claim**
+
+~~~~text
+Interruzione di pagina prima di 210
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Continuazione del medesimo paragrafo/formula.
+~~~~
+
+**Evidence**
+
+~~~~text
+Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
+~~~~
+
+**Scope**  
+1
+
+[Source](../../SOURCES.md#src-b902aa7574510a) · row 808
 
 ## ENR-0809
 
@@ -1489,2218 +3716,3 @@ Audit A5-009: La scansione mostra dopo «intorni» una macchia d’inchiostro ir
 ~~~~
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 1054
-
-## ENR-0324
-
-**Unresolved** · open doubt
-
-p. 244 · s135L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: raised mark after "intorni" before "delle" -- scan/ink speck (reading adopted) or printed asterisk.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain intorni delle with no asterisk, as supplied.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0128: A raised dark, vaguely star-shaped blot is visible after intorni. The scan cannot establish whether it is an asterisk or ink damage, and there is no corresponding note on the page.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 324
-
-## ENR-0826
-
-**Editorial** · markup fix
-
-p. 245 · s135R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 245
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 826
-
-## ENR-1055
-
-**Editorial** · resolved doubt
-
-p. 246
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Mark after "particolari" -- a comma or a non-text blemish.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A5-012: La scansione mostra dopo «particolari» un segno stampato a forma di virgola, che si conserva come virgola del testo.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1055
-
-## ENR-0044
-
-**Editorial** · transcription error
-
-p. 246 · s136L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-sul piano doppio $\infty^2$ curve
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-sul piano doppio $\infty^3$ curve
-~~~~
-
-**Evidence**
-
-~~~~text
-[transcription_error] D0129: the scan clearly prints an exponent 3, confirmed visually at enlargement.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 44
-
-## ENR-0325
-
-**Editorial** · resolved doubt
-
-p. 246 · s136L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: Exponent of infinity after "sul piano doppio" -- 2 or 3.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-The exponent is 3: \infty^3.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0129: The enlarged glyph has the two curved lobes and open left side of 3, and matches the nearby printed infinity-cubed expressions.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 325
-
-## ENR-0326
-
-**Unresolved** · open doubt
-
-p. 246 · s136L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: Mark after "particolari" -- a comma or a non-text blemish.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain the supplied comma after particolari pending a cleaner witness.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0130: The mark is an unusually fine diagonal scratch descending from the word rather than an unambiguous comma body. It might be damaged punctuation or a non-text mark.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 326
-
-## ENR-0827
-
-**Editorial** · markup fix
-
-p. 246 · s136L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 246
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 827
-
-## ENR-0327
-
-**Editorial** · resolved doubt
-
-p. 248 · s137L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: Capital letter after "D_6." -- E or È; a nearby mark obscures its upper part.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-E di fatto
-~~~~
-
-**Evidence**
-
-~~~~text
-D0131: The enlarged capital has no separate accent above it. A blemish overlaps its upper-right/middle portion but does not form a grave accent.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 327
-
-## ENR-0828
-
-**Editorial** · markup fix
-
-p. 248 · s137L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 248
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 828
-
-## ENR-0678
-
-**Editorial** · markup fix
-
-p. 25 · s022R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 25
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 678
-
-## ENR-0329
-
-**Editorial** · resolved doubt
-
-p. 250 · s138L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: Punctuation after "almeno" -- semicolon or comma.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-almeno;
-~~~~
-
-**Evidence**
-
-~~~~text
-D0132: Both the upper dot and the lower comma-shaped part are visible in the enlarged scan, confirming a semicolon despite the unusual syntax.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 329
-
-## ENR-0330
-
-**Editorial** · resolved doubt
-
-p. 250 · s138L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: Second character of "sistema" in "punti base del sistema" -- damaged i or an apostrophe, giving "s’stema".
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-sistema, with a damaged i.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0133: Two vertically aligned ink components are visible: a dot and a shortened stem. This is a damaged i rather than a single apostrophe.
-~~~~
-
-**Scope**  
-0.7
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 330
-
-## ENR-0589
-
-**Editorial** · markup fix
-
-p. 250 · s138L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-$(n= =2\pi-2)$
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-$(n=2\pi-2)$
-~~~~
-
-**Evidence**
-
-~~~~text
-Remove only the repeated mathematical operator carried over at an original printed line break. Preserve all existing explanatory comments and all numerical values.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 589
-
-## ENR-0829
-
-**Editorial** · markup fix
-
-p. 250 · s138L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 250
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 829
-
-## ENR-0830
-
-**Editorial** · markup fix
-
-p. 251 · s138R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 251
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 830
-
-## ENR-0332
-
-**Editorial** · resolved doubt
-
-p. 252 · s139L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: Small mark immediately after "1)" -- a scan speck or a comma.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-1) la, without an intervening comma.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0134: The extra mark is a tiny cross-shaped speck immediately below the parenthesis; it lacks a comma body or descending hook.
-~~~~
-
-**Scope**  
-0.7
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 332
-
-## ENR-0831
-
-**Editorial** · markup fix
-
-p. 252 · s139L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 252
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 831
-
-## ENR-1056
-
-**Editorial** · resolved doubt
-
-p. 253
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Mark between "il" and "punto" -- a printed hyphen or a non-text stroke.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A5-022: La scansione mostra tra «il» e «punto» un breve tratto orizzontale stampato, che si conserva come trattino.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1056
-
-## ENR-0333
-
-**Unresolved** · open doubt
-
-p. 253 · s139R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: Mark between "il" and "punto" -- a printed hyphen or a non-text stroke.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain il-punto provisionally.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0135: A distinct short oblique stroke appears between il and punto, but its steep angle and thinness do not establish whether it is a damaged hyphen or a scanning mark.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 333
-
-## ENR-0832
-
-**Editorial** · markup fix
-
-p. 253 · s139R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 253
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 832
-
-## ENR-0833
-
-**Editorial** · markup fix
-
-p. 254 · s140L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 254
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 833
-
-## ENR-0834
-
-**Editorial** · markup fix
-
-p. 255 · s140R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-e regolari di genere 1 con curva ca | nonica d’ordine zero, mediante il v
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-e regolari di genere 1 con curva canonica d’ordine zero, mediante il v
-~~~~
-
-**Evidence**
-
-~~~~text
-Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 834
-
-## ENR-0835
-
-**Editorial** · markup fix
-
-p. 255 · s140R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 255
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 835
-
-## ENR-0336
-
-**Editorial** · resolved doubt
-
-p. 257 · s141R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: second digit of the subscript in F_{16} after S_9 -- 6 or 8.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-F_{16}
-~~~~
-
-**Evidence**
-
-~~~~text
-D0136: The enlarged second subscript digit has the lower bowl and open upper-left stroke of 6; it is not an 8 with two closed bowls.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 336
-
-## ENR-0637
-
-**Editorial** · markup fix
-
-p. 257 · s141R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-\hbox to \linewidth{\textsc{Enriques F.} - \textit{Superficie algebriche.}\hfil 17}
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\textsc{Enriques F.} - \textit{Superficie algebriche.}\quad 17
-~~~~
-
-**Evidence**
-
-~~~~text
-Segnatura tipografica conservata nel margine documentario, fuori dal periodo corrente; rimosso il contenitore di pagina che interrompeva il testo.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 637
-
-## ENR-1057
-
-**Editorial** · resolved doubt
-
-p. 258
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-punctuation after p\textasciicircum{}\{(1)\}=1 -- semicolon or comma.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A5-027: La scansione mostra un punto e virgola, non una virgola, dopo p^{(1)}=1.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1057
-
-## ENR-0337
-
-**Unresolved** · open doubt
-
-p. 258 · s142L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: punctuation after p^{(1)}=1 -- semicolon or comma.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain the supplied semicolon after p^{(1)}=1 provisionally.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0137: The lower comma is clear, but the tiny upper-left dot that would make it a semicolon is faint and offset. This scan does not securely distinguish a damaged semicolon from a comma plus speck.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 337
-
-## ENR-0836
-
-**Editorial** · markup fix
-
-p. 258 · s142L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 258
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 836
-
-## ENR-0338
-
-**Unresolved** · open doubt
-
-p. 259 · s142R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: character after d in d’ramazione -- apostrophe or a defective i.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Lettura d’ramazione conservata; diramazione resta una possibilità.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0138: Nel controllo indipendente dell’ingrandimento il segno alto è visibile, ma il tratto inferiore della presunta i non è abbastanza distinto da separare con sicurezza una lettera difettosa da un apostrofo. Poiché non si tratta di un errore di trascrizione manifesto, non si applica la correzione proposta.
-~~~~
-
-**Scope**  
-0.55
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 338
-
-## ENR-0653
-
-**Editorial** · markup fix
-
-p. 259 · s142R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Note marginali associate al cambio di pagina entro un capoverso lungo.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Note rilasciate dopo il primo capoverso o display completo della pagina originale.
-~~~~
-
-**Evidence**
-
-~~~~text
-Evitato che il compositore collochi le note nella pagina di lettura precedente alla relativa ancora; testo e ancore invariati.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 653
-
-## ENR-0837
-
-**Editorial** · markup fix
-
-p. 259 · s142R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 259
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 837
-
-## ENR-0679
-
-**Editorial** · markup fix
-
-p. 26 · s023L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 26
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 679
-
-## ENR-0838
-
-**Editorial** · markup fix
-
-p. 260 · s143L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 260
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 838
-
-## ENR-0839
-
-**Editorial** · markup fix
-
-p. 261 · s143R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 261
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 839
-
-## ENR-0840
-
-**Editorial** · markup fix
-
-p. 262 · s144L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 262
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 840
-
-## ENR-1058
-
-**Editorial** · resolved doubt
-
-p. 263
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-stroke between punto and (2n-s-4) -- printed hyphen or scan mark.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A5-036: La scansione mostra un trattino stampato tra «punto» e la parentesi di (2n-s-4).
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1058
-
-## ENR-0343
-
-**Unresolved** · open doubt
-
-p. 263 · s144R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: stroke between punto and (2n-s-4) -- printed hyphen or scan mark.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain punto-(2n-s-4)-plo provisionally.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0139: The short stroke after punto is thin and oblique, unlike the clear dark hyphen before plo. It could be a degraded hyphen or a scan mark; visual evidence does not decide.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 343
-
-## ENR-0590
-
-**Editorial** · markup fix
-
-p. 263 · s144R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-5(2n-s)-6-6s+{}+2(s-3)=10n-9s-12
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-5(2n-s)-6-6s+2(s-3)=10n-9s-12
-~~~~
-
-**Evidence**
-
-~~~~text
-Remove only the repeated mathematical operator carried over at an original printed line break. Preserve all existing explanatory comments and all numerical values.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 590
-
-## ENR-0841
-
-**Editorial** · markup fix
-
-p. 263 · s144R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 263
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 841
-
-## ENR-0345
-
-**Unresolved** · open doubt
-
-p. 265 · s145R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: mark before superficie in the second quoted title -- opening square bracket, opening parenthesis, or scan blemish.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain the supplied opening square bracket before superficie provisionally.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0140: The mark has upper and lower curved pieces with a damaged middle. It resembles a broken bracket or parenthesis but cannot securely be assigned to either, or excluded as damage.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 345
-
-## ENR-0842
-
-**Editorial** · markup fix
-
-p. 265 · s145R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 265
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 842
-
-## ENR-0843
-
-**Editorial** · markup fix
-
-p. 266 · s146L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 266
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 843
-
-## ENR-0346
-
-**Unresolved** · open doubt
-
-p. 267 · s146R
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the low mark between "e" and "mercè" -- comma (transcribed) or scan speck.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain e, mercè provisionally.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0141: A small low stroke is visible after e, but it is much finer than the nearby clear comma after 3. It may be damaged punctuation or an incidental mark.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 346
-
-## ENR-0680
-
-**Editorial** · markup fix
-
-p. 27 · s023R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 27
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 680
-
-## ENR-0994
-
-**Editorial** · transcription error
-
-p. 27 · s023R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-\textit{sistema somma minimo}
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\textit{sistema somma minima}
-~~~~
-
-**Evidence**
-
-~~~~text
-The scan prints «sistema somma minima» in italics. Checked against the scan by Claude (Anthropic), 6 Nov 2026.
-~~~~
-
-**Scope**  
-0.98
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 994
-
-## ENR-0844
-
-**Editorial** · markup fix
-
-p. 270 · s148L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-neppure un piano multiplo (che por | terebbe \(p=3\)), ma soltanto resta
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-neppure un piano multiplo (che porterebbe \(p=3\)), ma soltanto resta
-~~~~
-
-**Evidence**
-
-~~~~text
-Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 844
-
-## ENR-0845
-
-**Editorial** · markup fix
-
-p. 270 · s148L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 270
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 845
-
-## ENR-0846
-
-**Editorial** · markup fix
-
-p. 272 · s149L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 272
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 846
-
-## ENR-0638
-
-**Editorial** · markup fix
-
-p. 273 · s149R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-\textsc{Enriques F.} - \textit{Superficie algebriche.}\hfill 18
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\textsc{Enriques F.} - \textit{Superficie algebriche.}\quad 18
-~~~~
-
-**Evidence**
-
-~~~~text
-Segnatura tipografica conservata nel margine documentario, fuori dal periodo corrente; rimosso il contenitore di pagina che interrompeva il testo.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 638
-
-## ENR-0847
-
-**Editorial** · markup fix
-
-p. 273 · s149R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 273
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 847
-
-## ENR-0990
-
-**Editorial** · markup fix
-
-p. 273 · s149R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Formula in due segmenti al cambio di pagina, con operatore ripetuto.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-39=65-18-8
-~~~~
-
-**Evidence**
-
-~~~~text
-Ricongiunta in un solo ambiente matematico; conservato un solo operatore di continuazione e mantenuta l’ancora nel punto esatto della divisione.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 990
-
-## ENR-1059
-
-**Editorial** · resolved doubt
-
-p. 274
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-the dot after "(canonica)" -- printed full stop (transcribed) or scan speck.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A5-043: La scansione mostra un punto fermo distinto sulla linea di base subito dopo la parentesi chiusa di «(canonica)»: è punteggiatura a stampa, benché superflua, e va conservata come trascritta.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1059
-
-## ENR-0348
-
-**Unresolved** · open doubt
-
-p. 274 · s150L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: the dot after "(canonica)" -- printed full stop (transcribed) or scan speck.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-La lettura (canonica). F_7 è conservata.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0142: Il segno basso dopo la parentesi è visibile, ma non è possibile stabilire con sicurezza se appartenga alla stampa o sia accidentale. L’anomalia sintattica non autorizza una correzione della trascrizione; il dubbio resta aperto.
-~~~~
-
-**Scope**  
-0.5
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 348
-
-## ENR-0848
-
-**Editorial** · markup fix
-
-p. 274 · s150L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 274
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 848
-
-## ENR-0349
-
-**Editorial** · resolved doubt
-
-p. 275 · s150R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: dot counts in the index ranges of C_{11} and K_7 -- four (transcribed) or three per range.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Four dots in each of the four indicated index ranges.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0143: The enlarged C_11 and K_7 expressions each visibly have four separate baseline dots between B_1 and B_9 and between D_1 and D_8.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 349
-
-## ENR-0849
-
-**Editorial** · markup fix
-
-p. 275 · s150R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 275
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 849
-
-## ENR-0351
-
-**Editorial** · resolved doubt
-
-p. 276 · s151L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: The exponent of the first infinity symbol -- 26 or 28.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\infty^{26}
-~~~~
-
-**Evidence**
-
-~~~~text
-D0144: The last digit has a lower closed bowl with an open upper stroke, agreeing with 6 rather than 8.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 351
-
-## ENR-0352
-
-**Editorial** · resolved doubt
-
-p. 276 · s151L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: The plane symbol after "tangente" and "piano" -- Greek alpha or italic a.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Greek alpha in both references to the tangent plane.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0145: Both plane glyphs have the loop and crossing/rightward tail of alpha; the neighboring italic a denoting the line has a different shape.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 352
-
-## ENR-0591
-
-**Editorial** · markup fix
-
-p. 276 · s151L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-C_2 + {}+ C'_2 + 3a
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-C_2 + C'_2 + 3a
-~~~~
-
-**Evidence**
-
-~~~~text
-Remove only the repeated mathematical operator carried over at an original printed line break. Preserve all existing explanatory comments and all numerical values.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 591
-
-## ENR-0660
-
-**Editorial** · markup fix
-
-p. 276 · s151L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-iperel- | littiche
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-iperellittiche
-~~~~
-
-**Evidence**
-
-~~~~text
-Tolto il trattino di fine pagina, mantenuti il corsivo e l’ancora nel punto della divisione della parola.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 660
-
-## ENR-0850
-
-**Editorial** · markup fix
-
-p. 276 · s151L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 276
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 850
-
-## ENR-1060
-
-**Editorial** · transcription error
-
-p. 276 · s151L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-genere 4 iperellittiche sono $\infty^{26}$ e il possesso
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-genere 4 iperellittiche sono $\infty^{28}$ e il possesso
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A5-045: U024; PDF page 41; 432-dpi crop viii_zooms/U024.png. The source image reads28;26 is the mathematically justified value7+4+15 on the complete nonspecial g³₇ locus. Thus the transcription silently corrected an original numerical misprint. Retain28 diplomatically and annotate26.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1060
-
-## ENR-0354
-
-**Editorial** · resolved doubt
-
-p. 277 · s151R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: The shape of the genus symbol -- \varrho or \rho.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-\varrho = 0
-~~~~
-
-**Evidence**
-
-~~~~text
-D0146: The genus glyph has a curved descender that turns left and back, matching varrho rather than the straight-descender rho form.
-~~~~
-
-**Scope**  
-0.95
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 354
-
-## ENR-0851
-
-**Editorial** · markup fix
-
-p. 277 · s151R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-lle due coniche $C_2$, $C'_2$ proie | zioni di $C_4$, $C'_4$. Così appare
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-lle due coniche $C_2$, $C'_2$ proiezioni di $C_4$, $C'_4$. Così appare
-~~~~
-
-**Evidence**
-
-~~~~text
-Ricongiunte senza spazio le parti di una parola che la trascrizione aveva separato con un commento percentuale al cambio di pagina.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 851
-
-## ENR-0852
-
-**Editorial** · markup fix
-
-p. 277 · s151R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 277
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 852
-
-## ENR-0853
-
-**Editorial** · markup fix
-
-p. 278 · s152L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 278
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 853
-
-## ENR-0854
-
-**Editorial** · markup fix
-
-p. 279 · s152R
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 279
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 854
-
-## ENR-0681
-
-**Editorial** · markup fix
-
-p. 28 · s024L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 28
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 681
-
-## ENR-0355
-
-**Unresolved** · open doubt
-
-p. 282 · s154L
-
-*Version*  
-1949
-
-**Reading or claim**
-
-~~~~text
-% ?? uncertain: An oblique mark follows B in "17 punti A e B" -- a scan speck or a prime on B.
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Retain unprimed B provisionally.
-~~~~
-
-**Evidence**
-
-~~~~text
-D0147: A short oblique mark is clearly visible above and to the right of B, but it has irregular broken edges and is more horizontal than neighboring primes. It may be a prime or a scan speck.
-~~~~
-
-**Scope**  
-0.45
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 355
-
-## ENR-0855
-
-**Editorial** · markup fix
-
-p. 282 · s154L
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-Interruzione di pagina prima di 282
-~~~~
-
-**Correction or proposal**
-
-~~~~text
-Continuazione del medesimo paragrafo/formula.
-~~~~
-
-**Evidence**
-
-~~~~text
-Eliminate le righe vuote introdotte dal taglio della scansione; conservato il punto di inizio pagina con la sua ancora.
-~~~~
-
-**Scope**  
-1
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 855
-
-## ENR-1061
-
-**Editorial** · resolved doubt
-
-p. 283
-
-*Version*  
-Our AI-produced transcription of the 1949 edition, read against the scan. The entry concerns the transcription, not the 1949 print.
-
-**Reading or claim**
-
-~~~~text
-The dot following the running head -- a printed full stop or a scan speck.
-~~~~
-
-**Evidence**
-
-~~~~text
-Audit A5-052: La scansione mostra un punto fermo distinto sulla linea di base dopo «PLURICANONICHE» nel titolo corrente: il punto è a stampa e va conservato.
-~~~~
-
-[Source](../../SOURCES.md#src-b902aa7574510a) · row 1061
