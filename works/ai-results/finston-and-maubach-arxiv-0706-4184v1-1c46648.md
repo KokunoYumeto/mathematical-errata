@@ -1,6 +1,6 @@
 # Finston and Maubach, arXiv:0706.4184v1
 
-Not stated separately in the record
+David Finston, Stefan Maubach
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

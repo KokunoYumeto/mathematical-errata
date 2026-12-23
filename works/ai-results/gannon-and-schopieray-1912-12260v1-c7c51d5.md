@@ -1,6 +1,6 @@
 # Gannon and Schopieray 1912.12260v1
 
-Not stated separately in the record
+Terry Gannon, Andrew Schopieray
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

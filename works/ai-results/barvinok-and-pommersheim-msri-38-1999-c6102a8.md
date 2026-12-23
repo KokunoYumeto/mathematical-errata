@@ -1,6 +1,6 @@
 # Barvinok and Pommersheim MSRI 38, 1999
 
-Not stated separately in the record
+Alexander Barvinok, James E. Pommersheim
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

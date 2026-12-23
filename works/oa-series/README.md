@@ -61,6 +61,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Descriptive set theory and the Becker–Kechris Theorem](descriptive-set-theory-and-the-beckerkechris-d400c1a.md) | Fabien Hoareau | [2](descriptive-set-theory-and-the-beckerkechris-d400c1a.md) |
 | [Descriptive set theory, Paris course notes](descriptive-set-theory-paris-course-notes-f2f0685.md) | François Le Maître | [45](descriptive-set-theory-paris-course-notes-f2f0685.md) |
 | [Diameter 2 Properties](diameter-2-properties-ff3bb52.md) | Johann Langemets | [1](diameter-2-properties-ff3bb52.md) |
+| [Duality for crossed products and the structure of von Neumann algebras of type III](duality-for-crossed-products-and-the-structur-dad4ffd.md) | Masamichi Takesaki | [1](duality-for-crossed-products-and-the-structur-dad4ffd.md) |
 | [Dualizability and index of subfactors](dualizability-and-index-of-subfactors-86f58ef.md) | Arthur Bartels, Christopher L. Douglas and André Henriques | [1](dualizability-and-index-of-subfactors-86f58ef.md) |
 | [Entanglement of Formation of an Arbitrary State of Two Rebits](entanglement-of-formation-of-an-arbitrary-sta-c04d06d.md) | Carlton M. Caves, Christopher A. Fuchs and Pranaw Rungta | [5](entanglement-of-formation-of-an-arbitrary-sta-c04d06d.md) |
 | [Equivariant measurable liftings](equivariant-measurable-liftings-7b2812f.md) | Nicolas Monod | [10](equivariant-measurable-liftings-7b2812f.md) |
@@ -79,7 +80,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Generalisations of the limit functional](generalisations-of-the-limit-functional-a97ec07.md) | Terence Tao | [2](generalisations-of-the-limit-functional-a97ec07.md) |
 | [Gentle Measurement of Quantum States and Differential Privacy](gentle-measurement-of-quantum-states-and-diff-641786e.md) | Scott Aaronson and Guy N. Rothblum | [2](gentle-measurement-of-quantum-states-and-diff-641786e.md) |
 | [Grothendieck inequality, random matrices and quantum expanders](grothendieck-inequality-random-matrices-and-q-1ec96bd.md) | Gilles Pisier; recorded by Kei Hasegawa | [3](grothendieck-inequality-random-matrices-and-q-1ec96bd.md) |
-| [Grothendieck1955\_1966 (the run cites the work by this key; the record gives no title)](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) | Not stated separately in the record | [1](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) |
+| [Grothendieck1955\_1966 (the run cites the work by this key; the record gives no title)](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) | Alexander Grothendieck | [1](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) |
 | [Grothendieck’s theorem, past and present, expanded version](grothendiecks-theorem-past-and-present-expand-6dd6492.md) | Gilles Pisier | [3](grothendiecks-theorem-past-and-present-expand-6dd6492.md) |
 | [Grundzüge der Mengenlehre](grundzuge-der-mengenlehre-9885167.md) | Felix Hausdorff | [1](grundzuge-der-mengenlehre-9885167.md) |
 | [Hahn–Banach Theorem](hahnbanach-theorem-1c47bc8.md) | Stefano Bianchini | [13](hahnbanach-theorem-1c47bc8.md) |
@@ -96,8 +97,8 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Introduction to Mathematical Reasoning](introduction-to-mathematical-reasoning-5143ad7.md) | Chris Woodward | [14](introduction-to-mathematical-reasoning-5143ad7.md) |
 | [Introduction to Spectral Theory](introduction-to-spectral-theory-678887f.md) | Stéphane Nonnenmacher | [1](introduction-to-spectral-theory-678887f.md) |
 | [Introduction to Tensor Products of Banach Spaces](introduction-to-tensor-products-of-banach-spa-a14f28d.md) | Raymond A. Ryan | [13](introduction-to-tensor-products-of-banach-spa-a14f28d.md) |
-| [KechrisMarks2020 (the run cites the work by this key; the record gives no title)](kechrismarks2020-the-run-cites-the-work-by-th-17f500c.md) | Not stated separately in the record | [1](kechrismarks2020-the-run-cites-the-work-by-th-17f500c.md) |
-| [Kempf2023TensorProductMultilevel (the run cites the work by this key; the record gives no title)](kempf2023tensorproductmultilevel-the-run-cite-4de5551.md) | Not stated separately in the record | [7](kempf2023tensorproductmultilevel-the-run-cite-4de5551.md) |
+| [KechrisMarks2020 (the run cites the work by this key; the record gives no title)](kechrismarks2020-the-run-cites-the-work-by-th-17f500c.md) | Alexander S. Kechris, Andrew S. Marks | [1](kechrismarks2020-the-run-cites-the-work-by-th-17f500c.md) |
+| [Kempf2023TensorProductMultilevel (the run cites the work by this key; the record gives no title)](kempf2023tensorproductmultilevel-the-run-cite-4de5551.md) | Rüdiger Kempf | [7](kempf2023tensorproductmultilevel-the-run-cite-4de5551.md) |
 | [Krieger’s finite generator theorem for actions of countable groups I](kriegers-finite-generator-theorem-for-actions-e0bdaec.md) | Brandon Seward | [1](kriegers-finite-generator-theorem-for-actions-e0bdaec.md) |
 | [Lecture notes for Math 205A](lecture-notes-for-math-205a-9de4a44.md) | Lenya Ryzhik | [9](lecture-notes-for-math-205a-9de4a44.md) |
 | [Lecture notes for Math55a: Honors Abstract Algebra, Fall2016](lecture-notes-for-math55a-honors-abstract-alg-d72a1cd.md) | Noam D. Elkies | [4](lecture-notes-for-math55a-honors-abstract-alg-d72a1cd.md) |
@@ -113,7 +114,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [MAT 449, Representation theory](mat-449-representation-theory-9f69194.md) | Sophie Morel | [3](mat-449-representation-theory-9f69194.md) |
 | [MATH 145 lecture notes, first iteration](math-145-lecture-notes-first-iteration-6289ec3.md) | University of Waterloo, course notes hosted by Jason P. Bell | [3](math-145-lecture-notes-first-iteration-6289ec3.md) |
 | [Markov kernels in Mathlib’s probability library](markov-kernels-in-mathlibs-probability-librar-669f3a7.md) | Rémy Degenne | [9](markov-kernels-in-mathlibs-probability-librar-669f3a7.md) |
-| [MasudaTomatsu2012RohlinFlows (the run cites the work by this key; the record gives no title)](masudatomatsu2012rohlinflows-the-run-cites-th-90975e3.md) | Not stated separately in the record | [2](masudatomatsu2012rohlinflows-the-run-cites-th-90975e3.md) |
+| [MasudaTomatsu2012RohlinFlows (the run cites the work by this key; the record gives no title)](masudatomatsu2012rohlinflows-the-run-cites-th-90975e3.md) | Toshihiko Masuda, Reiji Tomatsu | [2](masudatomatsu2012rohlinflows-the-run-cites-th-90975e3.md) |
 | [Math 261y, von Neumann Algebras, Lecture 15](math-261y-von-neumann-algebras-lecture-15-e845e90.md) | Jacob Lurie | [8](math-261y-von-neumann-algebras-lecture-15-e845e90.md) |
 | [Mathematical Methods in Quantum Mechanics](mathematical-methods-in-quantum-mechanics-c65ae83.md) | Gerald Teschl | [33](mathematical-methods-in-quantum-mechanics-c65ae83.md) |
 | [Mathlib.Probability.Kernel.Disintegration.Density](mathlib-probability-kernel-disintegration-den-4f619c0.md) | Mathlib contributors | [1](mathlib-probability-kernel-disintegration-den-4f619c0.md) |
@@ -166,9 +167,10 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Operator Algebras: Errata and Addenda](operator-algebras-errata-and-addenda-9f31673.md) | Bruce Blackadar | [1](operator-algebras-errata-and-addenda-9f31673.md) |
 | [Operator Algebras: Theory of C\*-Algebras and von Neumann Algebras, revised author version](operator-algebras-theory-of-c-algebras-and-vo-1f1d2c2.md) | Bruce Blackadar | [28](operator-algebras-theory-of-c-algebras-and-vo-1f1d2c2.md) |
 | [Operator Theoretic Aspects of Ergodic Theory](operator-theoretic-aspects-of-ergodic-theory-b5736a3.md) | Tanja Eisner, Bálint Farkas, Markus Haase and Rainer Nagel | [5](operator-theoretic-aspects-of-ergodic-theory-b5736a3.md) |
+| [Operator valued weights without structure theory](operator-valued-weights-without-structure-the-3f5e1f9.md) | Tony Falcone, Masamichi Takesaki | [1](operator-valued-weights-without-structure-the-3f5e1f9.md) |
 | [Operators which are the difference of two projections](operators-which-are-the-difference-of-two-pro-982bad2.md) | Esteban Andruchow | [4](operators-which-are-the-difference-of-two-pro-982bad2.md) |
 | [Ordinary Differential Equations and Dynamical Systems](ordinary-differential-equations-and-dynamical-96f1c37.md) | Gerald Teschl | [3](ordinary-differential-equations-and-dynamical-96f1c37.md) |
-| [Pisier2013UNCUT (the run cites the work by this key; the record gives no title)](pisier2013uncut-the-run-cites-the-work-by-thi-ef94e4e.md) | Not stated separately in the record | [1](pisier2013uncut-the-run-cites-the-work-by-thi-ef94e4e.md) |
+| [Pisier2013UNCUT (the run cites the work by this key; the record gives no title)](pisier2013uncut-the-run-cites-the-work-by-thi-ef94e4e.md) | Gilles Pisier | [1](pisier2013uncut-the-run-cites-the-work-by-thi-ef94e4e.md) |
 | [Polish spaces, UNT Math 6010 course notes](polish-spaces-unt-math-6010-course-notes-de3a4ed.md) | Steve Jackson | [2](polish-spaces-unt-math-6010-course-notes-de3a4ed.md) |
 | [Polishness of the Wijsman topology revisited](polishness-of-the-wijsman-topology-revisited-3225b74.md) | László Zsilinszky | [2](polishness-of-the-wijsman-topology-revisited-3225b74.md) |
 | [Projections in a diffuse von Neumann algebra](projections-in-a-diffuse-von-neumann-algebra-8cf9a3d.md) | Tattwamasi Amrutam, with comments by Matthias Ludewig and Narutaka Ozawa | [3](projections-in-a-diffuse-von-neumann-algebra-8cf9a3d.md) |
@@ -196,8 +198,8 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Set Theory](set-theory-d33a85f.md) | Frank Stephan | [3](set-theory-d33a85f.md) |
 | [Set theoretic real analysis](set-theoretic-real-analysis-f10e2a2.md) | Krzysztof Ciesielski | [1](set-theoretic-real-analysis-f10e2a2.md) |
 | [Set theory following Jech](set-theory-following-jech-d860d22.md) | J. D. Monk | [8](set-theory-following-jech-d860d22.md) |
-| [Shahmurov2010 (the run cites the work by this key; the record gives no title)](shahmurov2010-the-run-cites-the-work-by-this-1bbac75.md) | Not stated separately in the record | [5](shahmurov2010-the-run-cites-the-work-by-this-1bbac75.md) |
-| [Smythe2017Operators (the run cites the work by this key; the record gives no title)](smythe2017operators-the-run-cites-the-work-by-69a0541.md) | Not stated separately in the record | [2](smythe2017operators-the-run-cites-the-work-by-69a0541.md) |
+| [Shahmurov2010 (the run cites the work by this key; the record gives no title)](shahmurov2010-the-run-cites-the-work-by-this-1bbac75.md) | Rishad Shahmurov | [5](shahmurov2010-the-run-cites-the-work-by-this-1bbac75.md) |
+| [Smythe2017Operators (the run cites the work by this key; the record gives no title)](smythe2017operators-the-run-cites-the-work-by-69a0541.md) | Iian B. Smythe | [2](smythe2017operators-the-run-cites-the-work-by-69a0541.md) |
 | [Some Notes on Standard Borel and Related Spaces](some-notes-on-standard-borel-and-related-spac-8abc122.md) | Chris Preston | [15](some-notes-on-standard-borel-and-related-spac-8abc122.md) |
 | [Spaces of operator-valued functions measurable with respect to the strong operator topology](spaces-of-operator-valued-functions-measurabl-90bef24.md) | Oscar Blasco and Jan van Neerven | [5](spaces-of-operator-valued-functions-measurabl-90bef24.md) |
 | [Spectral theory for a class of non-normal operators](spectral-theory-for-a-class-of-non-normal-ope-eff413b.md) | Harry Gonshor | [4](spectral-theory-for-a-class-of-non-normal-ope-eff413b.md) |
@@ -225,10 +227,10 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [The metric-valued Lebesgue differentiation theorem in measure spaces and its applications](the-metric-valued-lebesgue-differentiation-th-01cc647.md) | Danka Lučić and Enrico Pasqualetto | [21](the-metric-valued-lebesgue-differentiation-th-01cc647.md) |
 | [The optimal differentiation basis and liftings of L-infinity](the-optimal-differentiation-basis-and-lifting-a8ec940.md) | Jürgen Bliedtner and Peter A. Loeb | [8](the-optimal-differentiation-basis-and-lifting-a8ec940.md) |
 | [The theory of integration in a space of an infinite number of dimensions](the-theory-of-integration-in-a-space-of-an-in-06b0c37.md) | Børge Jessen | [1](the-theory-of-integration-in-a-space-of-an-in-06b0c37.md) |
-| [Theory of Operator Algebras I](theory-of-operator-algebras-i-7195682.md) | Masamichi Takesaki | [107](theory-of-operator-algebras-i-7195682.md) |
-| [Theory of Operator Algebras II](theory-of-operator-algebras-ii-64a450f.md) | Masamichi Takesaki | [31](theory-of-operator-algebras-ii-64a450f.md) |
-| [Theory of Operator Algebras III](theory-of-operator-algebras-iii-f81a905.md) | Masamichi Takesaki | [28](theory-of-operator-algebras-iii-f81a905.md) |
-| [TolandWilliams1998preprint (the run cites the work by this key; the record gives no title)](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) | Not stated separately in the record | [6](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) |
+| [Theory of Operator Algebras I](theory-of-operator-algebras-i-7195682.md) | Masamichi Takesaki | [1–120](theory-of-operator-algebras-i-7195682.md), [121–156](theory-of-operator-algebras-i-7195682-2.md) |
+| [Theory of Operator Algebras II](theory-of-operator-algebras-ii-64a450f.md) | Masamichi Takesaki | [119](theory-of-operator-algebras-ii-64a450f.md) |
+| [Theory of Operator Algebras III](theory-of-operator-algebras-iii-f81a905.md) | Masamichi Takesaki | [88](theory-of-operator-algebras-iii-f81a905.md) |
+| [TolandWilliams1998preprint (the run cites the work by this key; the record gives no title)](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) | John F. Toland, David Williams | [6](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) |
 | [Topics in the theory of Pettis integration](topics-in-the-theory-of-pettis-integration-8a70c16.md) | Kazimierz Musiał | [6](topics-in-the-theory-of-pettis-integration-8a70c16.md) |
 | [Topics\_2\_2021.pdf](topics-2-2021-pdf-71c5fc1.md) | Università degli Studi di Trieste, course notes, personal byline not verified | [1](topics-2-2021-pdf-71c5fc1.md) |
 | [Topological properties of the unitary group](topological-properties-of-the-unitary-group-0069168.md) | Jesús Espinoza and Bernardo Uribe | [10](topological-properties-of-the-unitary-group-0069168.md) |

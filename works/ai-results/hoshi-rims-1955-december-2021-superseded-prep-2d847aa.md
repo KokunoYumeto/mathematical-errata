@@ -1,6 +1,6 @@
 # Hoshi RIMS-1955, December 2021, superseded preprint
 
-Not stated separately in the record
+Yuichiro Hoshi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

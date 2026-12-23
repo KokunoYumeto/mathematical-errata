@@ -1,6 +1,6 @@
 # Agrawal and Vinay, TR08-062
 
-Not stated separately in the record
+Manindra Agrawal, V. Vinay
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

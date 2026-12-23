@@ -1,6 +1,6 @@
 # Iovanov and Sistko, arXiv:1603.00109v1
 
-Not stated separately in the record
+Miodrag C. Iovanov, Alexander Sistko
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

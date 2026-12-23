@@ -1,6 +1,6 @@
 # Livingston, Merten and van der Schaaf, Mathlib AlgebraicGeometry/Morphisms/ClosedImmersion.lean d13f23b723b8
 
-Not stated separately in the record
+Amelia Livingston, Christian Merten, Jonas van der Schaaf
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

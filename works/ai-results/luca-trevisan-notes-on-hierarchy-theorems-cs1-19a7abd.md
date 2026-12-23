@@ -1,6 +1,6 @@
 # Luca Trevisan, Notes on Hierarchy Theorems, CS172 handout 7, 14 December 2009
 
-Not stated separately in the record
+Luca Trevisan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

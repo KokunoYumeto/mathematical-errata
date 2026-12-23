@@ -1,6 +1,6 @@
 # Spelier and van Gent, Mathlib d13f23b723b8
 
-Not stated separately in the record
+Pim Spelier, Daan van Gent
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Maltsiniotis arXiv:1009.2331v1
 
-Not stated separately in the record
+Georges Maltsiniotis
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

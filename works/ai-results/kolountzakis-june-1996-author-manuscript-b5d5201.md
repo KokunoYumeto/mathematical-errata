@@ -1,6 +1,6 @@
 # Kolountzakis, June 1996 author manuscript
 
-Not stated separately in the record
+Mihail N. Kolountzakis
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

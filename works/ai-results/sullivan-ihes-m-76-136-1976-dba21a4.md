@@ -1,6 +1,6 @@
 # Sullivan, IHÉS M/76/136 (1976)
 
-Not stated separately in the record
+Dennis Sullivan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

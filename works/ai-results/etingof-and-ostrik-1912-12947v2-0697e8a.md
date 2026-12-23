@@ -1,6 +1,6 @@
 # Etingof and Ostrik 1912.12947v2
 
-Not stated separately in the record
+Pavel Etingof, Victor Ostrik
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

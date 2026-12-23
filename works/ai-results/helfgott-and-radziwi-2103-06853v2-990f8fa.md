@@ -1,6 +1,6 @@
 # Helfgott and Radziwiłł 2103.06853v2
 
-Not stated separately in the record
+Harald Andrés Helfgott, Maksym Radziwiłł
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

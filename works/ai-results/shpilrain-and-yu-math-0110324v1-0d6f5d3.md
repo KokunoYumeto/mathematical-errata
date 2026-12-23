@@ -1,6 +1,6 @@
 # Shpilrain and Yu, math/0110324v1
 
-Not stated separately in the record
+Vladimir Shpilrain, Jie-Tai Yu
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

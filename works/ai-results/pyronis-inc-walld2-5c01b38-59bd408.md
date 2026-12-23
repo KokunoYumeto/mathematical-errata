@@ -1,6 +1,6 @@
 # Pyronis-Inc/WallD2 5c01b38
 
-Not stated separately in the record
+Pyronis-Inc (GitHub organisation)
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

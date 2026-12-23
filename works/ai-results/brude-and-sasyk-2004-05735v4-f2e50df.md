@@ -1,6 +1,6 @@
 # Brude and Sasyk 2004.05735v4
 
-Not stated separately in the record
+Javier Brude, Román Sasyk
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

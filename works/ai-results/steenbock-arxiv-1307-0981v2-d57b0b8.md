@@ -1,6 +1,6 @@
 # Steenbock, arXiv:1307.0981v2
 
-Not stated separately in the record
+Markus Steenbock
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

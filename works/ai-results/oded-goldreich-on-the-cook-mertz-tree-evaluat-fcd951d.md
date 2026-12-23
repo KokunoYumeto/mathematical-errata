@@ -1,6 +1,6 @@
 # Oded Goldreich, On the Cook-Mertz Tree Evaluation procedure, ECCC TR24-109 revision 2
 
-Not stated separately in the record
+Oded Goldreich
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

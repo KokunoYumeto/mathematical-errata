@@ -1,6 +1,6 @@
 # Miller, Riemann’s Hypothesis and Tests for Primality
 
-Not stated separately in the record
+Gary L. Miller
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

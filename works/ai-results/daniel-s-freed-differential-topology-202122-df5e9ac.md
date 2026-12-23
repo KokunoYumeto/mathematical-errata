@@ -1,6 +1,6 @@
 # Daniel S. Freed, Differential Topology, 2021–22
 
-Not stated separately in the record
+Daniel S. Freed
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

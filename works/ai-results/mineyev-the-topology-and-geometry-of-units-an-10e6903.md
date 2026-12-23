@@ -1,6 +1,6 @@
 # Mineyev, The topology and geometry of units and zero-divisors, 12 August 2026 revision
 
-Not stated separately in the record
+Igor Mineyev
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

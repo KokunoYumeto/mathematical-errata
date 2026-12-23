@@ -1,6 +1,6 @@
 # C. F. Gauss, Werke IV, principal GDZ scan 14
 
-Not stated separately in the record
+Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

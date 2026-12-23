@@ -1,6 +1,6 @@
 # David Solymosi, UBC Summer Report 2011
 
-Not stated separately in the record
+David Solymosi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Gouëzel and Shchur, arXiv:1810.04579v1 and Gouëzel’s CNRS publication list
 
-Not stated separately in the record
+Sébastien Gouëzel, Vladimir Shchur
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

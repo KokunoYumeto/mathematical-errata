@@ -1,6 +1,6 @@
 # Meyerovitch, Sanadhya and Solomon arXiv:2211.07140v1
 
-Not stated separately in the record
+Tom Meyerovitch, Shrey Sanadhya, Yaar Solomon
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

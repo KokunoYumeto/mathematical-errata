@@ -1,6 +1,6 @@
 # Henry arXiv:1609.04622v1
 
-Not stated separately in the record
+Simon Henry
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

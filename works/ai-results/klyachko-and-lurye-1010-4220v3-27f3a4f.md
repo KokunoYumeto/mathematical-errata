@@ -1,6 +1,6 @@
 # Klyachko and Lurye 1010.4220v3
 
-Not stated separately in the record
+Anton A. Klyachko, Denis E. Lurye
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

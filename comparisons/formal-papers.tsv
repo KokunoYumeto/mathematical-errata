@@ -6,6 +6,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 0708.4039	0708.4039v3	Combinatorial fiber bundles and fragmentation of a fiberwise PL-homeomorphism	ART-30	no ID match	https://arxiv.org/abs/0708.4039	
 0710.5718	0710.5718v1	Elias Baro, Normal triangulations in o-minimal structures	T5-BV-SF-0049	no ID match	https://arxiv.org/abs/0710.5718	
 0711.4167	0711.4167v1	Uniqueness cases in odd type groups of finite Morley rank	RES-BBN1	no ID match	https://arxiv.org/abs/0711.4167	
+0712.2046	0712.2046	Diviseur thêta et formes différentielles	TT-IN23-TONG-2010-1.2.1	no ID match	https://arxiv.org/abs/0712.2046	
 0712.3135	0712.3135v2	Lehner, Neuhauser and Woess, arXiv:0712.3135v2	AIR-f197-basis, AIR-f197-compression, AIR-f197-diagonal, AIR-f197-orbit, AIR-f197-units	no ID match	https://arxiv.org/abs/0712.3135	
 0804.1495	0804.1495v4	Differential modules on \(p\)-adic polyannuli	RES-KX1, RES-KX2, RES-KX3	no ID match	https://arxiv.org/abs/0804.1495	
 0804.1554	0804.1554v3	Inseparable local uniformization	RES-TM8	no ID match	https://arxiv.org/abs/0804.1554	
@@ -284,7 +285,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2412.18361	2412.18361v2	Wang, Zhang, Zheng and Zhu, arXiv:2412.18361v2	AIR-f342-primitive, AIR-f342-volume	no ID match	https://arxiv.org/abs/2412.18361	
 2502.00731	2502.00731v1	Diophantine approximation and the subspace theorem	T4-IN17-GOEL-LUNIA-RAY2025-PROP-2.16-LOG-PLUS	no ID match	https://arxiv.org/abs/2502.00731	
 2502.05276	2502.05276v1, 2502.05276v2	Dennis Sweeney, \emph{Homotopy Types of Small Semigroups}.	T6-C3-SF-SWEENEY-001, T6-C3-SF-SWEENEY-002, T6-C3-SF-SWEENEY-003, T6-C3-SF-SWEENEY-V1-001, T6-C3-SF-SWEENEY-V1-002, T6-C3-SF-SWEENEY-V1-003, T6-C5-SWEENEY-V2-ORDER11-COUNT	no ID match	https://arxiv.org/abs/2502.05276	
-2502.05956	2502.05956v2	"Divided powers and K\""ahler differentials"	TT-E09-sf-pd-derivation-product, TT-E09-sf-pd-indecomposable-factorization, TT-E09-sf-pd-presentation-sign	no ID match	https://arxiv.org/abs/2502.05956	
+2502.05956	2502.05956, 2502.05956v2	"Divided powers and K\""ahler differentials"	TT-E09-sf-pd-derivation-product, TT-E09-sf-pd-indecomposable-factorization, TT-E09-sf-pd-presentation-sign, TT-IN23-KMAIL-KOZAK-MILLER-6.4	no ID match	https://arxiv.org/abs/2502.05956	
 2502.12357	2502.12357v3	"The Japanese and universally Japanese properties for valuation rings and Pr\""ufer domains"	RES-GS1, RES-GS2, RES-GS3, RES-GS4, RES-GS5	no ID match	https://arxiv.org/abs/2502.12357	
 2502.12428	2502.12428v3	Batubara, Garzella and Pan, K3 surfaces of any Artin–Mazur height over finite fields	T1-C6-SF-BGP-CARTIER-DEGREE, T1-C6-SF-BGP-CYCLOTOMIC-DEGREE, T1-C6-SF-BGP-WITT-DIGITS, T1-C6-SF-BGP-WITT-SIGN	no ID match	https://arxiv.org/abs/2502.12428	
 2502.17779	2502.17779v1	Ryan Williams, Simulating Time With Square-Root Space, arXiv:2502.17779v1	AIR-f137-complete, AIR-f137-haltReject, AIR-f137-hierarchyUse	no ID match	https://arxiv.org/abs/2502.17779	
@@ -307,7 +308,7 @@ identifier	as_cited	work	ids	result	paper_url	google_url
 2507.13358	2507.13358v1	Algebras of p-Adic Distributions Induced by Pointwise Products of F-Series	COL-CLM-0160, COL-CLM-0161, COL-CLM-0162, COL-CLM-0163, COL-CLM-0164, COL-CLM-0165, COL-CLM-0166, COL-CLM-0167, COL-CLM-0168, COL-CLM-0170, COL-CLM-0171, COL-CLM-0172, COL-CLM-0173, COL-CLM-0174, COL-CLM-0175, COL-CLM-0176, COL-CLM-0177, COL-CLM-0178, COL-CLM-0179, COL-CLM-0180, COL-CLM-0181	no ID match	https://arxiv.org/abs/2507.13358	
 2507.15695	2507.15695v3	Philip Engel, Olivier de Gaay Fortman and Stefan Schreieder, Combinatorics and Hodge theory of degenerations of abelian varieties: A survey of the Mumford construction	TT-C6-SF-MUMFORD-CONE-SPAN, TT-C6-SF-MUMFORD-FULL-DIMENSION	no ID match	https://arxiv.org/abs/2507.15695	
 2507.15704	2507.15704v4	Engel–de Gaay Fortman–Schreieder, Optimality of the Prym–Tyurin construction for A_6; Engel–Schreieder, On the degree of subvarieties on abelian varieties; Engel–de Gaay Fortman–Schreieder, Matroids and the integral Hodge conjecture for abelian varieties	TT-C6-SF-ODDPRIME-GEOMETRIC-BRIDGE	no ID match	https://arxiv.org/abs/2507.15704	
-2507.17631	2507.17631v2	An integral comparison of crystalline and de Rham cohomology	TT-E09-sf-mixed-uniformizer-evaluation	no ID match	https://arxiv.org/abs/2507.17631	
+2507.17631	2507.17631, 2507.17631v2	An integral comparison of crystalline and de Rham cohomology	TT-E09-sf-mixed-uniformizer-evaluation, TT-IN23-ABHINANDAN-YOUCIS-3.18	no ID match	https://arxiv.org/abs/2507.17631	
 2507.22056	2507.22056v1	$p$-integrability	NOTE-REGULAR	no ID match	https://arxiv.org/abs/2507.22056	
 2508.15971	2508.15971v5	On a relation between Deninger's foliated dynamical systems and Connes-Consani's adelic spaces	ART-31	no ID match	https://arxiv.org/abs/2508.15971	
 2510.00848	2510.00848v4	Closed exact categories of modules over generalized adic rings. Part 1 · The bounded case	ART-E16	no ID match	https://arxiv.org/abs/2510.00848	
@@ -400,6 +401,7 @@ math/0511279	math/0511279	Grothendieck and SGA2 contributors, Cohomologie locale
 math/0602034	math/0602034v1	Model theory of partial differential fields: from commuting to noncommuting derivations	RES-SNG1, RES-SNG2, RES-SNG3, RES-SNG4, RES-SNG5, RES-SNG6, RES-SNG7, RES-SNG8	no ID match	https://arxiv.org/abs/math/0602034	
 math/0603239	math/0603239v3	Snyder, Groups with a Character of Large Degree, arXiv:math/0603239v3	AIR-f197-orbitOrder, AIR-f197-orderContext, AIR-f197-trivialInduce	no ID match	https://arxiv.org/abs/math/0603239	
 math/0603666	math/0603666v1	Finite type and the effective Nullstellensatz	RES-HE1, RES-HE2, RES-HE3, RES-HE4, RES-HE5	no ID match	https://arxiv.org/abs/math/0603666	
+math/0604593	math/0604593	Potentially good reduction of Barsotti–Tate groups	TT-IN23-LIU-2007-5.2.2-CONSTANT	no ID match	https://arxiv.org/abs/math/0604593	
 math/0607083	math/0607083v1	Donaldson, arXiv:math/0607083v1	AIR-f342-donaldson-spell	no ID match	https://arxiv.org/abs/math/0607083	
 math/0607671	math/0607671v2	Bridson and Tweedale, arXiv:math/0607671v2	AIR-f321-infimum, AIR-f321-rank	no ID match	https://arxiv.org/abs/math/0607671	
 math/0608206	math/0608206v1	Partial zeta functions	ART-27	no ID match	https://arxiv.org/abs/math/0608206	

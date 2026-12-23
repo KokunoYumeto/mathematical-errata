@@ -1,6 +1,6 @@
 # de Dios Pont, Grebík, Greenfeld and Madrid, arXiv:2610.15785v1
 
-Not stated separately in the record
+Jaume de Dios Pont, Jan Grebík, Rachel Greenfeld, José Madrid
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

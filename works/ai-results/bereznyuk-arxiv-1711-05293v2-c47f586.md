@@ -1,6 +1,6 @@
 # Bereznyuk, arXiv:1711.05293v2
 
-Not stated separately in the record
+Vadim Bereznyuk
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

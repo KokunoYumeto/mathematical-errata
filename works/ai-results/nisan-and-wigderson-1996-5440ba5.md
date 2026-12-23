@@ -1,6 +1,6 @@
 # Nisan and Wigderson 1996
 
-Not stated separately in the record
+Noam Nisan, Avi Wigderson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

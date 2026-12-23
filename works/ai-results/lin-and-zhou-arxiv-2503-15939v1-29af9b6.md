@@ -1,6 +1,6 @@
 # Lin and Zhou, arXiv:2503.15939v1
 
-Not stated separately in the record
+Dexie Lin, Hengyu Zhou
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

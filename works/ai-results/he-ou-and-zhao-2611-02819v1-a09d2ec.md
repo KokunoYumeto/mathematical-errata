@@ -1,6 +1,6 @@
 # He, Ou and Zhao 2611.02819v1
 
-Not stated separately in the record
+Entong He, Fengning Ou, Mingnan Zhao
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

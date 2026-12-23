@@ -1,6 +1,6 @@
 # J. S. Milne, Fields and Galois Theory v5.10, 2022
 
-Not stated separately in the record
+James S. Milne
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Volume I principal scan I\_s0064.png, C3 supplied witness, inspected 2026-12-13
 
-Not stated separately in the record
+Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

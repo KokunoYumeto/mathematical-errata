@@ -1,6 +1,6 @@
 # Kayal et al., TR14-005
 
-Not stated separately in the record
+Neeraj Kayal, Nutan Limaye, Chandan Saha, Srikanth Srinivasan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

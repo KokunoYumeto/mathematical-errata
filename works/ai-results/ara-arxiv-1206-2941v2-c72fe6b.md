@@ -1,6 +1,6 @@
 # Ara arXiv:1206.2941v2
 
-Not stated separately in the record
+Dimitri Ara
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

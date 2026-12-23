@@ -1,6 +1,6 @@
 # Grothendieck and Dieudonné, EGA IV, third part, 1966
 
-Not stated separately in the record
+Alexander Grothendieck, Jean Dieudonné
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

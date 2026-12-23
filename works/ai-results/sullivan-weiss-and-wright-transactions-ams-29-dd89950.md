@@ -1,6 +1,6 @@
 # Sullivan, Weiss and Wright, Transactions AMS 295 (1986)
 
-Not stated separately in the record
+Dennis Sullivan, Benjamin Weiss, J. D. Maitland Wright
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

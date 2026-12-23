@@ -1,6 +1,6 @@
 # Martin and Miao, abc triples, 2016
 
-Not stated separately in the record
+Greg Martin, Winnie Miao
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

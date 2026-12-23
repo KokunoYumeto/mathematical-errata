@@ -1,6 +1,6 @@
 # C. F. Gauss, Werke I, principal GDZ scan 152
 
-Not stated separately in the record
+Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

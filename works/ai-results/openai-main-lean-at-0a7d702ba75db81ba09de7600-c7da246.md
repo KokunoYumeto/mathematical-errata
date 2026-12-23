@@ -1,6 +1,6 @@
 # OpenAI Main.lean at 0a7d702ba75db81ba09de7600adeefcd637588c1
 
-Not stated separately in the record
+OpenAI
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

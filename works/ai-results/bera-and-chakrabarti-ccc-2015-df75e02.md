@@ -1,6 +1,6 @@
 # Bera and Chakrabarti, CCC 2015
 
-Not stated separately in the record
+Suman K. Bera, Amit Chakrabarti
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

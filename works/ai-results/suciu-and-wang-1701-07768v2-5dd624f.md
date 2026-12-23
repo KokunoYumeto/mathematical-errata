@@ -1,6 +1,6 @@
 # Suciu and Wang 1701.07768v2
 
-Not stated separately in the record
+Alexander I. Suciu, He Wang
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

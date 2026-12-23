@@ -1,6 +1,6 @@
 # Melvin Hochster, Homological conjectures and lim Cohen-Macaulay sequences
 
-Not stated separately in the record
+Melvin Hochster
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

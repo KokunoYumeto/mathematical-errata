@@ -1,6 +1,6 @@
 # Lazebnik and Ustimenko, author's version of Explicit construction of graphs
 
-Not stated separately in the record
+Felix Lazebnik, Vasiliy A. Ustimenko
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

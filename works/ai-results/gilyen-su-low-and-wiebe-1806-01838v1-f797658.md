@@ -1,6 +1,6 @@
 # Gilyén, Su, Low and Wiebe 1806.01838v1
 
-Not stated separately in the record
+András Gilyén, Yuan Su, Guang Hao Low, Nathan Wiebe
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

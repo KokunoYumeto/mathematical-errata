@@ -1,6 +1,6 @@
 # Miller 1976
 
-Not stated separately in the record
+Miller
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

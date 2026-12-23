@@ -1,6 +1,6 @@
 # Dykema and Juschenko, On stable finiteness of group rings, Algebra and Discrete Mathematics 19 (2015)
 
-Not stated separately in the record
+Ken Dykema, Kate Juschenko
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

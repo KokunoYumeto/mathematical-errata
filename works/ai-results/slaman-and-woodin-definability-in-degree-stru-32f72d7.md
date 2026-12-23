@@ -1,6 +1,6 @@
 # Slaman and Woodin, Definability in Degree Structures, 21 July 2005
 
-Not stated separately in the record
+Theodore A. Slaman, W. Hugh Woodin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

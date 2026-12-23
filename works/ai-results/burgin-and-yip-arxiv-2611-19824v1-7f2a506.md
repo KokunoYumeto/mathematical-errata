@@ -1,6 +1,6 @@
 # Burgin and Yip, arXiv:2611.19824v1
 
-Not stated separately in the record
+Alex Burgin, Chi Hoi Yip
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

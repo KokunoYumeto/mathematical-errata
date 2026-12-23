@@ -1,6 +1,6 @@
 # Elkhadhra, arXiv:1211.0106v1
 
-Not stated separately in the record
+Fredj Elkhadhra
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

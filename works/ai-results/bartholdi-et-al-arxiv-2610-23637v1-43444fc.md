@@ -1,6 +1,6 @@
 # Bartholdi et al., arXiv:2610.23637v1
 
-Not stated separately in the record
+Laurent Bartholdi, Martin R. Bridson, Roman Mikhailov, John Nicholson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

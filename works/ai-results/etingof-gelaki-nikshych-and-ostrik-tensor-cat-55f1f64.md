@@ -1,6 +1,6 @@
 # Etingof, Gelaki, Nikshych and Ostrik, Tensor Categories (2015)
 
-Not stated separately in the record
+Pavel Etingof, Shlomo Gelaki, Dmitri Nikshych, Victor Ostrik
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Tao, 254A Notes 1
 
-Not stated separately in the record
+Terence Tao
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

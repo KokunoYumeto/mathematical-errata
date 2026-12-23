@@ -1,6 +1,6 @@
 # Elek and Szabó, arXiv:math/0305440v2
 
-Not stated separately in the record
+Gábor Elek, Endre Szabó
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

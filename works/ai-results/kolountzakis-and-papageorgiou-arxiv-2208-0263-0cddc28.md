@@ -1,6 +1,6 @@
 # Kolountzakis and Papageorgiou arXiv:2208.02637v2
 
-Not stated separately in the record
+Mihail N. Kolountzakis, Effie Papageorgiou
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

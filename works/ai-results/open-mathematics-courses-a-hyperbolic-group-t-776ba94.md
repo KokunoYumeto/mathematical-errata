@@ -1,6 +1,6 @@
 # Open Mathematics Courses: A hyperbolic group that is not residually finite Lesson 2
 
-Not stated separately in the record
+Open Mathematics Courses
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

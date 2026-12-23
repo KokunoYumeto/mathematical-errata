@@ -1,6 +1,6 @@
 # Coulembier and Flake arXiv:2507.02722v1
 
-Not stated separately in the record
+Kevin Coulembier, Johannes Flake
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Kumar and Saraf, arXiv:1404.1950v1
 
-Not stated separately in the record
+Mrinal Kumar, Shubhangi Saraf
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

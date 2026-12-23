@@ -1,6 +1,6 @@
 # Elkhadhra and Khemiri Mimouni, C. R. Acad. Sci. Paris Ser. I 344 (2007)
 
-Not stated separately in the record
+Fredj Elkhadhra, Souad Khemiri Mimouni
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

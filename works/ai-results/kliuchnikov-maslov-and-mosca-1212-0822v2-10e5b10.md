@@ -1,6 +1,6 @@
 # Kliuchnikov, Maslov and Mosca 1212.0822v2
 
-Not stated separately in the record
+Vadym Kliuchnikov, Dmitri Maslov, Michele Mosca
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Cúth and Kalenda, arXiv:2604.01875v1
 
-Not stated separately in the record
+Marek Cúth, Ondřej F. K. Kalenda
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

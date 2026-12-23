@@ -1,6 +1,6 @@
 # Hajłasz, Analysis I, author PDF read 12 December 2026
 
-Not stated separately in the record
+Piotr Hajłasz
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Xuan Kien Phung, Generalized Gottschalk’s conjecture for sofic groups and applications, arXiv:2403.05998v1
 
-Not stated separately in the record
+Xuan Kien Phung
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

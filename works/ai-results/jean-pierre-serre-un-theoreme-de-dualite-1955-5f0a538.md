@@ -1,6 +1,6 @@
 # Jean-Pierre Serre, Un théorème de dualité, 1955
 
-Not stated separately in the record
+Jean-Pierre Serre
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

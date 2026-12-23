@@ -1,6 +1,6 @@
 # Kawauchi 2303.13728v4 and journal 2024
 
-Not stated separately in the record
+Akio Kawauchi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

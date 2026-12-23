@@ -1,6 +1,6 @@
 # Xuemiao Chen and Song Sun, Algebraic tangent cones of reflexive sheaves, arXiv:1808.02172v1 (2018), read 2026-12-12
 
-Not stated separately in the record
+Xuemiao Chen, Song Sun
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

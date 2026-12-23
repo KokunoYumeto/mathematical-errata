@@ -1,6 +1,6 @@
 # Greenfeld and Tao, arXiv:2010.03254v3
 
-Not stated separately in the record
+Rachel Greenfeld, Terence Tao
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

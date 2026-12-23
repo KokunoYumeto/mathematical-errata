@@ -1,6 +1,6 @@
 # Stephen Doty and Anne Henke, arXiv:math/0205186v1
 
-Not stated separately in the record
+Stephen Doty, Anne Henke
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

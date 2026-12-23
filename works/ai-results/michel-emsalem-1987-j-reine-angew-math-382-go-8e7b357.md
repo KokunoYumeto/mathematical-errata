@@ -1,6 +1,6 @@
 # Michel Emsalem 1987, J. reine angew. Math. 382, Göttingen scan
 
-Not stated separately in the record
+Michel Emsalem
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Ryan Williams, Simulating Time With Square-Root Space, arXiv:2502.17779v1
 
-Not stated separately in the record
+R. Ryan Williams
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

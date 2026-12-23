@@ -1,6 +1,6 @@
 # Barr and Wells, Toposes, Triples and Theories, authors’ edition 1.3, April 5, 2019
 
-Not stated separately in the record
+Michael Barr, Charles Wells
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

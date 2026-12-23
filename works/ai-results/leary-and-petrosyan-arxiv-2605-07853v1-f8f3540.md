@@ -1,6 +1,6 @@
 # Leary and Petrosyan, arXiv:2605.07853v1
 
-Not stated separately in the record
+Ian J. Leary, Nansen Petrosyan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

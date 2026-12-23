@@ -1,6 +1,6 @@
 # Jiang, Lim and Wang, arXiv:1707.04075v1
 
-Not stated separately in the record
+Yu Jiang, Kay Jin Lim, Jia Lin Wang
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

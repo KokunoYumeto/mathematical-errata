@@ -1,6 +1,6 @@
 # Alon, Tools from higher algebra, Princeton author copy
 
-Not stated separately in the record
+Noga Alon
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

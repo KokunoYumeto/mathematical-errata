@@ -1,6 +1,6 @@
 # Chlebík, arXiv:1512.05607v1
 
-Not stated separately in the record
+Miroslav Chlebík
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

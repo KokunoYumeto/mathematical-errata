@@ -1,6 +1,6 @@
 # Kjos-Hanssen, arXiv:1603.00525v1
 
-Not stated separately in the record
+Bjørn Kjos-Hanssen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

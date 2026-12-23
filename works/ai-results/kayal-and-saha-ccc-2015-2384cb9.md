@@ -1,6 +1,6 @@
 # Kayal and Saha, CCC 2015
 
-Not stated separately in the record
+Neeraj Kayal, Chandan Saha
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

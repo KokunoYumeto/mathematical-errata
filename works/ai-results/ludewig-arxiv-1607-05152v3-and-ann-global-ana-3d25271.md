@@ -1,6 +1,6 @@
 # Ludewig, arXiv:1607.05152v3 and Ann. Global Anal. Geom. 55 (2019)
 
-Not stated separately in the record
+Matthias Ludewig
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Wang, Wang and Zhu, arXiv:2305.09213v2
 
-Not stated separately in the record
+Hongyu Wang, Ken Wang, Peng Zhu
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

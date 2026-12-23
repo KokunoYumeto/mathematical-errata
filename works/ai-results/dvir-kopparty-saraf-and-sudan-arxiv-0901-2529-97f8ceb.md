@@ -1,6 +1,6 @@
 # Dvir, Kopparty, Saraf and Sudan, arXiv:0901.2529v2
 
-Not stated separately in the record
+Zeev Dvir, Swastik Kopparty, Shubhangi Saraf, Madhu Sudan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

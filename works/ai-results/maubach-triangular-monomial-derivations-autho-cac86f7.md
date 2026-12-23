@@ -1,6 +1,6 @@
 # Maubach, Triangular monomial derivations, author preprint of J. Pure Appl. Algebra 153 (2000)
 
-Not stated separately in the record
+Stefan Maubach
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

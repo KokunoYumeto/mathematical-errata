@@ -1,6 +1,6 @@
 # Snyder, Groups with a Character of Large Degree, arXiv:math/0603239v3
 
-Not stated separately in the record
+Noah Snyder
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Lehner, Neuhauser and Woess, arXiv:0712.3135v2
 
-Not stated separately in the record
+Franz Lehner, Markus Neuhauser, Wolfgang Woess
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

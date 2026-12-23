@@ -1,6 +1,6 @@
 # Uchida 1981, J. Math. Soc. Japan 33, 595–604, J-STAGE PDF
 
-Not stated separately in the record
+Koji Uchida
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

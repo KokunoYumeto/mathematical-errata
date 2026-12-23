@@ -1,6 +1,6 @@
 # H. Grauert, Publ. Math. IHÉS 5 (1960)
 
-Not stated separately in the record
+Hans Grauert
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

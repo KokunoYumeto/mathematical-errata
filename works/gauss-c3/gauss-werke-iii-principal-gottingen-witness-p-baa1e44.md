@@ -1,6 +1,6 @@
 # Gauss, Werke III, principal Göttingen witness PPN235999628, identified as1866 in a record of the run; actual native source leaves52–53 read in C3.
 
-Not stated separately in the record
+Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

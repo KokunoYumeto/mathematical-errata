@@ -1,6 +1,6 @@
 # Shahmurov2010 (the run cites the work by this key; the record gives no title)
 
-Not stated separately in the record
+Rishad Shahmurov
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

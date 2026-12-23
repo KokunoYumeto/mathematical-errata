@@ -1,6 +1,6 @@
 # Fritzsche, Katsnelson and Kirstein 0805.4732v2
 
-Not stated separately in the record
+Bernd Fritzsche, Victor Katsnelson, Bernd Kirstein
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

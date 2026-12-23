@@ -1,6 +1,6 @@
 # Vedral, Barenco and Ekert quant-ph/9511018v1
 
-Not stated separately in the record
+Vlatko Vedral, Adriano Barenco, Artur Ekert
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

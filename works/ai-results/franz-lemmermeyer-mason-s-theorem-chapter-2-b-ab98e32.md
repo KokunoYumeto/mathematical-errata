@@ -1,6 +1,6 @@
 # Franz Lemmermeyer, Mason's theorem, Chapter 2, Bilkent notes
 
-Not stated separately in the record
+Franz Lemmermeyer
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

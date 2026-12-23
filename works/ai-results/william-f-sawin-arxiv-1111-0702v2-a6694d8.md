@@ -1,6 +1,6 @@
 # William F. Sawin, arXiv:1111.0702v2
 
-Not stated separately in the record
+William F. Sawin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

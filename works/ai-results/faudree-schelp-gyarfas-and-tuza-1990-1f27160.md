@@ -1,6 +1,6 @@
 # Faudree, Schelp, Gyárfás and Tuza 1990
 
-Not stated separately in the record
+Ralph J. Faudree, Richard H. Schelp, András Gyárfás, Zsolt Tuza
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

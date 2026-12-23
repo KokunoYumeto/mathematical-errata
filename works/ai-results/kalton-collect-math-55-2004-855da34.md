@@ -1,6 +1,6 @@
 # Kalton, Collect. Math. 55 (2004)
 
-Not stated separately in the record
+Nigel J. Kalton
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

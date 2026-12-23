@@ -1,6 +1,6 @@
 # Maubach, The commuting derivations conjecture, author preprint of J. Pure Appl. Algebra 179 (2003)
 
-Not stated separately in the record
+Stefan Maubach
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

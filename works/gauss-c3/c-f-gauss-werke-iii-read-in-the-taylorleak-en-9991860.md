@@ -1,6 +1,6 @@
 # C. F. Gauss, Werke III, read in the Taylor–Leak English translation (PDF), 13 December 2026
 
-Not stated separately in the record
+Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

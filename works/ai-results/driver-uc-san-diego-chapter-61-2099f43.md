@@ -1,6 +1,6 @@
 # Driver, UC San Diego Chapter 61
 
-Not stated separately in the record
+Bruce K. Driver
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

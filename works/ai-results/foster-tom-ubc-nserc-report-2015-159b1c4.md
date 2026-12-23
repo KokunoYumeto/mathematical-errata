@@ -1,6 +1,6 @@
 # Foster Tom, UBC NSERC report 2015
 
-Not stated separately in the record
+Foster Tom
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Erdős and Lovász, Problems and results on 3-chromatic hypergraphs and some related questions
 
-Not stated separately in the record
+Paul Erdős, László Lovász
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

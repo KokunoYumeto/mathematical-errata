@@ -1,6 +1,6 @@
 # Benson, Etingof and Ostrik 2003.10499v4
 
-Not stated separately in the record
+Dave Benson, Pavel Etingof, Victor Ostrik
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Open Mathematics Courses, October 2026, Lesson 8 of A singular surface with free tangent sheaf
 
-Not stated separately in the record
+Open Mathematics Courses
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

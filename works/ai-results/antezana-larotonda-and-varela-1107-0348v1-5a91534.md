@@ -1,6 +1,6 @@
 # Antezana, Larotonda and Varela 1107.0348v1
 
-Not stated separately in the record
+Jorge Antezana, Gabriel Larotonda, Alejandro Varela
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Benson and Etingof 1807.05549v4
 
-Not stated separately in the record
+Dave Benson, Pavel Etingof
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

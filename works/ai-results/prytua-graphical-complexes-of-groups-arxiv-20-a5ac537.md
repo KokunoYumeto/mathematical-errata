@@ -1,6 +1,6 @@
 # Prytuła, Graphical complexes of groups, arXiv:2004.08187v1
 
-Not stated separately in the record
+Tomasz Prytuła
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

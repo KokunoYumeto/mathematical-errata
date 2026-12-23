@@ -1,6 +1,6 @@
 # Jaikin-Zapirain, arXiv:2611.08268v1
 
-Not stated separately in the record
+Andrei Jaikin-Zapirain
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

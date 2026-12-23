@@ -1,6 +1,6 @@
 # OpenAI, A translational tile with no fully periodic tiling in dimension three
 
-Not stated separately in the record
+OpenAI
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Etingof et al., Introduction to representation theory, arXiv:0901.0827v5
 
-Not stated separately in the record
+Pavel Etingof, Oleg Golberg, Sebastian Hensel, Tiankai Liu, Alex Schwendner, Dmitry Vaintrob, Elena Yudovina
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

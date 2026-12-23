@@ -1,6 +1,6 @@
 # Klyachko and Thom 1509.01376v2
 
-Not stated separately in the record
+Anton Klyachko, Andreas Thom
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Agrawal, Kayal and Saxena 2019 erratum
 
-Not stated separately in the record
+Manindra Agrawal, Neeraj Kayal, Nitin Saxena
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

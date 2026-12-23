@@ -1,6 +1,6 @@
 # Lagarias and Wang, Inventiones Mathematicae 124 (1996), journal PDF uploaded by J. C. Lagarias
 
-Not stated separately in the record
+Jeffrey C. Lagarias, Yang Wang
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

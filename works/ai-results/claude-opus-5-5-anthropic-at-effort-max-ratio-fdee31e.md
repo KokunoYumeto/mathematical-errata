@@ -1,6 +1,6 @@
 # Claude Opus 5.5 (Anthropic) at effort max, Rational representations of SL2 and tilting modules, October 2026
 
-Not stated separately in the record
+Claude Opus 5.5 (Anthropic) at effort max
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

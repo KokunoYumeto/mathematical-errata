@@ -1,6 +1,6 @@
 # Hsu and Wise, Michigan Math. J. 46 (1999)
 
-Not stated separately in the record
+Tim Hsu, Daniel T. Wise
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

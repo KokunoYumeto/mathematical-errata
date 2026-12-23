@@ -1,6 +1,6 @@
 # Li and Zhang, Comm. Anal. Geom. 17 (2009)
 
-Not stated separately in the record
+Tian-Jun Li, Weiyi Zhang
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

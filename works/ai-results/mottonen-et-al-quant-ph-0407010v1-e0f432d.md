@@ -1,6 +1,6 @@
 # Möttönen et al. quant-ph:0407010v1
 
-Not stated separately in the record
+Mikko Möttönen, Juha J. Vartiainen, Ville Bergholm, Martti M. Salomaa
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Yakov Shalunov, Improved Bounds on the Space Complexity of Circuit Evaluation, arXiv:2504.20950v2
 
-Not stated separately in the record
+Yakov Shalunov
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Arens and Eells, Pacific J. Math. 6 (1956), publisher PDF
 
-Not stated separately in the record
+Richard F. Arens, James Eells
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

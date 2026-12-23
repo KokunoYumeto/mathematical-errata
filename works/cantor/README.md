@@ -1,0 +1,32 @@
+# Cantor · papers of 1867 to 1899 and letters of 1899
+
+[Browse by field](../../README.md) · [Full archive](../../CATALOGUE.md) · [Source index](../../SOURCES.md) · [Data](../../data/cantor.jsonl)
+
+Choose a work or section to see the passage, the observation and the reasons for any proposed change.
+
+| Work or section | Author | Entries |
+| --- | --- | ---: |
+| [Aus dem Briefwechsel zwischen Cantor und Dedekind (letters of 1899)](aus-dem-briefwechsel-zwischen-cantor-und-dede-d625fde.md) | Georg Cantor | [2](aus-dem-briefwechsel-zwischen-cantor-und-dede-d625fde.md) |
+| [Beiträge zur Begründung der transfiniten Mengenlehre (Erster Artikel)](beitrage-zur-begrundung-der-transfiniten-meng-6099a49.md) | Georg Cantor | [2](beitrage-zur-begrundung-der-transfiniten-meng-6099a49.md) |
+| [Beiträge zur Begründung der transfiniten Mengenlehre (Zweiter Artikel)](beitrage-zur-begrundung-der-transfiniten-meng-2b496b6.md) | Georg Cantor | [3](beitrage-zur-begrundung-der-transfiniten-meng-2b496b6.md) |
+| [De aequationibus secundi gradus indeterminatis](de-aequationibus-secundi-gradus-indeterminati-f93a5c1.md) | Georg Cantor | [15](de-aequationibus-secundi-gradus-indeterminati-f93a5c1.md) |
+| [De la puissance des ensembles parfaits de points](de-la-puissance-des-ensembles-parfaits-de-poi-e98f6b8.md) | Georg Cantor | [2](de-la-puissance-des-ensembles-parfaits-de-poi-e98f6b8.md) |
+| [De transformatione formarum ternariarum quadraticarum](de-transformatione-formarum-ternariarum-quadr-b211918.md) | Georg Cantor | [4](de-transformatione-formarum-ternariarum-quadr-b211918.md) |
+| [Ein Beitrag zur Mannigfaltigkeitslehre](ein-beitrag-zur-mannigfaltigkeitslehre-147ab17.md) | Georg Cantor | [1](ein-beitrag-zur-mannigfaltigkeitslehre-147ab17.md) |
+| [Mitteilungen zur Lehre vom Transfiniten (Fortsetzung und Schluß)](mitteilungen-zur-lehre-vom-transfiniten-forts-f95c437.md) | Georg Cantor | [1](mitteilungen-zur-lehre-vom-transfiniten-forts-f95c437.md) |
+| [Mitteilungen zur Lehre vom Transfiniten (Fortsetzung)](mitteilungen-zur-lehre-vom-transfiniten-forts-8ec411b.md) | Georg Cantor | [3](mitteilungen-zur-lehre-vom-transfiniten-forts-8ec411b.md) |
+| [Mitteilungen zur Lehre vom Transfiniten (I–VIII)](mitteilungen-zur-lehre-vom-transfiniten-iviii-04676c0.md) | Georg Cantor | [2](mitteilungen-zur-lehre-vom-transfiniten-iviii-04676c0.md) |
+| [Sui numeri transfiniti](sui-numeri-transfiniti-0e3f4fe.md) | Georg Cantor | [1](sui-numeri-transfiniti-0e3f4fe.md) |
+| [Ueber die Ausdehnung eines Satzes aus der Theorie der trigonometrischen Reihen](ueber-die-ausdehnung-eines-satzes-aus-der-the-ee799d8.md) | Georg Cantor | [1](ueber-die-ausdehnung-eines-satzes-aus-der-the-ee799d8.md) |
+| [Ueber die einfachen Zahlensysteme](ueber-die-einfachen-zahlensysteme-cea1f48.md) | Georg Cantor | [1](ueber-die-einfachen-zahlensysteme-cea1f48.md) |
+| [Ueber ein neues und allgemeines Condensationsprincip der Singularitäten von Functionen](ueber-ein-neues-und-allgemeines-condensations-9baa512.md) | Georg Cantor | [1](ueber-ein-neues-und-allgemeines-condensations-9baa512.md) |
+| [Ueber einen Satz aus der Theorie der stetigen Mannigfaltigkeiten](ueber-einen-satz-aus-der-theorie-der-stetigen-fc7ecee.md) | Georg Cantor | [2](ueber-einen-satz-aus-der-theorie-der-stetigen-fc7ecee.md) |
+| [Ueber einen die trigonometrischen Reihen betreffenden Lehrsatz](ueber-einen-die-trigonometrischen-reihen-betr-ec97e7d.md) | Georg Cantor | [1](ueber-einen-die-trigonometrischen-reihen-betr-ec97e7d.md) |
+| [Ueber unendliche, lineare Punktmannichfaltigkeiten, 2](ueber-unendliche-lineare-punktmannichfaltigke-5b2bbd3.md) | Georg Cantor | [1](ueber-unendliche-lineare-punktmannichfaltigke-5b2bbd3.md) |
+| [Ueber unendliche, lineare Punktmannichfaltigkeiten, 3](ueber-unendliche-lineare-punktmannichfaltigke-56095bb.md) | Georg Cantor | [2](ueber-unendliche-lineare-punktmannichfaltigke-56095bb.md) |
+| [Ueber unendliche, lineare Punktmannichfaltigkeiten, 4](ueber-unendliche-lineare-punktmannichfaltigke-04f6f2e.md) | Georg Cantor | [1](ueber-unendliche-lineare-punktmannichfaltigke-04f6f2e.md) |
+| [Ueber unendliche, lineare Punktmannichfaltigkeiten, 5 (Grundlagen einer allgemeinen Mannichfaltigkeitslehre)](ueber-unendliche-lineare-punktmannichfaltigke-dfa6e07.md) | Georg Cantor | [7](ueber-unendliche-lineare-punktmannichfaltigke-dfa6e07.md) |
+| [Ueber unendliche, lineare Punktmannichfaltigkeiten, 6](ueber-unendliche-lineare-punktmannichfaltigke-86a4503.md) | Georg Cantor | [10](ueber-unendliche-lineare-punktmannichfaltigke-86a4503.md) |
+| [Zur Theorie der zahlentheoretischen Functionen](zur-theorie-der-zahlentheoretischen-functione-0178067.md) | Georg Cantor | [1](zur-theorie-der-zahlentheoretischen-functione-0178067.md) |
+| [Zwei Sätze über eine gewisse Zerlegung der Zahlen in unendliche Producte](zwei-satze-uber-eine-gewisse-zerlegung-der-za-de187a0.md) | Georg Cantor | [3](zwei-satze-uber-eine-gewisse-zerlegung-der-za-de187a0.md) |
+| [Über verschiedene Theoreme aus der Theorie der Punctmengen in einem $n$-fach ausgedehnten stetigen Raume $G\_n$. Zweite Mittheilung](uber-verschiedene-theoreme-aus-der-theorie-de-84824f6.md) | Georg Cantor | [2](uber-verschiedene-theoreme-aus-der-theorie-de-84824f6.md) |

@@ -1,6 +1,6 @@
 # Open Mathematics Courses, Grothendieck lesson 1, accessed 2026-12-12
 
-Not stated separately in the record
+Open Mathematics Courses
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Jeff Erickson, Computational Topology, Lecture 10, 2023
 
-Not stated separately in the record
+Jeff Erickson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

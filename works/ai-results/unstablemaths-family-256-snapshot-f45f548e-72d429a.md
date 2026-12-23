@@ -1,6 +1,6 @@
 # UnstableMaths, family 256, snapshot f45f548e
 
-Not stated separately in the record
+UnstableMaths
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

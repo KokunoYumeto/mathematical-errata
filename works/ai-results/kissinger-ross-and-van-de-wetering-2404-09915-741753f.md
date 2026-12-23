@@ -1,6 +1,6 @@
 # Kissinger, Ross and van de Wetering 2404.09915v1
 
-Not stated separately in the record
+Aleks Kissinger, Neil J. Ross, John van de Wetering
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

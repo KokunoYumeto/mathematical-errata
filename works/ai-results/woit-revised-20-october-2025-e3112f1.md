@@ -1,6 +1,6 @@
 # Woit, revised 20 October 2025
 
-Not stated separately in the record
+Woit
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

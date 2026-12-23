@@ -1,6 +1,6 @@
 # Marker, Descriptive Set Theory, Fall 2002
 
-Not stated separately in the record
+David Marker
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

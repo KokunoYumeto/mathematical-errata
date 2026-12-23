@@ -1,6 +1,6 @@
 # Amireddy et al., arXiv:2211.07691v1
 
-Not stated separately in the record
+Prashanth Amireddy, Ankit Garg, Neeraj Kayal, Chandan Saha, Bhargav Thankey
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

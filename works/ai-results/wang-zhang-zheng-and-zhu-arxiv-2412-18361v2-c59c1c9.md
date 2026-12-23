@@ -1,6 +1,6 @@
 # Wang, Zhang, Zheng and Zhu, arXiv:2412.18361v2
 
-Not stated separately in the record
+Ken Wang, Zuyi Zhang, Tao Zheng, Peng Zhu
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

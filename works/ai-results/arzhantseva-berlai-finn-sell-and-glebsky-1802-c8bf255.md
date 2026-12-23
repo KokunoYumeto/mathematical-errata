@@ -1,6 +1,6 @@
 # Arzhantseva, Berlai, Finn-Sell and Glebsky 1802.04688v1
 
-Not stated separately in the record
+Goulnara Arzhantseva, Federico Berlai, Martin Finn-Sell, Lev Glebsky
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

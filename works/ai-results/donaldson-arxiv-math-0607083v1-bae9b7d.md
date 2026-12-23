@@ -1,6 +1,6 @@
 # Donaldson, arXiv:math/0607083v1
 
-Not stated separately in the record
+Simon K. Donaldson
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

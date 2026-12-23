@@ -1,6 +1,6 @@
 # Floater and Gillette, arXiv:1404.6275v2
 
-Not stated separately in the record
+Michael S. Floater, Andrew Gillette
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

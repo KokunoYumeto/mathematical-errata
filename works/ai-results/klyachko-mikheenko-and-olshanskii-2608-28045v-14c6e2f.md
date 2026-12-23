@@ -1,6 +1,6 @@
 # Klyachko, Mikheenko and Olshanskii 2608.28045v2
 
-Not stated separately in the record
+Anton A. Klyachko, Mikhail A. Mikheenko, Alexander Yu. Olshanskii
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

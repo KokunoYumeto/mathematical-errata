@@ -1,6 +1,6 @@
 # Melrose, Hilbert spaces, Chapter 3
 
-Not stated separately in the record
+Richard B. Melrose
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

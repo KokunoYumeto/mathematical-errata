@@ -1,6 +1,6 @@
 # Ramirez-Côté and Wise 2025
 
-Not stated separately in the record
+Ramirez-Côté, Daniel T. Wise
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

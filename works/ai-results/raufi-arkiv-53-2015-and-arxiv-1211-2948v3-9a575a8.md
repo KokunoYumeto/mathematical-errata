@@ -1,6 +1,6 @@
 # Raufi, Arkiv 53 (2015) and arXiv:1211.2948v3
 
-Not stated separately in the record
+Hossein Raufi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

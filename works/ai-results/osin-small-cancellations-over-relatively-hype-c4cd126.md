@@ -1,6 +1,6 @@
 # Osin, Small cancellations over relatively hyperbolic groups and embedding theorems, arXiv:math/0411039v3
 
-Not stated separately in the record
+Denis Osin
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

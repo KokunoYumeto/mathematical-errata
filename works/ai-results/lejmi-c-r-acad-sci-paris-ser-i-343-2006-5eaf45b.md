@@ -1,6 +1,6 @@
 # Lejmi, C. R. Acad. Sci. Paris Ser. I 343 (2006)
 
-Not stated separately in the record
+Mehdi Lejmi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

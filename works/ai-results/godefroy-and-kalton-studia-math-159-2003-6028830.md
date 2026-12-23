@@ -1,6 +1,6 @@
 # Godefroy and Kalton, Studia Math. 159 (2003)
 
-Not stated separately in the record
+Gilles Godefroy, Nigel J. Kalton
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

@@ -1,6 +1,6 @@
 # Oliver Lorscheid, Algebra 1, IMPA lecture notes March–June 2020
 
-Not stated separately in the record
+Oliver Lorscheid
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

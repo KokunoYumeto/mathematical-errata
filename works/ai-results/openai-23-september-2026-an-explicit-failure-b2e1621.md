@@ -1,6 +1,6 @@
 # OpenAI 23 September 2026, An explicit failure of complex affine-space cancellation
 
-Not stated separately in the record
+OpenAI
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

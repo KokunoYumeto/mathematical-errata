@@ -1,6 +1,6 @@
 # Gerstenhaber and Rothaus 1962
 
-Not stated separately in the record
+Murray Gerstenhaber, Oscar S. Rothaus
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

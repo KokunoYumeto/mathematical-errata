@@ -1,6 +1,6 @@
 # OpenAI 050, 24 September 2026 paper and GitHub Lean release accessed 12 December 2026
 
-Not stated separately in the record
+OpenAI
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

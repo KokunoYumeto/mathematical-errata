@@ -1,6 +1,6 @@
 # Marks, Computability theory, 25 February 2024
 
-Not stated separately in the record
+Andrew S. Marks
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

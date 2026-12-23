@@ -1,6 +1,6 @@
 # Golovnev and Haviv, The (Generalized) Orthogonality Dimension of (Generalized) Kneser Graphs
 
-Not stated separately in the record
+Alexander Golovnev, Ishay Haviv
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

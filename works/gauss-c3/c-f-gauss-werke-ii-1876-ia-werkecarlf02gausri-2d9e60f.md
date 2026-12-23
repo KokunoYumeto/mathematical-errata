@@ -1,6 +1,6 @@
 # C. F. Gauss, Werke II, 1876, IA werkecarlf02gausrich; principal native scans read 2026-12-13
 
-Not stated separately in the record
+Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

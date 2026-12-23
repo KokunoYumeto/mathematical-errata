@@ -1,6 +1,6 @@
 # C. F. Gauss, Werke III, principal1866 native scan; read2026-12-13 (the run cites the work by this key; the record gives no title)
 
-Not stated separately in the record
+Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

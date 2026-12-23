@@ -1,6 +1,6 @@
 # Lutz and Siskind, arXiv:2305.19646v3
 
-Not stated separately in the record
+Patrick Lutz, Benjamin Siskind
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

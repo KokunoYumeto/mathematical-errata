@@ -1,6 +1,6 @@
 # Arno van den Essen, arXiv:2609.17795v1
 
-Not stated separately in the record
+Arno van den Essen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

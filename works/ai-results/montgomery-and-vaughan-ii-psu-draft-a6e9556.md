@@ -1,6 +1,6 @@
 # Montgomery and Vaughan II, PSU draft
 
-Not stated separately in the record
+Hugh L. Montgomery, Robert C. Vaughan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 

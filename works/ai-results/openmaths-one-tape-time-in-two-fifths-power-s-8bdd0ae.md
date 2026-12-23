@@ -1,6 +1,6 @@
 # OpenMaths, One-tape time in two-fifths-power space, Claude Opus 5.5 (Anthropic) at effort max
 
-Not stated separately in the record
+Claude Opus 5.5 (Anthropic) at effort max
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
