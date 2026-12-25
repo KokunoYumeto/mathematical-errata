@@ -108,13 +108,13 @@ The credit of each record names who found it. The rows were taken over from the 
 
 e51233e1dba0bc7a1edcda466a20607f61cb0174326ed2daa457a30a8ce0d46e
 
-## src-c71d7d0886939d
+## src-60612812b7d5ef
 
 [Clebsch and Gordan, Theorie der Abelschen Functionen (1866) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/reader/appendix.tex)
 
 Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
 
-c71d7d0886939d0486cac767db5eb69a3a5e5973fbe6dde0be0ef28407d3964a
+60612812b7d5ef7c8db773ed9bff3520e1adaeaafe04ceb42e55d7c47ba052b6
 
 ## src-e9d2cafc1df364
 
@@ -338,37 +338,37 @@ The credit of each record names who found it. The rows were taken over from the 
 
 a990b55419364d5c4cd1ad1561dd078c456503a98db84ed8ee48bc8c28ec9ef5
 
-## src-8d0a3745fb9ddc
+## src-bb4a72899f3704
 
 [Gordan, De linea geodetica (1862) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex)
 
 Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
 
-8d0a3745fb9ddc10406c12acdb2a31879ee7a93a14391b0ad0856c229fe5c62c
+bb4a72899f3704457288c084ddfa970850ce08260fe30731016a216fdbe15281
 
-## src-b3130ad97ef84e
+## src-6ebbc737cc338f
 
 [Gordan, Ueber das Formensystem binaerer Formen (1875) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex)
 
 Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
 
-b3130ad97ef84ee6ae02c0608ef19374401e514f3dbada21820535fe97394d53
+6ebbc737cc338ff089a3c2f8eed19b8f6e00c1a35fe7e6302aebc154897fce2c
 
-## src-9724022f46db52
+## src-d4efb0c8fdd3d1
 
 [Gordan, Ueber die Transformation der Θ-Functionen (1863) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex)
 
 Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
 
-9724022f46db5268e4635c735378648271bcb63d25aa59336ac1aa54bbfc5bf2
+d4efb0c8fdd3d1544ac2ee78f3dc5cd250ed38cc9090b6c207533915ce9bb46d
 
-## src-df4d33672bfe36
+## src-c1f70d6ea9cc66
 
 [Gordan, Vorlesungen über Invariantentheorie I (1885) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_I/appendix.tex)
 
 Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
 
-df4d33672bfe363ba16f56a643ba4530bca2cb106feebd898128263d32f8b6c9
+c1f70d6ea9cc66a0ad6dbceeabe4aff16ebd914a72433f277d5f2238bf9672c8
 
 ## src-6aa1925becd50d
 
@@ -1795,6 +1795,14 @@ The credit of each record names who found it. The rows were taken over from the 
 The credit of each record names the readers and what they compared. No human has checked the list.
 
 870328b2a9cb6668353d106724959157e19f43246f66ac7ecc8bc2a76e5f4315
+
+## src-15006757b2f454
+
+Umbral, ghost-symmetry and transverse Hopf calculus · seven symbolically verified findings in published sources, 25 December 2026
+
+Found and verified symbolically in python-flint and checked on the rendered PDF page images by Google Gemini 4 Carbon at high effort, 25 December 2026. No human has checked the list.
+
+15006757b2f4542bb744bdec1cd4e642fe26d0d9ca289d8323499a0ac26b4cf2
 
 ## src-ff5ee0242c1c82
 

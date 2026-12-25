@@ -36,7 +36,7 @@ Read “first row”; the next sentence uses this for the second place of the fi
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 40 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 40 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-040
 
@@ -68,7 +68,7 @@ Read $I_h,I_k$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 41 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 41 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-007
 
@@ -100,7 +100,7 @@ The authors' list of misprints corrects $s_x-s_x$ to $s_x-s_x^0$, and $\frac{\pa
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 8 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 8 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-008
 
@@ -132,7 +132,7 @@ The authors' list of misprints corrects $s_x-s_x$ to $s_x-s_x^0$, and $\frac{\pa
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 9 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 9 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-043
 
@@ -164,7 +164,7 @@ The authors' list of misprints corrects (5) to (6).
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 44 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 44 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-009
 
@@ -190,7 +190,7 @@ $\frac{\partial^2F^0}{\partial x^{0 2}}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 10 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 10 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-044
 
@@ -216,7 +216,7 @@ $-\frac{\partial\log\Phi_\xi}{\partial\xi}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 45 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 45 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-046
 
@@ -248,7 +248,7 @@ After the authors' list of misprints, which adds “for”.
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 47 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 47 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-047
 
@@ -280,7 +280,7 @@ The authors' list of misprints corrects (1) to (3).
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 48 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 48 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-010
 
@@ -312,7 +312,7 @@ The coefficient $\frac23$ of the first term on the right should be $-2$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 11 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 11 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-048
 
@@ -338,7 +338,7 @@ so bestimmen, dass $\frac{Q^{(q-1)}}{a_q^{(q-1)}}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 49 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 49 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-049
 
@@ -364,7 +364,7 @@ $Q^{(1)},Q^{(2)}\ldots Q^{(q-2)}$ selbst
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 50 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 50 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-050
 
@@ -390,7 +390,7 @@ $\frac{a_q^{(i)}}{a_q^{(q-1)}}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 51 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 51 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-051
 
@@ -422,7 +422,7 @@ The authors' list of misprints corrects “two” to “two successive”.
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 52 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 52 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-052
 
@@ -454,7 +454,7 @@ On the left of both equations $P_1$ and $P_2$ are to be interchanged. For (1) to
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 53 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 53 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-053
 
@@ -486,7 +486,7 @@ Here too $P_2'$ and $P_3$ are to be interchanged on the left, and $m_3'$ is a mi
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 54 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 54 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-055
 
@@ -518,7 +518,7 @@ Read $T_{\xi\eta}$ and $x^{(p)}$ for $T^{\xi\eta}$ and $x^p$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 56 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 56 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-056
 
@@ -550,7 +550,7 @@ Read $N$ for $M$ here and in the next line; it is the $N$ of the equation that f
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 57 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 57 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-057
 
@@ -582,7 +582,7 @@ Read “on the right”; the quantities $A$ are the rational combinations of the
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 58 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 58 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-059
 
@@ -608,7 +608,7 @@ square brackets
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 60 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 60 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-058
 
@@ -634,7 +634,7 @@ die gesuchten Puncte $x^{(1)},x^{(2)}\ldots x^{(p+q)}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 59 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 59 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-061
 
@@ -660,7 +660,7 @@ $e^{+\Sigma T_{\xi\eta}}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 62 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 62 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-060
 
@@ -686,7 +686,7 @@ $+T_{\xi\eta}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 61 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 61 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-062
 
@@ -712,7 +712,7 @@ Gleichungen (1)
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 63 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 63 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-063
 
@@ -738,7 +738,7 @@ $\int_{\alpha^{(1)}}^{\xi+\delta x}d\log\ldots-\int_{\alpha^{(2)}}^{\eta+\delta 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 64 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 64 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-065
 
@@ -764,7 +764,7 @@ $p-1$ constanten Puncten $\alpha$
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 66 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 66 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-064
 
@@ -790,7 +790,7 @@ $=\log$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 65 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 65 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-066
 
@@ -816,7 +816,7 @@ $\ldots+\lambda^{n-2}v_{n-2}$
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 67 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 67 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-067
 
@@ -842,7 +842,7 @@ $\Sigma\pm(\xi_1+\delta x_1)\xi_2\eta_3$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 68 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 68 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-069
 
@@ -874,7 +874,7 @@ Read $\Sigma\pm\delta y_1\xi_2\eta_3$ on the left.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 70 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 70 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-068
 
@@ -906,7 +906,7 @@ In this equation and the next the two bracketed sums are to be exchanged; so the
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 69 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 69 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-070
 
@@ -938,7 +938,7 @@ In the second matrix read $x^{p2}$ for $x^{p1}$ and $\alpha^{p2}$ for $x^{p2}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 71 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 71 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-072
 
@@ -970,7 +970,7 @@ Read $\frac12\Xi$ for $\Xi$, by equation (2) of § 47.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 73 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 73 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-071
 
@@ -1002,7 +1002,7 @@ In the first integral of the second equation read $d\Pi_{x^{(2)}\mu}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 72 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 72 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-073
 
@@ -1034,7 +1034,7 @@ Read $x^{(i)}$ as the upper limit of the second integral.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 74 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 74 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-011
 
@@ -1066,7 +1066,7 @@ The authors' list of misprints corrects $\gamma(x-x^0)$ in the first formula to 
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 12 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 12 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-074
 
@@ -1098,7 +1098,7 @@ In the last integral read $dx^{(i)}$ for $d\xi$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 75 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 75 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-075
 
@@ -1130,7 +1130,7 @@ Read $x^{(2)}$ for $x_{(2)}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 76 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 76 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-076
 
@@ -1162,7 +1162,7 @@ A closing bracket is missing after $x^{(p)}$ in the print.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 77 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 77 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-078
 
@@ -1188,7 +1188,7 @@ mit einem Puncte $x^{(k)}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 79 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 79 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-077
 
@@ -1214,7 +1214,7 @@ $U(z^{(1)},\ldots;\xi)+U(z^{(1)},\ldots;\eta)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 78 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 78 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-079
 
@@ -1246,7 +1246,7 @@ Read $y^{21},y^{31}\ldots$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 80 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 80 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-080
 
@@ -1278,7 +1278,7 @@ Read $d\frac{\varphi}{\psi}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 81 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 81 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-081
 
@@ -1304,7 +1304,7 @@ $\Sigma_i\Sigma_k\,H_i^{(k)}P_k\,dv_i$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 82 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 82 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-082
 
@@ -1336,7 +1336,7 @@ On the left the sum is to be taken from $i=1$ to $i=p-2$, and the lower limit is
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 83 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 83 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-085
 
@@ -1368,7 +1368,7 @@ Read $a_{1i}q_1$ for $a_iq_{1i}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 86 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 86 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-086
 
@@ -1394,7 +1394,7 @@ die rechte Seite der Gleichung (1)
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 87 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 87 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-087
 
@@ -1426,7 +1426,7 @@ Read $\varkappa$ for $k$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 88 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 88 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-089
 
@@ -1458,7 +1458,7 @@ Read $2K_h$ for $2K$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 90 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 90 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-090
 
@@ -1490,7 +1490,7 @@ On the left the factor $\frac12$ is to be deleted, and $T_{\xi\eta}(z)$ is to be
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 91 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 91 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-092
 
@@ -1522,7 +1522,7 @@ The upper limit of the first integral is to be read $\mu$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 93 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 93 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-091
 
@@ -1554,7 +1554,7 @@ Read $a_{ph}q_p$ for $a_{ph}q_h$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 92 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 92 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-093
 
@@ -1586,7 +1586,7 @@ In the denominator $du_h$ is to be read for $du$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 94 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 94 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-094
 
@@ -1618,7 +1618,7 @@ A sign $+$ is missing before $k_{p+1}\varphi_{p+1}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 95 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 95 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-095
 
@@ -1650,7 +1650,7 @@ Read $n-2$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 96 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 96 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-096
 
@@ -1676,7 +1676,7 @@ in dem Product links
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 97 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 97 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-097
 
@@ -1702,7 +1702,7 @@ von der Lage des Punctes $y$ unabhängig
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 98 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 98 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-098
 
@@ -1728,7 +1728,7 @@ $\int_{\alpha^{(i)}}^{x^{(i)}}du_h+\int_{\alpha^{(p)}}^{t}du_h-\int_{\mu}^{\eta}
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 99 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 99 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-099
 
@@ -1754,7 +1754,7 @@ $\int_{\alpha^{(i)}}^{z^{(i)}}du_h+\int_{\alpha^{(p)}}^{y}du_h-\int_{\mu}^{\eta}
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 100 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 100 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-100
 
@@ -1780,7 +1780,7 @@ der unstetige Theil von $U$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 101 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 101 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-102
 
@@ -1806,7 +1806,7 @@ zugleich den Curven $\psi=0$, $f=0$ angehören
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 103 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 103 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-101
 
@@ -1832,7 +1832,7 @@ $\int_{\alpha^{(p)}}^{x^{(i+1)p}}du_h$, $\int_{\alpha^{(p)}}^{y^{(i+1)p}}du_h$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 102 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 102 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-012
 
@@ -1864,7 +1864,7 @@ The coefficient $n$ should be $n-2$ in both rows.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 13 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 13 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-104
 
@@ -1896,7 +1896,7 @@ Read $\xi\zeta$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 105 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 105 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-105
 
@@ -1928,7 +1928,7 @@ Read $\Psi=0$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 106 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 106 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-106
 
@@ -1960,7 +1960,7 @@ Read $F(w^0)$, $F(w^{(1)})$ for $F(w_0)$, $F(w_1)$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 107 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 107 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-107
 
@@ -1986,7 +1986,7 @@ der rechten Seite der Gleichung (2)
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 108 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 108 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-108
 
@@ -2018,7 +2018,7 @@ Read $du_h$ for $du_h'$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 109 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 109 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-109
 
@@ -2044,7 +2044,7 @@ des Büschelscheitels $\alpha=0,\beta=0$ ab
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 110 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 110 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-110
 
@@ -2070,7 +2070,7 @@ verschiedene Büschel $\alpha,\beta$ benutzt
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 111 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 111 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-111
 
@@ -2096,7 +2096,7 @@ für zwei verschiedene Büschel $\alpha,\beta$ zu bilden
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 112 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 112 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-112
 
@@ -2122,7 +2122,7 @@ enthalten die Coordinaten der Puncte $x$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 113 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 113 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-013
 
@@ -2148,7 +2148,7 @@ $\Omega=+(\eta_1\frac{\partial f(\xi)}{\partial\xi_1}+\ldots)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 14 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 14 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-014
 
@@ -2174,7 +2174,7 @@ $\zeta_3\frac{\partial f(\xi)}{\partial \xi_3}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 15 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 15 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-015
 
@@ -2206,7 +2206,7 @@ The letters of the third fraction are disordered in the print; read $\frac{\part
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 16 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 16 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-115
 
@@ -2232,7 +2232,7 @@ eine Potenz der betreffenden Primzahl
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 116 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 116 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-116
 
@@ -2258,7 +2258,7 @@ $\sum_{i=0}^{i=\nu-2}e^{\frac{2\lambda i\pi\sqrt{-1}}{\nu-1}}\mu_i$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 117 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 117 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-117
 
@@ -2284,7 +2284,7 @@ $\sum_{i=0}^{i=\nu-2}e^{\frac{2\lambda i\pi\sqrt{-1}}{\nu-1}}\,\Theta_{i-h-1}(\m
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 118 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 118 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-118
 
@@ -2310,7 +2310,7 @@ $\sum_{k=0}^{k=\nu-2}e^{\frac{2\lambda k\pi\sqrt{-1}}{\nu-1}}\,\Theta_k(\mu_h)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 119 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 119 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-119
 
@@ -2342,7 +2342,7 @@ Read $w$ for $\omega$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 120 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 120 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-121
 
@@ -2368,7 +2368,7 @@ der kleinste gemeinschaftliche Dividuus
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 122 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 122 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-123
 
@@ -2394,7 +2394,7 @@ dass die $A$ $m^{\mathrm{te}}$ Theile
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 124 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 124 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-124
 
@@ -2420,7 +2420,7 @@ $P_h=2s_h\pi\sqrt{-1}+\Sigma_k\,a_{hk}\sigma_k$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 125 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 125 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-120
 
@@ -2452,7 +2452,7 @@ In the second formula for $A_i$ read $\Sigma_k\,\frac{a_{ik}\sigma_k}{\varrho_k}
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 121 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 121 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-122
 
@@ -2484,7 +2484,7 @@ In the second formula for $A_i$ read $\Sigma_k\,\frac{a_{ik}\sigma_k}{\varrho_k}
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 123 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 123 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-125
 
@@ -2516,7 +2516,7 @@ Read $\sigma_h$ for $\sigma_h^0$ and $\sigma_h^{(1)}$, and in the second equatio
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 126 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 126 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-126
 
@@ -2542,7 +2542,7 @@ $\frac{\Theta\left(w^0+\dfrac{P}{m}\right)}{\Theta(w^0)}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 127 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 127 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-N01
 
@@ -2562,7 +2562,7 @@ In the third equation read $x^{(2)}$ and $a^{(2)}$ for $x^{(1)}$ and $a^{(1)}$ u
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · translator's note, p. 253 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · translator's note, p. 253 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-127
 
@@ -2594,7 +2594,7 @@ In the first of these equations read $du_h$ for $du$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 128 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 128 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-128
 
@@ -2620,7 +2620,7 @@ $\varphi_2(x^{(2)})$, $\psi_2(x^{(2)})$, $\varphi_2(a^{(2)})$, $\psi_2(a^{(2)})$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 129 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 129 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-129
 
@@ -2646,7 +2646,7 @@ $\int_{a^{(i)}}^{t^{(i)}}du_h$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 130 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 130 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-130
 
@@ -2678,7 +2678,7 @@ Read $w_h^{(p)}$ for $w_p^{(p)}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 131 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 131 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-131
 
@@ -2704,7 +2704,7 @@ $A^m(\mu)\cdot B(\mu)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 132 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 132 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-132
 
@@ -2730,7 +2730,7 @@ Im zweiten Falle ist die neue Gleichung
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 133 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 133 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-133
 
@@ -2756,7 +2756,7 @@ Der Fall von $m=2$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 134 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 134 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-134
 
@@ -2782,7 +2782,7 @@ $\tfrac12\,\Sigma_k\,a_{hk}\sigma_k$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 135 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 135 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-135
 
@@ -2814,7 +2814,7 @@ Read $s_1\sigma_1$ for $s_1\sigma_2$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 136 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 136 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-136
 
@@ -2846,7 +2846,7 @@ Read $\delta^{(1)},\delta^{(2)}\ldots\delta^{(p-2)}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 137 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 137 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-137
 
@@ -2878,7 +2878,7 @@ The integral from $\beta^{(p-2)}$ to $\delta^{(p-2)}$ lacks its $du_h$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 138 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 138 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-138
 
@@ -2904,7 +2904,7 @@ $\tau^{(2)}U_h^{(2)}\ldots+\tau^{(2p)}U_h^{(2p)}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 139 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 139 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-139
 
@@ -2930,7 +2930,7 @@ in welcher die $\gamma$ Berührungspuncte
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 140 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 140 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-140
 
@@ -2956,7 +2956,7 @@ in welchem das Argument $\beta^{(1)}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 141 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 141 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-141
 
@@ -2982,7 +2982,7 @@ Es nähert sich also $\frac12\,T^{(q)}$ dem Werthe
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 142 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 142 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-142
 
@@ -3008,7 +3008,7 @@ mithin auch $v_{p+i}$ in der Grenze
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 143 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 143 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-143
 
@@ -3040,7 +3040,7 @@ The second integral of this expression has $du_{p+1}$ in the print; it must be $
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 144 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 144 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-144
 
@@ -3066,7 +3066,7 @@ dem einen durch jenen Doppelpunct gehenden Zweige
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 145 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 145 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-146
 
@@ -3092,7 +3092,7 @@ $u_{1i}q_1+u_{2i}q_2\ldots+u_{pi}q_p$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 147 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 147 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-016
 
@@ -3124,7 +3124,7 @@ The authors' list of misprints corrects the left-hand side to $\lim S_{\xi\eta}$
 **Attribution**  
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 17 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 17 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-148
 
@@ -3150,7 +3150,7 @@ $V^{(q)}=e^{\frac12(\Sigma\varkappa_h\omega_h+\Sigma\nu_h\omega_{p+h})}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 149 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 149 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-147
 
@@ -3176,7 +3176,7 @@ $\Sigma\Sigma\,q_hq_ka_{hk}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 148 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 148 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-149
 
@@ -3202,7 +3202,7 @@ $\omega_{p+1},\omega_{p+2}\ldots\omega_{p+i-1},\omega_{p+i+1},\ldots\omega_{p+q}
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 150 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 150 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-150
 
@@ -3228,7 +3228,7 @@ $e^{s_k\omega_{p+k}}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 151 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 151 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-152
 
@@ -3260,7 +3260,7 @@ So in the print; it must be $n-1$: the double point and the $n-2$ other intersec
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 153 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 153 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-151
 
@@ -3292,7 +3292,7 @@ The first integral has $du_{p+1}$ in the print; it must be $du_{p+i}$, as in (5)
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 152 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 152 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-156
 
@@ -3318,7 +3318,7 @@ für die Werthe, welche die $\omega$ annehmen
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 157 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 157 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-154
 
@@ -3344,7 +3344,7 @@ $\frac12\Sigma_i\,s_i(\omega_{p+i}-a_i)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 155 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 155 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-153
 
@@ -3370,7 +3370,7 @@ $b_{ik}=b_{ki}=\frac12\int_{\varepsilon^{(-i)}}^{\varepsilon^{(i)}}du_{p+k}=\fra
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 154 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 154 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-155
 
@@ -3396,7 +3396,7 @@ $\int_{\varepsilon^{(ks_k)}}^{x^{(p+k)}}du_{p+i}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 156 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 156 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-157
 
@@ -3422,7 +3422,7 @@ $(-1)^{\frac{s_1+s_2\ldots+s_q}{2}}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 158 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 158 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
 ## CLG1866-158
 
@@ -3448,4 +3448,4 @@ $\Theta^{(q)}(-\omega)=(-1)^{q+\Sigma\varrho_i}\cdot\Theta^{(q)}(\omega)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-c71d7d0886939d) · row 159 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-60612812b7d5ef) · row 159 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)

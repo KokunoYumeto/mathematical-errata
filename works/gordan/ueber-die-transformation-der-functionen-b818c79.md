@@ -36,7 +36,7 @@ The plus sign before the second line is missing.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 24 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 24 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-024
 
@@ -68,7 +68,7 @@ The first argument of $\Theta$ on the right should be $i\pi\frac{\alpha a+\beta 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 25 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 25 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-026
 
@@ -100,7 +100,7 @@ For the conditions 1 and 2 to be satisfied, the term $+2\beta_1$ must be added t
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). Confirmed by a calculation with explicit numbers or forms in the same work. No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 27 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 27 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-025
 
@@ -132,7 +132,7 @@ For the conditions 1 and 2 to be satisfied, the term $+2\beta_1$ must be added t
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). Confirmed by a calculation with explicit numbers or forms in the same work. No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 26 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 26 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-027
 
@@ -158,7 +158,7 @@ $\frac{\omega_1+\alpha i\pi}{\gamma}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 28 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 28 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-029
 
@@ -190,7 +190,7 @@ The first square root on the right should be $\sqrt{\frac{-\pi}{\omega}}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 30 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 30 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-028
 
@@ -216,7 +216,7 @@ Crelle Bd. 32
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 29 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 29 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-N01
 
@@ -242,7 +242,7 @@ This is not so in every case. For $a=\frac{-9+i}{10}\pi$ the real part, $-\frac{
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). Confirmed by a calculation with explicit numbers or forms in the same work. No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · translator's note, p. 12 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · translator's note, p. 12 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-031
 
@@ -274,7 +274,7 @@ In the second line read $\frac{\omega_1}{\gamma}t^2$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 32 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 32 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-032
 
@@ -300,7 +300,7 @@ Werthe
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 33 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 33 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-034
 
@@ -332,7 +332,7 @@ Read $\varphi(2\alpha,\gamma)$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 35 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 35 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-033
 
@@ -358,7 +358,7 @@ $\frac{\omega_1}{\gamma}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 34 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 34 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-035
 
@@ -390,7 +390,7 @@ The first square root on the right should be $\sqrt{\frac{-\pi}{\omega}}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 36 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 36 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-038
 
@@ -422,7 +422,7 @@ On the right the factor $e^{\frac{\gamma b^2}{\gamma a+\delta i\pi}}$ of formula
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 39 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 39 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-036
 
@@ -448,7 +448,7 @@ $=c\,\varphi(\alpha,2\gamma)\,\sqrt{\gamma}\;e^{\frac{\pi}{4}}\,\Theta(-\pi,0)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 37 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 37 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-037
 
@@ -474,7 +474,7 @@ $2\sqrt{\gamma}\;e^{\gamma\frac{i\pi}{4}(2\beta+2-\delta)}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 38 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 38 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-039
 
@@ -500,7 +500,7 @@ $\frac{2-i}{\gamma-\delta i}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 40 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 40 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-040
 
@@ -526,7 +526,7 @@ $\frac{i\pi}{8}(\gamma^2-2\gamma-3)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 41 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 41 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-041
 
@@ -552,7 +552,7 @@ die Funktion $f(x)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 42 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 42 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-001
 
@@ -578,7 +578,7 @@ $\frac{-(b+nia)^2}{a}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 2 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 2 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-002
 
@@ -604,7 +604,7 @@ $\Theta(a+2n\pi i,b)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 3 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 3 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-003
 
@@ -630,7 +630,7 @@ $\Theta\left(a+n\pi i,b\pm\frac{n\pi}{2}\right)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 4 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 4 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-004
 
@@ -662,7 +662,7 @@ Read $x_\alpha+2\alpha ib$, as in the following formulas.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 5 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 5 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-005
 
@@ -688,7 +688,7 @@ es ist daher gestattet
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 6 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 6 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-006
 
@@ -720,7 +720,7 @@ In the first series read $2ib\alpha$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 7 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 7 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-007
 
@@ -746,7 +746,7 @@ $C\,e^{\frac{b^2}{a}}\,\Theta\left(\frac{\pi^2}{a},\frac{ib\pi}{a}\right)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 8 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 8 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-008
 
@@ -778,7 +778,7 @@ In the first brace the last factor should be $\frac{\pi^2}{a^2}$; in the second 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 9 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 9 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-009
 
@@ -804,7 +804,7 @@ $\left(\frac{-b^2}{a^2}\right)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 10 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 10 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-011
 
@@ -836,7 +836,7 @@ In the first brace the last factor should be $\frac{\pi^2}{a^2}$; in the second 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 12 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 12 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-010
 
@@ -868,7 +868,7 @@ In the first brace the last factor should be $\frac{\pi^2}{a^2}$; in the second 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 11 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 11 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-012
 
@@ -900,7 +900,7 @@ Read $e^{\frac{b^2}{a}}$, as in formula 7.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 13 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 13 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-013
 
@@ -926,7 +926,7 @@ immer mehr und mehr der Einheit
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 14 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 14 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-017
 
@@ -958,7 +958,7 @@ In the continued fraction all the numerators should be $\pi^2$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 18 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 18 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-015
 
@@ -990,7 +990,7 @@ Read $b_2=\frac{ib_1\pi}{a_1+2\lambda_1i\pi}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 16 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 16 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-016
 
@@ -1022,7 +1022,7 @@ Read $\Theta(a_1,b_1)$ on the left and $b_1^2$ in the exponent.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 17 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 17 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-018
 
@@ -1048,7 +1048,7 @@ $\varphi(a)$ und $\chi(a)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 19 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 19 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-019
 
@@ -1074,7 +1074,7 @@ Habilitationsschrift, Giessen 1863
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 20 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 20 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-020
 
@@ -1106,7 +1106,7 @@ Read $\partial b^2$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 21 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 21 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-021
 
@@ -1132,7 +1132,7 @@ $\frac{\partial^2\Theta\left(A,b\varphi(a)\right)}{\partial\left(b\varphi(a)\rig
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 22 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 22 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-022
 
@@ -1158,7 +1158,7 @@ $\frac{\partial\Theta\left(A,b\varphi(a)\right)}{\partial A}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 23 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 23 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-030
 
@@ -1184,7 +1184,7 @@ Untersuchung
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 31 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 31 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-042
 
@@ -1210,7 +1210,7 @@ die Variable
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 43 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 43 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-043
 
@@ -1236,7 +1236,7 @@ VI.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 44 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 44 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-044
 
@@ -1262,7 +1262,7 @@ der Variationsrechnung, der partiellen Differentialgleichungen
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 45 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 45 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
 ## GOR1863-014
 
@@ -1288,4 +1288,4 @@ Rosenhain
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-9724022f46db52) · row 15 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+[Source](../../SOURCES.md#src-d4efb0c8fdd3d1) · row 15 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)

@@ -31328,6 +31328,9 @@ stacks-fr-t	4	FR-ST-F8D694F784A61F	categories	register	-	-
 -	0	T6-C6-MIT-RADICAL-QUANTIFIER	algebra	reading	-	-
 -	0	TT-C6-SF-ARTIN1969-JACOBIAN-DIMENSION	algebra	reading	-	-
 -	0	TT-C7-SF-MUMFORD-BOUND	algebra	reading	-	-
+-	0	UMBRAL-HOPF-20261225-03	algebra	reading	-	-
+-	0	UMBRAL-HOPF-20261225-05	algebra	reading	-	-
+-	0	UMBRAL-HOPF-20261225-06	algebra	reading	-	-
 -	0	VP-SF-BUR-HOMOGENIZATION	algebra	reading	-	-
 -	0	VP-SF-BUR-MATRIX-TREE	algebra	reading	-	-
 -	0	VP-SF-HEINTZ-CONSTRUCTIBLE	algebra	reading	-	-
@@ -48146,6 +48149,7 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	LANDAU-1909-0063	modular	reading	-	-
 -	0	LANDAU-1909-0064	modular	reading	-	-
 -	0	NOETHER-PRINT-0106	modular	reading	-	-
+-	0	UMBRAL-HOPF-20261225-02	modular	reading	-	-
 -	0	HENSEL-1913-0060	modular	editorial	-	-
 -	0	HENSEL-1913-0061	modular	editorial	-	-
 -	0	HENSEL-1913-0062	modular	editorial	-	-
@@ -49566,6 +49570,8 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	S6-IVE12	operators	reading	-	-
 -	0	TT-C6-SF-GROTHENDIECK-MATRIX-POSITIONS	operators	reading	-	-
 -	0	TT-E09-sf-derived-operator-boundedness	operators	reading	-	-
+-	0	UMBRAL-HOPF-20261225-01	operators	reading	-	-
+-	0	UMBRAL-HOPF-20261225-04	operators	reading	-	-
 -	0	VP-SF-BV-ASYMPTOTIC-POWER	operators	reading	-	-
 -	0	VP-SF-BV-COEFFICIENT-PRODUCT	operators	reading	-	-
 -	0	VP-SF-BV-CONSTANT-INVERSE	operators	reading	-	-
@@ -51052,6 +51058,7 @@ stacks-fr-s	44	FR-ST-7CD81CF811E756	logic	register	-	-
 -	0	PDEF-LA-002	pde	reading	-	-
 -	0	PDEF-LA-003	pde	reading	-	-
 -	0	PDEF-LA-004	pde	reading	-	-
+-	0	UMBRAL-HOPF-20261225-07	pde	reading	-	-
 -	0	VP-SF-OA-RVW-01	pde	reading	-	-
 -	0	VPO-SF-OA-RVW-01	pde	reading	-	-
 -	0	ANL-08	pde	open	-	-

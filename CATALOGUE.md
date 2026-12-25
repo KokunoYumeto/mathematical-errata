@@ -2,7 +2,7 @@
 
 [Specialist field guide](README.md) · [Further passages](fields/further.md) · [Guide to the data](fields/README.md) · [Sources](SOURCES.md) · [Supplementary registers](registers/README.md) · [External comparisons](comparisons/README.md)
 
-The catalogue has 34,065 entries across 53 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
+The catalogue has 34,072 entries across 54 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
 
 Register 7 of the earlier Stacks series is missing. The [French translation register](registers/README.md) covers those chapters separately. It cannot establish that all the same observations were recorded.
 
@@ -19,15 +19,15 @@ The field questions below link to 138 catalogue entries. The next column counts 
 | [Calculus, numerical analysis and modelling](fields/teaching.md) | 2 | 1,381 | 304 |
 | [Category theory and homotopy theory](fields/categories.md) | 2 | 2,486 | 1,836 |
 | [Combinatorics, graphs and discrete geometry](fields/discrete.md) | 8 | 158 | 0 |
-| [Commutative algebra and modules](fields/algebra.md) | 15 | 4,513 | 3,885 |
+| [Commutative algebra and modules](fields/algebra.md) | 15 | 4,516 | 3,885 |
 | [Connections, foliations and monodromy](fields/connections.md) | 9 | 38 | 0 |
 | [Derived algebra and crystalline cohomology](fields/derived.md) | 9 | 1,400 | 2,749 |
 | [Group cohomology and representation theory](fields/groups.md) | 5 | 557 | 0 |
 | [Log geometry and resolution of singularities](fields/log.md) | 5 | 233 | 0 |
 | [Logic and foundations](fields/logic.md) | 2 | 1,807 | 4,302 |
-| [Modular forms and analytic number theory](fields/modular.md) | 2 | 312 | 0 |
-| [Operator theory and functional analysis](fields/operators.md) | 3 | 1,802 | 0 |
-| [Partial differential equations and microlocal analysis](fields/pde.md) | 2 | 1,158 | 0 |
+| [Modular forms and analytic number theory](fields/modular.md) | 2 | 313 | 0 |
+| [Operator theory and functional analysis](fields/operators.md) | 3 | 1,804 | 0 |
+| [Partial differential equations and microlocal analysis](fields/pde.md) | 2 | 1,159 | 0 |
 | [Probability and measure theory](fields/probability.md) | 2 | 1,082 | 0 |
 | [Real and complex analysis](fields/analysis.md) | 3 | 1,468 | 0 |
 | Seminar records across fields | 0 | 2,415 | 0 |
@@ -38,7 +38,7 @@ The field questions below link to 138 catalogue entries. The next column counts 
 
 Start with the edition and locator. Each entry gives the source wording or a summary, followed by any proposed correction and available evidence. A blank field means the report supplied no separate value. The original classification of a record is separate from the notice search and the question of mathematical consequence.
 
-- **Documented** (5,554)  
+- **Documented** (5,561)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
 - **Reported** (18,590)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
@@ -126,6 +126,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [The (3,4,∞) family of complex six-spheres · source findings of the proof-and-provenance run (2026)](works/s6-runs/README.md) | 94 | 0 | 0 | 0 |
 | [The (3,4,∞) family of complex six-spheres · source notes printed in the five papers](works/s6-notes/README.md) | 65 | 0 | 0 | 0 |
 | [The exotic four-sphere construction, the readable monograph · source findings (2026)](works/s4/README.md) | 12 | 0 | 0 | 0 |
+| [Umbral, ghost-symmetry and transverse Hopf calculus · symbolic verification of published sources, December 2026](works/umbral-hopf/README.md) | 7 | 0 | 0 | 0 |
 | [VP versus VNP, the readable proof · source findings (2026)](works/vpvnp/README.md) | 82 | 0 | 0 | 0 |
 | [Éléments de géométrie algébrique · readings of the printed volumes](works/ega-readings/README.md) | 1,211 | 0 | 17 | 5 |
 
