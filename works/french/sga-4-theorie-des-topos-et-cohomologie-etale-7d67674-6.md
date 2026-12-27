@@ -30,11 +30,8 @@ Close v_!(X×v*Z) before comma Y
 **Evidence**
 
 ~~~~text
-The adjunction formula takes v_!(X×v*Z) as the first Hom argument and Y as the second. The final source branch and EN already contain the balanced correction; DP0169 repairs the other branch and records the actual print.
+The adjunction formula takes v_!(X×v*Z) as the first Hom argument and Y as the second.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0304
 
@@ -64,7 +61,7 @@ v^{\ast}Y
 **Evidence**
 
 ~~~~text
-The print has a lower-case y. The TeX corrects it to Y.
+The print has a lower-case y.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:289 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -93,11 +90,8 @@ One closing parenthesis
 **Evidence**
 
 ~~~~text
-The parenthesis opened before i.e. requires one closing delimiter; the scan has two.
+The parenthesis opened before i.e. requires one closing delimiter; the print has two.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0305
 
@@ -127,11 +121,8 @@ Product indexed by set I
 **Evidence**
 
 ~~~~text
-The preceding sentence on p494 defines I as the small indexing set. No independently bound i is introduced, and the adjacent products use I. Corrected FR and EN already have I; preserve the existing branch distinction. English now receives the missing scanned lower-case-i alternative; no original human pair occurs at this locus.
+The preceding sentence on p494 defines I as the small indexing set.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0076
 
@@ -161,7 +152,7 @@ un $𝒰$-faisceau d'anneaux
 **Evidence**
 
 ~~~~text
-Wrong number in the print ('un ... faisceaux'). The TeX keeps the printed reading.
+Wrong number in the print ('un... faisceaux').
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:290 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -190,11 +181,8 @@ homomorphisme
 **Evidence**
 
 ~~~~text
-Textual check at 11.1.3: Typing error 'homorphisme' in the print.
+Typing error 'homorphisme' in the print.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0077
 
@@ -224,11 +212,8 @@ peut être considéré
 **Evidence**
 
 ~~~~text
-The finite modal verb peut governs the infinitive être; the hyphen would instead form the adverb perhaps. Existing corrected FR branch and idiomatic English already supply the intended construction.
+The finite modal verb peut governs the infinitive être; the hyphen would instead form the adverb perhaps.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0306
 
@@ -261,9 +246,6 @@ pour tout A|X-Module N
 The proof of faithfulness requires the unit to be a monomorphism for every module; the French phrase also lacks its determiner.
 ~~~~
 
-**Scope**  
-Edition decision · applied as accepted
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0309
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0309
@@ -292,11 +274,8 @@ One opening parenthesis
 **Evidence**
 
 ~~~~text
-The scan doubles the opening delimiter with only one close. Record the numerical reading under DP0173 and repair the delimiter independently of the protected citation.
+The print doubles the opening delimiter with only one close.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0308
 
@@ -326,11 +305,8 @@ faisceau d'ensembles
 **Evidence**
 
 ~~~~text
-The objects of the value category are sets, and the ordinary construction is a sheaf of sets; the scan has the singular noun in this occurrence.
+The objects of the value category are sets, and the ordinary construction is a sheaf of sets; the print has the singular noun in this occurrence.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0310
 
@@ -360,11 +336,8 @@ faisceau d'ensembles
 **Evidence**
 
 ~~~~text
-The objects of the value category are sets, and the ordinary construction is a sheaf of sets; the scan has the singular noun in this occurrence.
+The objects of the value category are sets, and the ordinary construction is a sheaf of sets; the print has the singular noun in this occurrence.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0311
 
@@ -397,9 +370,6 @@ qui à tout objet
 The clause assigns a group to each object and requires the preposition à, not the verb a.
 ~~~~
 
-**Scope**  
-Edition decision · applied as accepted
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0312
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0312
@@ -428,7 +398,7 @@ projectives
 **Evidence**
 
 ~~~~text
-The print drops the end of the hyphenated word ('projec-' followed by 'de'). The TeX silently corrects it.
+The print drops the end of the hyphenated word ('projec-' followed by 'de').
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:291 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -451,13 +421,13 @@ Hom_A(j_{X!}j^*_X M,n)
 **Correction or proposal**
 
 ~~~~text
-\Hom_A(j_{X!}j^{\ast}_XM, N)
+\operatorname{Hom}_A(j_{X!}j^{\ast}_XM, N)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print has a small n. The TeX silently corrects it to N.
+The print has a small n.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:292 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -474,23 +444,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\scrHom_{A|X}(j_X^*M,j_X^*M)
+\mathcal{H}\mathrm{om}_{A|X}(j_X^*M,j_X^*M)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\scrHom_{A|X}(j_X^*M,j_X^*N)
+\mathcal{H}\mathrm{om}_{A|X}(j_X^*M,j_X^*N)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The fourth line on inspected p.503 ends with M as its second internal-Hom argument. Every preceding expression in the same chain has target N, and the statement of 12.3(b) on p.502 has target j_X^*N. Internal-Hom adjunction changes the outside test object Y, not this target; retain N in the corrected expression.
+The fourth line on inspected p.503 ends with M as its second internal-Hom argument. Every preceding expression in the same chain has target N, and the statement of 12.3(b) on p.502 has target j_X^*N. Internal-Hom adjunction changes the outside test object Y, not this target.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0081
 
@@ -508,23 +475,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Hom_\Lambda(M,j_{X*}\scrHom_{E/X}(Y,j_X^*N))
+\operatorname{Hom}_\Lambda(M,j_{X*}\mathcal{H}\mathrm{om}_{E/X}(Y,j_X^*N))
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Hom_A(M,j_{X*}\scrHom_{E/X}(Y,j_X^*N))
+\operatorname{Hom}_A(M,j_{X*}\mathcal{H}\mathrm{om}_{E/X}(Y,j_X^*N))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The third line on inspected p.503 has a lambda-shaped ring subscript. A is the ring of the two modules M,N fixed in Proposition 12.3; no Lambda is introduced. Applying the A-module adjunction j_X^* ⊣ j_X* requires Hom_A on the left and Hom_{A|X} on the right. The correction is shared under OM-SOL-0315.
+The third line on inspected p.503 has a lambda-shaped ring subscript. A is the ring of the two modules M,N fixed in Proposition 12.3; no Lambda is introduced. Applying the A-module adjunction j_X^* ⊣ j_X* requires Hom_A on the left and Hom_{A|X} on the right.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0079
 
@@ -542,23 +506,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\scrHom_E(j_X^*N)
+\mathcal{H}\mathrm{om}_E(j_X^*N)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\scrHom_{E_{/X}}(Y,j_X^*N)
+\mathcal{H}\mathrm{om}_{E_{/X}}(Y,j_X^*N)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The third line on inspected p.503 omits Y in the right internal Hom and gives E as its subscript. Its left member already contains internal Hom_{E/X}(Y,j_X^*N); applying the j_X^* ⊣ j_X* module adjunction leaves exactly that object as the second argument on the right. Thus Y must be supplied and the internal Hom must be in E/X. The source already supplied Y, but still has E; preserve both observed defects in one composite review pair under OM-SOL-0316.
+The third line on inspected p.503 omits Y in the right internal Hom and gives E as its subscript. Its left member already contains internal Hom_{E/X}(Y,j_X^*N); applying the j_X^* ⊣ j_X* module adjunction leaves exactly that object as the second argument on the right.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0080
 
@@ -588,7 +549,7 @@ Démontrons b).
 **Evidence**
 
 ~~~~text
-This proof establishes b) (the isomorphism Φ_X); d) is proved later. The TeX keeps the printed 'd)'.
+This proof establishes b) (the isomorphism Φ_X); d) is proved later.)'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:293 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -617,7 +578,7 @@ on a la suite
 **Evidence**
 
 ~~~~text
-The print has a wrongly accented 'à'. The TeX keeps it.
+The print has a wrongly accented 'à'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:295 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -646,11 +607,8 @@ j_X^{\ast}Y
 **Evidence**
 
 ~~~~text
-The first row of the proof of c) on inspected p.503 has a hand-written X-shaped superscript in this occurrence. The adjunction j_X^* ⊣ j_X* makes its intended functor j_X^*, and the very next line uses the star. The existing paired record, including EN-V01460, is preserved.
+The first row of the proof of c) on inspected p.503 has a hand-written X-shaped superscript in this occurrence. The adjunction j_X^* ⊣ j_X* makes its intended functor j_X^*, and the very next line uses the star.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0319
 
@@ -668,23 +626,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Hom(M,\scrHom_E(j_{X!}Y,N))
+\operatorname{Hom}(M,\mathcal{H}\mathrm{om}_E(j_{X!}Y,N))
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Hom_A(M,\scrHom_E(j_{X!}Y,N))
+\operatorname{Hom}_A(M,\mathcal{H}\mathrm{om}_E(j_{X!}Y,N))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The second line on inspected p.503 omits A under the left Hom, whereas both the preceding line and the right side take A-linear morphisms. M and N are A-modules in Proposition 12.3 on inspected p.502; the isomorphism of the internal Hom objects preserves their A-module structure. Existing French branches record this correction; add the missing printed/corrected English pair.
+The second line on inspected p.503 omits A under the left Hom, whereas both the preceding line and the right side take A-linear morphisms. M and N are A-modules in Proposition 12.3 on inspected p.502; the isomorphism of the internal Hom objects preserves their A-module structure.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0314
 
@@ -702,13 +657,13 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\scrHom_E(Y,j_X^*N)
+\mathcal{H}\mathrm{om}_E(Y,j_X^*N)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\scrHom_{E_{/X}}(Y,j_X^*N)
+\mathcal{H}\mathrm{om}_{E_{/X}}(Y,j_X^*N)
 ~~~~
 
 **Evidence**
@@ -716,9 +671,6 @@ SGA 4 · French print
 ~~~~text
 The fourth line on inspected p.503 prints E. Both Y and j_X^*N are objects of E/X, as specified at the start of the proof on p.502. This line repeats the result of the preceding slice adjunction and applies the internal-Hom identity inside E/X, so the subscript must be E/X.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0317
 
@@ -736,23 +688,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Hom_\Lambda(M,j_{X*}\scrHom_{E/X}(Y,j_X^*N))
+\operatorname{Hom}_\Lambda(M,j_{X*}\mathcal{H}\mathrm{om}_{E/X}(Y,j_X^*N))
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Hom_A(M,j_{X*}\scrHom_{E/X}(Y,j_X^*N))
+\operatorname{Hom}_A(M,j_{X*}\mathcal{H}\mathrm{om}_{E/X}(Y,j_X^*N))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The third line on inspected p.503 has a lambda-shaped ring subscript. A is the ring of the two modules M,N fixed in Proposition 12.3; no Lambda is introduced. Applying the A-module adjunction j_X^* ⊣ j_X* requires Hom_A on the left and Hom_{A|X} on the right. The correction is shared under OM-SOL-0315.
+The third line on inspected p.503 has a lambda-shaped ring subscript. A is the ring of the two modules M,N fixed in Proposition 12.3; no Lambda is introduced. Applying the A-module adjunction j_X^* ⊣ j_X* requires Hom_A on the left and Hom_{A|X} on the right.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0315
 
@@ -770,23 +719,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\scrHom_E(j_X^*N)
+\mathcal{H}\mathrm{om}_E(j_X^*N)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\scrHom_{E_{/X}}(Y,j_X^*N)
+\mathcal{H}\mathrm{om}_{E_{/X}}(Y,j_X^*N)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The third line on inspected p.503 omits Y in the right internal Hom and gives E as its subscript. Its left member already contains internal Hom_{E/X}(Y,j_X^*N); applying the j_X^* ⊣ j_X* module adjunction leaves exactly that object as the second argument on the right. Thus Y must be supplied and the internal Hom must be in E/X. The source already supplied Y, but still has E; preserve both observed defects in one composite review pair under OM-SOL-0316.
+The third line on inspected p.503 omits Y in the right internal Hom and gives E as its subscript. Its left member already contains internal Hom_{E/X}(Y,j_X^*N); applying the j_X^* ⊣ j_X* module adjunction leaves exactly that object as the second argument on the right.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0316
 
@@ -810,13 +756,13 @@ Hom(j^X_X Y, 𝓗om_{A|X}(j^*_X M;P))
 **Correction or proposal**
 
 ~~~~text
-\Hom(j^{\ast}_XY, \scrHom_{A| X}(j^{\ast}_XM, P))
+\operatorname{Hom}(j^{\ast}_XY, \mathcal{H}\mathrm{om}_{A| X}(j^{\ast}_XM, P))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print has superscript X instead of * on j_X. The TeX corrects this but keeps the semicolon in 'M;P'.
+The print has superscript X instead of * on j_X.;P'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:294 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -845,7 +791,7 @@ $X$ un objet de $E$
 **Evidence**
 
 ~~~~text
-The print has A where E is meant. The TeX keeps A.
+The print has A where E is meant.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:296 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -874,11 +820,8 @@ d’un élément
 **Evidence**
 
 ~~~~text
-The noun élément is masculine. The corrected FR branch already supplies un; English an element is unaffected.
+The noun élément is masculine.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0324
 
@@ -908,11 +851,8 @@ des isomorphismes, fonctoriels
 **Evidence**
 
 ~~~~text
-The adjective modifies plural isomorphismes. The corrected branch has the plural and English functorial does not inflect.
+The adjective modifies plural isomorphismes.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0326
 
@@ -942,11 +882,8 @@ quotient (au sens des faisceaux abéliens) de L(M×N)
 **Evidence**
 
 ~~~~text
-The explanatory parenthesis must close before the object being quotiented. The corrected FR branch and EN already close it.
+The explanatory parenthesis must close before the object being quotiented.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0325
 
@@ -976,11 +913,8 @@ M'(X)\otimes_{A'(X)}N'(X)
 **Evidence**
 
 ~~~~text
-The inspected p.506 lacks the prime on the ring in the statement, but the proof immediately repeats the same presheaf with A′(X). The hypotheses give M′ and N′ as modules over the presheaf A′; before sheafification their sections need not be A(X)-modules. The French branches already separate the readings; add the printed alternative to the first English occurrence.
+The inspected p.506 lacks the prime on the ring in the statement, but the proof immediately repeats the same presheaf with A′(X). The hypotheses give M′ and N′ as modules over the presheaf A′; before sheafification their sections need not be A(X)-modules.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0327
 
@@ -1010,11 +944,8 @@ One closing parenthesis
 **Evidence**
 
 ~~~~text
-The parenthesis before resp. requires only one close; the scan has two.
+The parenthesis before resp. requires only one close; the print has two.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0328
 
@@ -1038,13 +969,13 @@ French print · SGA 4
 **Correction or proposal**
 
 ~~~~text
-\scrHom_B(N,P)\times N\rightarrow P
+\mathcal{H}\mathrm{om}_B(N,P)\times N\rightarrow P
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print has a lowercase p; the TeX silently corrects it to P.
+The print has a lowercase p.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:297 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1073,7 +1004,7 @@ French print · SGA 4
 **Evidence**
 
 ~~~~text
-The print's exponent is a misprint for A'. The TeX keeps it, rendered as A^*.
+The print's exponent is a misprint for A'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:298 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1096,17 +1027,14 @@ Topos localement annelés ; cf. [9] pour plus de renseignements ... qui suit).
 **Correction or proposal**
 
 ~~~~text
-\emph{Topos localement annelés} (\cf [9] pour plus de renseignements dans l'ordre d'idées qui suit).
+\emph{Topos localement annelés} (cf. [9] pour plus de renseignements dans l'ordre d'idées qui suit).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at Exercice 13.9, heading: The print has a closing parenthesis with no opening one (a ';' stands in its place).
+The print has a closing parenthesis with no opening one (a ';' stands in its place).
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0082
 
@@ -1132,15 +1060,6 @@ X=f^{-1}(X)
 ~~~~text
 X=f^{-1}(X′)
 ~~~~
-
-**Evidence**
-
-~~~~text
-The morphism f:E→E′ has inverse image f^{-1}:E′→E. The object chosen in the quantifier is X′ of E′, so its inverse image must define X. Both the corrected FR branch and protected EN variant already give this.
-~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0330
 
@@ -1170,11 +1089,8 @@ X_s=f^{-1}(X′_{s′})
 **Evidence**
 
 ~~~~text
-The open defined by the pulled-back section s belongs to E and is the inverse image of the open defined by s′ in E′. The printed equation applies f^{-1} to an object of E and has the wrong type. Existing corrected variants are retained.
+The open defined by the pulled-back section s belongs to E and is the inverse image of the open defined by s′ in E′. The printed equation applies f^{-1} to an object of E and has the wrong type.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0331
 
@@ -1198,13 +1114,13 @@ Pour tout X ∈ ob E' et s' ∈ O_{E'}(X'), posant X = f^{-1}(X), s = f^*(s'), o
 **Correction or proposal**
 
 ~~~~text
-Pour tout $X'\in \ob E'$ et $s'\in {\Oo}_{E'}(X')$, posant $X=f^{-1}(X')$, $s=f^{\ast}(s')$, on~a $X_{s}=f^{-1}(X'_{s'})$
+Pour tout $X'\in \operatorname{ob} E'$ et $s'\in {\mathcal{O}}_{E'}(X')$, posant $X=f^{-1}(X')$, $s=f^{\ast}(s')$, on~a $X_{s}=f^{-1}(X'_{s'})$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The primes are confused in the print: X should be X' in 'X ∈ ob E'' and in 'f^{-1}(X)', and the formula should read X_s = f^{-1}(X'_{s'}). The TeX keeps the printed reading.
+The primes are confused in the print: X should be X' in 'X ∈ ob E'' and in 'f^{-1}(X)', and the formula should read X_s = f^{-1}(X'_{s'}).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:299 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1227,17 +1143,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-\cf 4.2.3.
+cf. 4.2.3.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at e), end: The print has a stray closing parenthesis after 4.2.3 (the '(Hint' parenthesis is already closed).
+The print has a stray closing parenthesis after 4.2.3 (the '(Hint' parenthesis is already closed).
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0083
 
@@ -1267,11 +1180,8 @@ i
 **Evidence**
 
 ~~~~text
-The inspected p.515 confirms the reported printed letter. The second sentence concerns the closed topos F ringed by i^*A, and the definitions immediately above explicitly give i:F→E. Its completed ringed-topos morphism is i. The original source has no human pair at this letter; existing French branch corrections are retained and the unpaired English occurrence gains the print/correction pair.
+The second sentence concerns the closed topos F ringed by i^*A, and the definitions immediately above explicitly give i:F→E. Its completed ringed-topos morphism is i.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0334
 
@@ -1301,11 +1211,8 @@ j
 **Evidence**
 
 ~~~~text
-The inspected p.515 confirms the reported printed letter. The first sentence concerns the open topos U ringed by j^*A, and the definitions immediately above explicitly give j:U→E. Its completed ringed-topos morphism is j. The original source has no human pair at this letter; existing French branch corrections are retained and the unpaired English occurrence gains the print/correction pair.
+The first sentence concerns the open topos U ringed by j^*A, and the definitions immediately above explicitly give j:U→E. Its completed ringed-topos morphism is j.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0333
 
@@ -1335,7 +1242,7 @@ $i_{\ast}i^{!}$
 **Evidence**
 
 ~~~~text
-The functor interpreted is i_* i^! (cf. the next display and 14.8). The TeX keeps the printed reading.
+The functor interpreted is i_* i^! (cf. the next display and 14.8).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:302 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1364,7 +1271,7 @@ French print · SGA 4
 **Evidence**
 
 ~~~~text
-The print has i_! i^*; the submodule meant is i_* i^! P (cf. 14.5, 14.7, 14.8). The TeX keeps the printed reading.
+The print has i_! i^*; the submodule meant is i_* i^! P (cf. 14.5, 14.7, 14.8).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:300 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1393,7 +1300,7 @@ transformées
 **Evidence**
 
 ~~~~text
-Typing error in the print; the TeX silently corrects it.
+Typing error in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:301 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1416,17 +1323,14 @@ om_A(A_U,P)
 **Correction or proposal**
 
 ~~~~text
-\scrHom_A(A_{U}, P)
+\mathcal{H}\mathrm{om}_A(A_{U}, P)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at Démonstration de 14.10, après A_U ⊗_A P: Le H initial de la notation Hom est omis dans l'imprimé.
+Le H initial de la notation Hom est omis dans l'imprimé.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0336
 
@@ -1456,7 +1360,7 @@ $P\mapsto i_{\ast}i^{!}P$
 **Evidence**
 
 ~~~~text
-The proof compares with (14.6.2), so the functor meant is i_* i^! P. The TeX keeps the printed reading.
+The proof compares with (14.6.2), so the functor meant is i_* i^! P.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:304 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1485,8 +1389,11 @@ est contenu dans $F$
 **Evidence**
 
 ~~~~text
-The second sentence says 'à support contenu dans F', so 'contient' seems a slip. The TeX keeps the printed reading.
+The second sentence says 'à support contenu dans F', so 'contient' seems a slip.
 ~~~~
+
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:303 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
 
@@ -1514,11 +1421,8 @@ par rapport aux
 **Evidence**
 
 ~~~~text
-The fixed French phrase par rapport à uses singular rapport. The corrected FR bibliography and English bibliography already use the singular; retain citation markup.
+The fixed French phrase par rapport à uses singular rapport.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0339
 
@@ -1548,11 +1452,8 @@ irreducibility
 **Evidence**
 
 ~~~~text
-The scan has an intrusive t in the English word. Both corrected masters already use the standard mathematical term irreducibility. No bibliography identifier is changed.
+The print has an intrusive t in the English word.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0340
 
@@ -1576,20 +1477,20 @@ lim_{Voix(x)}
 **Correction or proposal**
 
 ~~~~text
-\varprojlim_{\Vois(x)}
+\varprojlim_{\operatorname{Vois}(x)}
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print has the typing error 'Voix'. The TeX corrects it silently.
+The print has the typing error 'Voix'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:307 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
 
 ## SGA4-OM-SOL-0346
 
-**Reported** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 2 · exposé V · p. 10 · Proposition 1.5, opening words
 
@@ -1611,11 +1512,8 @@ Pour tout $A_x$-module
 **Evidence**
 
 ~~~~text
-Textual check at Proposition 1.5, opening words: The print has an erroneous plural after « tout ». Preserve the human editorial entry unchanged.
+The print has an erroneous plural after « tout ».
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0346
 
@@ -1645,11 +1543,8 @@ j_{V!}(P \otimes_{A/V} j_V^*M)
 **Evidence**
 
 ~~~~text
-Textual check at Preuve du lemme 1.6.1, dernier foncteur de la page: L'imprimé omet la parenthèse fermante de j_{V!}.
+L'imprimé omet la parenthèse fermante de j_{V!}.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0348
 
@@ -1657,7 +1552,7 @@ Edition decision · accept
 
 ## SGA4-OM-SOL-0347
 
-**Reported** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 2 · exposé V · p. 11 · Proposition 1.6, point 2
 
@@ -1679,11 +1574,11 @@ une famille conservatrice de points de $E$
 **Evidence**
 
 ~~~~text
-Textual check at Proposition 1.6, point 2: Le pluriel manque dans l'imprimé. Preserve the human editorial entry unchanged.
+Le pluriel manque dans l'imprimé.
 ~~~~
 
-**Scope**  
-Edition decision · accept
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0347
 
@@ -1713,7 +1608,7 @@ qui à une application $r$
 **Evidence**
 
 ~~~~text
-The print has 'a' for 'à'; the TeX keeps it.
+The print has 'a' for 'à'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:308 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1742,7 +1637,7 @@ x^\ast_{V}j^{\ast}_V M
 **Evidence**
 
 ~~~~text
-The print has v for x and a stray opening parenthesis; the TeX silently corrects both.
+The print has v for x and a stray opening parenthesis.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:309 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1767,15 +1662,6 @@ x:P\mapsto E
 ~~~~text
 x:P\to E
 ~~~~
-
-**Evidence**
-
-~~~~text
-A barred arrow is visible between P and E. These are the source and target topoi of the point x, so the corrected text uses the morphism arrow while the diplomatic text retains the bar.
-~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0085
 
@@ -1805,7 +1691,7 @@ P'_{x_i} \otimes_{A_{x_i}} M_{x_i}
 **Evidence**
 
 ~~~~text
-The print has a wrong index (x for x_i); the TeX keeps it.
+The print has a wrong index (x for x_i).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:310 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1834,14 +1720,14 @@ des $A'$-Modules à gauche
 **Evidence**
 
 ~~~~text
-The print has a singular form; the TeX silently corrects it.
+The print has a singular form.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:311 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
 
 ## SGA4-OM-SOL-0349
 
-**Reported** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 2 · exposé V · p. 14 · Définition 1.8
 
@@ -1863,11 +1749,11 @@ Un morphisme de topos annelés
 **Evidence**
 
 ~~~~text
-Textual check at Définition 1.8: L'adjectif qualifiant les topos doit être au pluriel. Preserve the human editorial entry unchanged.
+L'adjectif qualifiant les topos doit être au pluriel.
 ~~~~
 
-**Scope**  
-Edition decision · accept
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0349
 
@@ -1900,8 +1786,8 @@ U_{f(0)} \times_X \ldots \times_X U_{f(n)}
 V 1.10 sets Delta_n=[0,...,n], and (1.10.3) has degree-zero term direct-sum_i A_{U_i}; starting the fiber product at 1 gives X at degree 0 instead of U_{f(0)}. Thus the first coordinate is 0, including its repeated appearances in the face maps and (1.10.2).
 ~~~~
 
-**Scope**  
-Edition decision · accept
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0352
 
@@ -1909,7 +1795,7 @@ Edition decision · accept
 
 ## SGA4-OM-SOL-0355
 
-**Reported** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 2 · exposé V · p. 16 · Après 1.10.3, « les morphismes correspondants aux applications »
 
@@ -1931,11 +1817,8 @@ correspondant
 **Evidence**
 
 ~~~~text
-Textual check at Après 1.10.3, « les morphismes correspondants aux applications »: Le participe présent doit être invariable. Preserve the human editorial entry unchanged.
+Le participe présent doit être invariable.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0355
 
@@ -1965,11 +1848,8 @@ U_{f(g(1))}
 **Evidence**
 
 ~~~~text
-Textual check at Définition de s_f(g), premier facteur du but: Il manque dans l'imprimé la parenthèse fermant f.
+Il manque dans l'imprimé la parenthèse fermant f.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0353
 
@@ -1993,13 +1873,13 @@ pr_{f(gi))}
 **Correction or proposal**
 
 ~~~~text
-\pr_{f(g(i))}
+\operatorname{pr}_{f(g(i))}
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print drops a parenthesis on the right-hand side; the TeX silently corrects it.
+The print drops a parenthesis on the right-hand side.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:312 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2025,15 +1905,6 @@ représententent
 représentent
 ~~~~
 
-**Evidence**
-
-~~~~text
-Textual check at où les flèches de 1.10.3 ... représententent: The local spelling or delimiter pair is représententent → représentent.
-~~~~
-
-**Scope**  
-Edition decision · accept
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0086
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-OPUS-0086
@@ -2056,13 +1927,13 @@ A.(U)   Z.(U) ⊗_Z A (no sign between the two members)
 **Correction or proposal**
 
 ~~~~text
-A_∙(\Uu)\simeq \ZZ_∙(\Uu) \otimes_{\ZZ} A
+A_∙(\mathcal{U})\simeq \mathbf{Z}_∙(\mathcal{U}) \otimes_{\mathbf{Z}} A
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The isomorphism sign is missing in the print; the TeX supplies \simeq silently.
+The isomorphism sign is missing in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:313 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2079,23 +1950,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-des $\ZZ$-Module plats
+des $\mathbf{Z}$-Module plats
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-des $\ZZ$-Modules plats
+des $\mathbf{Z}$-Modules plats
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at « sont des Z-Module plats »: Le s de Modules manque dans l'imprimé.
+Le s de Modules manque dans l'imprimé.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0356
 
@@ -2103,7 +1971,7 @@ Edition decision · accept
 
 ## SGA4-OM-SOL-0357
 
-**Reported** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 2 · exposé V · p. 18 · 2.1.2, commutation à la restriction des scalaires
 
@@ -2125,11 +1993,8 @@ commute
 **Evidence**
 
 ~~~~text
-Textual check at 2.1.2, commutation à la restriction des scalaires: Le sujet est « la formation ». Preserve the human editorial entry unchanged.
+Le sujet est « la formation ».
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0357
 
@@ -2159,7 +2024,7 @@ lim^q over C/S
 **Evidence**
 
 ~~~~text
-The index C/S is wrong here (it should be C); the TeX keeps the printed reading, with an editors' comment.
+The index C/S is wrong here (it should be C).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:314 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2176,23 +2041,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-H^q(C^{∙}(\Uu,M)
+H^q(C^{∙}(\mathcal{U},M)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-H^q(C^{∙}(\Uu,M))
+H^q(C^{∙}(\mathcal{U},M))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at Dernière ligne, définition de H^q(U,M): La parenthèse fermant l'argument du H^q extérieur manque dans l'imprimé.
+La parenthèse fermant l'argument du H^q extérieur manque dans l'imprimé.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0359
 
@@ -2222,14 +2084,14 @@ U'_{\phi(i)}
 **Evidence**
 
 ~~~~text
-H' should be U'; the TeX keeps the printed reading.
+H' should be U'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:315 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
 
 ## SGA4-OM-SOL-0360
 
-**Reported** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 2 · exposé V · p. 20 · Preuve de 2.3.4, « Les groupes de cohomologies »
 
@@ -2247,15 +2109,6 @@ cohomologies
 ~~~~text
 cohomologie
 ~~~~
-
-**Evidence**
-
-~~~~text
-Textual check at Preuve de 2.3.4, « Les groupes de cohomologies »: The local spelling or delimiter pair is cohomologies → cohomologie. Preserve the human editorial entry unchanged.
-~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0360
 
@@ -2285,11 +2138,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan points the last two limit arrows left although g) explicitly defines the right-exact inductive-limit functor and its left derived functors H_q. Both later limits must be inductive limits to compute those derived functors.
+The print points the last two limit arrows left although g) explicitly defines the right-exact inductive-limit functor and its left derived functors H_q. Both later limits must be inductive limits to compute those derived functors.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0361
 
@@ -2319,11 +2169,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan points the last two limit arrows left although g) explicitly defines the right-exact inductive-limit functor and its left derived functors H_q. Both later limits must be inductive limits to compute those derived functors.
+The print points the last two limit arrows left although g) explicitly defines the right-exact inductive-limit functor and its left derived functors H_q. Both later limits must be inductive limits to compute those derived functors.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0362
 
@@ -2353,7 +2200,7 @@ objet
 **Evidence**
 
 ~~~~text
-Typing error; the TeX corrects it silently.
+Typing error.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:317 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2382,11 +2229,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan points the last two limit arrows left although g) explicitly defines the right-exact inductive-limit functor and its left derived functors H_q. Both later limits must be inductive limits to compute those derived functors.
+The print points the last two limit arrows left although g) explicitly defines the right-exact inductive-limit functor and its left derived functors H_q. Both later limits must be inductive limits to compute those derived functors.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0087
 
@@ -2416,7 +2260,7 @@ H_q(ST_{∙}(M)) \sim H_q(C, M)
 **Evidence**
 
 ~~~~text
-The print lacks the parenthesis after ST.(M). The TeX neither keeps nor corrects this: it adds a parenthesis at the end of the formula.
+The print lacks the parenthesis after ST.(M).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:316 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2445,7 +2289,7 @@ C^{\sim}
 **Evidence**
 
 ~~~~text
-The topos of sheaves should be C~ (compare 2.4.2). The TeX keeps the hat.
+The topos of sheaves should be C~ (compare 2.4.2).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:319 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2474,7 +2318,7 @@ H^q(X, M) = H^q(\epsilon X, M)
 **Evidence**
 
 ~~~~text
-The ε is missing on the right. The TeX keeps the printed reading (an editors' comment flags it).
+The ε is missing on the right.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:320 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2503,7 +2347,7 @@ French print · SGA 4
 **Evidence**
 
 ~~~~text
-The print numbers the formula (2.4.1); the TeX corrects it to 2.4.2.1.
+The print numbers the formula (2.4.1).4.2.1.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:321 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2532,7 +2376,7 @@ M without check
 **Evidence**
 
 ~~~~text
-It should be Ṁ (check M), as the rest of the item shows. The TeX keeps the printed M.
+It should be Ṁ (check M), as the rest of the item shows.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:318 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2558,12 +2402,6 @@ cible
 crible
 ~~~~
 
-**Evidence**
-
-~~~~text
-The TeX corrects it silently.
-~~~~
-
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:322 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
 
 ## SGA4-OM-SOL-0363
@@ -2584,17 +2422,14 @@ One closing parenthesis after M in the first equality.
 **Correction or proposal**
 
 ~~~~text
-Supply the missing outer closing parenthesis.
+the outer closing parenthesis is added
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The scan visibly leaves the outer argument of the Cech cohomology group unclosed. Both masters had silently supplied that delimiter; make it conditional. The separate paired correction in the second equality is untouched.
+The print visibly leaves the outer argument of the Cech cohomology group unclosed.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0363
 
@@ -2618,13 +2453,13 @@ appears to have a check: Ȟ^q(Ȟ°(M))
 **Correction or proposal**
 
 ~~~~text
-\check{\Hh}^{q}(\Hh^{0} (M))
+\check{\mathcal{H}}^{q}(\mathcal{H}^{0} (M))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-By the definition, the inner term should be ℋ°(M) (the sheaf seen as a presheaf). The TeX keeps the printed check; the stroke is small in the scan.
+By the definition, the inner term should be ℋ°(M) (the sheaf seen as a presheaf).; the stroke is small in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:323 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2653,7 +2488,7 @@ pour tout $𝒰$-faisceau
 **Evidence**
 
 ~~~~text
-The print repeats 'tout' across the line break; the TeX corrects it silently.
+The print repeats 'tout' across the line break.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:324 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2682,11 +2517,8 @@ An empty parenthetical reference.
 **Evidence**
 
 ~~~~text
-The image confirms the blank. Section 2.4.2 was read in the French master: it defines the inclusion H-zero and its right derived functors, exactly the construction invoked here before enlargement of universes.
+The image confirms the blank.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0365
 
@@ -2694,7 +2526,7 @@ Edition decision · a misprint of the print, corrected
 
 ## SGA4-OM-SOL-0364
 
-**Reported** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 2 · exposé V · p. 25 · fin de 2.5.1, « démonstration où d'une construction »
 
@@ -2716,11 +2548,8 @@ ou
 **Evidence**
 
 ~~~~text
-Textual check at fin de 2.5.1, « démonstration où d'une construction »: L'imprimé porte fautivement « où » au lieu de la conjonction « ou ». Preserve the human editorial entry unchanged.
+L'imprimé porte fautivement « où » au lieu de la conjonction « ou ».
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0364
 
@@ -2753,9 +2582,6 @@ Hom indexed by the category of presheaves, with a hat on C.
 The image lacks the hat. The preceding adjunction explicitly has N in the category of V-presheaves and identifies the same Hom functor; exactness therefore concerns that presheaf category.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0366
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0366
@@ -2772,13 +2598,13 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Hh^q(M)\to\Hh^q(M); H^q(X,M)\to H^q(X,M)
+\mathcal{H}^q(M)\to\mathcal{H}^q(M); H^q(X,M)\to H^q(X,M)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\check{\Hh}^q(M)\to\Hh^q(M); \check H^q(X,M)\to H^q(X,M)
+\check{\mathcal{H}}^q(M)\to\mathcal{H}^q(M); \check H^q(X,M)\to H^q(X,M)
 ~~~~
 
 **Evidence**
@@ -2786,9 +2612,6 @@ SGA 4 · French print
 ~~~~text
 Both source checks are absent in print. The q=0 row of (3.4.1), with H^0(M)=M, gives the edge map from Čech cohomology to derived cohomology; its presheaf version gives (3.4.3).
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0088
 
@@ -2806,13 +2629,13 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Hh^q(M)\to\Hh^q(M); H^q(X,M)\to H^q(X,M)
+\mathcal{H}^q(M)\to\mathcal{H}^q(M); H^q(X,M)\to H^q(X,M)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\check{\Hh}^q(M)\to\Hh^q(M); \check H^q(X,M)\to H^q(X,M)
+\check{\mathcal{H}}^q(M)\to\mathcal{H}^q(M); \check H^q(X,M)\to H^q(X,M)
 ~~~~
 
 **Evidence**
@@ -2820,9 +2643,6 @@ SGA 4 · French print
 ~~~~text
 Both source checks are absent in print. The q=0 row of (3.4.1), with H^0(M)=M, gives the edge map from Čech cohomology to derived cohomology; its presheaf version gives (3.4.3).
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0367
 
@@ -2840,13 +2660,13 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Hh^q(M)\to\Hh^q(M); H^q(X,M)\to H^q(X,M)
+\mathcal{H}^q(M)\to\mathcal{H}^q(M); H^q(X,M)\to H^q(X,M)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\check{\Hh}^q(M)\to\Hh^q(M); \check H^q(X,M)\to H^q(X,M)
+\check{\mathcal{H}}^q(M)\to\mathcal{H}^q(M); \check H^q(X,M)\to H^q(X,M)
 ~~~~
 
 **Evidence**
@@ -2854,9 +2674,6 @@ SGA 4 · French print
 ~~~~text
 Both source checks are absent in print. The q=0 row of (3.4.1), with H^0(M)=M, gives the edge map from Čech cohomology to derived cohomology; its presheaf version gives (3.4.3).
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0368
 
@@ -2889,9 +2706,6 @@ Cech H on the left of both identities.
 The two identities cite 2.4.5.4, which was read and defines the covering limit as Cech cohomology. The next sentence explicitly applies the resulting isomorphism to the Cech groups. The checks are missing in print.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0369
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0369
@@ -2914,17 +2728,14 @@ exercice 4.1.3
 **Correction or proposal**
 
 ~~~~text
-exercice 4.13, with the existing English reference markup retained.
+exercice 4.13
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The image prints 4.1.3. Exercise 4.13 was read in the French master and explicitly gives an S-acyclic sheaf that is not flasque, the assertion invoked here. The English hyperlink is protected and therefore remains unchanged.
+Exercise 4.13 gives an $S$-acyclic sheaf that is not flasque, as is said here.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0370
 
@@ -2954,7 +2765,7 @@ l'équivalence i) ⟺ ii) de 4.2
 **Evidence**
 
 ~~~~text
-The equivalence i) ⟺ ii) is that of Proposition 4.3. The TeX keeps the printed 4.2.
+The equivalence i) ⟺ ii) is that of Proposition 4.3.2.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:325 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2983,11 +2794,8 @@ Elle les caractérise cependant
 **Evidence**
 
 ~~~~text
-The scan prints singular la, while the antecedent is the plural faisceaux flasques. Correct the pronoun in corrected forms; English already uses them.
+The print has singular la, while the antecedent is the plural faisceaux flasques.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0371
 
@@ -3017,11 +2825,8 @@ Soit u ... un morphisme
 **Evidence**
 
 ~~~~text
-The scan prints Soient before a single morphism. Correct singular agreement; English Let is already appropriate.
+The print has Soient before a single morphism. Correct singular agreement.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0372
 
@@ -3051,7 +2856,7 @@ on a $H^q(u^\ast(𝒳 ), F) = 0$ pour $q > 0$
 **Evidence**
 
 ~~~~text
-The print omits '= 0'; the TeX keeps the printed reading.
+The print omits '= 0'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:326 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3080,7 +2885,7 @@ H^q(C^{∙} (u^\ast(𝒳 ), F))
 **Evidence**
 
 ~~~~text
-The parenthesis is misplaced in the print; the TeX keeps it.
+The parenthesis is misplaced in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:327 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3097,23 +2902,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Hom_E(H,\Hhom_A(F',G)
+\operatorname{Hom}_E(H,\mathcal{H}\mathrm{om}_A(F',G)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Hom_E(H,\Hhom_A(F',G))
+\operatorname{Hom}_E(H,\mathcal{H}\mathrm{om}_A(F',G))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The printed final term omits the outer closing parenthesis. Restore the balanced expression in corrected forms; expose the previously silent correction in both languages.
+The printed final term omits the outer closing parenthesis.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0089
 
@@ -3131,23 +2933,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-H^q(\Hom_A(C_∙(𝒳)\otimes_{\ZZ}F,G)
+H^q(\operatorname{Hom}_A(C_∙(𝒳)\otimes_{\mathbf{Z}}F,G)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-H^q(\Hom_A (C_∙ (𝒳 ) \otimes_{\ZZ} F, G))
+H^q(\operatorname{Hom}_A (C_∙ (𝒳 ) \otimes_{\mathbf{Z}} F, G))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at Calcul des groupes, dernier terme de la chaîne d'isomorphismes: La parenthèse fermant H^q manque dans l'imprimé.
+La parenthèse fermant H^q manque dans l'imprimé.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0375
 
@@ -3165,23 +2964,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-H^q(𝒳,\Hhom_A(F,G)
+H^q(𝒳,\mathcal{H}\mathrm{om}_A(F,G)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-H^q(𝒳 , \Hhom_A(F, G))
+H^q(𝒳 , \mathcal{H}\mathrm{om}_A(F, G))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at Calcul des groupes, premier terme de la chaîne d'isomorphismes: La parenthèse fermant H^q manque dans l'imprimé.
+La parenthèse fermant H^q manque dans l'imprimé.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0373
 
@@ -3199,23 +2995,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-H^q(\Hom_{\ZZ}^{∙}(C_∙(𝒳)\Hhom_A(F,G))
+H^q(\operatorname{Hom}_{\mathbf{Z}}^{∙}(C_∙(𝒳)\mathcal{H}\mathrm{om}_A(F,G))
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-H^q(\Hom_{\ZZ}^{∙}(C_∙ (𝒳 ), \Hhom_A(F, G)))
+H^q(\operatorname{Hom}_{\mathbf{Z}}^{∙}(C_∙ (𝒳 ), \mathcal{H}\mathrm{om}_A(F, G)))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at Calcul des groupes, terme central de la chaîne d'isomorphismes: L'imprimé omet la virgule séparant les arguments de Hom et la parenthèse fermant H^q.
+L'imprimé omet la virgule séparant les arguments de Hom et la parenthèse fermant H^q.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0374
 
@@ -3239,17 +3032,8 @@ H^q(𝒳,𝓗om_A(F,G) ⟶~ ... H^q(Hom_A(C.(𝒳) ⊗_Z F,G)
 **Correction or proposal**
 
 ~~~~text
-H^q(𝒳 , \Hhom_A(F, G)) ... H^q(\Hom_A (C_∙ (𝒳 ) \otimes_{\ZZ} F, G))
+H^q(𝒳 , \mathcal{H}\mathrm{om}_A(F, G)) ... H^q(\operatorname{Hom}_A (C_∙ (𝒳 ) \otimes_{\mathbf{Z}} F, G))
 ~~~~
-
-**Evidence**
-
-~~~~text
-Textual check at display 'Calculons alors les groupes': The local spelling or delimiter pair is H^q(𝒳,𝓗om_A(F,G) ⟶~ ... H^q(Hom_A(C.(𝒳) ⊗_Z F,G) → H^q(𝒳 , \Hhom_A(F, G)) ... H^q(\Hom_A (C_∙ (𝒳 ) \otimes_{\ZZ} F, G)).
-~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0090
 
@@ -3279,7 +3063,7 @@ u_\ast : E \to E'
 **Evidence**
 
 ~~~~text
-The print has '=' where ':' is meant. The TeX keeps '='.
+The print has '=' where ':' is meant.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:328 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3308,7 +3092,7 @@ u_{/X'}
 **Evidence**
 
 ~~~~text
-The index should be X' (as in 5.1.1). The TeX keeps the printed u_{/X}.
+The index should be X' (as in 5.1.1).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:329 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3331,13 +3115,13 @@ H^o(X, ℰxt^o_A(M,N) = Ext^o_A(X;M,N)
 **Correction or proposal**
 
 ~~~~text
-H^{0} (X, \Eext_A^{0}(M, N)) = \Ext^{0}_A (X;M, N)
+H^{0} (X, \mathcal{E}\mathrm{xt}_A^{0}(M, N)) = \operatorname{Ext}^{0}_A (X;M, N)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print omits the closing parenthesis. The TeX silently supplies it.
+The print omits the closing parenthesis.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:330 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3360,13 +3144,13 @@ H^p(E, ℰxt^q_A(F,G))
 **Correction or proposal**
 
 ~~~~text
-H^p(E, \Eext^q_A(M, N))
+H^p(E, \mathcal{E}\mathrm{xt}^q_A(M, N))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-F, G should be M, N. The TeX keeps the printed reading.
+F, G should be M, N.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:331 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3395,11 +3179,8 @@ Modules à gauche
 **Evidence**
 
 ~~~~text
-The scan prints gauches, whereas the adverbial locution à gauche is invariant. English left modules already conveys the intended meaning.
+The print has gauches, whereas the adverbial locution à gauche is invariant.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0376
 
@@ -3429,11 +3210,8 @@ faisceaux flasques
 **Evidence**
 
 ~~~~text
-The first line prints flasceaux. Restore that reading in diplomatic French and correct its spelling in corrected French. English sheaves already gives the intended word.
+The first line prints flasceaux.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0091
 
@@ -3463,7 +3241,7 @@ transforment les Modules injectifs en Modules injectifs
 **Evidence**
 
 ~~~~text
-The print reads 'et' where 'en' is meant. The TeX silently corrects it to 'en'.
+The print reads 'et' where 'en' is meant.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:332 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3492,7 +3270,7 @@ H^{0}_{Z_{/X}}(E_{/X}, M | X)
 **Evidence**
 
 ~~~~text
-A group with argument E_{/X} is meant (compare 6.3.6), but the print underlines the H. The TeX keeps the printed sheaf letter ℋ.
+A group with argument E_{/X} is meant (compare 6.3.6), but the print underlines the H.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:333 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3521,7 +3299,7 @@ H^o_Z(M)| X ≃ H^q_{Z/X}(M|X)
 **Evidence**
 
 ~~~~text
-The print has exponent o on the left side and q on the right. The statement concerns the functors H^q_Z, so the left side should carry q. The TeX keeps the printed 0.
+The print has exponent o on the left side and q on the right. The statement concerns the functors H^q_Z, so the left side should carry q.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:334 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3550,7 +3328,7 @@ $H^q_Z(E, M)$
 **Evidence**
 
 ~~~~text
-The print has N, but the coefficient named in the same footnote is M. The TeX keeps N.
+The print has N, but the coefficient named in the same footnote is M.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:335 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3567,23 +3345,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-ℋ^0_Z(\Hhom_A(M,N)
+ℋ^0_Z(\mathcal{H}\mathrm{om}_A(M,N)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-ℋ^0_Z(\Hhom_A(M,N))
+ℋ^0_Z(\mathcal{H}\mathrm{om}_A(M,N))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The outer closing parenthesis is absent from (6.8.1). Keep that reading in diplomatic forms; balance the two nested applications in corrected forms.
+The outer closing parenthesis is absent from (6.8.1).
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0377
 
@@ -3601,23 +3376,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Ext^0_{A,Z}(X;M,N)=H^0_Z(X,\Hhom_A(M,N)
+\operatorname{Ext}^0_{A,Z}(X;M,N)=H^0_Z(X,\mathcal{H}\mathrm{om}_A(M,N)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Ext^0_{A,Z}(X;M,N)=H^0_Z(X,\Hhom_A(M,N))
+\operatorname{Ext}^0_{A,Z}(X;M,N)=H^0_Z(X,\mathcal{H}\mathrm{om}_A(M,N))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at (6.8.5), end of the right-hand side: The print omits the outer closing parenthesis.
+The print omits the outer closing parenthesis.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0378
 
@@ -3635,23 +3407,14 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-H^0(X,\Hhom_{A,Z}(M,N)
+H^0(X,\mathcal{H}\mathrm{om}_{A,Z}(M,N)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-H^0(X,\Hhom_{A,Z}(M,N))
+H^0(X,\mathcal{H}\mathrm{om}_{A,Z}(M,N))
 ~~~~
-
-**Evidence**
-
-~~~~text
-Textual check at (6.8.6), first branch: The local spelling or delimiter pair is H^0(X,\Hhom_{A,Z}(M,N) → H^0(X,\Hhom_{A,Z}(M,N)).
-~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0379
 
@@ -3669,23 +3432,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-H^p_Z(X,\Eext^q_A(M,N)
+H^p_Z(X,\mathcal{E}\mathrm{xt}^q_A(M,N)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-H^p_Z(X,\Eext^q_A(M,N))
+H^p_Z(X,\mathcal{E}\mathrm{xt}^q_A(M,N))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The first branch of (6.9.2) lacks its outer closing parenthesis. Restore the two balanced applications in corrected forms.
+The first branch of (6.9.2) lacks its outer closing parenthesis.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0380
 
@@ -3709,13 +3469,13 @@ Ext^{p+q}_{A,Z}(M,N)
 **Correction or proposal**
 
 ~~~~text
-\Ext^{p+q}_{A, Z}(X; M, N)
+\operatorname{Ext}^{p+q}_{A, Z}(X; M, N)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The spectral sequences are functorial in X and abut to the groups Ext_{A,Z}(X;M,N), so the argument X is missing. The print omits X and the TeX keeps the printed reading.
+The spectral sequences are functorial in X and abut to the groups Ext_{A,Z}(X;M,N), so the argument X is missing. The print omits X.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:336 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3744,11 +3504,8 @@ analogue pour les groupes Ext
 **Evidence**
 
 ~~~~text
-The scan prints par. The construction concerns the analogous sequence for the Ext groups; the following explanatory paragraph itself uses pour. English for is already appropriate.
+The print has par. The construction concerns the analogous sequence for the Ext groups; the following explanatory paragraph itself uses pour.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0381
 
@@ -3778,11 +3535,8 @@ La famille $\Phi_p$ des fermés
 **Evidence**
 
 ~~~~text
-Textual check at Exemple 6.12.3, 3): The printed « de » before Φ_p is superfluous.
+The printed « de » before Φ_p is superfluous.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0382
 
@@ -3809,15 +3563,6 @@ toute famille de support de E
 toute famille de supports de $E$
 ~~~~
 
-**Evidence**
-
-~~~~text
-Textual check at Exemple 6.12.3, 5): The local spelling or delimiter pair is toute famille de support de E → toute famille de supports de $E$.
-~~~~
-
-**Scope**  
-Edition decision · accept
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0383
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0383
@@ -3840,13 +3585,13 @@ H^O((X,Ext^O_A(M,N))
 **Correction or proposal**
 
 ~~~~text
-H^{0}(X, \Eext^{0}_A(M, N))
+H^{0}(X, \mathcal{E}\mathrm{xt}^{0}_A(M, N))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print has a doubled opening parenthesis; the TeX keeps it.
+The print has a doubled opening parenthesis.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:337 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)

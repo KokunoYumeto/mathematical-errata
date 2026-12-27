@@ -4,11 +4,11 @@ Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 rejected · 118 unresolved
+2 editorial · 4 rejected · 114 reported
 
 ## SGA4-OM-SOL-1081
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 381 · C), but de l'application H^i\_α
 
@@ -30,11 +30,11 @@ H^i_\alpha:K^i_\alpha\to L^{i-1}_{\beta(\alpha)}
 **Evidence**
 
 ~~~~text
-The scan has degree i on both sides of the homotopy component. The identity f=dH+Hd requires H to lower cohomological degree by one; retain the protected exponent pair.
+The print has degree i on both sides of the homotopy component. The identity f=dH+Hd requires H to lower cohomological degree by one.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1081
 
@@ -42,7 +42,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1086
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 386 · 5.5.11, reference immediately before (5.5.11.2)
 
@@ -64,11 +64,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan points to the filtered associated-graded formula .2; the split direct-sum isomorphism invoked here is .1, inspected on p375. Retain the protected reference pair.
+The print points to the filtered associated-graded formula.2; the split direct-sum isomorphism invoked here is.1, inspected on p375.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1086
 
@@ -76,7 +76,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1087
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 386 · 5.5.12, adjunction isomorphism between the Hom groups
 
@@ -98,11 +98,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-An isolated n is visibly placed below the adjunction isomorphism. It is not part of the Hom adjunction and is removed by the supplied human pair, retained here.
+An isolated n is visibly placed below the adjunction isomorphism.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1087
 
@@ -110,7 +107,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1095
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 394 · Renvoi placé sur la dernière flèche du composé définissant (5.5.19.2)
 
@@ -126,17 +123,17 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+(5.5.14.4 (vii'))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print places this reference over the final arrow; the protected corrected composition and reference are retained.
+The print places this reference over the final arrow.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1095
 
@@ -144,7 +141,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1096
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 395 · 5.5.20.3, renvoi aux morphismes (iv'), (v'), (vi')
 
@@ -166,11 +163,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan gives 5.5.13.5 in the compatibility paragraph. The exact supplied corrected cross-reference is preserved; this record confirms the printed locator.
+The print has 5.5.13.5 in the compatibility paragraph. This record confirms the printed locator.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1096
 
@@ -178,7 +172,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1098
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 397 · (vi''), diagramme supérieur, terme inférieur gauche
 
@@ -188,23 +182,23 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Sym^n_S(g)^*R\Sym^n_S(u_!)
+\operatorname{Sym}^n_S(g)^*R\operatorname{Sym}^n_S(u_!)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Sym^n_S(g)^*R\Sym^n_S(u)_!L\Gamma^n_{\ext}
+\operatorname{Sym}^n_S(g)^*R\operatorname{Sym}^n_S(u)_!L\Gamma^n_{\operatorname{ext}}
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The bottom left vertex of the p397 diagram both encloses the shriek inside the symmetric-power argument and omits the external divided-power functor. The protected full-diagram correction is retained.
+The bottom left vertex of the p397 diagram both encloses the shriek inside the symmetric-power argument and omits the external divided-power functor.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1098
 
@@ -212,7 +206,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1105
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 3 · exposé XVII · p. 399 · Développement des flèches (b\_i), terme obtenu par 5.4.3
 
@@ -222,23 +216,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-R\Sym^i(u)_*\times R\Sym^{n-i}(u)_*
+R\operatorname{Sym}^i(u)_*\times R\operatorname{Sym}^{n-i}(u)_*
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-R(\Sym^i(u)\times\Sym^{n-i}(u))_*
+R(\operatorname{Sym}^i(u)\times\operatorname{Sym}^{n-i}(u))_*
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The scan applies the product of two direct-image functors to an external tensor product on the product space. The appropriate functor is the derived direct image of the product morphism. The supplied human corrected alternative still places R on each map inside the product; preserve that exact alternative and state the additional correction in apparatus only.
+The print applies the product of two direct-image functors to an external tensor product on the product space. The appropriate functor is the derived direct image of the product morphism.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1105
 
@@ -246,7 +237,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1104
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 399 · Formule (b\_i), membre de droite, signe entre les deux puissances divisées
 
@@ -256,23 +247,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-L\Gamma^i_{\ext}K\vee L\Gamma^{n-i}_{\ext}K
+L\Gamma^i_{\operatorname{ext}}K\vee L\Gamma^{n-i}_{\operatorname{ext}}K
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-L\Gamma^i_{\ext}K\overset{\LL}{\vee}L\Gamma^{n-i}_{\ext}K
+L\Gamma^i_{\operatorname{ext}}K\overset{\mathbf{L}}{\vee}L\Gamma^{n-i}_{\operatorname{ext}}K
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The right-hand side of (b_i) lacks the derived marker over the vee; the subsequent displayed composite has it. The existing human alternatives already record the omission.
+The right-hand side of (b_i) lacks the derived marker over the vee; the subsequent displayed composite has it.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1104
 
@@ -280,7 +268,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1103
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 399 · « Pour le voir, on note que grâce à … »
 
@@ -302,11 +290,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan prints 5.5.14 in the filtered-complex argument. Retain the exact supplied corrected cross-reference and record the printed locator.
+The print has 5.5.14 in the filtered-complex argument.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1103
 
@@ -314,7 +302,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0203
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 401 · 5.5.22.5, «telle que x soit dans l'image»
 
@@ -336,11 +324,8 @@ y
 **Evidence**
 
 ~~~~text
-The finite-support sentence starts with a rational point y and then prints x. The point in the image must be that same y. The exact supplied pair is retained.
+The finite-support sentence starts with a rational point y and then prints x. The point in the image must be that same y.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0203
 
@@ -348,7 +333,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0206
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 404 · 5.5.25.4, «Soit donc F un faisceau»
 
@@ -370,11 +355,8 @@ K
 **Evidence**
 
 ~~~~text
-Paragraph 5.5.25.4 prints F although the reduction immediately concludes with K constructible. The supplied F/K pair is retained.
+Paragraph 5.5.25.4 prints F although the reduction immediately concludes with K constructible.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0206
 
@@ -382,7 +364,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0208
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 405 · «Un ultime dévissage … en les faisceaux Z/ℓ\_X»
 
@@ -398,17 +380,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$\mathbf Z/\ell_{X'}$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The printed summand still has subscript X; the surrounding sentence identifies the component X-prime. Existing editorial correction remains protected.
+The sentence goes on: pour $X'$ composante connexe de $X$.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0208
 
@@ -416,7 +395,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1110
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 407 · Diagram (5.5.27.1), upper horizontal arrow
 
@@ -438,11 +417,8 @@ k^n
 **Evidence**
 
 ~~~~text
-The top horizontal arrow of 5.5.27.1 prints k to the k; the degree-n divided powers and the lower arrow fix the exponent n. Preserve the supplied complete diagram pair.
+The top horizontal arrow of 5.5.27.1 prints k to the k; the degree-n divided powers and the lower arrow fix the exponent n.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1110
 
@@ -450,7 +426,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1113
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 408 · 5.5.29, definition of p
 
@@ -472,11 +448,8 @@ p:X\longrightarrow S
 **Evidence**
 
 ~~~~text
-The quasi-projective morphism has target X in the scan, although all ensuing relative products and symmetric powers are taken over S. The exact supplied pair is retained.
+The quasi-projective morphism has target X in the print, although all ensuing relative products and symmetric powers are taken over S.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1113
 
@@ -484,7 +457,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1115
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 409 · Exact sequence following the flat presentation, last term
 
@@ -494,23 +467,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Gamma^n_{\ext}(F)
+\Gamma^n_{\operatorname{ext}}(F)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Gamma^n_{\ext}(ℱ)
+\Gamma^n_{\operatorname{ext}}(ℱ)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The terminal F in the exact presentation lacks the underlining used for the sheaf in the preceding presentation. The exact supplied full diagram pair is retained.
+The terminal F in the exact presentation lacks the underlining used for the sheaf in the preceding presentation.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1115
 
@@ -518,7 +488,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1116
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 409 · Formula (5.5.29.2), argument of the divided power on the right
 
@@ -540,11 +510,8 @@ F_{y_i}
 **Evidence**
 
 ~~~~text
-The argument on the right of 5.5.29.2 lacks the sheaf underlining visible on the left. Preserve the supplied F/sheaf pair.
+The argument on the right of 5.5.29.2 lacks the sheaf underlining visible on the left.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1116
 
@@ -552,7 +519,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1117
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 409 · Sentence following (5.5.29.2), free stalks
 
@@ -574,11 +541,8 @@ fibres de ℱ
 **Evidence**
 
 ~~~~text
-The sentence after 5.5.29.2 again prints plain F rather than the underlined sheaf. Its stalks are those of the sheaf just presented; retain the supplied pair.
+The sentence after 5.5.29.2 again prints plain F rather than the underlined sheaf. Its stalks are those of the sheaf just presented.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1117
 
@@ -586,7 +550,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1119
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 410 · Condition (5.5.31.1), coefficient sheaf
 
@@ -602,17 +566,14 @@ C^{b,\geq0}(X,O_X)
 **Correction or proposal**
 
 ~~~~text
-C^{b,\geq0}(X,\Oo_X)
+C^{b,\geq0}(X,\mathcal{O}_X)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-In 5.5.31.1 the coefficient letter is plain O, whereas the surrounding statements consistently use the structure-sheaf glyph. The supplied typographical pair is retained.
+In 5.5.31.1 the coefficient letter is plain O, whereas the surrounding statements consistently use the structure-sheaf glyph.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1119
 
@@ -620,7 +581,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1121
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 412 · Preuve de 5.5.34, d), composantes de K₂
 
@@ -642,11 +603,11 @@ composantes S-plates et quasi-cohérentes
 **Evidence**
 
 ~~~~text
-The scan says flat without specifying the base. The relative Tor-dimension condition from p410 requires flatness over S. The supplied qualifier remains untouched.
+The print says flat without specifying the base. The relative Tor-dimension condition from p410 requires flatness over S.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1121
 
@@ -654,7 +615,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1122
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 412 · Preuve de 5.5.34, d), renvoi après « quasi-cohérentes »
 
@@ -676,11 +637,8 @@ empty parentheses
 **Evidence**
 
 ~~~~text
-The scan leaves the reference parentheses empty after the quasi-coherent components. Record this omission and retain the exact supplied cross-reference; no additional target verification is claimed here.
+The print leaves the reference parentheses empty after the quasi-coherent components. No additional target verification is claimed here.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1122
 
@@ -688,7 +646,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1123
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 413 · Suite exacte d'Artin-Schreier, dernier terme
 
@@ -698,7 +656,7 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Oo
+\mathcal{O}
 ~~~~
 
 **Correction or proposal**
@@ -710,11 +668,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The Artin-Schreier cohomology sequence ends with the structure-sheaf glyph in the scan. The exact analogous sequence in the following lemma ends in zero, confirming the error; this report is explicitly record-only.
+The Artin-Schreier cohomology sequence ends with the structure-sheaf glyph in the print. The exact analogous sequence in the following lemma ends in zero, confirming the error.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1123
 
@@ -722,7 +677,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1124
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 415 · Proposition 6.1.1 (iii), dernière occurrence du foncteur Φ
 
@@ -738,17 +693,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$\Phi_X$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The final printed occurrence lacks the X subscript; the existing subscript insertion remains protected.
+The functor has the index $X$ everywhere else.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1124
 
@@ -756,7 +708,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1128
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 418 · Application of Chow's lemma, after the definition of p⁰
 
@@ -778,11 +730,8 @@ fp^0
 **Evidence**
 
 ~~~~text
-The scan has a subscript zero in the composite immediately after defining p to the superscript zero. The two occurrences denote the same projective morphism. Record-only as instructed.
+The print has a subscript zero in the composite immediately after defining p to the superscript zero. The two occurrences denote the same projective morphism.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1128
 
@@ -790,7 +739,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1125
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 418 · First displayed formula in the proof
 
@@ -812,11 +761,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The first formula prints lowercase p while the colimit ranges over supports P in Phi(U). The support subscript is P; this report is explicitly record-only.
+The first formula prints lowercase p while the colimit ranges over supports P in Phi(U).
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1125
 
@@ -824,7 +770,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1126
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 418 · Paragraph beginning “L'assertion (iii)”, after “s'envoie dans”
 
@@ -834,23 +780,14 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-f_!(\Ff|U)
+f_!(\mathcal{F}|U)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-f_!(\Ff)
+f_!(\mathcal{F})
 ~~~~
-
-**Evidence**
-
-~~~~text
-The target in the scan retains the restriction to U although the extension-by-zero map has target the sheaf on X. The extraneous restriction is identified, with the explicit record-only boundary respected.
-~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1126
 
@@ -858,7 +795,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1129
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 418 · Reference following the exact sequence
 
@@ -880,11 +817,11 @@ VIII 9.2
 **Evidence**
 
 ~~~~text
-The printed reference is VII 9.2. Retain the supplied VIII 9.2 cross-reference under the record-only instruction; this event verifies the printed locator rather than rechecking the target.
+The printed reference is VII 9.2. This event verifies the printed locator rather than rechecking the target.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1129
 
@@ -892,7 +829,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1130
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 419 · Opening paragraph, the two pairs after “pour les couples”
 
@@ -914,11 +851,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan has a missing comma in the first pair and direct-image stars in both pairs. The assertion concerns a morphism and a sheaf, so the entries should be the maps p^0 and fp^0. The existing English change only supplies a comma; the further distinction is recorded without editing because the task expressly requires record-only.
+The print has a missing comma in the first pair and direct-image stars in both pairs. The assertion concerns a morphism and a sheaf, so the entries should be the maps p^0 and fp^0.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1130
 
@@ -926,7 +860,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0210
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 421 · Prop. 6.2.2 (ii)
 
@@ -936,23 +870,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-un isomorphismes; f_!f^*\Ff
+un isomorphismes; f_!f^*\mathcal{F}
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-un isomorphisme; f_!f^*\Ff|U
+un isomorphisme; f_!f^*\mathcal{F}|U
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Both the extra final s and the missing target restriction are visible in 6.2.2(ii). The source is a sheaf on U, so the target must be restricted as in 6.2.1.1. Both changes are explicitly record-only; the restriction duplicates OM-SOL-1134.
+Both the extra final s and the missing target restriction are visible in 6.2.2(ii). The source is a sheaf on U, so the target must be restricted as in 6.2.1.1.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0210
 
@@ -960,7 +891,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1134
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 421 · Proposition 6.2.2 (ii), codomain of τ
 
@@ -970,23 +901,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-f_!f^*\Ff
+f_!f^*\mathcal{F}
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-f_!f^*\Ff|U
+f_!f^*\mathcal{F}|U
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The target of tau in 6.2.2(ii) lacks the U restriction visible on its source and in the construction on p420. Record-only as instructed; also covered by OM-OPUS-0210.
+The target of tau in 6.2.2(ii) lacks the U restriction visible on its source and in the construction on p420.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1134
 
@@ -994,7 +922,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1140
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 432 · Lemme 6.3.2, nom de la suite exacte
 
@@ -1016,11 +944,8 @@ E: exact sequence
 **Evidence**
 
 ~~~~text
-The sequence is named F in the scan while the following sentence takes endomorphisms of E. The supplied F/E pair reconciles the notation and remains unchanged under the record-only instruction.
+The sequence is named F in the print while the following sentence takes endomorphisms of E.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1140
 
@@ -1028,7 +953,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1143
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 433 · Lemme 6.3.2, diagramme, sommet inférieur gauche
 
@@ -1044,17 +969,14 @@ TS^n(L)
 **Correction or proposal**
 
 ~~~~text
-TS^n(\End(L))
+TS^n(\operatorname{End}(L))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The lower left vertex in the scan omits End, although the determinant is defined on symmetric tensors in endomorphisms. The original human source explicitly pairs L with End(L), and the task is record-only.
+The lower left vertex in the print omits End, although the determinant is defined on symmetric tensors in endomorphisms.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1143
 
@@ -1062,7 +984,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1141
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 433 · Lemme 6.3.2, décomposition de TS^n(X\\oplus Y)
 
@@ -1084,11 +1006,8 @@ TS^{n'}(X)
 **Evidence**
 
 ~~~~text
-The decomposition sum visibly adds subscript 1 to the primed degree, while the summation ranges over n-prime and n-double-prime. The original human source also explicitly pairs this subscript with deletion; retain it.
+The decomposition sum visibly adds subscript 1 to the primed degree, while the summation ranges over n-prime and n-double-prime.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1141
 
@@ -1096,7 +1015,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1144
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 433 · Lemme 6.3.3, but de la flèche sigma
 
@@ -1118,11 +1037,8 @@ TS^n_A TS^m_B(C)
 **Evidence**
 
 ~~~~text
-The lemma prints n for the inner symmetric power, whereas its defining equation uses the m-fold tensor before the n-fold tensor. The task is explicitly record-only and the supplied n/m pair is retained.
+The lemma prints n for the inner symmetric power, whereas its defining equation uses the m-fold tensor before the n-fold tensor.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1144
 
@@ -1130,7 +1046,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1145
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 434 · 6.3.4, référence finale à SGA 1
 
@@ -1152,11 +1068,8 @@ SGA 1 V 1
 **Evidence**
 
 ~~~~text
-The final reference in 6.3.4 is visibly SGA 1 IV 3. Record the printed locator and preserve the supplied corrected citation; no external verification is claimed.
+The final reference in 6.3.4 is visibly SGA 1 IV 3.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1145
 
@@ -1164,7 +1077,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1148
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 436 · Proposition 6.3.7, formule finale
 
@@ -1174,23 +1087,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-u(\sigma(\Ff))
+u(\sigma(\mathcal{F}))
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-(\Sym^n_Su)(\sigma(\Ff))
+(\operatorname{Sym}^n_Su)(\sigma(\mathcal{F}))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The scan applies u directly to a section of the symmetric power. Functoriality requires the map induced by u on that symmetric power. Preserve the explicit record-only editorial change.
+The print applies u directly to a section of the symmetric power. Functoriality requires the map induced by u on that symmetric power.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1148
 
@@ -1198,7 +1108,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1151
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 440 · Corollaire 6.3.11.2, parenthèse sur les conoyaux
 
@@ -1220,11 +1130,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The corollary prints quasi-finite fibers when speaking of coherent modules. The property concerns their supports, as the next sentence makes explicit. The supplied wording change remains record-only.
+The corollary prints quasi-finite fibers when speaking of coherent modules. The property concerns their supports, as the next sentence makes explicit.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1151
 
@@ -1232,7 +1139,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1150
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 440 · Paragraphe « Pour vérifier 6.3.11 »
 
@@ -1254,11 +1161,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan refers to 6.3.11 in the verification paragraph. Preserve the supplied more specific proposition reference under the record-only instruction.
+The print refers to 6.3.11 in the verification paragraph.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1150
 
@@ -1266,7 +1170,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1153
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 441 · Premier paragraphe, « où … est une telle indéterminée »
 
@@ -1288,11 +1192,8 @@ T
 **Evidence**
 
 ~~~~text
-The first paragraph prints j after replacing phi by 1+T phi. The surrounding occurrence of T and the stated polynomial base change identify the indeterminate as T. Preserve the record-only pair.
+The first paragraph prints j after replacing phi by 1+T phi. The surrounding occurrence of T and the stated polynomial base change identify the indeterminate as T.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1153
 
@@ -1300,7 +1201,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1154
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 442 · Formule après « On sait qu'on a », première norme
 
@@ -1322,11 +1223,8 @@ N_{X/X'}
 **Evidence**
 
 ~~~~text
-The first norm has its source and target reversed in the scan. The finite flat map on p441 runs from X to X-prime; preserve the explicit record-only pair.
+The first norm has its source and target reversed in the print. The finite flat map on p441 runs from X to X-prime.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1154
 
@@ -1334,7 +1232,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1155
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 442 · Même formule, norme dans l'expression de Q'
 
@@ -1356,11 +1254,8 @@ N_{X/X'}
 **Evidence**
 
 ~~~~text
-The second norm repeats the same reversed source and target in the expression for Q-prime. It is the norm for the same finite flat map X to X-prime; preserve the record-only pair.
+The second norm repeats the same reversed source and target in the expression for Q-prime. It is the norm for the same finite flat map X to X-prime.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1155
 
@@ -1368,7 +1263,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1156
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 442 · Égalité après « On a trivialement », second membre
 
@@ -1390,11 +1285,8 @@ det_S(phi-prime,P-prime)
 **Evidence**
 
 ~~~~text
-In the second determinant the scan omits the prime on P. The definitions and next displayed equality require the direct-image module P-prime. Record-only as instructed.
+In the second determinant the print omits the prime on P. The definitions and next displayed equality require the direct-image module P-prime.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1156
 
@@ -1402,7 +1294,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1158
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 444 · Définition de t, renvoi après « la section »
 
@@ -1424,11 +1316,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan prints 6.3.4.3 after the canonical section t. Record the printed locator and preserve the supplied corrected cross-reference.
+The print has 6.3.4.3 after the canonical section t.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1158
 
@@ -1436,7 +1328,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1160
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 444 · Formule définissant u\_n
 
@@ -1446,23 +1338,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-u_n\in\Sym^n_S(T)
+u_n\in\operatorname{Sym}^n_S(T)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-u_n\in G(\Sym^n_S(T))
+u_n\in G(\operatorname{Sym}^n_S(T))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The scan omits G around the symmetric-power scheme. The preceding construction descends a G-valued section, and the following pullback t-star requires such a section. Preserve the record-only insertion.
+The print omits G around the symmetric-power scheme. The preceding construction descends a G-valued section, and the following pullback t-star requires such a section.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1160
 
@@ -1470,7 +1359,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1161
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 445 · Après f = gh, noms des morphismes de rangs constants
 
@@ -1492,11 +1381,8 @@ g and h of constant ranks n and m
 **Evidence**
 
 ~~~~text
-After f=gh the scan assigns the ranks to f and g. The diagram factors through the n-th symmetric power of S-prime and the m-th symmetric power of S-double-prime over S-prime, identifying g and h. Record-only as instructed.
+After f=gh the print assigns the ranks to f and g. The diagram factors through the n-th symmetric power of S-prime and the m-th symmetric power of S-double-prime over S-prime, identifying g and h.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1161
 
@@ -1504,7 +1390,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1165
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 446 · 6.3.16, définition de l'image directe à support propre
 
@@ -1520,17 +1406,14 @@ f_!T
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$f_!\mathcal F$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The definition prints T as the object after the direct-image functor; its protected correction to the sheaf is retained.
+$T$ is the scheme, the functor is applied to the sheaf.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1165
 
@@ -1538,7 +1421,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1166
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 446 · 6.3.16, référence après « limite inductive locale »
 
@@ -1554,17 +1437,17 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+(V 8.2)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The printed cross-reference is visibly incomplete. Existing replacement reference remains protected.
+Local inductive limits are in V 8.2.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1166
 
@@ -1572,7 +1455,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1162
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 446 · Diagramme (6.3.15.2), les trois étiquettes de trace
 
@@ -1582,23 +1465,23 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Tr_g(u)_n; \Tr_f\Tr_g(u); \Tr_{fg}(u)
+\operatorname{Tr}_g(u)_n; \operatorname{Tr}_f\operatorname{Tr}_g(u); \operatorname{Tr}_{fg}(u)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$\operatorname{Tr}_h(u)_n$; $\operatorname{Tr}_g\operatorname{Tr}_h(u)$; $\operatorname{Tr}_{gh}(u)$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-These three labels are visible on the diagram. Existing trace-label corrections remain protected.
+Here $f=gh$ with $h:S''\to S'$ and $g:S'\to S$, and $u\in G(S'')$.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1162
 
@@ -1606,7 +1489,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1163
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 446 · Première phrase après le diagramme
 
@@ -1622,17 +1505,14 @@ S'
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$S''$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The first sentence prints S-prime; the existing S-double-prime variant remains protected.
+The first sentence prints S-prime.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1163
 
@@ -1640,7 +1520,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1169
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 449 · Après « l'élément canonique »
 
@@ -1662,11 +1542,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The canonical-element reference at the top of p449 prints 6.3.4.3. Record the printed locator and preserve the existing cross-reference under the explicit record-only instruction.
+The canonical-element reference at the top of p449 prints 6.3.4.3.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1169
 
@@ -1674,7 +1554,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1173
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 450 · Preuve (i), terme suivant dans la chaîne d'égalités
 
@@ -1690,17 +1570,14 @@ u\circ\sigma(D)^*(g_n)
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$(\operatorname{Sym}^n_S(u)\circ\sigma(D))^*(g_n)$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The image has this composition without outer parentheses. The protected corrected symmetric-power composition is retained.
+$g_n$ lives on $\operatorname{Sym}^n_S(Y)$, and $\sigma(D)$ has its values in $\operatorname{Sym}^n_S(X)$.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1173
 
@@ -1708,7 +1585,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1172
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 450 · Preuve (i), terme σ(D)\* (u\* g\_n)
 
@@ -1724,17 +1601,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$\sigma(D)^*(\operatorname{Sym}^n_S(u)^*g_n)$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The image confirms the simple u-star; the protected symmetric-power insertion is retained.
+$g_n$ lives on $\operatorname{Sym}^n_S(Y)$, and $\sigma(D)$ has its values in $\operatorname{Sym}^n_S(X)$.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1172
 
@@ -1742,7 +1616,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1171
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 450 · Proposition 6.3.19 (ii), second membre de la formule
 
@@ -1752,23 +1626,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Tr_{(u_*E)/S}(G)
+\operatorname{Tr}_{(u_*E)/S}(G)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$\operatorname{Tr}_{(u^*E)/S}(g)$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The printed formula uses a lower star and capital G. The existing corrected formula remains protected.
+The printed formula uses a lower star and capital G.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1171
 
@@ -1776,7 +1647,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1176
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 451 · Paragraph beginning « Le foncteur trace »
 
@@ -1798,11 +1669,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The paragraph prints 6.3.20 for the trace functor just constructed in the proposition 6.3.21. The report is record-only and the supplied reference pair remains intact.
+The paragraph prints 6.3.20 for the trace functor just constructed in the proposition 6.3.21.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1176
 
@@ -1810,7 +1678,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1177
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 452 · Lemme 6.3.22.1, clause specifying k
 
@@ -1832,11 +1700,11 @@ f_*K
 **Evidence**
 
 ~~~~text
-The lemma consistently uses f and f_n but prints u_*K in the section condition. Its displayed alpha has source f_*K. Retain the supplied record-only correction.
+The lemma consistently uses f and f_n but prints u_*K in the section condition. Its displayed alpha has source f_*K.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1177
 
@@ -1844,7 +1712,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1180
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 453 · 6.3.23.2, conclusion « est étale en »
 
@@ -1866,11 +1734,8 @@ x(z)
 **Evidence**
 
 ~~~~text
-The conclusion prints x(Z) for the point where the symmetric-power map is etale. The quantified point is z. The explicit record-only boundary is respected.
+The conclusion prints x(Z) for the point where the symmetric-power map is etale. The quantified point is z.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1180
 
@@ -1878,7 +1743,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1178
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 453 · 6.3.23.2, first image of the point z
 
@@ -1900,11 +1765,8 @@ x(z)
 **Evidence**
 
 ~~~~text
-The first image of the point z is printed x(Z), with uppercase Z; the next proof uses x(z). The explicit record-only boundary is respected.
+The first image of the point z is printed x(Z), with uppercase Z; the next proof uses x(z).
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1178
 
@@ -1912,7 +1774,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1179
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 453 · 6.3.23.2, second image of the point z
 
@@ -1934,11 +1796,8 @@ y(z)
 **Evidence**
 
 ~~~~text
-The second image of the point z is printed y(Z), with uppercase Z; the final completion argument uses y(z). The explicit record-only boundary is respected.
+The second image of the point z is printed y(Z), with uppercase Z; the final completion argument uses y(z).
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1179
 
@@ -1946,7 +1805,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1181
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 453 · Proof of 6.3.23.2, change of base
 
@@ -1965,22 +1824,13 @@ S' to S
 T' to T
 ~~~~
 
-**Evidence**
-
-~~~~text
-The base-change sentence prints S-prime to S, but the scheme under discussion is the symmetric power over T. The explicit record-only boundary is respected.
-~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1181
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-1181
 
 ## SGA4-OM-SOL-1182
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 453 · Proof of 6.3.23.2, finite presentation
 
@@ -1999,22 +1849,13 @@ de présentation finie sur S
 de présentation finie sur T
 ~~~~
 
-**Evidence**
-
-~~~~text
-The finite-presentation assertion prints S, whereas the relative symmetric power and the assumed finite presentation are over T. The explicit record-only boundary is respected.
-~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1182
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-1182
 
 ## SGA4-OM-SOL-1185
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 453 · Proof of 6.3.23.2, first completion
 
@@ -2036,11 +1877,8 @@ completion at z
 **Evidence**
 
 ~~~~text
-The first completion has uppercase Z in the scan. The algebra in the next line is localized at the point x(z); the supplied capitalization correction is retained. The explicit record-only boundary is respected.
+The first completion has uppercase Z in the print. The algebra in the next line is localized at the point x(z)
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1185
 
@@ -2048,7 +1886,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1183
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 453 · Proof of 6.3.23.2, flatness
 
@@ -2070,11 +1908,8 @@ plat sur T
 **Evidence**
 
 ~~~~text
-The same sentence prints S in its flatness assertion; the ensuing fiberwise argument is over T. The explicit record-only boundary is respected.
+The same sentence prints S in its flatness assertion.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1183
 
@@ -2082,7 +1917,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1184
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 453 · Proof of 6.3.23.2, reduction to a field
 
@@ -2104,11 +1939,8 @@ T spectre d'un corps
 **Evidence**
 
 ~~~~text
-The field reduction prints S although it is the base T whose fiber is being considered. The explicit record-only boundary is respected.
+The field reduction prints S although it is the base T whose fiber is being considered.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1184
 
@@ -2116,7 +1948,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1187
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 454 · 6.3.24.0, target of c\_v
 
@@ -2126,23 +1958,23 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Sym^n_T(v)^*K_n
+\operatorname{Sym}^n_T(v)^*K_n
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Sym^n_T(v)^*(u^*K)_n
+\operatorname{Sym}^n_T(v)^*(u^*K)_n
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The target of c_v in the scan omits the pullback u-star applied before forming the n-th torsor. Its source and the preceding construction require (u-star K)_n. The supplied English alternative (u^K) remains malformed, but this task expressly requires record-only. The explicit record-only boundary is respected.
+The target of c_v in the print omits the pullback u-star applied before forming the n-th torsor. Its source and the preceding construction require (u-star K)_n.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1187
 
@@ -2150,7 +1982,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1186
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 454 · Final reference in the proof of Proposition 6.3.23
 
@@ -2172,11 +2004,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The closing sentence prints 6.3.2.3. The proposition proved on these pages is 6.3.23. The explicit record-only boundary is respected.
+The closing sentence prints 6.3.2.3. The proposition proved on these pages is 6.3.23.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1186
 
@@ -2184,7 +2016,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1188
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 3 · exposé XVII · p. 458 · Paragraph beginning « La commutativité », second reference before the composition formula
 
@@ -2206,11 +2038,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The composition paragraph prints 6.3.25.4, the additivity statement. The multiplicativity statement 6.3.25.5, viewed on p457, is the one used for composition. The original human source wraps the reference in hyperref, so the protected cross-reference is left unchanged and the correction recorded only.
+The composition paragraph prints 6.3.25.4, the additivity statement. The multiplicativity statement 6.3.25.5, viewed on p457, is the one used for composition.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1188
 
@@ -2218,7 +2047,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1192
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 459 · Proof of Proposition 6.3.28, opening sentence
 
@@ -2240,11 +2069,8 @@ co-semi-simplicial module
 **Evidence**
 
 ~~~~text
-The proof repeats semi-simplicial without co-. It concerns the same algebraic tensor-power system; preserve the explicit record-only correction.
+The proof repeats semi-simplicial without co-. It concerns the same algebraic tensor-power system.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1192
 
@@ -2252,7 +2078,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1190
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 459 · Proposition 6.3.28, « Alors le complexe… »
 
@@ -2274,11 +2100,8 @@ co-semi-simplicial complex of algebras
 **Evidence**
 
 ~~~~text
-The scan omits co- in the first description of the tensor-power algebra system. Its contravariant algebra construction has the cosimplicial direction; the next proposition explicitly uses that direction. Record-only as instructed.
+The print omits co- in the first description of the tensor-power algebra system. Its contravariant algebra construction has the cosimplicial direction; the next proposition explicitly uses that direction.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1190
 
@@ -2286,7 +2109,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1191
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 459 · Proposition 6.3.28, « en tant que… »
 
@@ -2308,11 +2131,8 @@ co-semi-simplicial differential module
 **Evidence**
 
 ~~~~text
-The same missing co- recurs in the differential-module description. The supplied editorial pair remains unchanged under the record-only instruction.
+The same missing co- recurs in the differential-module description.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1191
 
@@ -2320,7 +2140,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1193
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 461 · Fin de la preuve de 6.3.31
 
@@ -2330,23 +2150,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Sym^n(X)
+\operatorname{Sym}^n(X)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Sym^n_T(X)
+\operatorname{Sym}^n_T(X)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The final line omits the base T, which appears when Z is defined just above. The report is explicitly record-only, so the existing insertion remains intact.
+The final line omits the base T, which appears when Z is defined just above.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1193
 
@@ -2354,7 +2171,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1194
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 462 · 7.0.1, phrase « Ceci posé »
 
@@ -2364,23 +2181,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\sheaf{\Mod}(\Ee_R^\circ,\mathcal A)
+\underline{\operatorname{Mod}}(\mathcal{E}_R^\circ,\mathcal A)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\sheaf{\Mod}(\sheafGamma(\Ee_R^\circ),\mathcal A)
+\underline{\operatorname{Mod}}(\underline{\Gamma}(\mathcal{E}_R^\circ),\mathcal A)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The category following Ceci pose has no section-topos Gamma symbol in the scan, unlike the earlier definition of the ringed topos. The explicit record-only instruction preserves the supplied expanded notation.
+The category following Ceci pose has no section-topos Gamma symbol in the print, unlike the earlier definition of the ringed topos.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1194
 
@@ -2388,7 +2202,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1197
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 463 · Fin de la preuve du lemme 7.0.3, flèche sur les fibres géométriques
 
@@ -2410,11 +2224,8 @@ j_! Rf'_* to Rf_*j'_!
 **Evidence**
 
 ~~~~text
-In the arrow on geometric stalks the scan omits both direct-image stars and the prime on the right-hand j. The square on the page identifies the upper immersion as j-prime. The existing pairs insert stars but do not repair that prime; record the full intended expression without body changes because this report is explicitly record-only.
+In the arrow on geometric stalks the print omits both direct-image stars and the prime on the right-hand j. The square on the page identifies the upper immersion as j-prime.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1197
 
@@ -2422,7 +2233,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1196
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 463 · Formule (7.0.3.2)
 
@@ -2444,11 +2255,8 @@ j_! Rf'_* to Rf_*j'_!
 **Evidence**
 
 ~~~~text
-In formula 7.0.3.2 the scan omits both direct-image stars and the prime on the right-hand j. The square on the page identifies the upper immersion as j-prime. The existing pairs insert stars but do not repair that prime; record the full intended expression without body changes because this report is explicitly record-only.
+In formula 7.0.3.2 the print omits both direct-image stars and the prime on the right-hand j. The square on the page identifies the upper immersion as j-prime.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1196
 
@@ -2456,7 +2264,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1195
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 463 · Lemme 7.0.3, flèche canonique sur les complexes
 
@@ -2478,11 +2286,8 @@ j_! Rf'_* to Rf_*j'_!
 **Evidence**
 
 ~~~~text
-In the canonical arrow on bounded-below complexes the scan omits both direct-image stars and the prime on the right-hand j. The square on the page identifies the upper immersion as j-prime. The existing pairs insert stars but do not repair that prime; record the full intended expression without body changes because this report is explicitly record-only.
+In the canonical arrow on bounded-below complexes the print omits both direct-image stars and the prime on the right-hand j. The square on the page identifies the upper immersion as j-prime.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1195
 
@@ -2490,7 +2295,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1199
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 464 · Construction 7.0.4, les deux flèches verticales du diagramme
 
@@ -2512,11 +2317,8 @@ Re_\alpha^*
 **Evidence**
 
 ~~~~text
-Both vertical arrows in the first diagram print a plus as exponent of e. They are evaluation inverse images at alpha; the supplied star correction is explicitly record-only.
+Both vertical arrows in the first diagram print a plus as exponent of e. They are evaluation inverse images at alpha.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1199
 
@@ -2524,7 +2326,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1198
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 464 · Construction 7.0.4, sommet supérieur gauche du diagramme
 
@@ -2534,23 +2336,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-D(\sheafGamma(\bar X), )
+D(\underline{\Gamma}(\bar X), )
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-D(\sheafGamma(\bar X),\Aa)
+D(\underline{\Gamma}(\bar X),\mathcal{A})
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The upper left vertex has an empty coefficient position after its comma. The other three vertices and the surrounding functor supply the coefficient ring. Preserve the record-only diagram pair.
+The upper left vertex has an empty coefficient position after its comma. The other three vertices and the surrounding functor supply the coefficient ring.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1198
 
@@ -2558,7 +2357,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1200
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 464 · Construction 7.0.5, isomorphisme canonique
 
@@ -2580,11 +2379,8 @@ R^+\bar u_{f*}\,j_!\,L^+\bar u_{f'}^*
 **Evidence**
 
 ~~~~text
-The final isomorphism prints plus as the direct-image subscript and leaves the final inverse-image star absent. The preceding simplicial square determines the respective direct and inverse images. Preserve the supplied record-only corrections.
+The final isomorphism prints plus as the direct-image subscript and leaves the final inverse-image star absent. The preceding simplicial square determines the respective direct and inverse images.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1200
 
@@ -2592,7 +2388,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1201
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 465 · Phrase « Dès lors », premier facteur
 
@@ -2608,17 +2404,14 @@ L^+\bar u_f^+\circ i_!
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$L^+\bar u_f^*\circ i_!$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The first factor has a plus in print; the existing star correction remains protected.
+The functor is the inverse image.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1201
 
@@ -2626,7 +2419,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1203
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 3 · exposé XVII · p. 466 · 7.1.2, définition de R^{+(1)}f\_!
 
@@ -2648,11 +2441,11 @@ R^+\bar u_{f_1*}\circ j_{1!}\circ L^+\bar u_{p_1}^*
 **Evidence**
 
 ~~~~text
-The scan reverses the required order of the three functors and omits the direct and inverse image stars. The corrected composition goes from X through the two simplicial topoi to S. The exact pair is present in original source 71766d9, Expose XVII, 7.1.2; it remains untouched.
+The print reverses the required order of the three functors and omits the direct and inverse image stars. The corrected composition goes from X through the two simplicial topoi to S.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1203
 
@@ -2660,7 +2453,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1202
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 466 · Diagramme (7.1.1.0), flèche horizontale
 
@@ -2682,11 +2475,8 @@ X_1\xrightarrow{j_1}T_1
 **Evidence**
 
 ~~~~text
-The horizontal arrow has no label in the scan, although the following sentence names the immersion j_1. The explicit record-only instruction preserves the supplied diagram correction.
+The horizontal arrow has no label in the print, although the following sentence names the immersion j_1.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1202
 
@@ -2694,7 +2484,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1206
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 467 · 7.1.3 c), formule définissant α\_2
 
@@ -2716,11 +2506,8 @@ R^+\bar u_{f_1f_2*}
 **Evidence**
 
 ~~~~text
-The alpha_2 formula visibly uses a plus in the direct image subscript. Preserve the supplied star correction under the explicit restriction.
+The alpha_2 formula visibly uses a plus in the direct image subscript.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1206
 
@@ -2728,7 +2515,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1204
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 467 · Après le premier diagramme, référence au procédé de calcul
 
@@ -2750,11 +2537,11 @@ V bis 2.3
 **Evidence**
 
 ~~~~text
-The scan prints VI b before (2.3). The supplied reference identifies V bis; its target is not rechecked here. Preserve the explicitly record-only cross-reference.
+The print has VI b before (2.3).
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1204
 
@@ -2762,7 +2549,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1205
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 467 · Formule définissant α\_1, dernier facteur
 
@@ -2784,11 +2571,8 @@ L^+\bar u_{p_1p_2}^{*}
 **Evidence**
 
 ~~~~text
-The final inverse image in the alpha_1 formula has a plus exponent in the scan. The preceding simplicial diagram identifies its inverse image role. Preserve the record-only star correction.
+The final inverse image in the alpha_1 formula has a plus exponent in the print. The preceding simplicial diagram identifies its inverse image role.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1205
 
@@ -2796,7 +2580,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1209
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 3 · exposé XVII · p. 468 · Construction 7.1.4, isomorphisme annoncé
 
@@ -2806,23 +2590,23 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-R^{+(3)}fg_!\isomfrom R^{+(2)}g_!\circ R^{+(1)}f_!
+R^{+(3)}fg_!\overset{\sim}{\leftarrow} R^{+(2)}g_!\circ R^{+(1)}f_!
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-R^{+(1)}f_!\circ R^{+(2)}g_!\isomto R^{+(3)}(fg)_!
+R^{+(1)}f_!\circ R^{+(2)}g_!\overset{\sim}{\to} R^{+(3)}(fg)_!
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The scan places the g functor to the left of the f functor. Since g maps Z to Y and f maps Y to X, the direct-image composition must apply g first. Original source 71766d9, Expose XVII, Construction 7.1.4 contains this exact human paired correction; retain it.
+The print places the g functor to the left of the f functor. Since g maps Z to Y and f maps Y to X, the direct-image composition must apply g first.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1209
 
@@ -2830,7 +2614,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1208
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 468 · Diagramme initial, deux flèches vers le sommet inférieur R^{+(1,3)}f\_!
 
@@ -2852,11 +2636,11 @@ R^{+(3)}f_!\longrightarrow R^{+(1,3)}f_!\longleftarrow R^{+(1)}f_!
 **Evidence**
 
 ~~~~text
-The scan omits both lower diagonal arrows. The comparison construction calls for the indicated arrows into the (1,3) object. Preserve the supplied diagram under the record-only instruction.
+The print omits both lower diagonal arrows. The comparison construction calls for the indicated arrows into the (1,3) object.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1208
 
@@ -2864,7 +2648,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1207
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 468 · Diagramme initial, sommet inférieur gauche
 
@@ -2886,11 +2670,8 @@ R^{+(3)}f_! (lower left)
 **Evidence**
 
 ~~~~text
-The lower left vertex repeats index 2, whereas its adjacent comparison objects have indices (2,3) and (1,3). Index 3 is required; the diagram is explicitly record-only.
+The lower left vertex repeats index 2, whereas its adjacent comparison objects have indices (2,3) and (1,3). Index 3 is required.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1207
 
@@ -2898,7 +2679,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1211
 
-**Unresolved** · recorded by the editors
+**Editorial** · misprint in the print
 
 tome 3 · exposé XVII · p. 469 · 7.1.4.2, membre gauche de l'isomorphisme
 
@@ -2914,17 +2695,14 @@ R^{+(12)}\int g_!
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$R^{+(12)}(fg)_!$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The f-shaped integral glyph is printed in the composite-functor notation. The existing (fg) replacement is protected.
+The sign that looks like an integral is an $f$.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1211
 
@@ -2932,7 +2710,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1210
 
-**Unresolved** · recorded by the editors
+**Editorial** · misprint in the print
 
 tome 3 · exposé XVII · p. 469 · Après (7.1.4.1.3), « on notera »
 
@@ -2948,17 +2726,14 @@ R^{+(12)}\int g_!
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$R^{+(12)}(fg)_!$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The f-shaped integral glyph is printed in the composite-functor notation. The existing (fg) replacement is protected.
+The sign that looks like an integral is an $f$.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1210
 
@@ -2966,7 +2741,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1213
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 470 · Lemme 7.1.4.2.2, cible de la flèche canonique
 
@@ -2988,11 +2763,11 @@ R^{+(1)}f_!
 **Evidence**
 
 ~~~~text
-The target prints the composite hh-prime, although its functor has source X and f is the map X to S in the displayed square. Preserve the explicitly record-only replacement by f.
+The target prints the composite hh-prime, although its functor has source X and f is the map X to S in the displayed square.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1213
 
@@ -3024,11 +2799,8 @@ j, j_1 sont les immersions
 **Evidence**
 
 ~~~~text
-The scan clearly prints the definite article les. It can refer to the two displayed immersions and leaves the hypothesis unambiguous. The proposed indefinite article is an editorial preference, not an established misprint.
+The print has the definite article les. It can refer to the two displayed immersions and leaves the hypothesis unambiguous. The proposed indefinite article is an editorial preference, not an established misprint.
 ~~~~
-
-**Scope**  
-Edition decision · the print is right, no change
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1212
 
@@ -3036,7 +2808,7 @@ Edition decision · the print is right, no change
 
 ## SGA4-OM-SOL-1217
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 471 · Chaîne d'isomorphismes : première ligne pour u\_{f\_1}, troisième et quatrième lignes pour r
 
@@ -3058,11 +2830,8 @@ R^+\bar u_{f_1*};\ L^+\bar r^*;\ R^+\bar r_*
 **Evidence**
 
 ~~~~text
-The first, third and fourth lines omit the direct or inverse image stars at the stated places. Their functor types determine the supplied stars. Retain the explicit record-only corrections.
+The first, third and fourth lines omit the direct or inverse image stars at the stated places.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1217
 
@@ -3070,7 +2839,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1216
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 471 · Chaîne d'isomorphismes, deuxième et troisième lignes, termes en g'\_2
 
@@ -3092,11 +2861,8 @@ R^+(g'_2p)_*
 **Evidence**
 
 ~~~~text
-The second and third lines show respectively no direct-image star and a plus subscript on g-prime_2. The supplied revised pseudo-compactification includes p. Preserve that record-only construction rather than editing these terms independently.
+The second and third lines show respectively no direct-image star and a plus subscript on g-prime_2.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1216
 
@@ -3104,7 +2870,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1214
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 471 · Chaîne d'isomorphismes, membre initial
 
@@ -3126,11 +2892,8 @@ R^{+(12)}(fg)_!
 **Evidence**
 
 ~~~~text
-The first term of the chain prints index 3. The construction immediately preceding it uses the composed pseudo-compactification indexed (12). Preserve the record-only correction.
+The first term of the chain prints index 3. The construction immediately preceding it uses the composed pseudo-compactification indexed (12).
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1214
 
@@ -3138,7 +2901,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1215
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 471 · Chaîne d'isomorphismes, première ligne, après j'\_{1!}
 
@@ -3160,11 +2923,8 @@ j'_{1!}\circ j''_{2!}
 **Evidence**
 
 ~~~~text
-The first line of the chain prints single prime on its second j. The supplied human construction uses the further pseudo-compactification and its double-prime immersion; this modified construction is explicitly record-only.
+The first line of the chain prints single prime on its second j.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1215
 
@@ -3172,7 +2932,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1218
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 471 · Notation récurrente des images directes et inverses, également p. 474
 
@@ -3194,11 +2954,8 @@ R^+\bar u_{f_1*};\ L^+\bar r^*;\ \pi_1^{p*}
 **Evidence**
 
 ~~~~text
-The plus signs are visible in the p471 chain and in spectral sequence 7.1.9.2 on p474. These positions denote direct or inverse image, as the adjoining formulas show. Both pages were viewed; retain the explicit record-only stars.
+The plus signs are visible in the p471 chain and in spectral sequence 7.1.9.2 on p474. These positions denote direct or inverse image, as the adjoining formulas show. Both pages were viewed.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1218
 
@@ -3206,7 +2963,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1219
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 472 · 7.1.4.4, référence après «et un diagramme»
 
@@ -3228,11 +2985,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan cites 7.1.4.3 after un diagramme. The supplied target is the earlier pseudo-compactification diagram; preserve the explicitly record-only reference. Its target page was not newly inspected for this item.
+The print cites 7.1.4.3 after un diagramme. The supplied target is the earlier pseudo-compactification diagram. Its target page was not newly inspected for this item.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1219
 
@@ -3240,7 +2997,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1220
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 472 · Après le premier carré, référence après «du type»
 
@@ -3262,11 +3019,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan prints 7.1.4.4 after du type. The supplied target is the diagram used for the composition construction; preserve the explicitly record-only reference. Its target page was not newly inspected for this item.
+The print has 7.1.4.4 after du type. Its target page was not newly inspected for this item.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1220
 
@@ -3274,7 +3031,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1224
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 3 · exposé XVII · p. 473 · Dernière phrase, référence après «du type»
 
@@ -3296,11 +3053,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The final sentence visibly cites 7.1.4.4. The original source 71766d9, Expose XVII, Proposition 7.1.6 already encodes it as a human cross-reference, so retain that markup and record the supplied diagram target. The target page was not newly inspected for this item.
+The final sentence visibly cites 7.1.4.4. The target page was not newly inspected for this item.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1224
 
@@ -3308,7 +3065,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1225
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 474 · Parenthèse après (7.1.9.2), indice de bar u
 
@@ -3318,23 +3075,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-L^+\bar u_{p_1}^{+}(K^{\bigdot})
+L^+\bar u_{p_1}^{+}(K^{\cdot })
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-L^+\bar u_{\pi_1}^{*}(K^{\bigdot})
+L^+\bar u_{\pi_1}^{*}(K^{\cdot })
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The scan uses p_1 and a plus exponent in the final parenthesis, while the construction names its proper map pi_1. The supplied pair corrects the exponent but leaves the p_1 name. Record the complete intended expression without changing the explicitly protected place.
+The print uses p_1 and a plus exponent in the final parenthesis, while the construction names its proper map pi_1.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1225
 
@@ -3342,7 +3096,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1226
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 475 · Définition de K^n\_{\\mathcal U}, indice de la somme
 
@@ -3358,17 +3112,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$|P|=-n+1$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The printed cardinality is positive n+1; the existing signed cardinality correction remains protected.
+The complex has its terms in the degrees $n\le0$.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1226
 
@@ -3376,7 +3127,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1229
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 475 · Référence aux conventions de complexes doubles
 
@@ -3392,17 +3143,17 @@ VI b.(2.3.2)
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+(V bis 2.3.2)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The printed reference is VI b.(2.3.2); the existing Vbis hyperlink remains protected.
+The printed reference is VI b.(2.3.2)
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1229
 
@@ -3410,7 +3161,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1227
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 475 · Suite spectrale de la démonstration de 7.2.1, cardinalité de P
 
@@ -3426,17 +3177,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$|P|=-p+1$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The printed spectral-sequence index is p+1; the existing negative-p index remains protected.
+The complex has its terms in the degrees $p\le0$.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1227
 
@@ -3444,7 +3192,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0216
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 476 · Remarque 7.2.3
 
@@ -3460,17 +3208,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+(cf. (7.3.7))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The printed reference is 3.7; the existing replacement by 7.3.7 is protected.
+The formula has the number 7.3.7; there is no formula (3.7).
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0216
 
@@ -3478,7 +3223,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1231
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 476 · Remarque 7.2.3, renvoi final
 
@@ -3494,17 +3239,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+(cf. (7.3.7))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The printed reference is 3.7; the existing replacement by 7.3.7 is protected.
+The formula has the number 7.3.7; there is no formula (3.7).
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1231
 
@@ -3512,7 +3254,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1230
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 476 · Triangle distingué, sens des trois flèches
 
@@ -3528,17 +3270,17 @@ Upper vertex to lower left, lower left to lower right, lower right to upper vert
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$(\sigma_{\leq n}K_{\mathcal U})_s\to K^{n+1,\cdot}_{\mathcal U}\to(\sigma_{\leq n+1}K_{\mathcal U})_s\to(\sigma_{\leq n}K_{\mathcal U})_s$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-All three printed arrow directions were inspected. The existing reversed-direction correction remains protected.
+All three arrows of the triangle have the opposite direction.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1230
 
@@ -3546,7 +3288,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0217
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 478 · (7.3.1.2)
 
@@ -3556,23 +3298,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Xx^1(F)\to\cdots\Xx^{2d-1}(F)
+\mathcal{X}^1(F)\to\cdots\mathcal{X}^{2d-1}(F)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Existing editorial variant retained
+$\mathcal X^1(F)\to\cdots\to\mathcal X^{2d-1}(F)$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The scan has no arrow after the ellipsis; the existing inserted arrow remains protected.
+The arrow after the dots is missing.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0217
 
@@ -3604,11 +3343,8 @@ F^{\prime\prime}
 **Evidence**
 
 ~~~~text
-A magnified crop shows two separate prime strokes in the lower-right entry, not three. Both masters already have F-double-prime.
+A magnified crop shows two separate prime strokes in the lower-right entry, not three.
 ~~~~
-
-**Scope**  
-Edition decision · the report misreads the print
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1236
 
@@ -3616,7 +3352,7 @@ Edition decision · the report misreads the print
 
 ## SGA4-OM-OPUS-0218
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 479 · 7.3.5
 
@@ -3638,11 +3374,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The reference after grace a prints 7.2.3. The supplied correction points to the immediately preceding construction lemma; preserve the explicit record-only reference. This is the same place reported by both models.
+The reference after grace a prints 7.2.3.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0218
 
@@ -3650,7 +3386,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0219
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 479 · 7.3.5
 
@@ -3672,11 +3408,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The reference after En vertu de prints 7.2.4. Exercise 7.3.4 is visible above and gives the comparison of the truncated and full simple complexes used here. Preserve the record-only cross-reference; the two reports concern the same place.
+The reference after En vertu de prints 7.2.4. Exercise 7.3.4 is visible above and gives the comparison of the truncated and full simple complexes used here.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0219
 
@@ -3684,7 +3420,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1239
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 479 · 7.3.5, renvoi après « En vertu de »
 
@@ -3706,11 +3442,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The reference after En vertu de prints 7.2.4. Exercise 7.3.4 is visible above and gives the comparison of the truncated and full simple complexes used here. Preserve the record-only cross-reference; the two reports concern the same place.
+The reference after En vertu de prints 7.2.4. Exercise 7.3.4 is visible above and gives the comparison of the truncated and full simple complexes used here.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1239
 
@@ -3718,7 +3454,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1238
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 479 · 7.3.5, renvoi après « grâce à »
 
@@ -3740,11 +3476,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The reference after grace a prints 7.2.3. The supplied correction points to the immediately preceding construction lemma; preserve the explicit record-only reference. This is the same place reported by both models.
+The reference after grace a prints 7.2.3.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1238
 
@@ -3752,7 +3488,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1237
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 479 · Démonstration du lemme 7.3.3, renvoi à la Remarque 2.3.2.2
 
@@ -3774,11 +3510,11 @@ V bis (2.3.2.2), Remarque
 **Evidence**
 
 ~~~~text
-The scan visibly prints VI b. Preserve the supplied record-only reference to V bis; its target is not newly inspected here.
+The print has VI b. Its target is not newly inspected here.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1237
 
@@ -3786,7 +3522,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0220
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVII · p. 480 · Dold-Puppe entry
 
@@ -3808,11 +3544,8 @@ nicht-additiver
 **Evidence**
 
 ~~~~text
-The title in the scan separates nicht and additiver by a space. Preserve the supplied hyphenated bibliographical reading under the explicit record-only instruction.
+The title in the print separates nicht and additiver by a space.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0220
 
@@ -3820,7 +3553,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1241
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVIII · p. 488 · Paragraph beginning « Soient les courbes complètes »
 
@@ -3842,11 +3575,8 @@ courbes completes lisses
 **Evidence**
 
 ~~~~text
-The scan clearly includes non before lisses. The supplied correction belongs to the revised reduction and compactification argument and is explicitly record-only; preserve it.
+The print clearly includes non before lisses.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1241
 
@@ -3854,7 +3584,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1243
 
-**Unresolved** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 3 · exposé XVIII · p. 489 · Reference concerning compatibility of the norm
 
@@ -3876,11 +3606,8 @@ EGA IV 21.10.17
 **Evidence**
 
 ~~~~text
-The scan prints 21.10.7. Retain the supplied record-only corrected reference; the external EGA target has not been independently opened in this run.
+The print has 21.10.7.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1243
 
@@ -3888,12 +3615,14 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0223
 
-**Unresolved** · mathematics
+**Rejected** · mathematics
 
 tome 3 · exposé XVIII · p. 490 · first paragraph
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3904,17 +3633,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-\mathbb P^1_S
+The print is right: $\mathbb P^1_S$.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The enlarged subscript has the typewritten S form; its small size alone does not establish lowercase. The base is S and the existing masters already read S.
+The letter is only smaller.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0223
 
@@ -3922,12 +3648,14 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0225
 
-**Unresolved** · mathematics
+**Rejected** · mathematics
 
 tome 3 · exposé XVIII · p. 495 · Hom\_s(W\_n,G) and Hom\_s(W\_n,G\_n)
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3938,17 +3666,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-\underline{Hom}_S
+The print is right: $\underline{\operatorname{Hom}}_S$.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Magnified inspection shows a consistently reduced typewritten S in the three Hom subscripts. The base is S; no independent lowercase-s distinction is established.
+The letter is only smaller.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0225
 
@@ -3956,7 +3681,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1253
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 3 · exposé XVIII · p. 501 · 1.3.1.2 (c), référence finale
 
@@ -3972,17 +3697,14 @@ XVII 6.3.3.1
 **Correction or proposal**
 
 ~~~~text
-XVII 6.3.3.1
+XVII 6.3.31
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The image confirms 6.3.3.1. Inspection of the proposed 6.3.23.1 target in the French master shows a diagram for étale descent, not the stated group-kernel criterion; the proposed repair is not established.
+The print divides the number wrongly.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1253
 
@@ -3990,7 +3712,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0229
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 3 · exposé XVIII · p. 511 · first line, reference to 1.3.1.1
 
@@ -4006,17 +3728,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-Existing editorial material retained
+(1.3.1.1)(i).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The scan opens a redundant outer parenthesis; the existing well-formed reference remains protected.
+The first parenthesis is not closed.
 ~~~~
-
-**Scope**  
-Edition decision · not applied, with the reason
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0229
 
@@ -4024,7 +3743,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-SOL-1258
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 3 · exposé XVIII · p. 512 · Dernier paragraphe, première référence
 
@@ -4046,11 +3765,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The final paragraph visibly cites 1.3.12.3, but its asserted biadditivity concerns the two-variable pairing in 1.3.12.4 immediately above. Original source 71766d9, Expose XVIII, already uses the protected cross-reference to 1.3.12.3; retain it and record the intended target.
+The final paragraph visibly cites 1.3.12.3, but its asserted biadditivity concerns the two-variable pairing in 1.3.12.4 immediately above.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1258
 
@@ -4058,7 +3777,7 @@ Edition decision · not applied, with the reason
 
 ## SGA4-OM-OPUS-0233
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 3 · exposé XVIII · p. 523 · 1.4.8 a), last words of the page
 
@@ -4080,11 +3799,11 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The last line of the scan cites 1.4.3. The compatibility conditions for an additive functor are those of 1.4.6. Original source 71766d9, Expose XVIII, already has the protected cross-reference to 1.4.6, which is retained unchanged. Both reports concern the same reference.
+The last line of the print cites 1.4.3. The compatibility conditions for an additive functor are those of 1.4.6.
 ~~~~
 
-**Scope**  
-Edition decision · not applied, with the reason
+**Attribution**  
+Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0233
 

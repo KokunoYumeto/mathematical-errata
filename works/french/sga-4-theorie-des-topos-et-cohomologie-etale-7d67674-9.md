@@ -30,11 +30,8 @@ diagramme cartésien de C-hat_i
 **Evidence**
 
 ~~~~text
-The diagram lies in one specified presheaf category; the scan has an extraneous plural s on de.
+The diagram lies in one specified presheaf category; the print has an extraneous plural s on de.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0565
 
@@ -67,9 +64,6 @@ cribles couvrants de X
 The preposition de is missing in print. The sentence concerns covering sieves of X, specifically cofinality of the preceding family of image sieves.
 ~~~~
 
-**Scope**  
-Edition decision · applied as accepted
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0566
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0566
@@ -100,9 +94,6 @@ C^{\sim}_j
 ~~~~text
 The diagram is explicitly a diagram of topos morphisms. Its incoming arrow f has target the sheaf topos C-tilde_j, and alpha_j has that same source in 7.4.3(4); the tilde is omitted in print.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0567
 
@@ -135,9 +126,6 @@ m_Y:alpha_i! f*(Y)→alpha_j!(Y)
 The text fixes Y and calls m_Y a Cartesian morphism in the total category. Its endpoints are therefore the evaluated objects; the next formula applies F to this very arrow.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0568
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0568
@@ -166,7 +154,7 @@ ou encore
 **Evidence**
 
 ~~~~text
-'où' for 'ou' in the print; the TeX keeps it.
+'où' for 'ou' in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:476 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -198,9 +186,6 @@ f*(Y)→Y
 The canonical Cartesian arrow over f has source the inverse image f*(Y); the immediately preceding factorization lands in f*Y, so the missing star is uniquely determined.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0569
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0569
@@ -229,7 +214,7 @@ f_{\ast} \sigma(p(X))(Y)
 **Evidence**
 
 ~~~~text
-The print omits σ; the TeX keeps the printed reading.
+The print omits σ.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:477 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -258,7 +243,7 @@ m^{\ast}_j f_{\ast}
 **Evidence**
 
 ~~~~text
-The source of the composite must be m_j^* f_* (compare can_f in 7.4.10.4). The TeX keeps the printed reading.
+The source of the composite must be m_j^* f_* (compare can_f in 7.4.10.4).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:478 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -287,11 +272,8 @@ I-functor cartesian
 **Evidence**
 
 ~~~~text
-The scan puts an opposite-circle on I in describing the inverse-image functor between the associated topoi fibered over I. That functor acts over I; the opposite base is used for the associated direct-image fibrations, not for this inverse-image functor.
+The print puts an opposite-circle on I in describing the inverse-image functor between the associated topoi fibered over I. That functor acts over I; the opposite base is used for the associated direct-image fibrations, not for this inverse-image functor.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0570
 
@@ -321,7 +303,7 @@ f^{\ast} m_j \leftarrow m_i f^{\ast}
 **Evidence**
 
 ~~~~text
-The print types 'mj' without the subscript. The TeX keeps the printed reading.
+The print types 'mj' without the subscript.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:479 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -350,11 +332,8 @@ naturels
 **Evidence**
 
 ~~~~text
-The scan prints the malformed adjective; the plural prolongements requires naturels.
+The print has the malformed adjective; the plural prolongements requires naturels.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0135
 
@@ -387,9 +366,6 @@ D_i/X
 The functor being tested is m_i:D_i→C_i. Its input covering sieve must lie in D_i/X; only then do m_i(X) and the left Kan extension of the sieve have the stated meaning.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0571
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0571
@@ -418,11 +394,8 @@ bar alpha_{i!}
 **Evidence**
 
 ~~~~text
-The scan drops the exclamation mark in the prose immediately after the factorization. The factorization and both vertical arrows in the next square label this evident functor bar alpha_{i!}.
+The print drops the exclamation mark in the prose immediately after the factorization. The factorization and both vertical arrows in the next square label this evident functor bar alpha_{i!}.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0572
 
@@ -452,11 +425,8 @@ ramené
 **Evidence**
 
 ~~~~text
-Textual check at 7.4.13.6, last sentence: Typing error in the print.
+Typing error in the print.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0137
 
@@ -486,7 +456,7 @@ C^{\sim}
 **Evidence**
 
 ~~~~text
-The bottom right vertex should be C^~, the target of m^~. The TeX keeps the printed 'C'.
+The bottom right vertex should be C^~, the target of m^~.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:480 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -515,11 +485,8 @@ alpha_i^*, m tilde, alpha_{i!}
 **Evidence**
 
 ~~~~text
-The scan repeats the inverse-image functor as the third member of the list. The composite just displayed is alpha_i-star, m-tilde, alpha_i-bang; these are the three functors whose left exactness proves the claim.
+The print repeats the inverse-image functor as the third member of the list. The composite just displayed is alpha_i-star, m-tilde, alpha_i-bang; these are the three functors whose left exactness proves the claim.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0573
 
@@ -549,11 +516,8 @@ m
 **Evidence**
 
 ~~~~text
-The scan repeats m_1 on the diagonal although m_1 is the cone with source D times I. Definition 8.1.1 names the universal cone with source C times I as m, which is the required diagonal label.
+The print repeats m_1 on the diagonal although m_1 is the cone with source D times I. Definition 8.1.1 names the universal cone with source C times I as m, which is the required diagonal label.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0575
 
@@ -583,11 +547,8 @@ n times id_I
 **Evidence**
 
 ~~~~text
-The scan labels the map from D times I to C times I by m times id_I. The preceding sentence defines n:D to C, so its product with I is the vertical map. The universal cone m has source C times I and target F.
+The print labels the map from D times I to C times I by m times id_I. The preceding sentence defines n:D to C, so its product with I is the vertical map. The universal cone m has source C times I and target F.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0574
 
@@ -617,11 +578,8 @@ vertical n times id_I and diagonal m
 **Evidence**
 
 ~~~~text
-The scan confirms both reported diagram labels. The vertical repair agrees with the report; the diagonal should be m, the cone named in Definition 8.1.1, rather than an undefined m_0. The two conditional label corrections are implemented by OM-SOL-0574 and OM-SOL-0575.
+The print confirms both reported diagram labels. The diagonal should be m, the cone named in Definition 8.1.1, rather than an undefined m_0.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0138
 
@@ -651,7 +609,7 @@ $(n, \gamma)$ à isomorphisme canonique près
 **Evidence**
 
 ~~~~text
-The print leaves a blank where 'à' is missing. The TeX keeps the printed reading.
+The print leaves a blank where 'à' is missing.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:481 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -682,9 +640,6 @@ qui donne naissance
 ~~~~text
 The relative clause qualifies the singular unique morphisme μ, so singular agreement is required.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0576
 
@@ -717,9 +672,6 @@ SGA 4 · French print
 The displayed arrow is explicitly the base change of μ along φ:I′→I, hence its target over I′ is Fφ. The following isomorphism has target μφ and confirms the endpoint.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0578
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0578
@@ -748,11 +700,8 @@ un 𝒰-topos fibré
 **Evidence**
 
 ~~~~text
-The adjective modifies singular topos; the scan has the extra plural s.
+The adjective modifies singular topos; the print has the extra plural s.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0577
 
@@ -782,7 +731,7 @@ un
 **Evidence**
 
 ~~~~text
-Typing error 'uun' in the print; the TeX silently corrects it to 'un'.
+Typing error 'uun' in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:482 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -805,7 +754,7 @@ Hom without underline in (8.1.6.4)
 **Correction or proposal**
 
 ~~~~text
-Underlined Hom in the corrected form.
+$\underline{\operatorname{Hom}}$ in (8.1.6.4)
 ~~~~
 
 **Evidence**
@@ -813,9 +762,6 @@ Underlined Hom in the corrected form.
 ~~~~text
 Θ is a functor between categories and is the composite of the preceding three functors, whose last target is the category of functors. The missing underline would instead denote a set.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0579
 
@@ -848,9 +794,6 @@ m':D\times I'\to F'
 The arrow is the base change over I′, and the final equivalence of the lemma explicitly calls its target F′. Thus the unprimed target is a print omission.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0581
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0581
@@ -879,11 +822,8 @@ tels que
 **Evidence**
 
 ~~~~text
-The stated condition qualifies the plural functors m, not their set. The scan prints singular tel.
+The stated condition qualifies the plural functors m, not their set. The print has singular tel.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0580
 
@@ -907,13 +847,13 @@ French print · SGA 4
 **Correction or proposal**
 
 ~~~~text
-\eqhyperref[VI.eq8.1.6.3]{8.1.6.3}
+8.1.6.3
 ~~~~
 
 **Evidence**
 
 ~~~~text
-By 6.3 it is the functor (8.1.6.3) that is an equivalence; (8.1.6.4) is Θ, which is only claimed fully faithful. The TeX keeps the printed reading.
+By 6.3 it is the functor (8.1.6.3) that is an equivalence; (8.1.6.4) is Θ, which is only claimed fully faithful.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:483 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -930,23 +870,14 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-au foncteur $i \to \sigma(i)$ $\Hom(I^{\circ},D^{\sim})$ l'objet
+au foncteur $i \to \sigma(i)$ $\operatorname{Hom}(I^{\circ},D^{\sim})$ l'objet
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-au foncteur $i \to \sigma(i)$ de $\Hom(I^{\circ}, D^{\sim})$ l'objet
+au foncteur $i \to \sigma(i)$ de $\operatorname{Hom}(I^{\circ}, D^{\sim})$ l'objet
 ~~~~
-
-**Evidence**
-
-~~~~text
-Textual check at Preuve de 8.2.2, description du prolongement de pr₁: The local spelling or delimiter pair is au foncteur $i \to \sigma(i)$ $\Hom(I^{\circ},D^{\sim})$ l'objet → au foncteur $i \to \sigma(i)$ de $\Hom(I^{\circ}, D^{\sim})$ l'objet.
-~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0582
 
@@ -976,7 +907,7 @@ F/\alpha_{i!} (e_i)
 **Evidence**
 
 ~~~~text
-Lowercase f is a misprint for F (compare the diagram that follows); the TeX keeps it.
+Lowercase f is a misprint for F (compare the diagram that follows).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:484 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -993,13 +924,13 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\pr_1\circ(n\pi,p)^{\sim/I}=n'
+\operatorname{pr}_1\circ(n\pi,p)^{\sim/I}=n'
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\pr_1\circ(n\pi,p)^{\sim/I}=n'\pi'
+\operatorname{pr}_1\circ(n\pi,p)^{\sim/I}=n'\pi'
 ~~~~
 
 **Evidence**
@@ -1007,9 +938,6 @@ SGA 4 · French print
 ~~~~text
 The immediately preceding factorization is (n′π′,p′); taking its first projection gives n′π′. The printed n′ alone has domain the categorical limit, whereas the left side has domain F^{sim/I}.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0583
 
@@ -1039,11 +967,8 @@ rendant continu le foncteur
 **Evidence**
 
 ~~~~text
-Textual check at 8.2.6, topologie sur la limite inductive F′: Coquille d'accord dans l'imprimé : « continu » doit s'accorder avec « foncteur ».
+Coquille d'accord dans l'imprimé : « continu » doit s'accorder avec « foncteur ».
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0584
 
@@ -1067,17 +992,14 @@ L'expression Morsite se termine par × I sans parenthèse fermante.
 **Correction or proposal**
 
 ~~~~text
-\Mmorsite_{\Cart/I}(D\times I,(\underrightarrow{F})\times I)
+\mathcal{M}\mathrm{orsite}_{\operatorname{Cart}/I}(D\times I,(\underrightarrow{F})\times I)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at Diagramme de 8.2.7, objet central de la deuxième ligne: La parenthèse fermante manque dans l'imprimé.
+La parenthèse fermante manque dans l'imprimé.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0585
 
@@ -1101,20 +1023,20 @@ Homtop_{Cart/I}(D×I, F^{∿/I}) with an arrow under F
 **Correction or proposal**
 
 ~~~~text
-\Hhomtop_{\Cart/I}(D\times I,F^{\sim/I})
+\mathcal{H}\mathrm{omtop}_{\operatorname{Cart}/I}(D\times I,F^{\sim/I})
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print appears to put the limit arrow under F in F^{∿/I}, which should be the fibred topos (see the text below: Homtop_{/I}(D×I,F^{∿/I})). The TeX keeps the printed reading.
+The print appears to put the limit arrow under F in F^{∿/I}, which should be the fibred topos (see the text below: Homtop_{/I}(D×I,F^{∿/I})).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:485 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
 
 ## SGA4-OM-SOL-0586
 
-**Reported** · recorded by the editors
+**Reported** · misprint in the print
 
 tome 2 · exposé VI · p. 309 · 8.2.10, description du site limite projective
 
@@ -1136,11 +1058,8 @@ sur un site dont la catégorie sous-jacente
 **Evidence**
 
 ~~~~text
-Textual check at 8.2.10, description du site limite projective: L'imprimé a la coquille « donc » pour « dont ». Preserve the human editorial entry unchanged.
+L'imprimé a la coquille « donc » pour « dont ».
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0586
 
@@ -1173,9 +1092,6 @@ SGA 4 · French print
 At the top of the page π_* is defined on sheaf topoi with target F^{sim}; the following equivalence is also a category of sheaves. The missing sheaf decoration is a print error in each repeated composite.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0589
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0589
@@ -1207,9 +1123,6 @@ SGA 4 · French print
 At the top of the page π_* is defined on sheaf topoi with target F^{sim}; the following equivalence is also a category of sheaves. The missing sheaf decoration is a print error in each repeated composite.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0588
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0588
@@ -1226,13 +1139,13 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-F'\simeq\Hhom_{I^\circ}(I^\circ,F)
+F'\simeq\mathcal{H}\mathrm{om}_{I^\circ}(I^\circ,F)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-F^{\sim}\simeq\Hhom_{I^\circ}(I^\circ,F')
+F^{\sim}\simeq\mathcal{H}\mathrm{om}_{I^\circ}(I^\circ,F')
 ~~~~
 
 **Evidence**
@@ -1240,9 +1153,6 @@ F^{\sim}\simeq\Hhom_{I^\circ}(I^\circ,F')
 ~~~~text
 The same equivalence is printed correctly earlier in this paragraph: sheaves on the total site F correspond to sections of the oppositely fibered F′. Both its domain and its section-category target are misstated in the second occurrence.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0587
 
@@ -1272,11 +1182,8 @@ pi(n)
 **Evidence**
 
 ~~~~text
-The scan labels the vertical arrow pi(u), but the subsequent pullback construction calls this original arrow n and defines n prime as its inverse image. The right-hand vertical arrow in the third diagram is also pi(n).
+The print labels the vertical arrow pi(u), but the subsequent pullback construction calls this original arrow n and defines n prime as its inverse image. The right-hand vertical arrow in the third diagram is also pi(n).
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0590
 
@@ -1306,11 +1213,8 @@ pi(n prime)
 **Evidence**
 
 ~~~~text
-The scan labels the left vertical arrow pi(u prime). The corresponding map in the preceding cartesian square is n prime, and the sentence below the diagram explicitly uses that map to prove base-changeability.
+The print labels the left vertical arrow pi(u prime). The corresponding map in the preceding cartesian square is n prime, and the sentence below the diagram explicitly uses that map to prove base-changeability.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0591
 
@@ -1340,11 +1244,8 @@ pi(m double prime)
 **Evidence**
 
 ~~~~text
-The scan labels the first segment pi(m prime). The factorization above names the map Z prime to X double prime as m double prime, while m prime is its composite to X.
+The print labels the first segment pi(m prime). The factorization above names the map Z prime to X double prime as m double prime, while m prime is its composite to X.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0592
 
@@ -1368,13 +1269,13 @@ Cov( (Z))
 **Correction or proposal**
 
 ~~~~text
-\Cov(\pi(Z))
+\operatorname{Cov}(\pi(Z))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-π is missing in the print; the TeX keeps it.
+π is missing in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:487 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1403,7 +1304,7 @@ French print · SGA 4
 **Evidence**
 
 ~~~~text
-The commutation of the π_i with fibre products is Lemma 8.3.4; the TeX keeps 8.3.3.
+The commutation of the π_i with fibre products is Lemma 8.3.4.3.3.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:488 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1432,7 +1333,7 @@ French print · SGA 4
 **Evidence**
 
 ~~~~text
-The print omits the index α and the closing parenthesis; the TeX keeps the printed reading.
+The print omits the index α and the closing parenthesis.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:486 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1455,17 +1356,14 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-The invoked result is Lemma 8.3.4; preserve existing reference markup.
+(8.3.4)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The immediately preceding proof on page 313 establishes preservation of fiber products, and the actual statement of Lemma 8.3.4 in the masters says precisely that π_j commutes with them. The existing reference variants are protected.
+Lemma 8.3.4, proved just before, says that the functors $\pi_i$ commute with fibre products.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0593
 
@@ -1495,7 +1393,7 @@ F_{i_{\alpha}}
 **Evidence**
 
 ~~~~text
-Z_α should lie over i_α; the TeX keeps the printed F_i.
+Z_α should lie over i_α.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:490 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1524,11 +1422,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-Textual check at 8.3.7, formule de la famille composée: L'imprimé omet la parenthèse fermante de la famille après π(Y).
+L'imprimé omet la parenthèse fermante de la famille après π(Y).
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0594
 
@@ -1552,13 +1447,13 @@ pour tout i  ob I
 **Correction or proposal**
 
 ~~~~text
-pour tout $i \in \ob I$
+pour tout $i \in \operatorname{ob} I$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-∈ is missing in the print; the TeX keeps it.
+∈ is missing in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:489 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1587,7 +1482,7 @@ f*(n_α)
 **Evidence**
 
 ~~~~text
-The arrow is f*_α(n_αβ) as in the diagram; the TeX keeps the printed label.
+The arrow is f*_α(n_αβ) as in the diagram.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:492 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1616,11 +1511,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The first diagram on the same page gives the indexing relation explicitly. The second repeats the same family but omits ∈; both masters silently supply it.
+The first diagram on the same page gives the indexing relation explicitly.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0596
 
@@ -1653,9 +1545,6 @@ f^*_{\alpha}(Z_{\alpha\beta})
 The right vertical arrow is fα*(nαβ), and its target is fα*(Zα). The upper endpoint must therefore be fα*(Zαβ), obtained by the same base change.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0595
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0595
@@ -1684,7 +1573,7 @@ French print · SGA 4
 **Evidence**
 
 ~~~~text
-Should be n_αβ; the TeX keeps m.
+Should be n_αβ.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:491 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1713,11 +1602,8 @@ description
 **Evidence**
 
 ~~~~text
-Textual check at '(cf. la d scription des morphismes': The print shows a gap where the é should be.
+The print shows a gap where the é should be.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0139
 
@@ -1747,7 +1633,7 @@ f^{\ast}(m) : Y_3 \to Y_2
 **Evidence**
 
 ~~~~text
-f*(m) goes from f*(X') ≃ Y3 to f*(X) ≃ Y2, as the diagram that follows shows. The TeX keeps the printed reading.
+f*(m) goes from f*(X') ≃ Y3 to f*(X) ≃ Y2, as the diagram that follows shows.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:493 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1776,7 +1662,7 @@ French print · SGA 4
 **Evidence**
 
 ~~~~text
-The morphism ℓ (not ℓ*) is ff'. The TeX keeps the printed reading.
+The morphism ℓ (not ℓ*) is ff'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:494 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1805,11 +1691,8 @@ transforme
 **Evidence**
 
 ~~~~text
-The scan omits the s in the verb.
+The print omits the s in the verb.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0140
 
@@ -1842,9 +1725,6 @@ Z_{\alpha\beta}\to Z_\alpha
 Each family is obtained by pulling back a covering of Yα along mα:Zα→Yα; its target is consequently Zα.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0598
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0598
@@ -1875,9 +1755,6 @@ q':f'^*f^*(X')\to f'^*f^*(X)
 ~~~~text
 The morphism q lies between f*(X) and f*(X′) in F_i. Applying the preceding splitting argument along f′:j′→i therefore produces a reverse morphism between their f′-pullbacks. The printed identity immediately following already has f′*f*(X′).
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0597
 
@@ -1910,9 +1787,6 @@ f.=(f^*,f_*)
 The opening parenthesis of the ordered pair is missing in the print; the closing one is present.
 ~~~~
 
-**Scope**  
-Edition decision · applied as accepted
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0141
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-OPUS-0141
@@ -1941,7 +1815,7 @@ remords
 **Evidence**
 
 ~~~~text
-The print has 'remord'. The TeX corrects it to 'remords'.
+The print has 'remord'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:496 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -1964,13 +1838,13 @@ f* : (F_i)_coh → (F_j)_coh
 **Correction or proposal**
 
 ~~~~text
-f^{\ast} : (F_j)_{\coh} \to (F_i)_{\coh}
+f^{\ast} : (F_j)_{\operatorname{coh}} \to (F_i)_{\operatorname{coh}}
 ~~~~
 
 **Evidence**
 
 ~~~~text
-For f : i → j the functor f* goes from F_j to F_i. The TeX keeps the printed reading.
+For f : i → j the functor f* goes from F_j to F_i.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:495 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2002,9 +1876,6 @@ SGA 4 · French print
 The immediately preceding equivalence identifies the projective-limit topos with sheaves on the inductive-limit site; the covering objects used immediately afterward lie in that site as well. The undecorated total fibered site is not the category in this argument.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0599
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0599
@@ -2033,11 +1904,8 @@ R'=Y' times over X_i Y'
 **Evidence**
 
 ~~~~text
-The scan primes the base of the relation although the immediately preceding clause defines the quotient as X_i without a prime. R prime is the kernel relation of that quotient map, hence its fiber-product base is X_i.
+The print primes the base of the relation although the immediately preceding clause defines the quotient as X_i without a prime. R prime is the kernel relation of that quotient map, hence its fiber-product base is X_i.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0600
 
@@ -2067,11 +1935,8 @@ m_coh-star : G_coh to F_coh
 **Evidence**
 
 ~~~~text
-The scan has an equals sign where the functor source is introduced. The indexed functors in the previous clause are written with a colon, and the displayed expression specifies the domain and codomain of their assembled cartesian functor.
+The print has an equals sign where the functor source is introduced. The indexed functors in the previous clause are written with a colon, and the displayed expression specifies the domain and codomain of their assembled cartesian functor.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0601
 
@@ -2104,9 +1969,6 @@ s'envoie
 The print uses an erroneous final t; the verb is envoyer.
 ~~~~
 
-**Scope**  
-Edition decision · applied as accepted
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0142
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-OPUS-0142
@@ -2135,7 +1997,7 @@ Zariski
 **Evidence**
 
 ~~~~text
-The print misspells the name; the TeX silently corrects it.
+The print misspells the name.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:497 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2164,11 +2026,8 @@ M in the projective-limit topos.
 **Evidence**
 
 ~~~~text
-Q_* has domain the projective-limit topos by (8.5.1.2), and μ_i*(M) is defined for its objects. Existing MP0499/MP0500 and the English variant already express this correction conditionally.
+Q_* has domain the projective-limit topos by (8.5.1.2), and μ_i*(M) is defined for its objects.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0602
 
@@ -2198,7 +2057,7 @@ F (no arrow visible under it)
 **Evidence**
 
 ~~~~text
-In these two places the scan shows a plain F without the handwritten arrow; it may be omitted in the print or lost in the scan. The TeX gives F with the left arrow, which is correct.
+In these two places the print has a plain F without the handwritten arrow; it may be omitted in the print or lost in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:498 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2221,13 +2080,13 @@ Hom_{I°}(I°,F') apparently not underlined
 **Correction or proposal**
 
 ~~~~text
-\Hhom_{I^{\circ}}(I^{\circ}, F')
+\mathcal{H}\mathrm{om}_{I^{\circ}}(I^{\circ}, F')
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The second Hom in this sentence seems not to be underlined in the print, unlike the first; the TeX uses the sheaf Hom (corrects it).
+The second Hom in this sentence seems not to be underlined in the print, unlike the first.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:499 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2256,11 +2115,8 @@ beta_i points from Top(F) to F_i
 **Evidence**
 
 ~~~~text
-The scan has the arrowhead at the lower vertex. The immediately preceding sentence defines beta_i as a retraction from Top(F) to F_i, so its direction in the triangle must be reversed. The original human source contains an unpaired diagram here; the frozen whole-diagram variants are later corrections.
+The print has the arrowhead at the lower vertex. The immediately preceding sentence defines beta_i as a retraction from Top(F) to F_i, so its direction in the triangle must be reversed.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0603
 
@@ -2290,11 +2146,8 @@ Top(F)
 **Evidence**
 
 ~~~~text
-The scan prints Top(X), but X is absent from the definition: Q has target Top(F), and the retraction beta_i has that same source. The French corrected branch already supplies Top(F) through its local target macro. The original human diagram is unpaired at this locus.
+The print has Top(X), but X is absent from the definition: Q has target Top(F), and the retraction beta_i has that same source.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0604
 
@@ -2324,7 +2177,7 @@ ou de manière équivalente par adjonction
 **Evidence**
 
 ~~~~text
-The print has 'équivalence' for 'équivalente'; the TeX keeps it.
+The print has 'équivalence' for 'équivalente'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:501 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2353,7 +2206,7 @@ F (no arrow visible)
 **Evidence**
 
 ~~~~text
-The scan shows a plain F, unlike in (8.5.1.5); the arrow may be omitted in the print or lost in the scan. The TeX corrects it.
+The print has a plain F, unlike in (8.5.1.5); the arrow may be omitted in the print or lost in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:500 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2370,13 +2223,13 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-\Hom(\varinjlim_{I^{\circ}}\mu_{i\ast}(M_i),N))
+\operatorname{Hom}(\varinjlim_{I^{\circ}}\mu_{i\ast}(M_i),N))
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-\Hom(\varinjlim_{I^{\circ}}\mu_i^{\ast}(M_i),N)
+\operatorname{Hom}(\varinjlim_{I^{\circ}}\mu_i^{\ast}(M_i),N)
 ~~~~
 
 **Evidence**
@@ -2384,9 +2237,6 @@ SGA 4 · French print
 ~~~~text
 VI (8.5.2.1), (8.5.2.6), (8.5.2.8) and (8.5.2.9) all construct the same colimit of mu_i^*(M_i); the final Hom repeats it and has one closing parenthesis after N. Both parts of the proposed reading match that chain.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0605
 
@@ -2410,13 +2260,13 @@ Hom (lim_{I°} μ_{i*}(M_i),N)) ≃ Hom((i ↦ M_i),Q_*(N))
 **Correction or proposal**
 
 ~~~~text
-\Hom(\varinjlim_{I^{\circ}} \mu_i^{\ast} (M_i), N)
+\operatorname{Hom}(\varinjlim_{I^{\circ}} \mu_i^{\ast} (M_i), N)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print has μ_{i*} (lower star) for μ_i^* and an extra closing parenthesis; the TeX silently corrects both.
+The print has μ_{i*} (lower star) for μ_i^* and an extra closing parenthesis.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:503 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2439,13 +2289,13 @@ Hom_{F_i}(M_i),μ_{i*}(N))
 **Correction or proposal**
 
 ~~~~text
-\Hom_{F_i}(M_i, \mu_{i\ast}(N))
+\operatorname{Hom}_{F_i}(M_i, \mu_{i\ast}(N))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print has a stray ')' after M_i; the TeX silently corrects it.
+The print has a stray ')' after M_i.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:502 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2474,7 +2324,7 @@ i ⟼ lim_{f:j→i} f_* M_i
 **Evidence**
 
 ~~~~text
-The print has the index i on M where j is meant. The TeX silently corrects it to M_j.
+The print has the index i on M where j is meant.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:504 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2503,7 +2353,7 @@ lim_α M ≃ (i ⟼ lim_α M^α_i)
 **Evidence**
 
 ~~~~text
-The print seems to lack the exponent α on the first M. The TeX silently corrects it.
+The print seems to lack the exponent α on the first M.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:505 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2532,11 +2382,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The scan prints f:i to j. Since M_i belongs to F_i and f-star is the inverse-image functor, an arrow j to i is required for f-star(M_i) to belong to F_j; this is precisely the section over I/i described in the same paragraph.
+The print has f:i to j. Since M_i belongs to F_i and f-star is the inverse-image functor, an arrow j to i is required for f-star(M_i) to belong to F_j; this is precisely the section over I/i described in the same paragraph.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0606
 
@@ -2560,13 +2407,13 @@ Hom(X,μ_{i*},μ^*_i(M_i))
 **Correction or proposal**
 
 ~~~~text
-\Hom (X, \mu_{i\ast} \mu^{\ast}_i (M_i))
+\operatorname{Hom} (X, \mu_{i\ast} \mu^{\ast}_i (M_i))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print seems to have a stray comma after μ_{i*}. The TeX omits it, silently correcting.
+The print seems to have a stray comma after μ_{i*}.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:506 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2595,11 +2442,8 @@ Q-star m-tilde-substar Q-substar(N)
 **Evidence**
 
 ~~~~text
-The scan prints a tilde-u in the isomorphism deduced from the commutative square. That square has right vertical morphism m-tilde, and the next sentence also uses m-tilde. Both masters already have the correct letter, inherited as an unpaired reading from the human source; a conditional wrapper restores the diplomatic reading.
+The print has a tilde-u in the isomorphism deduced from the commutative square. That square has right vertical morphism m-tilde, and the next sentence also uses m-tilde.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0607
 
@@ -2632,9 +2476,6 @@ identity morphism of i
 An object of the arrow category Fl(I) is an arrow of I. The identity assigned to i is id_i, whereas the identity functor of I is not an object of Fl(I).
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0608
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0608
@@ -2663,11 +2504,8 @@ la structure ... et le choix ... fournit
 **Evidence**
 
 ~~~~text
-The two coordinated subjects require a plural verb; the scan prints fournit.
+The two coordinated subjects require a plural verb; the print has fournit.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0609
 
@@ -2697,7 +2535,7 @@ m_{i*} : (F_i,A_i) ⟶ (G_i,B_j)
 **Evidence**
 
 ~~~~text
-The print has B_j; it should be B_i. The TeX keeps the printed reading.
+The print has B_j; it should be B_i.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:507 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2714,23 +2552,20 @@ SGA 4 · French print
 **Reading or claim**
 
 ~~~~text
-(i \mapsto K_i = \coker(\mu_{i\ast}(N') \to \mu_{i\ast}(N))
+(i \mapsto K_i = \operatorname{coker}(\mu_{i\ast}(N') \to \mu_{i\ast}(N))
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-(i \mapsto K_i = \coker(\mu_{i\ast}(N') \to \mu_{i\ast}(N)))
+(i \mapsto K_i = \operatorname{coker}(\mu_{i\ast}(N') \to \mu_{i\ast}(N)))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Textual check at Définition de la section i ↦ K_i, avant le diagramme: La parenthèse qui encadre la section n'est pas refermée dans l'imprimé.
+La parenthèse qui encadre la section n'est pas refermée dans l'imprimé.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0611
 
@@ -2760,7 +2595,7 @@ $0 \to N' \to N \to N'' \to 0$
 **Evidence**
 
 ~~~~text
-The print omits the middle term N. The TeX keeps the printed reading.
+The print omits the middle term N.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:508 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2789,11 +2624,8 @@ R^{n}\underleftarrow{m}_{\ast}(Q^{\ast}(j \mapsto M_j))
 **Evidence**
 
 ~~~~text
-Textual check at Démonstration du théorème 8.7.3, dernier isomorphisme dérivé: La parenthèse ouverte après le foncteur dérivé n'est pas refermée avant le signe d'isomorphisme.
+La parenthèse ouverte après le foncteur dérivé n'est pas refermée avant le signe d'isomorphisme.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0612
 
@@ -2823,7 +2655,7 @@ R^n f_{\ast} f^{\ast} (M_i)
 **Evidence**
 
 ~~~~text
-The print appears to give a lower star on the second f. The TeX silently corrects it to f^*.
+The print appears to give a lower star on the second f.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:510 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2852,7 +2684,7 @@ tout entier
 **Evidence**
 
 ~~~~text
-Typing error in the print; the TeX keeps it.
+Typing error in the print.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:509 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2881,11 +2713,8 @@ Q^{\ast}((f : j \to i) \mapsto f^{\ast}(M_i))
 **Evidence**
 
 ~~~~text
-Textual check at Démonstration du corollaire 8.7.5, expression après « isomorphe à »: Il manque une parenthèse ouvrante pour que Q^{\ast} s'applique à la section entière.
+Il manque une parenthèse ouvrante pour que Q^{\ast} s'applique à la section entière.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0614
 
@@ -2915,11 +2744,8 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-Textual check at Formule (8.7.4.1), fin du membre droit: Une parenthèse fermante est superflue après N.
+Une parenthèse fermante est superflue après N.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0613
 
@@ -2949,7 +2775,7 @@ Les formules (8.7.6.1), (8.7.6.2) et (8.7.6.3)
 **Evidence**
 
 ~~~~text
-Two formulas are matched 'respectivement' with three; (8.7.6.3) is missing. The TeX keeps the printed reading.
+Two formulas are matched 'respectivement' with three; (8.7.6.3) is missing.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:511 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -2978,11 +2804,8 @@ isomorphismes
 **Evidence**
 
 ~~~~text
-The scan repeats the syllable mor across the break; the master silently normalizes it.
+The print repeats the syllable mor across the break.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0143
 
@@ -3012,11 +2835,8 @@ The required comparison is (8.7.6.3).
 **Evidence**
 
 ~~~~text
-The viewed page 334 gives (8.7.6.3) for R^nμ_i*μ_i*(M_i), precisely the sheaf inside the second E2 term on page 335; (8.7.6.2) instead starts with a general limit-topos module N. Existing cross-reference commands remain protected.
+The viewed page 334 gives (8.7.6.3) for R^nμ_i*μ_i*(M_i), precisely the sheaf inside the second E2 term on page 335; (8.7.6.2) instead starts with a general limit-topos module N.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0615
 
@@ -3049,9 +2869,6 @@ H^n(\mu_i^*(X),-)
 The final sentence omits the parenthesis closing μ_i*(X). The earlier statement on the same page prints the complete argument correctly.
 ~~~~
 
-**Scope**  
-Edition decision · applied as accepted
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0616
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0616
@@ -3074,13 +2891,13 @@ dans 8.6.7
 **Correction or proposal**
 
 ~~~~text
-dans \hyperref[VI.cor8.7.7]{8.7.7}
+dans 8.7.7
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The reference should be 8.7.7, where the hypothesis on X (resp. F_i) is made. The TeX keeps 8.6.7.
+The reference should be 8.7.7, where the hypothesis on X (resp. F_i) is made.6.7.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:512 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3109,11 +2926,8 @@ Soient $i$ un objet de $I$
 **Evidence**
 
 ~~~~text
-Textual check at Corollaire 8.7.9, opening sentence: The print omits « de » before I.
+The print omits « de » before I.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0617
 
@@ -3137,13 +2951,13 @@ Ext^n_{A→}(F←) ,μ_i^*(L_i), μ_i^*(M_i))
 **Correction or proposal**
 
 ~~~~text
-\Ext^n_{\underrightarrow{A}}(\underleftarrow{F}, \mu^{\ast}_i(L_i), \mu^{\ast}_i (M_i))
+\operatorname{Ext}^n_{\underrightarrow{A}}(\underleftarrow{F}, \mu^{\ast}_i(L_i), \mu^{\ast}_i (M_i))
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print has a stray closing parenthesis after F. The TeX silently drops it.
+The print has a stray closing parenthesis after F.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:514 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3172,7 +2986,7 @@ dans lequel les limites projectives finies
 **Evidence**
 
 ~~~~text
-The print's «est» is a typing error for «les»; the TeX keeps it.
+The print's «est» is a typing error for «les».
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:513 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3201,11 +3015,8 @@ image of one of Q(V_i)
 **Evidence**
 
 ~~~~text
-The scan omits Q. The element lies in the set Q(V), and the covering maps induce functions Q(V_i) to Q(V); the site objects V_i themselves do not supply those images. Lemma 9.2 immediately above gives the intended expression.
+The print omits Q. The element lies in the set Q(V), and the covering maps induce functions Q(V_i) to Q(V); the site objects V_i themselves do not supply those images. Lemma 9.2 immediately above gives the intended expression.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0618
 
@@ -3238,9 +3049,6 @@ i\geq i_0
 The printed strict inequality excludes the initial object of the tail, although the preceding pullback covering and sheaf injectivity hold already there. The weak inequality also permits a filtered index set with a greatest element, as required by the unrestricted hypothesis.
 ~~~~
 
-**Scope**  
-Edition decision · a misprint of the print, corrected
-
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0619
 
 [Additional source](../../SOURCES.md#src-7c37767b324a24) · SGA4-OM-SOL-0619
@@ -3269,7 +3077,7 @@ si $P$ est la restriction de $Q$ à $I$
 **Evidence**
 
 ~~~~text
-P is the restriction of Q to I, not to J. The TeX keeps the print's J.
+P is the restriction of Q to I, not to J.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:516 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3292,13 +3100,13 @@ Les foncteurs p(ℋ) et
 **Correction or proposal**
 
 ~~~~text
-$P(\Hh)$
+$P(\mathcal{H})$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print has a small p. The TeX silently corrects it to P.
+The print has a small p.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:515 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3327,11 +3135,8 @@ i>=i_0
 **Evidence**
 
 ~~~~text
-The scan has a strict inequality. The very next sentence defines the relevant tail I_0 using a non-strict inequality, which also retains the case when i_0 is a maximal index; the limit must be taken over that tail.
+The print has a strict inequality. The very next sentence defines the relevant tail I_0 using a non-strict inequality, which also retains the case when i_0 is a maximal index; the limit must be taken over that tail.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0620
 
@@ -3361,7 +3166,7 @@ alors l'image de $f$ dans $Q_e(V)$
 **Evidence**
 
 ~~~~text
-The print's «sans» is a typing error for «dans»; the TeX keeps it.
+The print's «sans» is a typing error for «dans».
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:517 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3390,11 +3195,8 @@ a very dense set X of points
 **Evidence**
 
 ~~~~text
-The scan does not name the set in the existential clause, but both conclusions immediately use X. Introducing X there supplies the missing bound variable; the English master already has it.
+The print does not name the set in the existential clause, but both conclusions immediately use X. Introducing X there supplies the missing bound variable.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0621
 
@@ -3418,13 +3220,13 @@ sup(  )_o , card(Fℓ𝒮))
 **Correction or proposal**
 
 ~~~~text
-$\sup(\aleph_0, \card(\mathrm{Fl}\,\Ss))$
+$\sup(\aleph_0, \operatorname{card}(\mathrm{Fl}\,\mathcal{S}))$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print leaves a blank where the aleph was to be written in by hand, followed by a stray ')'. The TeX keeps the blank and the stray parenthesis.
+The print leaves a blank where the aleph was to be written in by hand, followed by a stray ')'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:521 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3447,13 +3249,13 @@ Soit e le cardinal sup(  )_o , card(Fℓ𝒮))
 **Correction or proposal**
 
 ~~~~text
-Soit $c$ le cardinal
+Soit $c=\sup(\aleph_0,\operatorname{card}(\mathrm{Fl}\,\mathcal S))$
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The cardinal is used as c in (i) and (ii). The TeX keeps the print's e.
+The cardinal is called $c$ in (i) and (ii).
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:520 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3482,7 +3284,7 @@ $\ss_{Q_n} \neq \ss'_{Q_n}$
 **Evidence**
 
 ~~~~text
-In the print the index n of the second member is set as an exponent. The TeX silently corrects it.
+In the print the index n of the second member is set as an exponent.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:519 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3505,13 +3307,13 @@ appliquant le lemme 9.3 à Q_{e'} et à e = (V,(V_k),f) (resp. en prenant Q_e = 
 **Correction or proposal**
 
 ~~~~text
-à $Q'_e$ et à $e = (V, (V_k), f)$ (\resp en prenant $Q_e = Q'_e$ si $e = \infty$).
+à $Q'_e$ et à $e = (V, (V_k), f)$ (resp. en prenant $Q_e = Q'_e$ si $e = \infty$).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print reads Q_{e'}, the prime misplaced, and lacks the closing parenthesis. The TeX silently corrects both.
+The print reads Q_{e'}, the prime misplaced, and lacks the closing parenthesis.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:518 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3540,11 +3342,8 @@ Calculus of Fractions
 **Evidence**
 
 ~~~~text
-The scan prints the singular Fraction. The publisher metadata previously checked for the same Gabriel--Zisman book confirms the plural Fractions. French already retains the singular/plural distinction in its two branches.
+The print has the singular Fraction. The publisher metadata previously checked for the same Gabriel--Zisman book confirms the plural Fractions.
 ~~~~
-
-**Scope**  
-Edition decision · applied as accepted
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0622
 
@@ -3574,11 +3373,8 @@ Sur quelques points d’algèbre homologique
 **Evidence**
 
 ~~~~text
-The scan prints both nouns in the plural. The journal publisher record explicitly gives the singular title; the original human source here is unpaired. The English master already uses the correct singulars.
+The print has both nouns in the plural. The journal publisher record explicitly gives the singular title.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0623
 
@@ -3608,11 +3404,8 @@ Pour la suite
 **Evidence**
 
 ~~~~text
-Textual check at Subsection 1.3, opening words: The print has the grammatical typo « le suite ».
+The print has the grammatical typo « le suite ».
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0624
 
@@ -3638,15 +3431,6 @@ pour un composé de deux morphisme de schémas
 ~~~~text
 pour un composé de deux morphismes de schémas
 ~~~~
-
-**Evidence**
-
-~~~~text
-Textual check at Paragraph beginning « Évidemment »: The local spelling or delimiter pair is pour un composé de deux morphisme de schémas → pour un composé de deux morphismes de schémas.
-~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0625
 
@@ -3676,11 +3460,8 @@ i_{X/Y}:X_et to Y_et
 **Evidence**
 
 ~~~~text
-The scan prints an equality sign before the source and target. The expression defines a functor with those domain and codomain sites, so a colon is required; the following parenthesis describes its action.
+The print has an equality sign before the source and target. The expression defines a functor with those domain and codomain sites, so a colon is required; the following parenthesis describes its action.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0144
 
@@ -3710,7 +3491,7 @@ French print · SGA 4
 **Evidence**
 
 ~~~~text
-f^*(F) ≃ F∘i_{X/Y} is the restriction to X. The print reads Y and the TeX keeps it.
+f^*(F) ≃ F∘i_{X/Y} is the restriction to X. The print reads Y.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:522 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3739,11 +3520,8 @@ X=Spec k
 **Evidence**
 
 ~~~~text
-The scan uses S in this footnote, although the base scheme throughout the paragraph and the functor in the footnote is X. No S is introduced. The algebraically closed field example specializes that same base X.
+The print uses S in this footnote, although the base scheme throughout the paragraph and the functor in the footnote is X. No S is introduced. The algebraically closed field example specializes that same base X.
 ~~~~
-
-**Scope**  
-Edition decision · a misprint of the print, corrected
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0626
 
@@ -3767,13 +3545,13 @@ X' ∈ Ob X~_ét (with tilde)
 **Correction or proposal**
 
 ~~~~text
-X'\in \Ob X_{\text{ét}}
+X'\in \operatorname{Ob} X_{\text{ét}}
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The functor is defined on Et_{/X}, so X' should be an object of X_ét, not of the topos. The TeX keeps the print's tilde.
+The functor is defined on Et_{/X}, so X' should be an object of X_ét, not of the topos.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:524 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3802,7 +3580,7 @@ qui à $F \in
 **Evidence**
 
 ~~~~text
-The print has 'a' for 'à'. The TeX keeps it.
+The print has 'a' for 'à'.
 ~~~~
 
 [Source](../../SOURCES.md#src-a152fcbd39b6d8) · 4:523 · [Original passage or record](https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga4/MISPRINTS_4.json)
@@ -3831,11 +3609,8 @@ reconstituer
 **Evidence**
 
 ~~~~text
-Textual check at footnote (*), 'réconstituer': The print has the misspelling 'réconstituer'.
+The print has the misspelling 'réconstituer'.
 ~~~~
-
-**Scope**  
-Edition decision · accept
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-OPUS-0145
 
