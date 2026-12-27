@@ -1,10 +1,10 @@
 category	count
 printed reading	6000
-misprint in a formula	4731
+misprint in a formula	4927
 mathematics	1765
 Reading of the English text	1735
 faithful_error	1493
-misprint in a word	1383
+misprint in a word	1473
 misprint of the original	1104
 typography or wording	817
 corrected_in_target_not_reported	782
@@ -14,7 +14,7 @@ ambiguity	604
 source comparison	504
 error in the mathematics	445
 markup fix	436
-recorded by the editors	406
+misprint in the print	403
 notation	398
 source defect correction	392
 source-content-repair	368
@@ -31,6 +31,7 @@ gap in a proof	206
 typo that changes the mathematics	203
 missing hypothesis	175
 source defect	169
+wrong reference or number	145
 a formula	144
 corrected formulation	127
 false as stated	124
@@ -43,7 +44,6 @@ slip of the pen	96
 tagged passage	94
 wording	79
 counterexample	70
-wrong reference or number	70
 mathematical source correction	64
 an exercise	63
 a step in a proof	61
@@ -263,6 +263,7 @@ spelling error	3
 substantive (missing hypothesis, minor)	3
 substantive parenthesization/type	3
 target implicit	3
+the print is right	3
 totality versus density	3
 unfilled reference	3
 unmatched closing parenthesis	3
@@ -2226,6 +2227,7 @@ false selection predicate	1
 false separability-to-Radon–Nikodym assertion	1
 false statement in a remark (counterexample)	1
 false statement in a theorem (counterexample)	1
+false statement in an exercise	1
 false unconditional assertion missing kummer normality context	1
 false universal assertion and missing-modulus misprint	1
 false unmarked count and bounded marking ambiguity	1
