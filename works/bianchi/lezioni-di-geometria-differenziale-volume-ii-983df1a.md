@@ -4,7 +4,303 @@ Luigi Bianchi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-10 documented
+20 documented
+
+## BIANCHI-LEZIONI-II-1903-S12
+
+**Documented** · error in the mathematics
+
+p. 122, § 264
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+The difference $ds^2-\overline{ds^2}$ is given the factor $2T\sen\sigma$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-2T\sen\sigma$, since by (5*) $e-\overline{e}=-2\sen\sigma D_0$, and so for $f$ and $g$.
+~~~~
+
+**Scope**  
+The conclusion does not depend on the sign.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S12 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-II-1903-S13
+
+**Documented** · error in the mathematics
+
+p. 234, § 306, the second condition for $h,k$
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+$-\beta h+n=0$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$k-\beta h+n=0$: in the second bracket of (A*), $-\beta\Phi+W+n$, the constant $k$ is added to $W$.
+~~~~
+
+**Scope**
+
+~~~~text
+Suitable constants $h,k$ exist all the same.
+~~~~
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S13 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-II-1903-S14
+
+**Documented** · error in the mathematics
+
+p. 281, § 325, footnote, the line element of the developable of the tangents
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+$\left\{1+\frac{(v-u)^2}{\rho^2}\right\}du^2+dv^2$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\frac{(v-u)^2}{\rho^2}du^2+dv^2$: the point $x+(v-u)\alpha$ has the differential $\alpha\,dv+\frac{v-u}{\rho}\xi\,du$.
+~~~~
+
+**Scope**  
+The conclusion does not depend on it.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S14 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-II-1903-S15
+
+**Documented** · error in the mathematics
+
+p. 299, § 334
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+$\frac{d\theta}{dv}=\tg\sigma$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\frac{d\theta}{dv}=-\tg\sigma$ by (41), with $\rho$ positive.
+~~~~
+
+**Scope**  
+As printed the formulas give the mirror image of the surface.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S15 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-II-1903-S16
+
+**Documented** · error in the mathematics
+
+p. 386, § 370, the comparison of the two power series
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+For the second equation, with the same initial functions $\varphi,\psi$, all coefficients $a'_{m,n}$ are said to be positive.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+With $\varphi,\psi$ themselves the coefficients $a'_{m,0}=a_{m,0}$ can be negative. The second equation has to be taken with the initial functions whose coefficients are the absolute values of those of $\varphi,\psi$; the comparison then holds, with $\leq$ in place of $<$.
+~~~~
+
+**Scope**  
+The proof of convergence is right after this change.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S16 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-II-1903-S17
+
+**Documented** · error in the mathematics
+
+p. 431, § 390, footnote on (61)
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+For $\sigma=0$ formula (61) is said to give the logarithmic surface of revolution.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For $\sigma=0$ and $\Omega$ fixed, (61) has the constant curvature $-\frac{1}{R^2}$. One has to let $\sigma$ and $\Omega$ tend to zero together, with $\sen\sigma\cot\Omega$ finite; this gives $\left(1+\frac{R^2}{r^2}\right)dr^2+r^2dv^2$.
+~~~~
+
+**Scope**  
+The limiting case exists, but not in the way described.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S17 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-II-1903-S18
+
+**Documented** · error in the mathematics
+
+p. 447, § 397, footnote, the Lie transformation $L\_\\sigma$
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+$\sen\sigma=\frac{\sen a}{\cosh b}$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\sen\sigma=-\frac{\sen a}{\cosh b}$: the equations pass into those with $m=1$ for $\frac{1+\sen\sigma}{\cos\sigma}=\frac{1}{m}$.
+~~~~
+
+**Scope**  
+A sign.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S18 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-II-1903-S20
+
+**Documented** · error in the mathematics
+
+p. 524, § 428
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+$(d\sigma-d\sigma_1)(d\sigma+d\sigma_1)=y^2$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$(d\sigma-d\sigma_1)(d\sigma+d\sigma_1)=-y^2$, by equating the two forms of $ds^2$.
+~~~~
+
+**Scope**  
+None: what follows uses only that a factor vanishes.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S20 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-II-1903-S11
+
+**Documented** · error in the mathematics
+
+p. 68, § 246, formula (37)
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+$c=\frac{1}{k^2}$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$c=\frac{1}{2k^2}$: with $k^2r=\senh\frac{\omega}{2}$ the element becomes $\frac{1}{4k^4}\cosh^4\frac{\omega}{2}\,d\omega^2$, with $v=2\beta$.
+~~~~
+
+**Scope**  
+A factor 2 in the constant of the surface.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S11 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-II-1903-S19
+
+**Documented** · error in the mathematics
+
+pp. 476 and 477, § 407, formulas (A) and (A\*)
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1903
+
+**Reading or claim**
+
+~~~~text
+The denominators are printed as $\cosh^2u_1+\senh^2a(\senh^2u_1+\cos^2v_1)$ and $\cosh^2u_1+\cosh^2a(\senh^2u_1+\cos^2v_1)$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\cosh^2u_1+\senh^2a(\senh^2u_1+\sen^2v_1)$ and $\cos^2v_1+\cosh^2a(\senh^2u_1+\sen^2v_1)$; the two are equal.
+~~~~
+
+**Scope**
+
+~~~~text
+Only so does the surface have the constant curvature $\frac{1}{R^2}$.
+~~~~
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-II-1903-S19 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
 
 ## BIANCHI-LEZIONI-II-1903-S01
 

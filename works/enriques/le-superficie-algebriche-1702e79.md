@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 rejected · 113 reported
+8 rejected · 112 reported
 
 ## ENRIQUES-1949-0001
 
@@ -72,12 +72,14 @@ S0033: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0196
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 102 · s061L
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -94,7 +96,7 @@ contenerli, the antecedent is the masculine plural “punti doppi”.
 **Evidence**
 
 ~~~~text
-S0034: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The pronoun refers to the curve C, so the print has to be read “contenerla”, as entry ENR-0197 says. The earlier note of this entry: S0034: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -818,7 +820,7 @@ n-3+s per s=0,1,2,...
 
 ## ENR-0211
 
-**Reported** · printing error
+**Reported** · misprint in a formula
 
 p. 116 · s069L
 
@@ -828,23 +830,29 @@ p. 116 · s069L
 **Reading or claim**
 
 ~~~~text
-p_a+\pi_{h-3}+\delta_{h-2}+\delta_{h-1}
+The print has: \(p_a+\pi_{h-3}+\delta_{h-2}+\delta_{h-1}\)
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-p_a+\pi_{h-3}-1+\delta_{h-2}+\delta_{h-1}, the constant -1 in the preceding dimension formula is missing here.
+\(p_a+\pi_{h-2}-1+\delta_{h-2}+\delta_{h-1}\)
 ~~~~
 
 **Evidence**
 
 ~~~~text
-S0042: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+The surfaces \(\Phi_{n-4}\) cut the canonical system on \(F\), so the surfaces \(\Phi_{n-3+s}\) cut the system adjoint to \((s+1)C\), whose virtual dimension is \(p_a+\pi_{s+1}-1\). Here \(s=h-3\), and the two deficiencies are added. The entry of November 2026 had only the missing \(-1\). The index of the genus is also wrong in the display before (ENR-0025) and on p. 115 (ENR-0022).
 ~~~~
 
-**Scope**  
-0.75
+**Scope**
+
+~~~~text
+The formula for \(p_g-p_a\) that follows is right.
+~~~~
+
+**Attribution**  
+Worked out by Anthropic Claude Opus 5.6 at effort max, 24 and 27 December 2026, on two scans of the page. No human has checked it.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 211
 
@@ -3148,7 +3156,7 @@ cfr. § 2 (proposal only)
 **Evidence**
 
 ~~~~text
-The claim that a pencil with a base point is rational is proved in § 2, whereas the immediately preceding § 3 defines linear systems. No scan for page 20 is supplied, so a transcription error cannot be excluded.
+The claim that a pencil with a base point is rational is proved in § 2, whereas the immediately preceding § 3 defines linear systems. Confirmed on 24 December 2026 on two scans of the page (Anthropic Claude Opus 5.6 at effort max).
 ~~~~
 
 **Scope**  

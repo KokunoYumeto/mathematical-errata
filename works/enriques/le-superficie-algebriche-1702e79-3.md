@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 editorial · 9 rejected · 103 reported
+7 documented · 8 editorial · 9 rejected · 96 reported
 
 ## ENRIQUES-1949-0057
 
@@ -40,7 +40,7 @@ Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of 
 
 ## ENR-0080
 
-**Reported** · printing error
+**Documented** · error in the mathematics
 
 p. 397 · s211R
 
@@ -50,23 +50,26 @@ p. 397 · s211R
 **Reading or claim**
 
 ~~~~text
-cilindro cubico ... contratto tripunto lungo tre generatrici ... tangente lungo una quarta ... una quinta semplice
+In the second example a cubic cylinder has three-point contact with the cubic cylinder $f=0$ along three generators, touches it along a fourth and meets it in a fifth.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Review number of triple contacts or degree of the auxiliary cylinder; no unique emendation proposed.
+This makes $3\cdot3+2+1=12$ common generators, and two cubics have nine. With two three-point contacts the count is right: $2\cdot3+2+1=9$.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-[suspected mathematical error] For two cubic plane sections the stated intersection multiplicities would total 3×3+2+1=12, exceeding 9. Two triple contacts would total 9; a quartic auxiliary cylinder would total12. Source scan unavailable; preserve text.
+Theorem of Bézout, and the genus 3 of the directrices.
 ~~~~
 
 **Scope**  
-0.88
+None: only the two generators with other contacts are branch lines.
+
+**Attribution**  
+Found in the audits and by OpenAI GPT-6.2 Sol as translator, worked out again by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 80
 
@@ -392,7 +395,7 @@ S0171: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0083
 
-**Reported** · printing error
+**Documented** · error in the mathematics
 
 p. 409 · s217R
 
@@ -402,23 +405,29 @@ p. 409 · s217R
 **Reading or claim**
 
 ~~~~text
-nel primo e terzo caso P_4=0; nel primo e terzo caso P_6=1; nel secondo caso P_6=0; nel quarto P_6=2
+For three multiple curves the values $P_4=0$ "in the first and third case", and values of $P_6$ for the four cases, are given.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-The displayed case values need further subdivision or inequalities; no single textual emendation proposed.
+$P_m=1+m-\sum\lceil m/s_i\rceil$ for three multiple curves. The third case ($s_1=3$) has $P_4=1$ as soon as $s_2,s_3\geq4$, for example for $(3,4,12)$; $P_6=2$ there, and $P_6=3$ for $(3,6,6)$.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-[suspected mathematical error] They are not constant across the stated ranges. For example (s1,s2,s3)=(3,4,12) satisfies the reciprocal inequality and each-index-divides-lcm condition, but the printed general formula gives P4=1 and P6=2, not the stated third-case values 0 and1. (2,8,8) gives P6=2 rather than the second-case0. These are printed assertions, not transcription changes.
+Formula for the plurigenera.
 ~~~~
 
-**Scope**  
-0.99
+**Scope**
+
+~~~~text
+None for the conclusion $P_4+P_6>0$.
+~~~~
+
+**Attribution**  
+Found in the audits and by OpenAI GPT-6.2 Sol as translator, worked out again by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 83
 
@@ -648,7 +657,7 @@ Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of 
 
 ## ENR-0084
 
-**Reported** · printing error
+**Documented** · error in the mathematics
 
 p. 412 · s219L
 
@@ -658,23 +667,26 @@ p. 412 · s219L
 **Reading or claim**
 
 ~~~~text
-s_1=2, s_2=4, s_3=8
+The triple $s_1=2$, $s_2=4$, $s_3=8$ is in the list.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Review or omit this row; no unique emendation proposed.
+Each of the numbers has to divide the least common multiple of the others; 8 does not divide 4. The row falls away.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-[suspected mathematical error] 8 does not divide lcm(2,4)=4, contrary to the explicit condition immediately preceding the list. p412 scan unavailable. Keep text.
+The condition of the page before.
 ~~~~
 
 **Scope**  
-0.99
+One row too many.
+
+**Attribution**  
+Found in the audits and by OpenAI GPT-6.2 Sol as translator, worked out again by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 84
 
@@ -1064,7 +1076,7 @@ Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of 
 
 ## ENR-0088
 
-**Reported** · printing error
+**Documented** · error in the mathematics
 
 p. 425 · s225R
 
@@ -1074,23 +1086,29 @@ p. 425 · s225R
 **Reading or claim**
 
 ~~~~text
-III_a: P4=1; III_b and III_c: P3=0, P4=1
+For the type $\mathrm{III}_c$ the trigenus $P_3=0$ is given.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-III_a: P4=0; III_b: P3=0, P4=0; III_c: P3=1, P4=0
+$\mathrm{III}_c$ has three threefold curves, so $P_3=1+3-3=1$, as for $\mathrm{III}_a$.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-[mathematical error] The general formula Pm=max(0,1+m(t-2)-sum ceil(m/s)), with the truncation at zero expressly stated on p. 408, gives these values for branching orders (3,3,3), (2,3,6), and (3,3,3), respectively. The scan visibly prints the conflicting values. Retain printed mathematics; report proposal separately.
+Formula for the plurigenera.
 ~~~~
 
-**Scope**  
-0.99
+**Scope**
+
+~~~~text
+The trigenus does not separate $\mathrm{III}_a$ and $\mathrm{III}_c$.
+~~~~
+
+**Attribution**  
+Found by OpenAI GPT-6.2 Sol at reasoning effort max as translator, worked out again by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 88
 
@@ -1612,7 +1630,7 @@ p. 442 · s234L
 
 ## ENR-0094
 
-**Reported** · printing error
+**Documented** · gap in a proof
 
 p. 443 · s234R
 
@@ -1622,23 +1640,26 @@ p. 443 · s234R
 **Reading or claim**
 
 ~~~~text
-ellittiche ... p_g>1 ovvero p_g=1 e P_4>1
+The summary says that the surfaces with a continuous group that are not ruled are elliptic with $p_g>1$ or $p_g=1$, $P_4>1$, or hyperelliptic with $p_g=P_4=1$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Include the p_g=0 elliptic cases; possibly p_g\ne1 in place of p_g>1.
+The elliptic surfaces with $p_g=0$, $p_a=-1$ of Chapter X are missing.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-[suspected omission in theorem summary] The summary claims to cover all surfaces with p_a=-1,p^(1)=1, but p440 explicitly includes p_g=0 and Chapter X establishes these elliptic surfaces. The p443 scan is unavailable; proposal only.
+The surfaces of Chapter X, §§ 8 to 19, have $p^{(1)}=1$, $p_a=-1$ and the group.
 ~~~~
 
 **Scope**  
-0.98
+The theorem is right when they are added.
+
+**Attribution**  
+Found in the audits and by OpenAI GPT-6.2 Sol as translator, worked out again by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 94
 
@@ -2356,7 +2377,7 @@ S0202: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0097
 
-**Reported** · printing error
+**Documented** · error in the mathematics
 
 p. 459–460 · s243R–s244L
 
@@ -2366,23 +2387,26 @@ p. 459–460 · s243R–s244L
 **Reading or claim**
 
 ~~~~text
-Delta-4=12p_a-p^(1)+9 for an arbitrary irrational pencil of genus p with fibres of genus pi
+$\Delta-4=12p_a-p^{(1)}+9$ for a pencil of genus $p$ of curves of genus $\pi$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-Include 4(p-1)(pi-1) on the left, or use the resulting inequality in the argument.
+$\Delta-4+4(p-1)(\pi-1)=12p_a-p^{(1)}+9$, so in general only "$\leq$" holds in the formula of the book.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-[suspected incomplete fibration formula] The full genus-dependent Zeuthen–Segre expression appears on p442 for base genus2. Here the base genus is arbitrary, so the equality as printed requires p=1 or pi=1, not yet established. No text correction.
+Invariant of Zeuthen-Segre of a pencil (V § 2).
 ~~~~
 
 **Scope**  
-0.94
+None: the argument needs only the inequality.
+
+**Attribution**  
+Found in the audits and by OpenAI GPT-6.2 Sol as translator, worked out again by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 97
 
@@ -2420,7 +2444,7 @@ Cap. XI, \S~4
 
 ## ENR-0099
 
-**Reported** · printing error
+**Documented** · error in the mathematics
 
 p. 460 · s244L
 
@@ -2430,23 +2454,23 @@ p. 460 · s244L
 **Reading or claim**
 
 ~~~~text
-conditions excluding ruled elliptic surfaces: P_4+P_6=0 or P_{12}=0
+The conditions that exclude the surfaces birational to ruled ones are given as $P_4+P_6=0$ or $P_{12}=0$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-P_4+P_6>0 or P_{12}>0
+These are the conditions that characterize them. The surfaces are excluded by $P_4+P_6>0$, or by $P_{12}>0$.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-[suspected sign error] The equalities characterize the ruled surfaces being excluded; the required exclusion conditions are their nonvanishing, as explicitly stated on p443. Retain printed equalities.
+Theorem of X § 4.
 ~~~~
 
-**Scope**  
-0.99
+**Attribution**  
+Found in the audits and by OpenAI GPT-6.2 Sol as translator, worked out again by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 99
 

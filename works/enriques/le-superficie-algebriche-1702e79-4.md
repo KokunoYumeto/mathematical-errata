@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-100 editorial · 20 unresolved
+120 editorial
 
 ## ENR-0565
 
@@ -514,7 +514,7 @@ Audit A3-018: La scansione mostra un punto stampato subito dopo δ(L+C) e prima 
 
 ## ENR-0207
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 111 · s066R
 
@@ -536,7 +536,7 @@ La lettura \delta(L+C).= è conservata.
 **Evidence**
 
 ~~~~text
-D0065: Il piccolo segno basso fra la parentesi e l’uguale è visibile, ma la densità e la posizione non bastano a distinguere punteggiatura stampata da inchiostro estraneo o difetto della scansione. Il dubbio resta aperto; l’eventuale soppressione è soltanto una proposta.
+D0065: Il piccolo segno basso fra la parentesi e l’uguale è visibile, ma la densità e la posizione non bastano a distinguere punteggiatura stampata da inchiostro estraneo o difetto della scansione. Il dubbio resta aperto; l’eventuale soppressione è soltanto una proposta. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -761,7 +761,7 @@ Audit A3-023: La scansione mostra dopo δ_1≥0 una virgola sormontata da una ma
 
 ## ENR-0210
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 116 · s069L
 
@@ -783,7 +783,7 @@ p. 116 · s069L
 **Evidence**
 
 ~~~~text
-D0067: The lower comma is clear, but the separate tiny upper dot is unusually high and weak, so a comma plus speck cannot be distinguished confidently from a semicolon.
+D0067: The lower comma is clear, but the separate tiny upper dot is unusually high and weak, so a comma plus speck cannot be distinguished confidently from a semicolon. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -996,7 +996,7 @@ Audit A2-018: La scansione mostra «la K_1 varia» senza virgola: presso il pedi
 
 ## ENR-0122
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 12 · s014L
 
@@ -1018,7 +1018,7 @@ K_1 varia
 **Evidence**
 
 ~~~~text
-D0014: Il piccolo segno accanto al pedice 1 non consente di distinguere una virgola da un difetto di stampa/scansione.
+D0014: Il piccolo segno accanto al pedice 1 non consente di distinguere una virgola da un difetto di stampa/scansione. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1083,7 +1083,7 @@ Audit A3-032: La scansione mostra un punto fermo stampato subito dopo il richiam
 
 ## ENR-0215
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 121 · s071R
 
@@ -1105,7 +1105,7 @@ Il punto dopo il richiamo di nota, prima di On, è conservato.
 **Evidence**
 
 ~~~~text
-D0068: Il segno isolato è visibile alla base della riga, ma il suo aspetto non permette di escludere un difetto della scansione. La trascrizione è conservata e il dubbio resta aperto.
+D0068: Il segno isolato è visibile alla base della riga, ma il suo aspetto non permette di escludere un difetto della scansione. La trascrizione è conservata e il dubbio resta aperto. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1257,7 +1257,7 @@ Audit A3-042: La scansione mostra un vero tratto orizzontale stampato sopra il �
 
 ## ENR-0218
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 124 · s074L
 
@@ -1279,7 +1279,7 @@ p. 124 · s074L
 **Evidence**
 
 ~~~~text
-D0071: The lower comma is distinct; the isolated tiny stroke above it may be the damaged upper dot of a semicolon or a scan blemish. The scan does not decisively distinguish them.
+D0071: The lower comma is distinct; the isolated tiny stroke above it may be the damaged upper dot of a semicolon or a scan blemish. The scan does not decisively distinguish them. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1289,7 +1289,7 @@ D0071: The lower comma is distinct; the isolated tiny stroke above it may be the
 
 ## ENR-0220
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 124 · s074L
 
@@ -1311,7 +1311,7 @@ n=\bar n-\nu without punctuation retained
 **Evidence**
 
 ~~~~text
-D0072: Two tiny separated marks follow nu at different heights. They are compatible with a full stop plus speck, but cannot reliably be identified as intended punctuation.
+D0072: Two tiny separated marks follow nu at different heights. They are compatible with a full stop plus speck, but cannot reliably be identified as intended punctuation. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1321,7 +1321,7 @@ D0072: Two tiny separated marks follow nu at different heights. They are compati
 
 ## ENR-0221
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 124 · s074L
 
@@ -1343,7 +1343,7 @@ p. 124 · s074L
 **Evidence**
 
 ~~~~text
-D0073: A short faint horizontal stroke occurs above the left-hand pi, but is considerably weaker and shorter than the right-hand overbar; the scan cannot settle whether it is a damaged bar or a blemish.
+D0073: A short faint horizontal stroke occurs above the left-hand pi, but is considerably weaker and shorter than the right-hand overbar; the scan cannot settle whether it is a damaged bar or a blemish. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1600,7 +1600,7 @@ Audit A3-051: La scansione mostra tra «almeno» e «un» un segno irregolare ri
 
 ## ENR-0226
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 130 · s077L
 
@@ -1622,7 +1622,7 @@ almeno un retained without a bracket
 **Evidence**
 
 ~~~~text
-D0076: The mark is unmistakably bracket-shaped, but its broken vertical stroke and thin uneven form do not establish whether it is typeset punctuation or an extraneous annotation/scan artefact. Omission remains provisional.
+D0076: The mark is unmistakably bracket-shaped, but its broken vertical stroke and thin uneven form do not establish whether it is typeset punctuation or an extraneous annotation/scan artefact. Omission remains provisional. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1815,7 +1815,7 @@ Audit A3-059: La scansione mostra dopo la prima p un segno alto, tenue e irregol
 
 ## ENR-0228
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 136 · s080L
 
@@ -1837,7 +1837,7 @@ p_g retained without a prime
 **Evidence**
 
 ~~~~text
-D0077: Several faint disconnected marks occur above and to the right of p; their shape does not securely identify a prime, and the subscript itself is also damaged.
+D0077: Several faint disconnected marks occur above and to the right of p; their shape does not securely identify a prime, and the subscript itself is also damaged. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2155,7 +2155,7 @@ Audit A3-066: La scansione mostra un punto fermo distinto dopo «grande», che s
 
 ## ENR-0231
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 144 · s084L
 
@@ -2177,7 +2177,7 @@ grande. viene retained
 **Evidence**
 
 ~~~~text
-D0079: A small low point follows grande, but it is unusually close to the e and cannot confidently be distinguished from a printing/scanning blemish.
+D0079: A small low point follows grande, but it is unusually close to the e and cannot confidently be distinguished from a printing/scanning blemish. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2187,7 +2187,7 @@ D0079: A small low point follows grande, but it is unusually close to the e and 
 
 ## ENR-0232
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 144 · s084L
 
@@ -2209,7 +2209,7 @@ final 1 without punctuation retained
 **Evidence**
 
 ~~~~text
-D0080: The faint irregular spot after 1 is too weak and detached to classify reliably as a full stop.
+D0080: The faint irregular spot after 1 is too weak and detached to classify reliably as a full stop. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2379,7 +2379,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0235
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 148 · s086L
 
@@ -2401,7 +2401,7 @@ A tal uopo retained
 **Evidence**
 
 ~~~~text
-D0081: A low point is visible after A at the punctuation baseline, but a point alone cannot securely distinguish printed punctuation from the frequent ink/speck artefacts in this scan. The punctuation-free reading remains provisional.
+D0081: A low point is visible after A at the punctuation baseline, but a point alone cannot securely distinguish printed punctuation from the frequent ink/speck artefacts in this scan. The punctuation-free reading remains provisional. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2498,7 +2498,7 @@ Audit A3-072: La scansione mostra che tra «distacco» e «di» non vi è alcun 
 
 ## ENR-0237
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 150 · s087L
 
@@ -2520,7 +2520,7 @@ distacco di retained
 **Evidence**
 
 ~~~~text
-D0082: A low dot is visible after distacco. It is compatible with a printed full stop, but the supplied scan cannot exclude a printing/scanning speck; the current punctuation-free reading is retained.
+D0082: A low dot is visible after distacco. It is compatible with a printed full stop, but the supplied scan cannot exclude a printing/scanning speck; the current punctuation-free reading is retained. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2658,7 +2658,7 @@ D0084: The isolated tiny dot is well below the text baseline, unlike printed pun
 
 ## ENR-0240
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 152 · s088L
 
@@ -2680,7 +2680,7 @@ che occorre retained
 **Evidence**
 
 ~~~~text
-D0085: The dense low point after che could be punctuation, but the image alone does not establish whether it is an intended printed full stop or an ink blemish. Retain the punctuation-free reading with the doubt open.
+D0085: The dense low point after che could be punctuation, but the image alone does not establish whether it is an intended printed full stop or an ink blemish. Retain the punctuation-free reading with the doubt open. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2905,7 +2905,7 @@ Audit A3-084: La scansione mostra chiaramente la parentesi di chiusura nell'espo
 
 ## ENR-0247
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 159 · s091R
 
@@ -2927,7 +2927,7 @@ p^{(1)} retained
 **Evidence**
 
 ~~~~text
-D0087: The closing mark survives only as a low comma-like stroke in the superscript. It is compatible with the lower portion of a damaged closing parenthesis, but the image cannot establish the original shape decisively.
+D0087: The closing mark survives only as a low comma-like stroke in the superscript. It is compatible with the lower portion of a damaged closing parenthesis, but the image cannot establish the original shape decisively. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3033,7 +3033,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0249
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 161 · s092R
 
@@ -3055,7 +3055,7 @@ dividere in due parti retained
 **Evidence**
 
 ~~~~text
-D0088: A compact point appears immediately after dividere, at a plausible punctuation position. Its isolation makes a printed full stop and an ink/speck artefact indistinguishable with sufficient confidence; retain the current text provisionally.
+D0088: A compact point appears immediately after dividere, at a plausible punctuation position. Its isolation makes a printed full stop and an ink/speck artefact indistinguishable with sufficient confidence; retain the current text provisionally. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3161,7 +3161,7 @@ Use one plus before n in the continuous inline formula.
 
 ## ENR-0250
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 164 · s094L
 
@@ -3183,7 +3183,7 @@ connesse. and connessione. retained
 **Evidence**
 
 ~~~~text
-D0089: A low mark follows connesse before the footnote call, and a much fainter point follows connessione in the footnote. The former has a slightly tailed appearance and the latter resembles nearby blemishes; neither can confidently be classified beyond the retained provisional full stops.
+D0089: A low mark follows connesse before the footnote call, and a much fainter point follows connessione in the footnote. The former has a slightly tailed appearance and the latter resembles nearby blemishes; neither can confidently be classified beyond the retained provisional full stops. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3225,7 +3225,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0252
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 165 · s094R
 
@@ -3247,7 +3247,7 @@ F_1+F_2 retained
 **Evidence**
 
 ~~~~text
-D0090: The second subscript is badly broken: mainly a short low horizontal remnant is visible. The expected 2 is plausible in context, but its digit form cannot be recovered securely from this scan alone.
+D0090: The second subscript is badly broken: mainly a short low horizontal remnant is visible. The expected 2 is plausible in context, but its digit form cannot be recovered securely from this scan alone. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3344,7 +3344,7 @@ Audit A4-002: La scansione mostra che il piccolo segno sta sopra il corpo di \pi
 
 ## ENR-0254
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 168 · s096L
 
@@ -3366,7 +3366,7 @@ avremo:
 **Evidence**
 
 ~~~~text
-D0091: In the enlarged scan the mark is a single elevated dot; a lower dot of a colon is not securely visible. It could be incomplete punctuation or a scan speck, so the supplied colon is retained provisionally.
+D0091: In the enlarged scan the mark is a single elevated dot; a lower dot of a colon is not securely visible. It could be incomplete punctuation or a scan speck, so the supplied colon is retained provisionally. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3376,7 +3376,7 @@ D0091: In the enlarged scan the mark is a single elevated dot; a lower dot of a 
 
 ## ENR-0255
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 168 · s096L
 
@@ -3398,7 +3398,7 @@ p. 168 · s096L
 **Evidence**
 
 ~~~~text
-D0092: The enlarged scan has a small rhomboid mark above the right portion of pi. Its form and placement do not securely distinguish a prime from an ink/scan speck; unprimed pi remains provisional.
+D0092: The enlarged scan has a small rhomboid mark above the right portion of pi. Its form and placement do not securely distinguish a prime from an ink/scan speck; unprimed pi remains provisional. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  

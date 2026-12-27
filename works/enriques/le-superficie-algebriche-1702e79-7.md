@@ -4,11 +4,11 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-105 editorial · 15 unresolved
+120 editorial
 
 ## ENR-0391
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 312 · s168L
 
@@ -30,7 +30,7 @@ Retain E; a tiny mark above its upper-right corner cannot be securely classified
 **Evidence**
 
 ~~~~text
-D0162: The enlarged crop shows a detached, very small irregular mark above the capital, without a clearly legible grave-accent stroke. The supplied image does not settle E versus È.
+D0162: The enlarged crop shows a detached, very small irregular mark above the capital, without a clearly legible grave-accent stroke. The supplied image does not settle E versus È. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -513,7 +513,7 @@ Audit A5-094: La scansione mostra un punto fermo distinto sulla linea di base do
 
 ## ENR-0396
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 320 · s172L
 
@@ -535,7 +535,7 @@ Retain da. provisionally.
 **Evidence**
 
 ~~~~text
-D0164: A small dark point is visible after da, somewhat below the apparent baseline. Its small isolated form does not securely distinguish a printed stop from a scan blemish.
+D0164: A small dark point is visible after da, somewhat below the apparent baseline. Its small isolated form does not securely distinguish a printed stop from a scan blemish. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -897,7 +897,7 @@ D0165: The enlarged scan shows a grave-accent stroke above the i in sì, disting
 
 ## ENR-0399
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 324 · s174L
 
@@ -919,7 +919,7 @@ Retain cfr. with a single stop; the following small mark remains uncertain.
 **Evidence**
 
 ~~~~text
-D0166: The following mark is much smaller and less regular than the definite period after cfr. It resembles a scan speck, but the image does not establish its origin conclusively.
+D0166: The following mark is much smaller and less regular than the definite period after cfr. It resembles a scan speck, but the image does not establish its origin conclusively. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1720,7 +1720,7 @@ Audit A1-041: La scansione mostra che dopo il primo «specie» non è stampata a
 
 ## ENR-0134
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 34 · s027L
 
@@ -1742,7 +1742,7 @@ comma (retained)
 **Evidence**
 
 ~~~~text
-D0021: The mark after the first specie is extremely faint and does not have a securely identifiable comma outline at enlargement.
+D0021: The mark after the first specie is extremely faint and does not have a securely identifiable comma outline at enlargement. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1836,7 +1836,7 @@ Audit A5-125: La scansione (ritaglio U051, 360 dpi) mostra uno spazio dopo «a»
 
 ## ENR-0409
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 340 · s182L
 
@@ -1858,7 +1858,7 @@ p_g=0
 **Evidence**
 
 ~~~~text
-D0170: A long oblique stroke crosses the equality and extends well outside its normal symbol area. The underlying = is visible, but the scan alone cannot establish whether the diagonal belongs to the printing or was added later; retain the transcription.
+D0170: A long oblique stroke crosses the equality and extends well outside its normal symbol area. The underlying = is visible, but the scan alone cannot establish whether the diagonal belongs to the printing or was added later; retain the transcription. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1868,7 +1868,7 @@ D0170: A long oblique stroke crosses the equality and extends well outside its n
 
 ## ENR-0410
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 340 · s182L
 
@@ -1890,7 +1890,7 @@ a l’ora
 **Evidence**
 
 ~~~~text
-D0171: The enlarged word has two narrow damaged ascender/apostrophe marks between a and ora. The impression does not reliably distinguish a l’ora from all’ora; retain the transcription.
+D0171: The enlarged word has two narrow damaged ascender/apostrophe marks between a and ora. The impression does not reliably distinguish a l’ora from all’ora; retain the transcription. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2060,7 +2060,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0411
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 344 · s184L
 
@@ -2082,7 +2082,7 @@ d’ordine
 **Evidence**
 
 ~~~~text
-D0172: The enlarged initial has a clear vertical stem but its left bowl is missing or obscured; it could be a damaged d or a printed l. The scan does not settle this.
+D0172: The enlarged initial has a clear vertical stem but its left bowl is missing or obscured; it could be a damaged d or a printed l. The scan does not settle this. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2220,7 +2220,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0414
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 346 · s185L
 
@@ -2242,7 +2242,7 @@ p. 346 · s185L
 **Evidence**
 
 ~~~~text
-D0174: There is a small dot-like mark after the closing parenthesis, but its irregular form and nearby scan specks prevent distinguishing punctuation from a blemish.
+D0174: There is a small dot-like mark after the closing parenthesis, but its irregular form and nearby scan specks prevent distinguishing punctuation from a blemish. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2316,7 +2316,7 @@ D0175: The initial p has the same small-cap height as the following letters; it 
 
 ## ENR-0416
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 348 · s186L
 
@@ -2338,7 +2338,7 @@ p. 348 · s186L
 **Evidence**
 
 ~~~~text
-D0176: The enlarged image settles the looped rho form as varrho. The nu/Latin italic v forms remain visually indistinguishable in this impression; retain nu from the established notation.
+D0176: The enlarged image settles the looped rho form as varrho. The nu/Latin italic v forms remain visually indistinguishable in this impression; retain nu from the established notation. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2348,7 +2348,7 @@ D0176: The enlarged image settles the looped rho form as varrho. The nu/Latin it
 
 ## ENR-0417
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 348 · s186L
 
@@ -2370,7 +2370,7 @@ p. 348 · s186L
 **Evidence**
 
 ~~~~text
-D0177: The enlarged image settles the looped rho form as varrho. The nu/Latin italic v forms remain visually indistinguishable in this impression; retain nu from the established notation.
+D0177: The enlarged image settles the looped rho form as varrho. The nu/Latin italic v forms remain visually indistinguishable in this impression; retain nu from the established notation. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2700,7 +2700,7 @@ Segnatura tipografica conservata nel margine documentario, fuori dal periodo cor
 
 ## ENR-0420
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 354 · s189L
 
@@ -2722,7 +2722,7 @@ canonica
 **Evidence**
 
 ~~~~text
-D0179: The scan shows a damaged second n: its upper arch is absent, leaving only a low fragment. It does not establish whether this is an incomplete impression or omitted type; retain canonica.
+D0179: The scan shows a damaged second n: its upper arch is absent, leaving only a low fragment. It does not establish whether this is an incomplete impression or omitted type; retain canonica. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3052,7 +3052,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0427
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 360 · s192L
 
@@ -3074,7 +3074,7 @@ A tal fine
 **Evidence**
 
 ~~~~text
-D0184: A small raised stroke follows A; it has neither enough detail nor a repeated matching context to distinguish an apostrophe from scan damage. Retain the transcription.
+D0184: A small raised stroke follows A; it has neither enough detail nor a repeated matching context to distinguish an apostrophe from scan damage. Retain the transcription. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3180,7 +3180,7 @@ Sulla superficie \(J'_2\)
 
 ## ENR-0428
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 361 · s192R
 
@@ -3202,7 +3202,7 @@ e così
 **Evidence**
 
 ~~~~text
-D0185: A dark irregular mark above the initial e may be a damaged grave accent, but its shape is not decisive amid the speckling. Retain the unaccented conjunction pending another impression.
+D0185: A dark irregular mark above the initial e may be a damaged grave accent, but its shape is not decisive amid the speckling. Retain the unaccented conjunction pending another impression. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3596,7 +3596,7 @@ D0192: A regular horizontal hyphen is visible after the continued word superfici
 
 ## ENR-0440
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 366 · s195L
 
@@ -3618,7 +3618,7 @@ affermata per
 **Evidence**
 
 ~~~~text
-D0193: The area after affermata is heavily speckled and does not distinguish a printed comma from background damage; retain the reading.
+D0193: The area after affermata is heavily speckled and does not distinguish a printed comma from background damage; retain the reading. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3779,7 +3779,7 @@ D0196: The relation has two clear parallel bars; the overbar belongs to the K on
 
 ## ENR-0444
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 367 · s195R
 
@@ -3801,7 +3801,7 @@ p. 367 · s195R
 **Evidence**
 
 ~~~~text
-D0197: A faint oblique mark occurs at prime height, but it is much lighter than the type and surrounded by similar speckles. The scan cannot reliably determine whether it is a prime.
+D0197: A faint oblique mark occurs at prime height, but it is much lighter than the type and surrounded by similar speckles. The scan cannot reliably determine whether it is a prime. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  

@@ -4,7 +4,7 @@ Adolf Kneser
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-78 reported
+1 documented · 78 reported
 
 ## KNESER-1900-0024
 
@@ -2201,3 +2201,32 @@ Extremale
 Found when the text was compared with the print, in three runs, by Anthropic Claude Opus 5.6 at effort high, and judged by the same model at effort max, 22 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-e51233e1dba0bc) · KNESER-1900-0001 · [Original passage or record](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung/blob/main/proofreading/misprints_of_the_print.tsv)
+
+## KNESER-1900-S01
+
+**Documented** · error in the mathematics
+
+§ on the surface of revolution of least area, equation (65), pp. 85 and 86
+
+*Version*  
+Braunschweig, Vieweg, 1900
+
+**Reading or claim**
+
+~~~~text
+The equation $\operatorname{Ctg}u-u+\frac BA=0$ (hyperbolic cotangent) is said to have a single finite root if $|B|>|A|$, and none otherwise.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+It always has exactly two finite roots, one negative and one positive: the left-hand side falls from $+\infty$ to $-\infty$ for $u<0$, and once more for $u>0$. The condition $|B|>|A|$ belongs to $\operatorname{Ctg}u+\frac BA=0$, without the term $-u$.
+~~~~
+
+**Scope**  
+None for his conclusion: the curvature of the initial curve can still be chosen so that the determinant vanishes at a given point of the extremal.
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 27 December 2026: both branches worked out, roots computed for five values of B/A. The print was read on the scan. No human has checked it.
+
+[Source](../../SOURCES.md#src-5e639df93a0a7d) · KNESER-1900-S01 · [Original passage or record](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung)

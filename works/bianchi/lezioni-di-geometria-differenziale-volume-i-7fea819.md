@@ -4,7 +4,7 @@ Luigi Bianchi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-120 reported
+5 documented · 115 reported
 
 ## BIANCHI-1902-023
 
@@ -60,7 +60,7 @@ Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at ef
 
 ## BIANCHI-1902-025
 
-**Reported** · misprint in a formula
+**Documented** · error in the mathematics
 
 p. 101
 
@@ -70,17 +70,20 @@ Second edition, Pisa: Enrico Spoerri, 1902
 **Reading or claim**
 
 ~~~~text
-$EN^2-2FMN+GM^2$
+$-MN_1+NM_1=EN^2-2FMN+GM^2$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-$\frac{EN^2-2FMN+GM^2}{\sqrt{EG-F^2}}$
+$-MN_1+NM_1=\frac{EN^2-2FMN+GM^2}{\sqrt{EG-F^2}}$, since $M_1,N_1$ have the denominator $\sqrt{EG-F^2}$.
 ~~~~
 
+**Scope**  
+None: the expression still cannot vanish.
+
 **Attribution**  
-Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at effort max (one reader), 22 December 2026, for the edition of 2026 (KokunoYumeto/bianchi-lezioni). No human has checked it.
+Anthropic Claude Opus 5.6 at effort max, 22 December 2026, read against the print on scans of two copies and worked out; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
 
 [Source](../../SOURCES.md#src-e2178f9f70ba15) · BIANCHI-1902-025 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
 
@@ -1790,7 +1793,7 @@ Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at ef
 
 ## BIANCHI-1902-083
 
-**Reported** · misprint in a formula
+**Documented** · error in the mathematics
 
 p. 284
 
@@ -1800,13 +1803,13 @@ Second edition, Pisa: Enrico Spoerri, 1902
 **Reading or claim**
 
 ~~~~text
-$-\frac1{(r_1-r_2)\sqrt{eg}}$
+$K_\psi$ is written with the factor $-\frac1{(r_1-r_2)\sqrt{eg}}$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-$-\frac2{(r_1-r_2)\sqrt{eg}}$
+$-\frac2{(r_1-r_2)\sqrt{eg}}$: formula (VI), p. 78, holds for the form $2a_{12}\,dx_1\,dx_2$.
 ~~~~
 
 **Evidence**
@@ -1815,8 +1818,11 @@ $-\frac2{(r_1-r_2)\sqrt{eg}}$
 Formula (VI), page 78, holds for the form $2a_{12}\,dx_1\,dx_2$; the factor 2 is missing on page 285 too, and the result does not depend on it
 ~~~~
 
+**Scope**  
+The result does not depend on the factor.
+
 **Attribution**  
-Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at effort max (one reader), 22 December 2026, for the edition of 2026 (KokunoYumeto/bianchi-lezioni). No human has checked it.
+Anthropic Claude Opus 5.6 at effort max, 22 December 2026, read against the print on scans of two copies and worked out; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
 
 [Source](../../SOURCES.md#src-e2178f9f70ba15) · BIANCHI-1902-083 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
 
@@ -1848,7 +1854,7 @@ Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at ef
 
 ## BIANCHI-1902-085
 
-**Reported** · misprint in a formula
+**Documented** · error in the mathematics
 
 p. 288
 
@@ -1858,13 +1864,13 @@ Second edition, Pisa: Enrico Spoerri, 1902
 **Reading or claim**
 
 ~~~~text
-$=m$
+The torsion of the curve whose binormals form the ruled deform of the catenoid is said to be constant and equal to $m$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-$=\frac1m$
+$\frac1m$, by § 121.
 ~~~~
 
 **Evidence**
@@ -1873,8 +1879,11 @@ $=\frac1m$
 §. 121: the torsion is $\frac1m$
 ~~~~
 
+**Scope**  
+A constant is replaced by its inverse.
+
 **Attribution**  
-Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at effort max (one reader), 22 December 2026, for the edition of 2026 (KokunoYumeto/bianchi-lezioni). No human has checked it.
+Anthropic Claude Opus 5.6 at effort max, 22 December 2026, read against the print on scans of two copies and worked out; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
 
 [Source](../../SOURCES.md#src-e2178f9f70ba15) · BIANCHI-1902-085 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
 
@@ -1996,7 +2005,7 @@ Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at ef
 
 ## BIANCHI-1902-090
 
-**Reported** · misprint in a formula
+**Documented** · error in the mathematics
 
 p. 301
 
@@ -2006,13 +2015,13 @@ Second edition, Pisa: Enrico Spoerri, 1902
 **Reading or claim**
 
 ~~~~text
-$\cos a_2=\frac1{\sqrt E}\frac{\partial X}{\partial u}$ etc.
+$\cos a_2=\frac1{\sqrt E}\frac{\partial X}{\partial u}$, and so on.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-$\cos a_2=-\frac1{\sqrt E}\frac{\partial X}{\partial u}$ etc.
+$\cos a_2=-\frac1{\sqrt E}\frac{\partial X}{\partial u}$, by (6).
 ~~~~
 
 **Evidence**
@@ -2021,8 +2030,11 @@ $\cos a_2=-\frac1{\sqrt E}\frac{\partial X}{\partial u}$ etc.
 So by (6); without effect on the theorem that follows
 ~~~~
 
+**Scope**  
+None for the theorem that follows.
+
 **Attribution**  
-Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at effort max (one reader), 22 December 2026, for the edition of 2026 (KokunoYumeto/bianchi-lezioni). No human has checked it.
+Anthropic Claude Opus 5.6 at effort max, 22 December 2026, read against the print on scans of two copies and worked out; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
 
 [Source](../../SOURCES.md#src-e2178f9f70ba15) · BIANCHI-1902-090 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
 
@@ -2690,7 +2702,7 @@ Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at ef
 
 ## BIANCHI-1902-112
 
-**Reported** · misprint in a formula
+**Documented** · error in the mathematics
 
 p. 344
 
@@ -2700,13 +2712,13 @@ Second edition, Pisa: Enrico Spoerri, 1902
 **Reading or claim**
 
 ~~~~text
-$n(n+1)$
+The number of the coefficients $a_{rs}$ of a quadratic form in $n$ variables is given as $n(n+1)$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-$\frac{n(n+1)}{2}$
+$\frac{n(n+1)}{2}$.
 ~~~~
 
 **Evidence**
@@ -2715,8 +2727,14 @@ $\frac{n(n+1)}{2}$
 Number of the coefficients $a_{rs}$
 ~~~~
 
+**Scope**
+
+~~~~text
+With the right count the number of the relations (15), $\frac{n^2(n^2-1)}{12}$, exceeds it from $n=4$ on.
+~~~~
+
 **Attribution**  
-Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at effort max (one reader), 22 December 2026, for the edition of 2026 (KokunoYumeto/bianchi-lezioni). No human has checked it.
+Anthropic Claude Opus 5.6 at effort max, 22 December 2026, read against the print on scans of two copies and worked out; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
 
 [Source](../../SOURCES.md#src-e2178f9f70ba15) · BIANCHI-1902-112 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
 

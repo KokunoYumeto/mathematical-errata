@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-9 rejected · 111 reported
+1 documented · 9 rejected · 110 reported
 
 ## ENR-0328
 
@@ -2096,7 +2096,7 @@ Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of 
 
 ## ENR-0064
 
-**Reported** · printing error
+**Documented** · error in the mathematics
 
 p. 321 · s172R
 
@@ -2106,23 +2106,26 @@ p. 321 · s172R
 **Reading or claim**
 
 ~~~~text
-sezioni piane di genere \(6p^{(1)} - - 2 = 16\), e perciò possiederà, in generale, una curva doppia \(C_{120}\) d’ordine 120
+For $p=0$, $p^{(1)}=3$ the tricanonical $F_{18}$ is placed in a space of $3p^{(1)}-2=7$ dimensions, with plane sections of genus $6p^{(1)}-2=16$ and a double curve of order 120.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-The expected sectional genus is 6p^(1)-5=13, and the expected ordinary double curve has degree123; preserve the transcribed values pending source verification.
+$P_3=p+1+3(p^{(1)}-1)=7$, so the space has 6 dimensions. The genus is $6p^{(1)}-5=13$, by adjunction for $3K$, and the double curve of a projection into ordinary space has the order $\frac{17\cdot16}2-13=123$.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-[suspected_mathematical_printing_error] For p^(1)=3, K^2=2. Adjunction for 3K gives g=1+(3K·4K)/2=13. A degree18 plane section has arithmetic genus136, leaving 136-13=123 ordinary apparent double points. The stated16 and120 are mutually consistent but disagree with adjunction. The supplied doubt-scan PDF does not include printed p321.
+Theorem of Riemann-Roch and adjunction.
 ~~~~
 
 **Scope**  
-0.95
+None for the existence of the surface.
+
+**Attribution**  
+Two of the numbers found in the audits, worked out again by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-b902aa7574510a) · row 64
 
@@ -2860,7 +2863,7 @@ Teorema di Castelnuovo cfr. Cap. VI, \S\ 4.
 **Evidence**
 
 ~~~~text
-The scan confirms V. The quoted rationality criterion belongs to Chapter VI, §4 (Condizioni di razionalità di una superficie), not Chapter V, §4. Proposal only.
+The scan confirms V. The quoted rationality criterion belongs to Chapter VI, §4 (Condizioni di razionalità di una superficie), not Chapter V, §4. Proposal only. Confirmed on 24 December 2026 on two scans of the page (Anthropic Claude Opus 5.6 at effort max).
 ~~~~
 
 **Scope**  
@@ -3438,7 +3441,7 @@ Libro III cap. I, § 9 (vol. II, pag. 61)
 **Evidence**
 
 ~~~~text
-The volume number appears inconsistent with the book’s own citation on p331, which assigns Libro III to vol. II. This is a proposed bibliographical correction; the cited external volume was not supplied or checked.
+The volume number appears inconsistent with the book’s own citation on p331, which assigns Libro III to vol. II. This is a proposed bibliographical correction; the cited external volume was not supplied or checked. Confirmed on 24 December 2026 on two scans of the page (Anthropic Claude Opus 5.6 at effort max).
 ~~~~
 
 **Scope**  

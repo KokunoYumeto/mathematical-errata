@@ -4,7 +4,7 @@ Luigi Bianchi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-5 documented
+8 documented
 
 ## BIANCHI-LEZIONI-III-1909-S05
 
@@ -40,6 +40,93 @@ That the angle is constant remains right.
 Noted in the preparation of an English edition of the volume and worked out (by hand) by Anthropic Claude Opus 5.6 at effort high, 23 December 2026. Worked out again by Claude Opus 5.6 at effort xhigh on the same day. It is not among the author’s own corrections on p. 351 of the volume; no other literature was looked for. No human has checked it.
 
 [Source](../../SOURCES.md#src-268a0f25230cf6) · BIANCHI-LEZIONI-III-1909-S05 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-III-1909-S06
+
+**Documented** · error in the mathematics
+
+p. 235, § 78
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1909
+
+**Reading or claim**
+
+~~~~text
+Of the quadrics only the cone or cylinder of revolution is said to have the curvature zero.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Every quadric cone or cylinder has it; the reason given next holds for all of them.
+~~~~
+
+**Scope**  
+The exception is wider than stated.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-III-1909-S06 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-III-1909-S07
+
+**Documented** · error in the mathematics
+
+p. 263, § 86
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1909
+
+**Reading or claim**
+
+~~~~text
+The system is said to be linear and homogeneous in the four unknowns.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+It is linear. It is homogeneous only when $H$ has no terms of the first degree in $\alpha,\beta$, as for the paraboloids of § 87; otherwise $H_1,H_2$ contain constants.
+~~~~
+
+**Scope**  
+The statement is right for the paraboloids only.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-III-1909-S07 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-III-1909-S08
+
+**Documented** · error in the mathematics
+
+pp. 281 and 282, § 91, formula (4) and the two after it
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1909
+
+**Reading or claim**
+
+~~~~text
+$\overline{v}=\frac{A}{\sqrt{A-B}}v$, $\overline{v}=\frac{a^2}{\sqrt{a^2+b^2}}v$, $\overline{v}=\frac{a^2}{\sqrt{b^2-a^2}}v$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\overline{v}=\frac{\sqrt{A-B}}{A}v_1$, $\overline{v}=\frac{\sqrt{a^2+b^2}}{a^2}v_1$, $\overline{v}=\frac{\sqrt{b^2-a^2}}{a^2}v_1$, from $v_1=\frac{\overline{v}}{k}$ with $k=\frac{\sqrt{A-B}}{A}$, p. 280.
+~~~~
+
+**Scope**  
+The factor is inverted.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-III-1909-S08 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
 
 ## BIANCHI-LEZIONI-III-1909-S01
 

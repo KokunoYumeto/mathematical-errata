@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-102 editorial · 18 unresolved
+120 editorial
 
 ## ENR-0266
 
@@ -159,7 +159,7 @@ Audit A4-018: La scansione mostra dopo la F soltanto macchioline staccate e ad a
 
 ## ENR-0271
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 178 · s101L
 
@@ -181,7 +181,7 @@ F'
 **Evidence**
 
 ~~~~text
-D0097: There is a faint short diagonal mark to the upper right of F and another nearby speck; the scan does not establish whether the upper mark is a printed prime. Keep the supplied prime provisionally.
+D0097: There is a faint short diagonal mark to the upper right of F and another nearby speck; the scan does not establish whether the upper mark is a printed prime. Keep the supplied prime provisionally. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -403,7 +403,7 @@ Audit A4-022: La scansione mostra dopo ecc. un solo punto regolare, seguito da u
 
 ## ENR-0275
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 183 · s103R
 
@@ -425,7 +425,7 @@ ecc..
 **Evidence**
 
 ~~~~text
-D0099: The enlarged footnote has one clear stop after ecc and a smaller lower mark farther right. Their image does not securely establish whether the second mark is printed punctuation or a speck; retain the supplied double stop provisionally.
+D0099: The enlarged footnote has one clear stop after ecc and a smaller lower mark farther right. Their image does not securely establish whether the second mark is printed punctuation or a speck; retain the supplied double stop provisionally. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -464,7 +464,7 @@ Audit A4-022: Resolves % ??. At 6× only the period attached to ecc is a normal 
 
 ## ENR-0276
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 185 · s104R
 
@@ -486,7 +486,7 @@ delle
 **Evidence**
 
 ~~~~text
-D0100: The final vowel is damaged: its curved outline is visible, but the internal horizontal stroke distinguishing e from o is not secure. Retain delle provisionally without grammatical emendation.
+D0100: The final vowel is damaged: its curved outline is visible, but the internal horizontal stroke distinguishing e from o is not secure. Retain delle provisionally without grammatical emendation. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -528,7 +528,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0278
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 186 · s105L
 
@@ -550,7 +550,7 @@ p. 186 · s105L
 **Evidence**
 
 ~~~~text
-D0101: The scan confirms the white occlusion and an overlaid 184; it does not reveal an underlying printed page number. Retain the already corrected 186 for citation as supplied, with the source limitation recorded. Confidence detail: high for the damage; underlying numeral unreadable.
+D0101: The scan confirms the white occlusion and an overlaid 184; it does not reveal an underlying printed page number. Retain the already corrected 186 for citation as supplied, with the source limitation recorded. Confidence detail: high for the damage; underlying numeral unreadable. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -560,7 +560,7 @@ D0101: The scan confirms the white occlusion and an overlaid 184; it does not re
 
 ## ENR-0279
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 186 · s105L
 
@@ -582,7 +582,7 @@ Only supplied visible fragments; no reconstruction
 **Evidence**
 
 ~~~~text
-D0102: Large white occlusion hides the beginnings and continuations of the first paragraph, including the continuations of cor- and dirama- and the first footnote call. The attached scan cannot settle the missing text.
+D0102: Large white occlusion hides the beginnings and continuations of the first paragraph, including the continuations of cor- and dirama- and the first footnote call. The attached scan cannot settle the missing text. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -592,7 +592,7 @@ D0102: Large white occlusion hides the beginnings and continuations of the first
 
 ## ENR-0280
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 186 · s105L
 
@@ -614,7 +614,7 @@ mente ... numerici (partial damaged fragments)
 **Evidence**
 
 ~~~~text
-D0103: The initial strokes of the suffix before si può and the beginning of the numerici line are clipped by the same occlusion. Neither the original word nor whether the surviving first form is m/u can be securely established. Confidence detail: high for lacuna; low for fragment reading.
+D0103: The initial strokes of the suffix before si può and the beginning of the numerici line are clipped by the same occlusion. Neither the original word nor whether the surviving first form is m/u can be securely established. Confidence detail: high for lacuna; low for fragment reading. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -624,7 +624,7 @@ D0103: The initial strokes of the suffix before si può and the beginning of the
 
 ## ENR-0281
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 186 · s105L
 
@@ -646,7 +646,7 @@ po / urve / esti, as supplied fragments
 **Evidence**
 
 ~~~~text
-D0104: White occlusion removes the left portions of these line beginnings. Possible completions are conjectural and must not be introduced.
+D0104: White occlusion removes the left portions of these line beginnings. Possible completions are conjectural and must not be introduced. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1092,7 +1092,7 @@ Audit A4-032: La scansione mostra sopra la prima C soltanto macchioline irregola
 
 ## ENR-0288
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 194 · s109L
 
@@ -1114,7 +1114,7 @@ C
 **Evidence**
 
 ~~~~text
-D0107: A faint broken oblique stroke occurs above/right of C. It is not a clear full overbar, but the scan does not securely distinguish a prime from a speck; keep unmarked C provisionally.
+D0107: A faint broken oblique stroke occurs above/right of C. It is not a clear full overbar, but the scan does not securely distinguish a prime from a speck; keep unmarked C provisionally. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1755,7 +1755,7 @@ D0111: Enlargement shows only an upper speck over the minus bar, not the paired 
 
 ## ENR-0296
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 205 · s114R
 
@@ -1777,7 +1777,7 @@ p. 205 · s114R
 **Evidence**
 
 ~~~~text
-D0112: The small italic glyph is v-shaped, and this scan does not distinguish Latin v from the historical Greek nu type with sufficient certainty. Retain nu provisionally.
+D0112: The small italic glyph is v-shaped, and this scan does not distinguish Latin v from the historical Greek nu type with sufficient certainty. Retain nu provisionally. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2313,7 +2313,7 @@ Audit A4-051: La scansione mostra dopo il 3 soltanto un segno minuto e sbiadito,
 
 ## ENR-0303
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 212 · s118L
 
@@ -2335,7 +2335,7 @@ no full stop after pi, as supplied
 **Evidence**
 
 ~~~~text
-D0116: The isolated spot to the right of pi is irregular and relatively distant, but a printed stop cannot be excluded from this scan alone. Retain the supplied reading provisionally.
+D0116: The isolated spot to the right of pi is irregular and relatively distant, but a printed stop cannot be excluded from this scan alone. Retain the supplied reading provisionally. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2345,7 +2345,7 @@ D0116: The isolated spot to the right of pi is irregular and relatively distant,
 
 ## ENR-0304
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 212 · s118L
 
@@ -2367,7 +2367,7 @@ no full stop after 3, as supplied
 **Evidence**
 
 ~~~~text
-D0117: A very small low mark follows 3; it is too faint to distinguish a stop from scan noise reliably.
+D0117: A very small low mark follows 3; it is too faint to distinguish a stop from scan noise reliably. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2429,7 +2429,7 @@ Audit A4-054: La scansione mostra dopo \(\theta\) soltanto un segno minuto e sbi
 
 ## ENR-0307
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 215 · s119R
 
@@ -2451,7 +2451,7 @@ no full stop after theta, as supplied
 **Evidence**
 
 ~~~~text
-D0118: The tiny mark to the right of theta is faint and irregular and cannot securely be distinguished from a printed stop.
+D0118: The tiny mark to the right of theta is faint and irregular and cannot securely be distinguished from a printed stop. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2539,7 +2539,7 @@ Audit A4-056: La scansione mostra nella formula la stessa \(\varrho\) ricurva e 
 
 ## ENR-0308
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 217 · s120R
 
@@ -2561,7 +2561,7 @@ p. 217 · s120R
 **Evidence**
 
 ~~~~text
-D0119: The genus glyph has the curled lower tail of varrho. The degree glyph is v-shaped and the scan does not securely distinguish nu from italic Latin v, so the compound doubt remains partly open. Confidence detail: high for varrho; low for nu/v.
+D0119: The genus glyph has the curled lower tail of varrho. The degree glyph is v-shaped and the scan does not securely distinguish nu from italic Latin v, so the compound doubt remains partly open. Confidence detail: high for varrho; low for nu/v. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2571,7 +2571,7 @@ D0119: The genus glyph has the curled lower tail of varrho. The degree glyph is 
 
 ## ENR-0309
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 217 · s120R
 
@@ -2593,7 +2593,7 @@ p. 217 · s120R
 **Evidence**
 
 ~~~~text
-D0120: The enlarged genus symbol matches varrho in the preceding line; the v-shaped degree symbol remains typographically ambiguous between nu and Latin v. Confidence detail: high for varrho; low for nu/v.
+D0120: The enlarged genus symbol matches varrho in the preceding line; the v-shaped degree symbol remains typographically ambiguous between nu and Latin v. Confidence detail: high for varrho; low for nu/v. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3074,7 +3074,7 @@ Audit A4-068: La scansione mostra un pedice minuto e danneggiato, di forma curva
 
 ## ENR-0316
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 229 · s126R
 
@@ -3096,7 +3096,7 @@ Retain p_a = 1 as supplied; the subscript is damaged.
 **Evidence**
 
 ~~~~text
-D0124: The small subscript is ink-poor and has an indistinct upper-right stroke. At 6x magnification it is not securely distinguishable as a versus i; the contextual expectation of p_a cannot resolve the visible damage.
+D0124: The small subscript is ink-poor and has an indistinct upper-right stroke. At 6x magnification it is not securely distinguishable as a versus i; the contextual expectation of p_a cannot resolve the visible damage. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3298,7 +3298,7 @@ Remove only the repeated mathematical operator carried over at an original print
 
 ## ENR-0320
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 237 · s130R
 
@@ -3320,7 +3320,7 @@ Retain tacnodali-\(p\) as supplied, pending a cleaner witness.
 **Evidence**
 
 ~~~~text
-D0125: The visible short stroke links the upper-right of the final i toward p and is unusually thin and wavy. It cannot confidently be classified as an intentional hyphen rather than scan damage.
+D0125: The visible short stroke links the upper-right of the final i toward p and is unusually thin and wavy. It cannot confidently be classified as an intentional hyphen rather than scan damage. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3440,7 +3440,7 @@ Audit A2-025: La scansione mostra la congiunzione «e» senza accento: il minusc
 
 ## ENR-0129
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 24 · s022L
 
@@ -3462,7 +3462,7 @@ e (retained)
 **Evidence**
 
 ~~~~text
-D0018: A very small mark remains above the conjunction; it cannot securely be distinguished from scanning debris. Syntax favors e, but the image alone does not settle the mark.
+D0018: A very small mark remains above the conjunction; it cannot securely be distinguished from scanning debris. Syntax favors e, but the image alone does not settle the mark. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3568,7 +3568,7 @@ Segnatura tipografica conservata nel margine documentario, fuori dal periodo cor
 
 ## ENR-0323
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 242 · s134L
 
@@ -3590,7 +3590,7 @@ Retain the short mark in \textit{un}-punto provisionally.
 **Evidence**
 
 ~~~~text
-D0127: The stroke sits low, at the end of the italic n, and is irregular rather than a clean midline hyphen; the image does not securely distinguish a printed hyphen from damage.
+D0127: The stroke sits low, at the end of the italic n, and is irregular rather than a clean midline hyphen; the image does not securely distinguish a printed hyphen from damage. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  

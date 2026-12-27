@@ -4,7 +4,97 @@ Luigi Bianchi
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-109 reported
+7 documented · 106 reported
+
+## BIANCHI-LEZIONI-I-1902-S04
+
+**Documented** · error in the mathematics
+
+p. 110, § 53, the relation between $z''$ and $z'$
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1902
+
+**Reading or claim**
+
+~~~~text
+From the equality of the quotients it is concluded that $z''=a z'$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$z''=a z'+b$: only $\frac{dx''}{dx'}$ and $\frac{dy''}{dy'}$ are fixed, so a constant can be added.
+~~~~
+
+**Scope**  
+The relation stays linear, and what follows holds with a translation added.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-I-1902-S04 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-I-1902-S05
+
+**Documented** · error in the mathematics
+
+p. 267, equation (15)
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1902
+
+**Reading or claim**
+
+~~~~text
+(15) is called a differential equation of the first order for $\sigma$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+It is an equation in finite terms. With $\frac1T=\frac{d\sigma}{dv}$ the derivative of $\sigma$ drops out, and (15) becomes $\cos^2\theta\left\{\left(\frac1\rho+\theta'\cos\sigma\right)^2+\theta'^2\sen^2\sigma\right\}=M^2-N^2$, with $\frac1\rho$ from (14).
+~~~~
+
+**Scope**  
+The theorem that follows stays true.
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-I-1902-S05 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+## BIANCHI-LEZIONI-I-1902-S09
+
+**Documented** · error in the mathematics
+
+p. 322, § 149, the value of $\\xi\_2$
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1902
+
+**Reading or claim**
+
+~~~~text
+$\xi_2=\cos\frac\Omega2\,X_1-\sen\frac\Omega2\,X_2$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\xi_2=-\cos\frac\Omega2\,X_1+\sen\frac\Omega2\,X_2$, worked out from (30): only with this sign do $D_2$ and $D''_2$ have the values (34).
+~~~~
+
+**Scope**
+
+~~~~text
+The curvature $K_2$ does not depend on the sign.
+~~~~
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-I-1902-S09 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
 
 ## BIANCHI-1902-139
 
@@ -472,7 +562,7 @@ Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at ef
 
 ## BIANCHI-1902-155
 
-**Reported** · misprint in a formula
+**Documented** · error in the mathematics
 
 p. 434
 
@@ -482,13 +572,13 @@ Second edition, Pisa: Enrico Spoerri, 1902
 **Reading or claim**
 
 ~~~~text
-$h=\frac Ri$
+With $h=\frac Ri$ the distance is said to satisfy $\cos\left(\frac\delta R\right)=\frac{\Omega_{xx'}}{\sqrt{\Omega_{xx}\Omega_{x'x'}}}$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-$h=\frac R{2i}$
+$h=\frac R{2i}$: the logarithm is $2i$ times the angle.
 ~~~~
 
 **Evidence**
@@ -497,8 +587,11 @@ $h=\frac R{2i}$
 The logarithm is $2i$ times the angle
 ~~~~
 
+**Scope**  
+A factor 2 in the constant; the formula for the distance is right.
+
 **Attribution**  
-Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at effort max (one reader), 22 December 2026, for the edition of 2026 (KokunoYumeto/bianchi-lezioni). No human has checked it.
+Anthropic Claude Opus 5.6 at effort max, 22 December 2026, read against the print on scans of two copies and worked out; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
 
 [Source](../../SOURCES.md#src-e2178f9f70ba15) · BIANCHI-1902-155 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
 
@@ -802,7 +895,7 @@ Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at ef
 
 ## BIANCHI-1902-006
 
-**Reported** · misprint in a formula
+**Documented** · error in the mathematics
 
 p. 45
 
@@ -812,13 +905,13 @@ Second edition, Pisa: Enrico Spoerri, 1902
 **Reading or claim**
 
 ~~~~text
-$-\frac{i\sigma^2}{2T}+\frac{\sigma^2}{2R}$ and $+\frac{i}{2T}-\frac{1}{2R}$
+The Riccati equation for $\sigma=R\cot\frac{\theta}{2}\,e^{i\varphi}$ is printed with the terms $-\frac{i\sigma^2}{2T}+\frac{\sigma^2}{2R}$ and $+\frac{i}{2T}-\frac{1}{2R}$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-$-\frac{i\sigma^2}{2RT}+\frac{\sigma^2}{2R^2}$ and $+\frac{iR}{2T}-\frac{1}{2}$
+$-\frac{i\sigma^2}{2RT}+\frac{\sigma^2}{2R^2}$ and $+\frac{iR}{2T}-\frac{1}{2}$. Those printed belong to $\cot\frac{\theta}{2}\,e^{i\varphi}$.
 ~~~~
 
 **Evidence**
@@ -827,8 +920,11 @@ $-\frac{i\sigma^2}{2RT}+\frac{\sigma^2}{2R^2}$ and $+\frac{iR}{2T}-\frac{1}{2}$
 With $\sigma=R\cot\frac{\theta}{2}\,e^{i\varphi}$ the equations (48) give these terms; those printed belong to $\cot\frac{\theta}{2}\,e^{i\varphi}$
 ~~~~
 
+**Scope**  
+The equation as printed is not the one for the quantity named.
+
 **Attribution**  
-Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at effort max (one reader), 22 December 2026, for the edition of 2026 (KokunoYumeto/bianchi-lezioni). No human has checked it.
+Anthropic Claude Opus 5.6 at effort max, 22 December 2026, read against the print on scans of two copies and worked out; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
 
 [Source](../../SOURCES.md#src-e2178f9f70ba15) · BIANCHI-1902-006 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
 
@@ -2436,7 +2532,7 @@ Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at ef
 
 ## BIANCHI-1902-220
 
-**Reported** · misprint in a formula
+**Documented** · error in the mathematics
 
 p. 507
 
@@ -2446,13 +2542,13 @@ Second edition, Pisa: Enrico Spoerri, 1902
 **Reading or claim**
 
 ~~~~text
-$\frac{\partial x_i}{\partial u}$
+In the formulas for $x'_i$ and its derivatives $\frac{\partial x_i}{\partial u}$ stands without the factor $R$, and the line element is given as $dt^2+2\frac{\cos(U+V)}R\,dt\,dv+\frac{dv^2}{R^2}$.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-$R\frac{\partial x_i}{\partial u}$
+$x'_i=x_i\cos\left(\frac tR\right)+R\frac{\partial x_i}{\partial u}\sen\left(\frac tR\right)$, by § 215, p. 498, with $E=1$, and $dt^2+2\cos(U+V)\,dt\,dv+dv^2$.
 ~~~~
 
 **Evidence**
@@ -2461,8 +2557,14 @@ $R\frac{\partial x_i}{\partial u}$
 By §. 215, p. 498, with $E=1$; the factor $R$ is missing in the next formulae too, which should be $x'_i=x_i\cos\left(\frac tR\right)+R\frac{\partial x_i}{\partial u}\sen\left(\frac tR\right)$, $\frac{\partial x'_i}{\partial v}=\frac{\partial x_i}{\partial v}\cos\left(\frac tR\right)+\frac1R\left[\sen\omega\,\xi-\cos\omega\,x\right]\sen\left(\frac tR\right)$, $\frac{\partial x'_i}{\partial t}=\frac1R\left[R\frac{\partial x_i}{\partial u}\cos\left(\frac tR\right)-x_i\sen\left(\frac tR\right)\right]$
 ~~~~
 
+**Scope**
+
+~~~~text
+The line element as printed is right only for $R=1$.
+~~~~
+
 **Attribution**  
-Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at effort max (one reader), 22 December 2026, for the edition of 2026 (KokunoYumeto/bianchi-lezioni). No human has checked it.
+Anthropic Claude Opus 5.6 at effort max, 22 December 2026, read against the print on scans of two copies and worked out; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
 
 [Source](../../SOURCES.md#src-e2178f9f70ba15) · BIANCHI-1902-220 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
 
@@ -3097,3 +3199,35 @@ $z=z(x,y)$
 Read against scans of two copies of the print by Anthropic Claude Opus 5.6 at effort max (one reader), 22 December 2026, for the edition of 2026 (KokunoYumeto/bianchi-lezioni). No human has checked it.
 
 [Source](../../SOURCES.md#src-e2178f9f70ba15) · BIANCHI-1902-022 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni/blob/ac2e309c4dcc8286414f9fc3326f97896c01de2d/geometria-differenziale/proofreading/misprints_of_the_print.tsv)
+
+## BIANCHI-LEZIONI-I-1902-S01
+
+**Documented** · error in the mathematics
+
+pp. 43 and 44, § 21, the cylindrical helix
+
+*Version*  
+Second edition, Pisa: Enrico Spoerri, 1902
+
+**Reading or claim**
+
+~~~~text
+The torsion of the cylindrical helix is given as $\frac{1}{T}=\sen\varepsilon\cos\varepsilon$, and the quadratures (46) are said to give its coordinates as they are printed.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\frac{1}{T}=-\sen\varepsilon\cos\varepsilon$ and $\tau=-u\cos\varepsilon$: this helix is right-handed, and for these the lower sign holds by (16), p. 20. The first coordinate then comes out with the opposite sign, and so do the second and the third (p. 44).
+~~~~
+
+**Scope**
+
+~~~~text
+The curve is the same one, turned by $180^\circ$ about the axis $Ox$ and run through in the opposite sense.
+~~~~
+
+**Attribution**  
+Found by a reader of the translation (Anthropic Claude Opus 5.6 at effort medium) and worked out by Claude Opus 5.6 at effort max, 24 December 2026; confirmed in a test of the list of misprints with invented entries (Claude Opus 5.6 at effort medium, 24 December 2026). No human has checked it.
+
+[Source](../../SOURCES.md#src-f3669cceacc9bc) · BIANCHI-LEZIONI-I-1902-S01 · [Original passage or record](https://github.com/KokunoYumeto/bianchi-lezioni)
