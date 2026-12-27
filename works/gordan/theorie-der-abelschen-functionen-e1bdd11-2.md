@@ -4,7 +4,7 @@ Alfred Clebsch and Paul Gordan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 documented · 18 editorial · 9 historical · 45 reported
+10 documented · 18 editorial · 9 historical · 45 reported
 
 ## CLG1866-159
 
@@ -115,6 +115,35 @@ Leipzig: B. G. Teubner, 1866
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
 [Source](../../SOURCES.md#src-60612812b7d5ef) · row 162 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+
+## CLEBSCH-GORDAN-1866-S06
+
+**Documented** · error in the mathematics
+
+p. 293, the formulas for integrals of the third kind
+
+*Version*  
+Leipzig: B. G. Teubner, 1866
+
+**Reading or claim**
+
+~~~~text
+The logarithm stands with a minus sign in the first formula, and so does the last logarithm of the formula after it.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Both must have a plus sign; they then agree with (3), (6) and (7) of the same section.
+~~~~
+
+**Scope**  
+A sign in two formulas.
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 24 December 2026: worked out by hand after a reader (Claude Opus 5.6 at effort high) had reported the place. The print was read on the scan. No human has checked it.
+
+[Source](../../SOURCES.md#src-d22ffae2b8b3ad) · CLEBSCH-GORDAN-1866-S06 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan)
 
 ## CLG1866-162
 
@@ -1308,6 +1337,35 @@ Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole tex
 
 [Source](../../SOURCES.md#src-60612812b7d5ef) · row 28 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
 
+## CLEBSCH-GORDAN-1866-S01
+
+**Documented** · error in the mathematics
+
+p. 51, § 14, transformation of the algebraic integrals
+
+*Version*  
+Leipzig: B. G. Teubner, 1866
+
+**Reading or claim**
+
+~~~~text
+$\Delta\cdot\Sigma\pm c_1x_2\,dx_3=r\cdot\begin{vmatrix}k_1&k_2&k_3\\y_1&y_2&y_3\\dy_1&dy_2&dy_3\end{vmatrix}$, where $r$ is the order of the functions $\varphi$ in $x_i=\varphi_i(y_1,y_2,y_3)$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The factor is $\frac1r$, because the $y$ are homogeneous of degree $\frac1r$ in the $x$. In the transformed integral the function that takes the place of $\Omega$ is $\frac{\Omega D}{rM}$ and not $\frac{r\Omega D}{M}$.
+~~~~
+
+**Scope**  
+None for the theorem: a constant factor of the integral.
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 27 December 2026: recalculated with exact numbers for r = 2. The print was read on the scan. No human has checked it.
+
+[Source](../../SOURCES.md#src-d22ffae2b8b3ad) · CLEBSCH-GORDAN-1866-S01 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan)
+
 ## CLG1866-028
 
 **Reported** · misprint in a formula
@@ -1365,6 +1423,67 @@ $F'(\Phi_3)]$
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
 [Source](../../SOURCES.md#src-60612812b7d5ef) · row 30 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+
+## CLEBSCH-GORDAN-1866-S02
+
+**Documented** · error in the mathematics
+
+p. 63, § 17, the functional determinant at a double point of $f$
+
+*Version*  
+Leipzig: B. G. Teubner, 1866
+
+**Reading or claim**
+
+~~~~text
+$\frac{\partial^2\Delta}{\partial x_i\partial x_k}(c_1x_1+c_2x_2+c_3x_3)=-(\varrho-n)\frac{\partial^2f}{\partial x_i\partial x_k}\Sigma\pm\frac{\partial\varphi}{\partial x_1}\frac{\partial\psi}{\partial x_2}c_3$ at a double point of $f$ through which $\varphi$ and $\psi$ pass.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The factor is $-(2\varrho-n)$. The terms in which the row of $f$ is differentiated only once do not all vanish: they contain second derivatives of $\varphi$ and $\psi$ and contribute $-\varrho$.
+~~~~
+
+**Scope**
+
+~~~~text
+The tangents at the double point agree as he says, but only if $n\ne2\varrho$; for $n=2\varrho$ all second derivatives of $\Delta$ vanish there.
+~~~~
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 27 December 2026: recalculated with exact numbers for four pairs (rho, n), among them (3, 6). The print was read on the scan. No human has checked it.
+
+[Source](../../SOURCES.md#src-d22ffae2b8b3ad) · CLEBSCH-GORDAN-1866-S02 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan)
+
+## CLEBSCH-GORDAN-1866-S03
+
+**Documented** · error in the mathematics
+
+p. 65, § 18
+
+*Version*  
+Leipzig: B. G. Teubner, 1866
+
+**Reading or claim**
+
+~~~~text
+It is said to be always possible to reduce $f=0$ by a one-to-one transformation of order $n-3$ to a curve of order $p+1$, with $p-3$ points chosen arbitrarily on $f=0$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Hyperelliptic curves are an exception: a curve of order $n-3$ through the double points, the cusps and a point of $f=0$ also passes through the point conjugate to it, and the transformation gives a conic, each point of which corresponds to two points of $f=0$.
+~~~~
+
+**Scope**  
+The normal curve of order p+1 of this section does not exist for hyperelliptic curves.
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 24 December 2026: worked out by hand after a reader (Claude Opus 5.6 at effort high) had reported the place. The print was read on the scan. No human has checked it.
+
+[Source](../../SOURCES.md#src-d22ffae2b8b3ad) · CLEBSCH-GORDAN-1866-S03 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan)
 
 ## CLG1866-006
 
@@ -1461,6 +1580,35 @@ The authors' list of misprints corrects $w_{ik}$ in the following equation to $w
 In the authors' own list of misprints (p. VIII). Recorded by Anthropic Claude Opus 5.6 at effort max for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
 [Source](../../SOURCES.md#src-60612812b7d5ef) · row 31 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+
+## CLEBSCH-GORDAN-1866-S04
+
+**Documented** · error in the mathematics
+
+p. 77, § 21, the case $p=2$
+
+*Version*  
+Leipzig: B. G. Teubner, 1866
+
+**Reading or claim**
+
+~~~~text
+A pencil of curves of order $n-1$ is taken through the double points and cusps and $2n$ other points chosen arbitrarily on $f=0$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Through the double points, the cusps and $2n$ points chosen at will there passes in general only one curve of order $n-1$. The $2n$ points need a special position; they can lie on a conic, as at the end of the section.
+~~~~
+
+**Scope**  
+The construction works with points chosen in this way.
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 24 December 2026: worked out by hand after a reader (Claude Opus 5.6 at effort high) had reported the place. The print was read on the scan. Count of constants repeated on 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-d22ffae2b8b3ad) · CLEBSCH-GORDAN-1866-S04 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan)
 
 ## CLG1866-031
 
@@ -1629,6 +1777,35 @@ $\ldots$ von $s^{(1)}$ nach $s^{(n)}$
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
 [Source](../../SOURCES.md#src-60612812b7d5ef) · row 38 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/abelsche-functionen/pdf/Clebsch_Gordan_Abelsche_Functionen_German_English_Reader.pdf)
+
+## CLEBSCH-GORDAN-1866-S05
+
+**Documented** · error in the mathematics
+
+p. 99, end of § 27
+
+*Version*  
+Leipzig: B. G. Teubner, 1866
+
+**Reading or claim**
+
+~~~~text
+The relations between the $a$ are said to give the $a$ that belong to the fundamental points of the first kind, those between the $A$ the $A$ that belong to the second kind.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The two kinds are interchanged; the example of § 28 has them right.
+~~~~
+
+**Scope**  
+None, once the names are exchanged.
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 24 December 2026: worked out by hand after a reader (Claude Opus 5.6 at effort high) had reported the place. The print was read on the scan. No human has checked it.
+
+[Source](../../SOURCES.md#src-d22ffae2b8b3ad) · CLEBSCH-GORDAN-1866-S05 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan)
 
 ## CLG1866-001
 

@@ -4,7 +4,7 @@ Paul Gordan
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-6 documented · 9 editorial · 60 reported
+9 documented · 9 editorial · 60 reported
 
 ## GOR1862-005
 
@@ -682,6 +682,35 @@ Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole tex
 
 [Source](../../SOURCES.md#src-bb4a72899f3704) · row 30 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
 
+## GORDAN-1862-S01
+
+**Documented** · error in the mathematics
+
+p. 20, § 3
+
+*Version*  
+Dissertation, Berlin 1862
+
+**Reading or claim**
+
+~~~~text
+If $\frac{\Lambda(l_0)}{2\pi}$ is irrational, the geodesic line is said to pass through every point of its zone.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The argument shows a little less: on each circle of the zone the line meets only countably many points; they come arbitrarily near to every point of the circle.
+~~~~
+
+**Scope**  
+§ 4 uses the theorem and has to be read in the same sense.
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 24 December 2026: worked out by hand after a reader (Claude Opus 5.6 at effort high) had reported the place. The print was read on the scan. No human has checked it.
+
+[Source](../../SOURCES.md#src-d22ffae2b8b3ad) · GORDAN-1862-S01 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan)
+
 ## GOR1862-031
 
 **Reported** · misprint in a formula
@@ -1119,6 +1148,38 @@ $\tg\frac{iv\pi}{2K}$
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
 [Source](../../SOURCES.md#src-bb4a72899f3704) · row 42 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+
+## GORDAN-1862-S02
+
+**Documented** · error in the mathematics
+
+p. 30, Chapter VII, § 9, the formula for $\\Lambda$ and those derived from it
+
+*Version*  
+Dissertation, Berlin 1862
+
+**Reading or claim**
+
+~~~~text
+The denominator is given as $1-2q\cos\frac{iv\pi}{K}$; the two denominators after it and the factor $\frac{1-2q}{1-\varepsilon}$ of the results follow from it.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+It must be $1+2q\cos\frac{iv\pi}{K}$, because $K$ is added to the argument. The following ones are then $1-2q+4q\cos^2\frac{iv\pi}{2K}$, $(1-2q)\sin^2A+4q$ and $\frac{1-2q\varepsilon}{1+2q}+\varepsilon$, and the factor is $\frac{1+2q}{1+\varepsilon}$.
+~~~~
+
+**Scope**
+
+~~~~text
+The approximate formula is less exact as printed: for $l_0=60^\circ$ the integral gives $\Lambda=1.5681726$, the corrected formula the same, the printed one $1.5681671$.
+~~~~
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 24 December 2026: derived anew and compared with the integral after a reader (Claude Opus 5.6 at effort high) had reported the place. The print was read on the scan. No human has checked it.
+
+[Source](../../SOURCES.md#src-d22ffae2b8b3ad) · GORDAN-1862-S02 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan)
 
 ## GOR1862-046
 
@@ -1597,6 +1658,35 @@ $l_0$, quantitate minima
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
 [Source](../../SOURCES.md#src-bb4a72899f3704) · row 66 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/pdf/Gordan_Three_Short_Works_Reader.pdf)
+
+## GORDAN-1862-S03
+
+**Documented** · error in the mathematics
+
+p. 39, formulas V to VII and the numerical example
+
+*Version*  
+Dissertation, Berlin 1862
+
+**Reading or claim**
+
+~~~~text
+Formula V has a plus sign before the fraction $\frac{t_2-t_1-\psi}{u}$; VI and VII repeat the factor $\frac{1-2q}{1-\varepsilon}$; several angles of the example are miscalculated.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The sign must be minus, since formula VIII gives $u=+\frac{\partial\psi}{\partial l_0}$; the factor is $\frac{1+2q}{1+\varepsilon}$. Recomputed from the same data: $\varphi_1=149^\circ\,37^\prime\,34^{\prime\prime}$, $\varphi_2=195^\circ\,24^\prime\,38^{\prime\prime}$, $l_0^{\prime\prime}=60^\circ\,26^\prime\,33^{\prime\prime}$, and in the end $l_0=60^\circ\,26^\prime\,33.1^{\prime\prime}$, the value that the integral itself gives.
+~~~~
+
+**Scope**  
+The worked example does not follow from the formulas as printed.
+
+**Attribution**  
+Anthropic Claude Opus 5.6 at effort max, 24 December 2026: the example recomputed and compared with the integral after a reader (Claude Opus 5.6 at effort high) had reported the place. The print was read on the scan. No human has checked it.
+
+[Source](../../SOURCES.md#src-d22ffae2b8b3ad) · GORDAN-1862-S03 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan)
 
 ## GOR1862-067
 

@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-100 editorial · 20 unresolved
+120 editorial
 
 ## ENR-1073
 
@@ -63,7 +63,7 @@ D0230: The enlarged enumeration shows four discrete baseline dots before the clo
 
 ## ENR-0517
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 433 · s229R
 
@@ -85,7 +85,7 @@ Italic title; retain existing letter-spacing markup provisionally
 **Evidence**
 
 ~~~~text
-D0231: The title is clearly italic, but the slight gaps cannot establish whether deliberate tracking rather than ordinary type spacing was used. No textual change.
+D0231: The title is clearly italic, but the slight gaps cannot establish whether deliberate tracking rather than ordinary type spacing was used. No textual change. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -371,7 +371,7 @@ Audit A2-046: La scansione mostra un punto fermo sulla linea di base in fine del
 
 ## ENR-0144
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 44 · s032L
 
@@ -393,7 +393,7 @@ Il punto dopo SECONDO è visibile nella testatina.
 **Evidence**
 
 ~~~~text
-D0030: La posizione alla base della lettera è compatibile con un punto tipografico, ma l’ingrandimento non distingue con sicurezza un segno stampato da un difetto della scansione; il dubbio resta aperto.
+D0030: La posizione alla base della lettera è compatibile con un punto tipografico, ma l’ingrandimento non distingue con sicurezza un segno stampato da un difetto della scansione; il dubbio resta aperto. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -458,7 +458,7 @@ Audit A6-116: La scansione mostra dopo la parentesi di chiusura un breve tratto 
 
 ## ENR-0523
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 440 · s233L
 
@@ -480,7 +480,7 @@ Retain terminal hyphen provisionally
 **Evidence**
 
 ~~~~text
-D0233: The terminal low mark is elongated and irregular; it may be a short hyphen or a damaged full stop. The scan does not establish the intended punctuation.
+D0233: The terminal low mark is elongated and irregular; it may be a short hyphen or a damaged full stop. The scan does not establish the intended punctuation. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -641,7 +641,7 @@ Audit A6-120: La scansione mostra subito dopo il numero della nota e prima di «
 
 ## ENR-0525
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 442 · s234L
 
@@ -663,7 +663,7 @@ Footnote begins [low point] Cfr.
 **Evidence**
 
 ~~~~text
-D0235: A low point follows the note marker, but the isolated dot has no discriminating shape or repetition that rules out scan debris. Retain the supplied leading point with the question open.
+D0235: A low point follows the note marker, but the isolated dot has no discriminating shape or repetition that rules out scan debris. Retain the supplied leading point with the question open. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -728,7 +728,7 @@ Audit A6-126: La scansione mostra tra « le » e « quali » un regolare trattin
 
 ## ENR-0527
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 444 · s235L
 
@@ -750,7 +750,7 @@ le-quali is confirmed; the mark after si remains uncertain
 **Evidence**
 
 ~~~~text
-D0236: The short hyphen between le and quali is clear. The raised mark after si resembles an apostrophe but lies beside an oblique ink blemish crossing the word, so that part cannot be settled.
+D0236: The short hyphen between le and quali is clear. The raised mark after si resembles an apostrophe but lies beside an oblique ink blemish crossing the word, so that part cannot be settled. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -806,7 +806,7 @@ Audit A6-129: La scansione mostra dopo τ≤2(ϱ−1) soltanto un gruppo spezzat
 
 ## ENR-0529
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 445 · s235R
 
@@ -828,7 +828,7 @@ grado [tiny low point]
 **Evidence**
 
 ~~~~text
-D0237: The mark is a very small angled point, separated from grado by substantial whitespace. A printed full stop cannot be distinguished securely from scan debris. Do not add punctuation.
+D0237: The mark is a very small angled point, separated from grado by substantial whitespace. A printed full stop cannot be distinguished securely from scan debris. Do not add punctuation. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -838,7 +838,7 @@ D0237: The mark is a very small angled point, separated from grado by substantia
 
 ## ENR-0530
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 445 · s235R
 
@@ -860,7 +860,7 @@ Retain comma after 2(varrho-1) provisionally
 **Evidence**
 
 ~~~~text
-D0238: The mark is a broken horizontal cluster with a faint low tail; it could be a damaged comma or a scan blemish.
+D0238: The mark is a broken horizontal cluster with a faint low tail; it could be a damaged comma or a scan blemish. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1114,7 +1114,7 @@ Audit A6-134: La scansione mostra sopra la p soltanto un segno minuto, irregolar
 
 ## ENR-0533
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 448 · s237L
 
@@ -1136,7 +1136,7 @@ Retain unprimed p_g provisionally
 **Evidence**
 
 ~~~~text
-D0240: The small angled stroke above and to the right of p lies near prime position but is irregular and could be a speck. The supplied scan does not settle it.
+D0240: The small angled stroke above and to the right of p lies near prime position but is irregular and could be a speck. The supplied scan does not settle it. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1553,7 +1553,7 @@ Audit A6-145: La scansione mostra dopo la parentesi chiusa un breve tratto orizz
 
 ## ENR-0540
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 453 · s240R
 
@@ -1575,7 +1575,7 @@ Retain terminal full stop provisionally
 **Evidence**
 
 ~~~~text
-D0242: The mark after (234) is low and horizontally smeared; either a damaged period or short dash is possible.
+D0242: The mark after (234) is low and horizontally smeared; either a damaged period or short dash is possible. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2033,7 +2033,7 @@ Audit A6-163: La scansione mostra dopo l’1 un punto basso e compatto, distinto
 
 ## ENR-0550
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 460 · s244L
 
@@ -2055,7 +2055,7 @@ Retain full stop after p_a=-1 provisionally
 **Evidence**
 
 ~~~~text
-D0246: The very small baseline mark could be a period or a speck; its irregular form does not allow a firm decision.
+D0246: The very small baseline mark could be a period or a speck; its irregular form does not allow a firm decision. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2088,7 +2088,7 @@ Audit A6-164: La scansione mostra subito dopo la e finale di « ellittiche » un
 
 ## ENR-0551
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 461 · s244R
 
@@ -2110,7 +2110,7 @@ Retain ellittiche- provisionally
 **Evidence**
 
 ~~~~text
-D0247: The short stroke after ellittiche is angled and uneven; a damaged hyphen and a scan mark remain indistinguishable.
+D0247: The short stroke after ellittiche is angled and uneven; a damaged hyphen and a scan mark remain indistinguishable. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2175,7 +2175,7 @@ Audit A6-169: La scansione mostra dopo « genere » soltanto una macchiolina iso
 
 ## ENR-0552
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 463 · s245R
 
@@ -2197,7 +2197,7 @@ Retain schiera, provisionally
 **Evidence**
 
 ~~~~text
-D0248: The tiny mark after schiera lacks a clear comma tail and may be a scan fleck; the source punctuation cannot be settled.
+D0248: The tiny mark after schiera lacks a clear comma tail and may be a scan fleck; the source punctuation cannot be settled. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2207,7 +2207,7 @@ D0248: The tiny mark after schiera lacks a clear comma tail and may be a scan fl
 
 ## ENR-0553
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 463 · s245R
 
@@ -2229,7 +2229,7 @@ Retain genere : provisionally
 **Evidence**
 
 ~~~~text
-D0249: Only a faint isolated point is visible, without a clear second point of a colon. Damage or a scan fleck cannot be distinguished.
+D0249: Only a faint isolated point is visible, without a clear second point of a colon. Damage or a scan fleck cannot be distinguished. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2364,7 +2364,7 @@ Audit A6-169: XI-U22; % ?? at original TeX line 3336. Printed p.463, PDF page 93
 
 ## ENR-0556
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 464 · s246L
 
@@ -2386,7 +2386,7 @@ Retain piuttosto provisionally
 **Evidence**
 
 ~~~~text
-D0251: A short oblique mark above the first o could be an acute accent, but the low-resolution scan also contains many similarly shaped flecks. No confident accent emendation.
+D0251: A short oblique mark above the first o could be an acute accent, but the low-resolution scan also contains many similarly shaped flecks. No confident accent emendation. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2762,7 +2762,7 @@ D0008: Il primo simbolo mostra un apice a destra di S, distinto dal pedice r. Ne
 
 ## ENR-0114
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 5 · s010R
 
@@ -2784,7 +2784,7 @@ Op., cit.,
 **Evidence**
 
 ~~~~text
-D0009: Il piccolo segno dopo «Op.» rimane ambiguo fra virgola e puntinatura. Testo conservato.
+D0009: Il piccolo segno dopo «Op.» rimane ambiguo fra virgola e puntinatura. Testo conservato. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2945,7 +2945,7 @@ Audit A2-055: La scansione mostra dopo «relazione» un solo punto fermo sulla l
 
 ## ENR-0152
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 55 · s037R
 
@@ -2967,7 +2967,7 @@ Il punto dopo relazione è conservato.
 **Evidence**
 
 ~~~~text
-D0034: L’ingrandimento mostra un solo punto basso e non permette di confermare i due punti; la sola presenza del segno non ne dimostra l’origine tipografica anziché accidentale. Si conserva la punteggiatura trascritta e il dubbio resta aperto.
+D0034: L’ingrandimento mostra un solo punto basso e non permette di confermare i due punti; la sola presenza del segno non ne dimostra l’origine tipografica anziché accidentale. Si conserva la punteggiatura trascritta e il dubbio resta aperto. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3032,7 +3032,7 @@ Audit A2-056: La scansione mostra l'accento grave sulla preposizione: si conserv
 
 ## ENR-0153
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 57 · s038R
 
@@ -3054,7 +3054,7 @@ p. 57 · s038R
 **Evidence**
 
 ~~~~text
-D0035: A small high mark is visible above the a, but enlargement does not distinguish a weakly printed grave accent from an isolated scan speck.
+D0035: A small high mark is visible above the a, but enlargement does not distinguish a weakly printed grave accent from an isolated scan speck. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3119,7 +3119,7 @@ Audit A2-058: La scansione mostra l’accento grave sulla preposizione dopo «lu
 
 ## ENR-0155
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 58 · s039L
 
@@ -3141,7 +3141,7 @@ p. 58 · s039L
 **Evidence**
 
 ~~~~text
-D0036: The high mark over a is tiny and irregular; the original image does not securely settle whether it belongs to the printed letter.
+D0036: The high mark over a is tiny and irregular; the original image does not securely settle whether it belongs to the printed letter. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3340,7 +3340,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0156
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 61 · s040R
 
@@ -3362,7 +3362,7 @@ doteq (retained)
 **Evidence**
 
 ~~~~text
-D0037: A small mark touches or nearly touches the upper equality bar; it remains unclear whether it is intended as a dot or is an ink/scan defect.
+D0037: A small mark touches or nearly touches the upper equality bar; it remains unclear whether it is intended as a dot or is an ink/scan defect. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3372,7 +3372,7 @@ D0037: A small mark touches or nearly touches the upper equality bar; it remains
 
 ## ENR-0157
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 61 · s040R
 
@@ -3394,7 +3394,7 @@ doteq (retained)
 **Evidence**
 
 ~~~~text
-D0038: A tiny isolated mark is visible above the equality sign. Its size and position do not allow secure discrimination between a dotted equality and scan debris.
+D0038: A tiny isolated mark is visible above the equality sign. Its size and position do not allow secure discrimination between a dotted equality and scan debris. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  

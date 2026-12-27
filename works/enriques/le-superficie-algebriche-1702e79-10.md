@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-65 editorial · 12 unresolved
+77 editorial
 
 ## ENR-1018
 
@@ -31,7 +31,7 @@ Audit A2-064: La scansione mostra \(\varphi_{n-3}\) senza apice: il piccolo segn
 
 ## ENR-0160
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 68 · s044L
 
@@ -53,7 +53,7 @@ theta without prime (retained)
 **Evidence**
 
 ~~~~text
-D0041: A tiny high mark is present next to theta, but it is too short and irregular to distinguish a weak prime from a speck.
+D0041: A tiny high mark is present next to theta, but it is too short and irregular to distinguish a weak prime from a speck. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -63,7 +63,7 @@ D0041: A tiny high mark is present next to theta, but it is too short and irregu
 
 ## ENR-0161
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 68 · s044L
 
@@ -85,7 +85,7 @@ varphi_(n-3) without prime (retained)
 **Evidence**
 
 ~~~~text
-D0042: The enlargement shows small marks near the upper right of varphi; no unequivocal prime shape can be isolated from the speckled scan.
+D0042: The enlargement shows small marks near the upper right of varphi; no unequivocal prime shape can be isolated from the speckled scan. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -566,7 +566,7 @@ Audit A2-073: La scansione mostra dopo «affermazioni» un piccolo segno basso, 
 
 ## ENR-0166
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 77 · s048R
 
@@ -588,7 +588,7 @@ comma after affermazioni (retained)
 **Evidence**
 
 ~~~~text
-D0047: The weak low stroke after affermazioni is consistent with a comma but cannot be securely separated from scan noise.
+D0047: The weak low stroke after affermazioni is consistent with a comma but cannot be securely separated from scan noise. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1249,7 +1249,7 @@ D0053: The letterforms match those on p. 86. The separate minus before nu is unm
 
 ## ENR-0182
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 87 · s053R
 
@@ -1271,7 +1271,7 @@ p. 87 · s053R
 **Evidence**
 
 ~~~~text
-D0054: A very short diagonal mark is visible to the right of the parenthesis, but the crop cannot establish whether it is a damaged prime or a printing/scanning blemish. The genus computation alone is insufficient to decide.
+D0054: A very short diagonal mark is visible to the right of the parenthesis, but the crop cannot establish whether it is a damaged prime or a printing/scanning blemish. The genus computation alone is insufficient to decide. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1281,7 +1281,7 @@ D0054: A very short diagonal mark is visible to the right of the parenthesis, bu
 
 ## ENR-0184
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 87 · s053R
 
@@ -1303,7 +1303,7 @@ p. 87 · s053R
 **Evidence**
 
 ~~~~text
-D0055: The minute mark is compatible with a full stop, but its weak isolated appearance cannot rule out a scan speck.
+D0055: The minute mark is compatible with a full stop, but its weak isolated appearance cannot rule out a scan speck. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1400,7 +1400,7 @@ Audit A2-095: La scansione mostra che tra «rapporto» e «ad» non c’è punte
 
 ## ENR-0185
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 89 · s054R
 
@@ -1422,7 +1422,7 @@ in rapporto ad retained
 **Evidence**
 
 ~~~~text
-D0056: The low dot following rapporto is visible, but the scan has numerous comparable isolated blemishes. It cannot confidently be classified as intended punctuation.
+D0056: The low dot following rapporto is visible, but the scan has numerous comparable isolated blemishes. It cannot confidently be classified as intended punctuation. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1688,7 +1688,7 @@ Ricongiunta la nota senza aggiungere o omettere parole; rimane distinto il richi
 
 ## ENR-0188
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 94 · s057L
 
@@ -1710,7 +1710,7 @@ Castelnuovo ha retained without punctuation
 **Evidence**
 
 ~~~~text
-D0057: A faint oblique fleck is visible after Castelnuovo, but it is much weaker than the text and cannot confidently be identified as a printed full stop.
+D0057: A faint oblique fleck is visible after Castelnuovo, but it is much weaker than the text and cannot confidently be identified as a printed full stop. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2069,7 +2069,7 @@ D0002: La scansione mostra un trattino dopo «teoria» al termine della riga. Si
 
 ## ENR-0106
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. IX · s004R
 
@@ -2091,7 +2091,7 @@ delle lezioni
 **Evidence**
 
 ~~~~text
-D0003: Un punto è visibile tra le parole, ma il documento puntinato non permette di attribuirlo con certezza alla stampa.
+D0003: Un punto è visibile tra le parole, ma il documento puntinato non permette di attribuirlo con certezza alla stampa. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2257,7 +2257,7 @@ Audit A1-005: La scansione mostra accanto a «5.» soltanto una piccola macchia 
 
 ## ENR-0107
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. XI · s005R
 
@@ -2279,7 +2279,7 @@ Capitolo I.
 **Evidence**
 
 ~~~~text
-D0004: Il segno basso dopo CAPITOLO può essere una virgola o una macchia; non si introduce punteggiatura congetturale.
+D0004: Il segno basso dopo CAPITOLO può essere una virgola o una macchia; non si introduce punteggiatura congetturale. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2289,7 +2289,7 @@ D0004: Il segno basso dopo CAPITOLO può essere una virgola o una macchia; non s
 
 ## ENR-0108
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. XI · s005R
 
@@ -2311,7 +2311,7 @@ p. XI · s005R
 **Evidence**
 
 ~~~~text
-D0005: Il piccolo segno alto accanto al numero non è distinguibile con sicurezza da un difetto della scansione.
+D0005: Il piccolo segno alto accanto al numero non è distinguibile con sicurezza da un difetto della scansione. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2321,7 +2321,7 @@ D0005: Il piccolo segno alto accanto al numero non è distinguibile con sicurezz
 
 ## ENR-0109
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. XI · s005R
 
@@ -2343,7 +2343,7 @@ p. XI · s005R
 **Evidence**
 
 ~~~~text
-D0006: Il punto è visibile, ma non distinguibile con sicurezza da puntinatura; la trascrizione viene conservata.
+D0006: Il punto è visibile, ma non distinguibile con sicurezza da puntinatura; la trascrizione viene conservata. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2353,7 +2353,7 @@ D0006: Il punto è visibile, ma non distinguibile con sicurezza da puntinatura; 
 
 ## ENR-0103
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. \[s001R\] · s001R
 
@@ -2375,7 +2375,7 @@ NICOLA ZANICHELLI EDITORE
 **Evidence**
 
 ~~~~text
-D0001: Il piccolo punto dopo ZANICHELLI rimane indistinguibile da una macchia anche nell’ingrandimento; lettura conservata.
+D0001: Il piccolo punto dopo ZANICHELLI rimane indistinguibile da una macchia anche nell’ingrandimento; lettura conservata. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  

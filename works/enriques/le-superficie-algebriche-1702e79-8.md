@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-101 editorial · 19 unresolved
+120 editorial
 
 ## ENR-0917
 
@@ -40,7 +40,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0445
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 368 · s196L
 
@@ -62,7 +62,7 @@ CAPITOLO NONO
 **Evidence**
 
 ~~~~text
-D0198: Only NO is exposed in s196L; the matching s197L used by the original transcriber is not included among the supplied doubt scans. The full heading cannot be independently verified here.
+D0198: Only NO is exposed in s196L; the matching s197L used by the original transcriber is not included among the supplied doubt scans. The full heading cannot be independently verified here. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -72,7 +72,7 @@ D0198: Only NO is exposed in s196L; the matching s197L used by the original tran
 
 ## ENR-0446
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 368 · s196L
 
@@ -94,7 +94,7 @@ Overlaid fragments retained in the source comment
 **Evidence**
 
 ~~~~text
-D0199: The overlapping leaves contain cropped words and folios 352/353. Their fragmentary letters cannot be settled, and they are scan artefacts rather than part of the page-368 running text.
+D0199: The overlapping leaves contain cropped words and folios 352/353. Their fragmentary letters cannot be settled, and they are scan artefacts rather than part of the page-368 running text. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -104,7 +104,7 @@ D0199: The overlapping leaves contain cropped words and folios 352/353. Their fr
 
 ## ENR-0447
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 368 · s196L
 
@@ -126,7 +126,7 @@ Supplied reconstruction from s197L retained
 **Evidence**
 
 ~~~~text
-D0200: Large parts of the first paragraph are physically covered in s196L. The transcriber states that s197L supplied the reconstruction, but s197L is absent from the supplied doubt PDF, so this claim cannot be independently checked.
+D0200: Large parts of the first paragraph are physically covered in s196L. The transcriber states that s197L supplied the reconstruction, but s197L is absent from the supplied doubt PDF, so this claim cannot be independently checked. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -136,7 +136,7 @@ D0200: Large parts of the first paragraph are physically covered in s196L. The t
 
 ## ENR-0448
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 368 · s196L
 
@@ -158,7 +158,7 @@ Supplied reconstruction from s197L retained
 **Evidence**
 
 ~~~~text
-D0201: The beginning of the conclusion is physically covered in s196L. The matching exposed s197L cited by the transcriber was not supplied; retain the existing text with the uncertainty visible.
+D0201: The beginning of the conclusion is physically covered in s196L. The matching exposed s197L cited by the transcriber was not supplied; retain the existing text with the uncertainty visible. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -328,7 +328,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0450
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 372 · s199L
 
@@ -350,7 +350,7 @@ formeranno una
 **Evidence**
 
 ~~~~text
-D0202: A diagonal blemish descends from the mark after formeranno into the next line. A comma-shaped upper fragment might be part of the same damage or genuine punctuation; retain the unpunctuated reading.
+D0202: A diagonal blemish descends from the mark after formeranno into the next line. A comma-shaped upper fragment might be part of the same damage or genuine punctuation; retain the unpunctuated reading. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -584,7 +584,7 @@ Our AI-produced transcription of the 1949 edition, read against the scan. The en
 
 ## ENR-0452
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 375 · s200R
 
@@ -606,7 +606,7 @@ che,
 **Evidence**
 
 ~~~~text
-D0204: The scan contains a small low punctuation-shaped mark after che, but the damaged tail prevents a secure distinction from an ink spot. Retain the supplied comma.
+D0204: The scan contains a small low punctuation-shaped mark after che, but the damaged tail prevents a secure distinction from an ink spot. Retain the supplied comma. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -648,7 +648,7 @@ D0205: Both occurrences have a distinct centred dot above p. Its repetition at e
 
 ## ENR-0454
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 376 · s201L
 
@@ -670,7 +670,7 @@ Cfr. Cap. III.
 **Evidence**
 
 ~~~~text
-D0206: An additional tiny mark precedes Cap. at baseline height, but it is lighter and smaller than the clear full stops on either side. The scan cannot reliably separate a speck from an extra full stop.
+D0206: An additional tiny mark precedes Cap. at baseline height, but it is lighter and smaller than the clear full stops on either side. The scan cannot reliably separate a speck from an extra full stop. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -680,7 +680,7 @@ D0206: An additional tiny mark precedes Cap. at baseline height, but it is light
 
 ## ENR-0455
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 376 · s201L
 
@@ -702,7 +702,7 @@ esplicito [small low dot] di
 **Evidence**
 
 ~~~~text
-D0207: A distinct low dot is visible after esplicito, but baseline position alone does not distinguish printed punctuation from scan debris. Leave the supplied text unchanged and the question open.
+D0207: A distinct low dot is visible after esplicito, but baseline position alone does not distinguish printed punctuation from scan debris. Leave the supplied text unchanged and the question open. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1430,7 +1430,7 @@ D0023: The enlargement shows h with a small i attached at its lower right, while
 
 ## ENR-0138
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 39 · s029R
 
@@ -1452,7 +1452,7 @@ con-le (retained)
 **Evidence**
 
 ~~~~text
-D0024: A short irregular diagonal stroke is present between con and le, but its weak shape cannot securely distinguish a printed hyphen from an image blemish.
+D0024: A short irregular diagonal stroke is present between con and le, but its weak shape cannot securely distinguish a printed hyphen from an image blemish. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -1750,7 +1750,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0478
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 396 · s211L
 
@@ -1772,7 +1772,7 @@ Retain \nu provisionally
 **Evidence**
 
 ~~~~text
-D0213: The first closed-path character has a v-shaped body and no clear descender, unlike the later gamma on the page; the scan does not reliably distinguish Greek nu from italic Latin v.
+D0213: The first closed-path character has a v-shaped body and no clear descender, unlike the later gamma on the page; the scan does not reliably distinguish Greek nu from italic Latin v. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2134,7 +2134,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0483
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 403 · s214R
 
@@ -2156,7 +2156,7 @@ h_i\varrho_i [small low point]
 **Evidence**
 
 ~~~~text
-D0216: The compact point lies at the baseline, but its small size and lack of a distinct comma tail do not establish whether it is printed punctuation or debris. Preserve the supplied full stop with the doubt open.
+D0216: The compact point lies at the baseline, but its small size and lack of a distinct comma tail do not establish whether it is printed punctuation or debris. Preserve the supplied full stop with the doubt open. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2326,7 +2326,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0488
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 408 · s217L
 
@@ -2348,7 +2348,7 @@ formula [small low mark]
 **Evidence**
 
 ~~~~text
-D0219: The low mark is tiny and the surrounding image has stray marks; its status as a printed full stop cannot be established from this scan. Leave the supplied reading and question unchanged.
+D0219: The low mark is tiny and the surrounding image has stray marks; its status as a printed full stop cannot be established from this scan. Leave the supplied reading and question unchanged. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2477,7 +2477,7 @@ Audit A2-044: La scansione mostra dopo «triplo» un punto e virgola (punto in a
 
 ## ENR-0141
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 41 · s030R
 
@@ -2499,7 +2499,7 @@ p. 41 · s030R
 **Evidence**
 
 ~~~~text
-D0027: The tiny isolated high mark after n does not resolve into an unequivocal prime, so the current unprimed reading is retained as a doubt.
+D0027: The tiny isolated high mark after n does not resolve into an unequivocal prime, so the current unprimed reading is retained as a doubt. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -2509,7 +2509,7 @@ D0027: The tiny isolated high mark after n does not resolve into an unequivocal 
 
 ## ENR-0142
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 41 · s030R
 
@@ -2531,7 +2531,7 @@ semicolon (retained)
 **Evidence**
 
 ~~~~text
-D0028: The lower comma is clear but the possible upper point is very faint; the scan does not securely distinguish semicolon from comma with debris.
+D0028: The lower comma is clear but the possible upper point is very faint; the scan does not securely distinguish semicolon from comma with debris. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3140,7 +3140,7 @@ Audit A6-086: La scansione mostra dopo l’ultimo τ della riga un piccolo segno
 
 ## ENR-0507
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 422 · s224L
 
@@ -3162,7 +3162,7 @@ p. 422 · s224L
 **Evidence**
 
 ~~~~text
-D0225: The short low mark could be a damaged full stop, a dash fragment, or debris. Baseline position alone does not settle the reading; retain the supplied punctuation with the doubt open.
+D0225: The short low mark could be a damaged full stop, a dash fragment, or debris. Baseline position alone does not settle the reading; retain the supplied punctuation with the doubt open. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3268,7 +3268,7 @@ Eliminate le righe vuote introdotte dal taglio della scansione; conservato il pu
 
 ## ENR-0509
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 425 · s225R
 
@@ -3290,7 +3290,7 @@ P_{12}=1, [possible following point]
 **Evidence**
 
 ~~~~text
-D0226: A comma is certain; a separate low point is visible, but the page is mottled and the scan does not establish that this point is printed punctuation. Do not add a period.
+D0226: A comma is certain; a separate low point is visible, but the page is mottled and the scan does not establish that this point is printed punctuation. Do not add a period. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3355,7 +3355,7 @@ Audit A6-094: La scansione mostra in entrambi i pedici di φ una lettera stretta
 
 ## ENR-0510
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 426 · s226L
 
@@ -3377,7 +3377,7 @@ Retain 2n-8 provisionally; the radical occurrence clearly reads n
 **Evidence**
 
 ~~~~text
-D0227: The radical subscript has a clear two-stroke n. The earlier inline subscript is heavier and cannot confidently distinguish n from m; context would call for m, but that is not a basis for changing the print.
+D0227: The radical subscript has a clear two-stroke n. The earlier inline subscript is heavier and cannot confidently distinguish n from m; context would call for m, but that is not a basis for changing the print. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3506,7 +3506,7 @@ Audit A2-045: La scansione mostra il punto e virgola dopo «irriducibile» in «
 
 ## ENR-0143
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 43 · s031R
 
@@ -3528,7 +3528,7 @@ semicolon (retained)
 **Evidence**
 
 ~~~~text
-D0029: The enlarged lower comma is visible, but the putative upper point is faint and displaced enough that the image does not confidently establish semicolon versus comma with debris.
+D0029: The enlarged lower comma is visible, but the putative upper point is faint and displaced enough that the image does not confidently establish semicolon versus comma with debris. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
@@ -3625,7 +3625,7 @@ D0228: The glyph has horizontal top and bottom serifs and a vertical stem: capit
 
 ## ENR-0512
 
-**Unresolved** · open doubt
+**Editorial** · resolved doubt
 
 p. 430 · s228L
 
@@ -3647,7 +3647,7 @@ formano [low mark] appunto
 **Evidence**
 
 ~~~~text
-D0229: The intervening mark is faint and short; the crop does not decisively distinguish a full stop, comma remnant, or debris. Preserve the supplied reading with an open doubt.
+D0229: The intervening mark is faint and short; the crop does not decisively distinguish a full stop, comma remnant, or debris. Preserve the supplied reading with an open doubt. This doubt was about our transcription of November 2026, not about the book. It was settled on 24 December 2026, when every page was read beside two scans (Anthropic Claude Opus 5.6); the text of the edition has the result.
 ~~~~
 
 **Scope**  
