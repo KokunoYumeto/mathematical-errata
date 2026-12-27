@@ -60,6 +60,14 @@ The credit of each record names the readers and what they compared. No human has
 
 e2178f9f70ba158fa7b8d814e7ebec98e9eb814b690c4662ccba46061f306394
 
+## src-f3669cceacc9bc
+
+[Bianchi, Lezioni di geometria differenziale I to III · errors in the mathematics, December 2026](https://github.com/KokunoYumeto/bianchi-lezioni)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+f3669cceacc9bc75a3ba16e249eb7aedb6daff50858ec395f0c49fa697f26c42
+
 ## src-96ad261c09db97
 
 [Bianchi, Lezioni di geometria differenziale, volume II · errors in the mathematics, December 2026](https://github.com/KokunoYumeto/bianchi-lezioni)
@@ -115,6 +123,14 @@ e51233e1dba0bc7a1edcda466a20607f61cb0174326ed2daa457a30a8ce0d46e
 Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
 
 60612812b7d5ef7c8db773ed9bff3520e1adaeaafe04ceb42e55d7c47ba052b6
+
+## src-d22ffae2b8b3ad
+
+[Clebsch and Gordan, Theorie der Abelschen Functionen, and Gordan, De linea geodetica · errors in the mathematics, December 2026](https://github.com/KokunoYumeto/paul-gordan)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+d22ffae2b8b3ade0ae1d63274e8ad4ae1dd11d016baff38000b58448c022cda6
 
 ## src-e9d2cafc1df364
 
@@ -212,6 +228,22 @@ Alexander Grothendieck, with Jean Dieudonné. AI-produced notes on the printed F
 
 df5b50180672fd2282b5fd6b1603de04eea6046a0ab2a62def1a3ebaf27d3d3d
 
+## src-422ea537f728da
+
+[EGA IV, parts 2 and 4 · four findings of the English edition, December 2026](https://github.com/KokunoYumeto/ega-en)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+422ea537f728da8f90f5c563ff949e33c171197edb67f963d9ca46a3024f0216
+
+## src-66cb4633c77c45
+
+[Eisenstein, papers of 1844 to 1852 · errors in the mathematics, December 2026](https://github.com/KokunoYumeto/eisenstein-mathematical-papers)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+66cb4633c77c45a5fab6e980401bcc34b953b26a7caea7e55cc61644ea49e3cf
+
 ## src-c860a29ebf34b3
 
 Embeddings into categories with fixed points in representations · mathematical argument
@@ -227,6 +259,14 @@ c860a29ebf34b360eeccb457e9f7ec6a060bc7fa6c5c787be1e40dcb84fc3831
 The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
 
 9f4cd3e89a6c211dda0a26720cdea096af480f0c44260094e7f3a46a977f9063
+
+## src-eed6a7793cfc24
+
+[Enriques, Le superficie algebriche (1949) · misprints, errors and gaps found while every page was read beside two scans, December 2026](https://github.com/KokunoYumeto/enriques-superficie-algebriche)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+eed6a7793cfc24ebc0031470c82da923fc62cc9adf2b50355c9492a88054973e
 
 ## src-eb715ed46cff87
 
@@ -306,6 +346,14 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produ
 
 04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771
 
+## src-df2481ea127103
+
+[Gauss, Werke II · wrong numbers in the tables of primes and of classes of quadratic forms, December 2026](https://github.com/KokunoYumeto/gauss-collected-works)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+df2481ea1271036099b78fe6e33fd285da345555fa9d583e79edbf4e5ab8c563
+
 ## src-0c46881ad7d19f
 
 Gauss, Werke · the Gauss commentary run, checkpoint 9 of 14 December 2026 · SOURCE\_FINDINGS.tsv
@@ -313,6 +361,14 @@ Gauss, Werke · the Gauss commentary run, checkpoint 9 of 14 December 2026 · SO
 Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the Gauss commentary run. Each entry states its check level.
 
 0c46881ad7d19f3308d0ee7ee0185c4e5102d800b7cbf8ca2e9eb196214902cf
+
+## src-9a6140ced7a992
+
+[Gauss, Werke, volumes II, IV to VII and IX to XII · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/gauss-collected-works)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+9a6140ced7a992a2f38c6c6baf084805ab005f0b085ff149427ee223dc44c752
 
 ## src-4bef34007cee75
 
@@ -337,6 +393,14 @@ The credit of each record names the readers and what they compared. No human has
 The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
 
 a990b55419364d5c4cd1ad1561dd078c456503a98db84ed8ee48bc8c28ec9ef5
+
+## src-352733b8122aac
+
+[Georg Frobenius, papers of 1871 to 1917 · misprints of the first printings, and errors and gaps in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/frobenius)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+352733b8122aac173d25235c5af4e9f3f5ca7156bc7060307ecf0f919e392a15
 
 ## src-bb4a72899f3704
 
@@ -594,6 +658,22 @@ OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s
 
 124b6f5bb0cdc13f4d792e53033f7ef50621df9d37563210419c8b0cdbe0f505
 
+## src-fd51a1aa9452d2
+
+[Klein and Fricke, Vorlesungen über die Theorie der elliptischen Modulfunctionen · misprints, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/klein-fricke)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+fd51a1aa9452d2d09ab9cd594c88569828f36074869d03583ce9407f24fbf5c0
+
+## src-5e639df93a0a7d
+
+[Kneser, Lehrbuch der Variationsrechnung, and Goldberg, The isoperimetric problem for polyhedra · two findings, December 2026](https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+5e639df93a0a7d8b41925e522c6928205ce22cf7442e71f36ebbb854e5778ee4
+
 ## src-b902aa7574510a
 
 Le superficie algebriche · 1949 print and transcription
@@ -617,6 +697,22 @@ Leon Q. Brin · Tea Time Numerical Analysis · review of 4 December 2026
 OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.
 
 6ad5b7ea73f9e83a7617973bc31994e8d445dfd663a4c26835a571c8ee5219bb
+
+## src-951b435a531361
+
+[Lie and Engel, Theorie der Transformationsgruppen II and III · errors and gaps in the mathematics, December 2026](https://github.com/KokunoYumeto/lie-engel-transformationsgruppen)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+951b435a531361c2e5a9df729313eb089b8d8ea41a991482c9b2f5410a927c74
+
+## src-c5b4cecd713679
+
+[Linear PDE and microlocal analysis · findings on sources, made while the first books were written, December 2026](https://kokunoyumeto.github.io/microlocal-analysis-reference/)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+c5b4cecd7136793a284e57d417e985f4efb5725517a320dbf4296bdd3be15384
 
 ## src-db814d0daa6edc
 
@@ -1835,6 +1931,14 @@ VP versus VNP, the readable proof · the run writing the readable proof of VP ve
 Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.
 
 4f695d1d65f71cc66fea62d92668ea84297291de9e69d4db325393ef15a5c88b
+
+## src-36be80956395fc
+
+[Weber, Lehrbuch der Algebra · errors and gaps in the mathematics, December 2026](https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+36be80956395fcec8bc0d8e9c3442451a26baad3cf2f97f52351ca823d7ecaee
 
 ## src-00d5d07b2384a7
 

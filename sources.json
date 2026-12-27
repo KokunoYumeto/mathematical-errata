@@ -311,6 +311,12 @@
     "title": "Matlis reflexive modules · observations on the literature",
     "url": ""
   },
+  "src-352733b8122aac": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "352733b8122aac173d25235c5af4e9f3f5ca7156bc7060307ecf0f919e392a15",
+    "title": "Georg Frobenius, papers of 1871 to 1917 · misprints of the first printings, and errors and gaps in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/frobenius"
+  },
   "src-3552eff7bcc03a": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "3552eff7bcc03a1dc5a8133187834861d894661253be4c5e0725cc75660b92ff",
@@ -322,6 +328,12 @@
     "sha256": "35dc1e62898ec5dcedef88d6d6538b0ba496b9c937482922dff85bea08481957",
     "title": "Stacks Project · correction proposals 15",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r15/source-map.jsonl"
+  },
+  "src-36be80956395fc": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "36be80956395fcec8bc0d8e9c3442451a26baad3cf2f97f52351ca823d7ecaee",
+    "title": "Weber, Lehrbuch der Algebra · errors and gaps in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra"
   },
   "src-37a4abd2985474": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -382,6 +394,12 @@
     "sha256": "419dcc496216b22ad62fca5b84dcc5e7f99905a5e4eec9284129d0aa6ffdfb5d",
     "title": "Géométrie algébrique et géométrie analytique · review of the printed original",
     "url": ""
+  },
+  "src-422ea537f728da": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "422ea537f728da8f90f5c563ff949e33c171197edb67f963d9ca46a3024f0216",
+    "title": "EGA IV, parts 2 and 4 · four findings of the English edition, December 2026",
+    "url": "https://github.com/KokunoYumeto/ega-en"
   },
   "src-449491eff2efc7": {
     "attribution": "Luc Illusie. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
@@ -497,6 +515,12 @@
     "title": "Faisceaux algébriques cohérents · review of the printed original",
     "url": ""
   },
+  "src-5e639df93a0a7d": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "5e639df93a0a7d8b41925e522c6928205ce22cf7442e71f36ebbb854e5778ee4",
+    "title": "Kneser, Lehrbuch der Variationsrechnung, and Goldberg, The isoperimetric problem for polyhedra · two findings, December 2026",
+    "url": "https://github.com/KokunoYumeto/kneser-lehrbuch-der-variationsrechnung"
+  },
   "src-60612812b7d5ef": {
     "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
     "sha256": "60612812b7d5ef7c8db773ed9bff3520e1adaeaafe04ceb42e55d7c47ba052b6",
@@ -520,6 +544,12 @@
     "sha256": "65f1ce7cd5c39df836c059eeb48279a2686a7ae36777914323504b8ca6186f1c",
     "title": "Stacks Project · correction proposals 3",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r3/source-map.jsonl"
+  },
+  "src-66cb4633c77c45": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "66cb4633c77c45a5fab6e980401bcc34b953b26a7caea7e55cc61644ea49e3cf",
+    "title": "Eisenstein, papers of 1844 to 1852 · errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/eisenstein-mathematical-papers"
   },
   "src-66cc628ee9bc31": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -815,6 +845,12 @@
     "title": "Sur quelques points d’algèbre homologique · review of the printed original",
     "url": ""
   },
+  "src-951b435a531361": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "951b435a531361c2e5a9df729313eb089b8d8ea41a991482c9b2f5410a927c74",
+    "title": "Lie and Engel, Theorie der Transformationsgruppen II and III · errors and gaps in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/lie-engel-transformationsgruppen"
+  },
   "src-969649f7b3acc4": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "969649f7b3acc4b991b8e8c8b0fb9b4303e1b655ef41974aa2edccc64b4abb1f",
@@ -844,6 +880,12 @@
     "sha256": "9a02f5e170cc93b4f6e91ecf85db8344b935ecef7a0bbc979edae97bb11a174d",
     "title": "Bianchi, Teoria dei gruppi continui finiti di trasformazioni (1903) · errors in the mathematics, December 2026",
     "url": "https://github.com/KokunoYumeto/bianchi-lezioni/blob/02c4fb3e5aa2a7bc6ccc765820a81087eda89a64/gruppi-continui/proofreading/errors_in_the_mathematics.tsv"
+  },
+  "src-9a6140ced7a992": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "9a6140ced7a992a2f38c6c6baf084805ab005f0b085ff149427ee223dc44c752",
+    "title": "Gauss, Werke, volumes II, IV to VII and IX to XII · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/gauss-collected-works"
   },
   "src-9b2dd65725c422": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -1109,6 +1151,12 @@
     "title": "Galois, the volumes of 1897 and 1908 · critical notes, December 2026",
     "url": "https://github.com/KokunoYumeto/evariste-galois-en/blob/2bd30a088bc00f3944d799a7512beb1694e8d513/critical_notes/Galois_Critical_Notes.pdf"
   },
+  "src-c5b4cecd713679": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "c5b4cecd7136793a284e57d417e985f4efb5725517a320dbf4296bdd3be15384",
+    "title": "Linear PDE and microlocal analysis · findings on sources, made while the first books were written, December 2026",
+    "url": "https://kokunoyumeto.github.io/microlocal-analysis-reference/"
+  },
   "src-c5e4ba0e1694d7": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.",
     "sha256": "c5e4ba0e1694d7cf8f95179bee543dea240b639d50120e0fcb1fe95935410e19",
@@ -1169,6 +1217,12 @@
     "title": "Grothendieck archive series · the run on tome I, checkpoint 7 of 14 December 2026 · SOURCE_FINDINGS.tsv",
     "url": ""
   },
+  "src-d22ffae2b8b3ad": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "d22ffae2b8b3ade0ae1d63274e8ad4ae1dd11d016baff38000b58448c022cda6",
+    "title": "Clebsch and Gordan, Theorie der Abelschen Functionen, and Gordan, De linea geodetica · errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan"
+  },
   "src-d4efb0c8fdd3d1": {
     "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
     "sha256": "d4efb0c8fdd3d1544ac2ee78f3dc5cd250ed38cc9090b6c207533915ce9bb46d",
@@ -1198,6 +1252,12 @@
     "sha256": "db814d0daa6edcb0430e1785afff18fbd602b6d734bbf1d535bfe85a6d881722",
     "title": "Linear PDE and microlocal analysis · the PDE series run 10, checkpoint 14 of 13 December 2026 · SOURCE_FINDINGS.tsv",
     "url": ""
+  },
+  "src-df2481ea127103": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "df2481ea1271036099b78fe6e33fd285da345555fa9d583e79edbf4e5ab8c563",
+    "title": "Gauss, Werke II · wrong numbers in the tables of primes and of classes of quadratic forms, December 2026",
+    "url": "https://github.com/KokunoYumeto/gauss-collected-works"
   },
   "src-df54477bde55ca": {
     "attribution": "Alexander Grothendieck. English transcription, annotations and preface by “the scrivener”. The source archive includes a CC0 1.0 notice. AI-produced observations from the Chinese, Japanese and Korean editions distinguish suggestions from corrections in the source itself.",
@@ -1307,6 +1367,12 @@
     "title": "Stacks Project · correction proposals 2",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r2/source-map.jsonl"
   },
+  "src-eed6a7793cfc24": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "eed6a7793cfc24ebc0031470c82da923fc62cc9adf2b50355c9492a88054973e",
+    "title": "Enriques, Le superficie algebriche (1949) · misprints, errors and gaps found while every page was read beside two scans, December 2026",
+    "url": "https://github.com/KokunoYumeto/enriques-superficie-algebriche"
+  },
   "src-f06c93c135d279": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "f06c93c135d2799fe81edeffe4640b509f2b43252f345b26a251e05f85fc9a21",
@@ -1348,6 +1414,12 @@
     "sha256": "f3601eb708aef2b747a1d93f5c9b7e5d78695cc38510881ad739e52b3c027af2",
     "title": "Grothendieck’s positive-power question for quasi-unipotent sections of group schemes · hexagon:2612.02944v1, as posted on 16 December 2026",
     "url": "https://hexagonmath.org/pdf/2612.02944v1"
+  },
+  "src-f3669cceacc9bc": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "f3669cceacc9bc75a3ba16e249eb7aedb6daff50858ec395f0c49fa697f26c42",
+    "title": "Bianchi, Lezioni di geometria differenziale I to III · errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/bianchi-lezioni"
   },
   "src-f3b1b688b2e5d2": {
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run on tome IV. Each entry states its check level.",
@@ -1402,6 +1474,12 @@
     "sha256": "fd2ccbff594cccf5981f97e82804ce1ffeed22d76bdb935e0f6a6faecc068999",
     "title": "Open Logic Project · English findings across the translated editions",
     "url": ""
+  },
+  "src-fd51a1aa9452d2": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "fd51a1aa9452d2d09ab9cd594c88569828f36074869d03583ce9407f24fbf5c0",
+    "title": "Klein and Fricke, Vorlesungen über die Theorie der elliptischen Modulfunctionen · misprints, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/klein-fricke"
   },
   "src-fe3754be9e3c3b": {
     "attribution": "OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.",
