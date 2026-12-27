@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-120 reported
+7 rejected · 113 reported
 
 ## ENRIQUES-1949-0001
 
@@ -136,12 +136,14 @@ S0035: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0018
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 103 · s061R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -158,7 +160,7 @@ offre alle \(\Phi_n\)
 **Evidence**
 
 ~~~~text
-[printing-mathematical-symbol] The degree n has been fixed throughout this argument, whereas h is not introduced. The scanned letter is h, so the mathematical correction must remain a proposal.
+WITHDRAWN on 27 December 2026. The print has \(\Phi_n\). The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: [printing-mathematical-symbol] The degree n has been fixed throughout this argument, whereas h is not introduced. The scanned letter is h, so the mathematical correction must remain a proposal.
 ~~~~
 
 **Scope**  
@@ -232,12 +234,14 @@ S0037: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0019
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 107 · s064R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -254,7 +258,7 @@ N_m-N_{m-1}
 **Evidence**
 
 ~~~~text
-[printing-mathematical-symbol] The scan confirms w in the prose, but the next displayed formula and the comparison of consecutive degrees require m.
+WITHDRAWN on 27 December 2026. The print has \(N_m-N_{m-1}\). The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: [printing-mathematical-symbol] The scan confirms w in the prose, but the next displayed formula and the comparison of consecutive degrees require m.
 ~~~~
 
 **Scope**  
@@ -424,12 +428,14 @@ Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of 
 
 ## ENR-0002
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 11 · s013R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -446,7 +452,7 @@ tocchino, pure
 **Evidence**
 
 ~~~~text
-Il punto leggibile nella stampa interrompe una proposizione senza avviare una nuova frase. Proposta soltanto; si conserva il punto stampato.
+WITHDRAWN on 27 December 2026. The print has "la tocchino pure": neither a full stop nor a comma. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: Il punto leggibile nella stampa interrompe una proposizione senza avviare una nuova frase. Proposta soltanto; si conserva il punto stampato.
 ~~~~
 
 **Scope**  
@@ -488,12 +494,14 @@ S0004: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0023
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 111 · s066R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -510,7 +518,7 @@ p. 111 · s066R
 **Evidence**
 
 ~~~~text
-[printing-punctuation] If the low mark is printed punctuation, it has no evident mathematical function inside the equality and its removal may be proposed. D0065 remains open because the supplied scan does not securely distinguish printing from stray ink or scan debris. The transcribed mark is retained.
+WITHDRAWN on 27 December 2026. The print has no full stop behind the parenthesis. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: [printing-punctuation] If the low mark is printed punctuation, it has no evident mathematical function inside the equality and its removal may be proposed. D0065 remains open because the supplied scan does not securely distinguish printing from stray ink or scan debris. The transcribed mark is retained.
 ~~~~
 
 **Scope**  
@@ -584,12 +592,14 @@ Use |L'_s| for this adjoint system, and |L_s| for the s-fold system of plane sec
 
 ## ENR-0024
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 113 · s067R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -606,7 +616,7 @@ Use unprimed n in the final right-hand side: 4pi-5-n+p^{(1)}.
 **Evidence**
 
 ~~~~text
-[printing-mathematical-symbol] The first right-hand expression simplifies to 4pi-5-n+p^{(1)}, and the next displayed deduction requires this. The scan contains the prime, so it is a printing proposal only.
+WITHDRAWN on 27 December 2026. The print has \(4\pi-5-n+p^{(1)}\), without a prime. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: [printing-mathematical-symbol] The first right-hand expression simplifies to 4pi-5-n+p^{(1)}, and the next displayed deduction requires this. The scan contains the prime, so it is a printing proposal only.
 ~~~~
 
 **Scope**  
@@ -2568,12 +2578,14 @@ S0072: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0051
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 178 · s101L
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -2590,7 +2602,7 @@ If the faint prime is truly printed, F is mathematically intended (proposal only
 **Evidence**
 
 ~~~~text
-Every entry in this Hessian is a second partial derivative of the same polynomial F. The image does not settle whether the apparent prime is ink/scan noise; see D0097.
+WITHDRAWN on 27 December 2026. The print has \(\partial^2F\), without a prime. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: Every entry in this Hessian is a second partial derivative of the same polynomial F. The image does not settle whether the apparent prime is ink/scan noise; see D0097.
 ~~~~
 
 **Scope**  
@@ -2952,12 +2964,14 @@ S0078: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0287
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 191 · s107R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -2974,7 +2988,7 @@ p. 191 · s107R
 **Evidence**
 
 ~~~~text
-S0079: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has \(2\cdot24\): the point of a multiplication. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0079: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  

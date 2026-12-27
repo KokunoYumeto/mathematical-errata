@@ -40,7 +40,7 @@ Start with the edition and locator. Each entry gives the source wording or a sum
 
 - **Documented** (5,561)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
-- **Reported** (18,590)  
+- **Reported** (18,565)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
 - **Proposed** (3,815)  
   A proposed change to a specific text. It may concern exposition or typography.
@@ -50,7 +50,7 @@ Start with the edition and locator. Each entry gives the source wording or a sum
   Style, notation, interpretation or clarification. Kept apart from claims of mathematical error.
 - **Unresolved** (2,960)  
   An ambiguity, uncertain reading or open question.
-- **Rejected** (105)  
+- **Rejected** (130)  
   The review discarded the allegation. Any proposed replacement is recorded for identification only.
 
 ## Search
@@ -85,7 +85,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Collatz and related dynamics · results and qualifications](works/collatz/README.md) | 144 | 0 | 12 | 0 |
 | [Crystalline cohomology and stratifications](works/stratifications/README.md) | 3 | 0 | 0 | 0 |
 | [Dedekind · works on ideals, fields and modules, 1863 to 1905](works/dedekind/README.md) | 132 | 0 | 0 | 0 |
-| [Enriques · Le superficie algebriche](works/enriques/README.md) | 352 | 685 | 120 | 0 |
+| [Enriques · Le superficie algebriche](works/enriques/README.md) | 327 | 685 | 120 | 25 |
 | [Erdman · Functional Analysis and Operator Algebras](works/erdman/README.md) | 216 | 36 | 0 | 15 |
 | [Feldman, Rechnitzer and Yeager · CLP Calculus](works/calculus/README.md) | 781 | 2 | 122 | 0 |
 | [Fremlin · Measure Theory](works/fremlin/README.md) | 417 | 3 | 0 | 0 |

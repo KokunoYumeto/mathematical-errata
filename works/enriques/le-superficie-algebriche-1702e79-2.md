@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-120 reported
+9 rejected · 111 reported
 
 ## ENR-0328
 
@@ -648,12 +648,14 @@ Found by Anthropic Claude Opus 5.5 at effort max, which settled the readings of 
 
 ## ENR-0058
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 274 · s150L
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -670,7 +672,7 @@ Omit the full stop after (canonica), as an editorial proposal only.
 **Evidence**
 
 ~~~~text
-[suspected_printing_error] If the visible dot is printed punctuation, it interrupts the noun phrase identifying the surface F_7 and may be a misplaced full stop. D0142 remains open because the supplied scan does not securely distinguish print from an accidental mark. The punctuation is retained; removal is only a conditional proposal.
+WITHDRAWN on 27 December 2026. The print has no full stop after "(canonica)". The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: [suspected_printing_error] If the visible dot is printed punctuation, it interrupts the noun phrase identifying the surface F_7 and may be a misplaced full stop. D0142 remains open because the supplied scan does not securely distinguish print from an accidental mark. The punctuation is retained; removal is only a conditional proposal.
 ~~~~
 
 **Scope**  
@@ -1320,12 +1322,14 @@ S0118: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0061
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 297 · s160R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1342,7 +1346,7 @@ Consider dice che, omitting the full stop; retain the printed full stop in the e
 **Evidence**
 
 ~~~~text
-[suspected_printing_error] D0156 confirms a real printed full stop, but the subordinate che-clause continues the verb dice.
+WITHDRAWN on 27 December 2026. The print has no full stop after "dice". The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: [suspected_printing_error] D0156 confirms a real printed full stop, but the subordinate che-clause continues the verb dice.
 ~~~~
 
 **Scope**  
@@ -1704,12 +1708,14 @@ S0122: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0384
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 306 · s165L
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1726,7 +1732,7 @@ F'_3, the same composite surface is written F_3+F'_3 immediately above.
 **Evidence**
 
 ~~~~text
-S0123: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has \(F'_3\). The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0123: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -2024,12 +2030,14 @@ S0129: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0395
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 319 · s171R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -2046,7 +2054,7 @@ p. 319 · s171R
 **Evidence**
 
 ~~~~text
-S0130: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has no hyphen. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0130: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -2440,12 +2448,14 @@ S0138: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0418
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 349 · s186R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -2462,7 +2472,7 @@ C_5, the cutting curves are called quintics C_5 on p. 348.
 **Evidence**
 
 ~~~~text
-S0139: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print is right. The sentence says that the curves \(C_8\) through \(A_1,\dots,A_{15}\) need not pass through the sixteenth common point \(O\) of the two quartics. That is true for curves of order 8. For quintics it is false: by the theorem of Cayley and Bacharach a quintic through fifteen of the sixteen points passes through the last one, as p. 348 says. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0139: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -2568,12 +2578,14 @@ S0141: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0074
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 361 · s192R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -2590,7 +2602,7 @@ Sulla superficie J_2
 **Evidence**
 
 ~~~~text
-The scan appears to contain a prime, now restored as a transcription correction (D0187), although the same paragraph defines only J_q and specializes to q=2; removal of the printed prime would be a mathematical emendation and is proposed only.
+WITHDRAWN on 27 December 2026. The print has \(J_2\), without a prime. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: The scan appears to contain a prime, now restored as a transcription correction (D0187), although the same paragraph defines only J_q and specializes to q=2; removal of the printed prime would be a mathematical emendation and is proposed only.
 ~~~~
 
 **Scope**  
@@ -2696,12 +2708,14 @@ S0143: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0437
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 365 · s194R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -2718,7 +2732,7 @@ q = 4, this case is introduced as q = 4 in the preceding paragraph.
 **Evidence**
 
 ~~~~text
-S0144: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has \(q=4\). The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0144: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -3304,12 +3318,14 @@ S0154: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0466
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 385 · s205R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3326,7 +3342,7 @@ dato con, an extraneous hyphen joins these words.
 **Evidence**
 
 ~~~~text
-S0155: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has no hyphen. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0155: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -3432,12 +3448,14 @@ The volume number appears inconsistent with the book’s own citation on p331, w
 
 ## ENR-0470
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 388 · s207L
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3454,7 +3472,7 @@ indipendentemente, apparent substitution of s for e.
 **Evidence**
 
 ~~~~text
-S0157: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has "indipendentemente". The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0157: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  

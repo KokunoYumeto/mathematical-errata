@@ -4,7 +4,7 @@ Federigo Enriques
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 editorial · 112 reported
+8 editorial · 9 rejected · 103 reported
 
 ## ENRIQUES-1949-0057
 
@@ -1256,12 +1256,14 @@ S0184: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0518
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 434 · s230L
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1278,7 +1280,7 @@ e possiede, the conjunction is printed with an accent.
 **Evidence**
 
 ~~~~text
-S0185: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has "e possiede". The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0185: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -1512,12 +1514,14 @@ S0188: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0092
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 441 · s233R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1534,7 +1538,7 @@ L_{P'}
 **Evidence**
 
 ~~~~text
-The scan confirms I' (D0234), but the paired curves correspond to P and P', so the internally intended subscript is P'. Restore the scan reading in the text and keep this proposal separate.
+WITHDRAWN on 27 December 2026. The print has \(L_{P'}\). The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: The scan confirms I' (D0234), but the paired curves correspond to P and P', so the internally intended subscript is P'. Restore the scan reading in the text and keep this proposal separate.
 ~~~~
 
 **Scope**  
@@ -1672,12 +1676,14 @@ S0189: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0528
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 444 · s235L
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1694,7 +1700,7 @@ della, apparent preposition error after “conseguenza”.
 **Evidence**
 
 ~~~~text
-S0190: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has "conseguenza della". The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0190: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -1832,12 +1838,14 @@ S0193: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0147
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 45 · s032R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1854,7 +1862,7 @@ p. 45 · s032R
 **Evidence**
 
 ~~~~text
-S0014: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has \(\partial f/\partial x_3\) without a minus sign; what looked like one is a piece of a broken fraction rule. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0014: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -1864,12 +1872,14 @@ S0014: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0095
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 450 · s239L
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1886,7 +1896,7 @@ III_c
 **Evidence**
 
 ~~~~text
-The scan has e (D0241); the seven types defined in Chapter X end in III_c, and the final table on p463 also gives III_c. Restore e in the reading and log c only as a proposal.
+WITHDRAWN on 27 December 2026. The print has \(\mathrm{III}_c\). The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: The scan has e (D0241); the seven types defined in Chapter X end in III_c, and the final table on p463 also gives III_c. Restore e in the reading and log c only as a proposal.
 ~~~~
 
 **Scope**  
@@ -2056,12 +2066,14 @@ S0196: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0096
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 455 · s241R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -2078,7 +2090,7 @@ detta dei XL
 **Evidence**
 
 ~~~~text
-The scan clearly reads dotta, whereas the parenthetic designation requires detta. Preserve printed word; proposal only.
+WITHDRAWN on 27 December 2026. The print has "detta dei XL". The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: The scan clearly reads dotta, whereas the parenthetic designation requires detta. Preserve printed word; proposal only.
 ~~~~
 
 **Scope**  
@@ -3016,12 +3028,14 @@ S0024: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0177
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 85 · s052R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3038,7 +3052,7 @@ e in una cubica, a conjunction is required here.
 **Evidence**
 
 ~~~~text
-S0025: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has "e in una cubica". The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0025: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
@@ -3400,12 +3414,14 @@ S0030: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0017
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. 97 · s058R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3422,7 +3438,7 @@ una curva che, non avendo
 **Evidence**
 
 ~~~~text
-[printing-punctuation] The scan prints a full stop, but the subordinate relative clause continues through non avendo. Preserve the full stop in the transcription and propose the comma separately.
+WITHDRAWN on 27 December 2026. The print has a comma after "che". The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: [printing-punctuation] The scan prints a full stop, but the subordinate relative clause continues through non avendo. Preserve the full stop in the transcription and propose the comma separately.
 ~~~~
 
 **Scope**  
@@ -3496,12 +3512,14 @@ S0032: Segnalazione [sic] della trascrizione conservata; proposta non applicata 
 
 ## ENR-0105
 
-**Reported** · printing error
+**Rejected** · printing error
 
 p. IX · s004R
 
 *Version*  
 1949
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3518,7 +3536,7 @@ teoria stessa, se il trattino è tipografico, unisce due parole intere.
 **Evidence**
 
 ~~~~text
-S0001: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
+WITHDRAWN on 27 December 2026. The print has "teoria stessa", without a hyphen. The error was in our transcription of November 2026, not in the book. Every page of the book was read beside two scans on 24 December 2026 (Claude Opus 5.6). The earlier note of this entry: S0001: Segnalazione [sic] della trascrizione conservata; proposta non applicata al testo.
 ~~~~
 
 **Scope**  
