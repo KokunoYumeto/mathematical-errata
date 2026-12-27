@@ -960,6 +960,14 @@ AI-translated edition and AI-produced editorial annotations. The original author
 
 23c3fc8eea576a939a78e7948dc9e15efe90c80809316484750a98cab4af801e
 
+## src-b8896e8872b18a
+
+[SGA 4 · found on the printed pages during the comparison, December 2026](https://github.com/KokunoYumeto/sga-fr)
+
+The credit of each record names who found it and what was compared.
+
+b8896e8872b18a7836322dbc1217beacdaf2197efcbe32803b7eee4f32cdaeb2
+
 ## src-756912855d5c1c
 
 SGA 4 · further edition decisions
@@ -975,6 +983,14 @@ SGA 4 · individually proposed readings
 Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators. AI-produced by the Opus and Sol readers as indicated by the original identifiers.
 
 7c37767b324a247effd5c13a292ae5c811e85a4043a8a53de174ec0750a88a42
+
+## src-09b9d46eb43d5b
+
+[SGA 4 · the list of corrections of our French edition, compared with the printed pages, December 2026](https://github.com/KokunoYumeto/sga-fr/blob/main/records/sga4/corrections_20261223/CORRECTIONS.tsv)
+
+The credit of each record names who found it and what was compared.
+
+09b9d46eb43d5b8b956ffe4099c75898fad46c23b26d94349ddb819d58af4616
 
 ## src-a152fcbd39b6d8
 
