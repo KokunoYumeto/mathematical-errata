@@ -55,13 +55,13 @@ All 17 fields are strings in every record; an empty string means the record has 
 
 | status | Records | Meaning |
 | --- | --- | --- |
-| reported | 18,590 | The reader has identified a passage and explained a concern. The proposed reading is open to discussion. |
+| reported | 18,565 | The reader has identified a passage and explained a concern. The proposed reading is open to discussion. |
 | documented | 5,561 | The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited. |
 | proposed | 3,815 | A proposed change to a specific text. It may concern exposition or typography. |
 | unresolved | 2,960 | An ambiguity, uncertain reading or open question. |
 | editorial | 2,689 | Style, notation, interpretation or clarification. Kept apart from claims of mathematical error. |
 | historical | 352 | An erratum already recorded in the source tradition, including authors' own lists. |
-| rejected | 105 | The review discarded the allegation. Any proposed replacement is recorded for identification only. |
+| rejected | 130 | The review discarded the allegation. Any proposed replacement is recorded for identification only. |
 
 ## Category
 
