@@ -1,39 +1,39 @@
 category	count
 printed reading	6000
-misprint in a formula	3554
+misprint in a formula	4731
 mathematics	1765
 Reading of the English text	1735
 faithful_error	1493
+misprint in a word	1383
 misprint of the original	1104
-misprint in a word	956
 typography or wording	817
 corrected_in_target_not_reported	782
 misprint	722
 copyedit	616
 ambiguity	604
 source comparison	504
+error in the mathematics	445
 markup fix	436
 recorded by the editors	406
 notation	398
 source defect correction	392
 source-content-repair	368
+resolved doubt	326
 language	302
 slip of the pen in a formula	300
-printing error	281
+misprint in a number	280
 misprint_in_print	273
+printing error	272
 provenance	265
 published errata	242
 source correction	211
-resolved doubt	206
+gap in a proof	206
 typo that changes the mathematics	203
 missing hypothesis	175
-gap in a proof	171
 source defect	169
 a formula	144
-error in the mathematics	144
 corrected formulation	127
 false as stated	124
-open doubt	120
 corrected	118
 Source reading	112
 recorded_without_target_delta	112
@@ -41,8 +41,8 @@ substantive	109
 clarification	99
 slip of the pen	96
 tagged passage	94
-misprint in a number	90
 wording	79
+counterexample	70
 wrong reference or number	70
 mathematical source correction	64
 an exercise	63
@@ -50,21 +50,22 @@ a step in a proof	61
 faithful	59
 argument or statement	57
 source-link-repair	56
+wrong number in a table	55
 spelling or wording of the print	52
 editorial or notational clarification	48
 author’s notice	43
 transcription error	43
-counterexample	41
 words	38
 wrong reference in the print	38
+wrong word, number, name or date	38
 a statement that has to be changed	37
+wrong citation	36
 candidate reading	34
 misprint named in the errata of the edition	32
 mathematical correction	30
 misprint in the text	30
 mathematical	26
 uncategorized	26
-wrong citation	24
 grammar	23
 mathematical error in the print	23
 mathematical_notation	21
@@ -189,6 +190,7 @@ source-typographical-error	4
 source_dangling_reference	4
 source_index_typo	4
 subject-verb agreement	4
+terminology	4
 typed group or local formula correction	4
 typesetting_compatibility	4
 typographical object-symbol error	4
@@ -261,7 +263,6 @@ spelling error	3
 substantive (missing hypothesis, minor)	3
 substantive parenthesization/type	3
 target implicit	3
-terminology	3
 totality versus density	3
 unfilled reference	3
 unmatched closing parenthesis	3
