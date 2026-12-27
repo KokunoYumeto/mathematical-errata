@@ -2,7 +2,7 @@
 
 [Specialist field guide](README.md) · [Further passages](fields/further.md) · [Guide to the data](fields/README.md) · [Sources](SOURCES.md) · [Supplementary registers](registers/README.md) · [External comparisons](comparisons/README.md)
 
-The catalogue has 36,328 entries across 56 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
+The catalogue has 36,690 entries across 56 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
 
 Register 7 of the earlier Stacks series is missing. The [French translation register](registers/README.md) covers those chapters separately. It cannot establish that all the same observations were recorded.
 
@@ -13,11 +13,11 @@ The field questions below link to 138 catalogue entries. The next column counts 
 | Subject | Field questions | Other catalogue entries | Supplementary lines |
 | --- | ---: | ---: | ---: |
 | [Algebraic algorithms and finite fields](fields/computation.md) | 2 | 51 | 0 |
-| [Algebraic geometry and group actions](fields/geometry.md) | 7 | 11,810 | 10,010 |
+| [Algebraic geometry and group actions](fields/geometry.md) | 7 | 12,154 | 10,010 |
 | [Arithmetic dynamics and Collatz maps](fields/dynamics.md) | 3 | 166 | 0 |
 | [Arithmetic geometry and Galois representations](fields/arithmetic.md) | 9 | 198 | 0 |
 | [Calculus, numerical analysis and modelling](fields/teaching.md) | 2 | 1,658 | 304 |
-| [Category theory and homotopy theory](fields/categories.md) | 2 | 2,486 | 1,836 |
+| [Category theory and homotopy theory](fields/categories.md) | 2 | 2,504 | 1,836 |
 | [Combinatorics, graphs and discrete geometry](fields/discrete.md) | 8 | 204 | 0 |
 | [Commutative algebra and modules](fields/algebra.md) | 15 | 4,743 | 3,885 |
 | [Connections, foliations and monodromy](fields/connections.md) | 9 | 38 | 0 |
@@ -38,19 +38,19 @@ The field questions below link to 138 catalogue entries. The next column counts 
 
 Start with the edition and locator. Each entry gives the source wording or a summary, followed by any proposed correction and available evidence. A blank field means the report supplied no separate value. The original classification of a record is separate from the notice search and the question of mathematical consequence.
 
-- **Documented** (6,020)  
+- **Documented** (6,021)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
-- **Reported** (20,360)  
+- **Reported** (21,106)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
 - **Proposed** (3,815)  
   A proposed change to a specific text. It may concern exposition or typography.
 - **Historical** (352)  
   An erratum already recorded in the source tradition, including authors’ own lists.
-- **Editorial** (2,810)  
+- **Editorial** (2,815)  
   Style, notation, interpretation or clarification. Kept apart from claims of mathematical error.
-- **Unresolved** (2,840)  
+- **Unresolved** (2,443)  
   An ambiguity, uncertain reading or open question.
-- **Rejected** (131)  
+- **Rejected** (138)  
   The review discarded the allegation. Any proposed replacement is recorded for identification only.
 
 ## Search
@@ -118,7 +118,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Resolution of singularities and related literature](works/resolution/README.md) | 747 | 0 | 0 | 0 |
 | [Resolution of singularities, the human proof · source findings in Codex (2026)](works/human-proof/README.md) | 3 | 0 | 0 | 0 |
 | [Schlicker · Topology, An Inquiry-Based Approach](works/schlicker/README.md) | 234 | 36 | 2 | 0 |
-| [SGA 4–6 · comparisons with the printed volumes](works/french/README.md) | 4,145 | 0 | 403 | 52 |
+| [SGA 4–6 · comparisons with the printed volumes](works/french/README.md) | 4,892 | 5 | 6 | 59 |
 | [SGA 7 · Groupes de monodromie en géométrie algébrique](works/sga7/README.md) | 2,096 | 0 | 185 | 0 |
 | [Siegrist and QuantEcon · probability and stochastic processes](works/probability/README.md) | 368 | 56 | 0 | 0 |
 | [Stacks Project · findings by tag](works/stacks-studies/README.md) | 94 | 0 | 0 | 0 |

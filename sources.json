@@ -59,6 +59,12 @@
     "title": "Microlocal analysis · course source comparisons",
     "url": ""
   },
+  "src-09b9d46eb43d5b": {
+    "attribution": "The credit of each record names who found it and what was compared.",
+    "sha256": "09b9d46eb43d5b8b956ffe4099c75898fad46c23b26d94349ddb819d58af4616",
+    "title": "SGA 4 · the list of corrections of our French edition, compared with the printed pages, December 2026",
+    "url": "https://github.com/KokunoYumeto/sga-fr/blob/main/records/sga4/corrections_20261223/CORRECTIONS.tsv"
+  },
   "src-09dd323316fe40": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "09dd323316fe40fddaca12c62ffe61ea29b8cf147517979d03406b04162660ca",
@@ -1048,6 +1054,12 @@
     "sha256": "b819f3de652c03b0d72fc8dc77dcc186bfe0270d62c132cd28f5769f410831d9",
     "title": "Pursuing Stacks · annotations on the English text during translation",
     "url": "https://arxiv.org/abs/2111.01000v2"
+  },
+  "src-b8896e8872b18a": {
+    "attribution": "The credit of each record names who found it and what was compared.",
+    "sha256": "b8896e8872b18a7836322dbc1217beacdaf2197efcbe32803b7eee4f32cdaeb2",
+    "title": "SGA 4 · found on the printed pages during the comparison, December 2026",
+    "url": "https://github.com/KokunoYumeto/sga-fr"
   },
   "src-b902aa7574510a": {
     "attribution": "Federigo Enriques. The AI-produced transcription review distinguishes misprints, transcription issues and questions of reading.",
