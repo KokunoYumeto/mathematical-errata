@@ -36,7 +36,7 @@ The last factor should be $(yx)^3$. The polar $\Phi_y$ has bidegree $(1,1)$, so 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 364 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 364 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-365
 
@@ -62,7 +62,7 @@ Coefficient von $-2(yx)^2$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 366 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 366 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-364
 
@@ -94,7 +94,7 @@ In the last determinant below, the entries in positions $(2,5)$ and $(3,3)$ shou
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 365 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 365 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-366
 
@@ -120,7 +120,7 @@ see no. 281
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 367 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 367 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-367
 
@@ -152,7 +152,7 @@ In (II), the first two entries in the third row should be $A_{ln}$ and $A_{mn}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 368 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 368 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-368
 
@@ -184,7 +184,7 @@ The first row, second column of the determinant should contain $A_{lm}$, not $l_
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 369 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 369 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-370
 
@@ -216,7 +216,7 @@ The left-hand side of (IV) should be $+2\nu^2$. Setting $y=x$ in the first deter
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 371 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 371 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-369
 
@@ -248,7 +248,7 @@ In the last determinant of the expansion, the second entry in the last row shoul
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 370 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 370 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-371
 
@@ -280,7 +280,7 @@ The last term should be $\frac{1}{3}AA_{lm}$. The left-hand side and the other t
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 372 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 372 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-373
 
@@ -312,7 +312,7 @@ The coefficient of $n$ should be $c_3$, not $c_2$. Expansion along the last row 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 374 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 374 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-374
 
@@ -344,7 +344,7 @@ The left-hand side should be $a_x(\alpha\beta)$ and the first term on the right 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 375 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 375 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-375
 
@@ -376,7 +376,7 @@ On rewriting the bracket expression as a difference of transvectants, the first 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 376 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 376 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-056
 
@@ -402,7 +402,7 @@ $1-x^pz$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 57 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 57 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-053
 
@@ -434,7 +434,7 @@ In the expansion of the square, the middle term should be $\binom{2}{1}\lambda b
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 54 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 54 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-055
 
@@ -466,7 +466,7 @@ The list also needs $\binom{1}{1}\binom{2}{0}\binom{3}{2}$, for the missing trip
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 56 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 56 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-054
 
@@ -498,7 +498,7 @@ In the braces, the second term should contain $a_x a_y^2$ in place of $a_x^2 a_x
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 55 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 55 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-376
 
@@ -530,7 +530,7 @@ The factor $\varrho$ before the last transvectant should be omitted. Here $l=\al
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 377 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 377 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-377
 
@@ -562,7 +562,7 @@ Both transvectants in (2b) lack the superscript 4. The bracket expansion gives t
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 378 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 378 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-378
 
@@ -594,7 +594,7 @@ The second product inside the braces should be $(b\alpha)(a\beta)$, not $(b\alph
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 379 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 379 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-379
 
@@ -620,7 +620,7 @@ $(a\alpha)^4$ ab,
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 380 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 380 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-381
 
@@ -646,7 +646,7 @@ zu den nämlichen Resultaten
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 382 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 382 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-380
 
@@ -678,7 +678,7 @@ The middle term should be $-2(a\alpha)^5(a\beta)\alpha_x\beta_x$, the cross term
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 381 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 381 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-382
 
@@ -710,7 +710,7 @@ The factor 2 on the right of the preceding equality should be omitted. In the no
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 383 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 383 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-383
 
@@ -742,7 +742,7 @@ The factor $(\alpha\beta)^3$ in the second term on the right should be $(a\beta)
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 384 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 384 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-384
 
@@ -774,7 +774,7 @@ In the last expression of the display, $\frac{B}{6}\, f$ should be $\frac{B}{6}\
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 385 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 385 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-387
 
@@ -806,7 +806,7 @@ On the left one should read $a_x^6(\alpha\beta)^6$, as in the preceding identity
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 388 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 388 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-386
 
@@ -838,7 +838,7 @@ The first term in the braces should be $(a\beta)\alpha_x$, by the same bracket i
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 387 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 387 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-385
 
@@ -870,7 +870,7 @@ The second bracket in the braces should be $(a\alpha)$, not $(\alpha a)$. The st
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 386 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 386 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-388
 
@@ -902,7 +902,7 @@ In the first line, $\alpha_x\beta_x^2$ should read $a_xb_x^2$. In the symmetric 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 389 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 389 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-390
 
@@ -928,7 +928,7 @@ $\Delta^\lambda\cdot Q^\mu)^\alpha$, $\mu=0,1$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 391 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 391 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-391
 
@@ -960,7 +960,7 @@ Read $(f^2,Q)^3$ for $(f^2,\Theta)^3$. It is the transvectant expanded immediate
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 392 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 392 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-392
 
@@ -992,7 +992,7 @@ In row 1), read $\varphi=\alpha_x^3$ and $Q=(\alpha\Delta)\alpha_x^2\Delta_x$. T
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 393 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 393 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-393
 
@@ -1018,7 +1018,7 @@ $-p_x\,(ab)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 394 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 394 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-394
 
@@ -1044,7 +1044,7 @@ $(f,\ (\Theta,\ p))=$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 395 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 395 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-396
 
@@ -1076,7 +1076,7 @@ The product here should end in $\beta_x^2$, as it does in the preceding display.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 397 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 397 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-395
 
@@ -1108,7 +1108,7 @@ In the last line of (VI), the right-hand side gives $(sr)$, not $(rs)$. By no. 3
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 396 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 396 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-400
 
@@ -1134,7 +1134,7 @@ linearen Covarianten
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 401 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 401 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-399
 
@@ -1166,7 +1166,7 @@ In the first line of the calculation below, read $((\alpha p)\,\alpha_x^2,\ a_x^
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 400 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 400 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-401
 
@@ -1192,7 +1192,7 @@ $2\,(f,\ pq)^2\,p_x$; $A_{ff}\,p_x^2+$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 402 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 402 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-397
 
@@ -1224,7 +1224,7 @@ In (IX), in the line for $-r$, read $(\alpha\beta)^2(\beta p)\,\alpha_x$ and $(\
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 398 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 398 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-398
 
@@ -1250,7 +1250,7 @@ $(\beta p)\beta_x^2)^2=$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 399 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 399 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-402
 
@@ -1282,7 +1282,7 @@ Read $(\Delta p)$ for $(Ap)$ in the first parenthesis of the preceding display. 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 403 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 403 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-403
 
@@ -1314,7 +1314,7 @@ The last term in the preceding display should read $\tfrac14\mu^2(\lambda\nu)^2$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 404 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 404 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-404
 
@@ -1346,7 +1346,7 @@ In the preceding display, read $(\lambda\nu,\mu\nu)^2$ for $(\lambda\nu,\mu\nu)$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 405 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 405 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-405
 
@@ -1378,7 +1378,7 @@ This volume has only 34 sections. The theorems on the transvection of systems ar
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 406 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 406 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-406
 
@@ -1410,7 +1410,7 @@ The last entry should be $(\varphi,\Delta^2)^3$. The second pair in case 2 uses 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 407 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 407 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-407
 
@@ -1442,7 +1442,7 @@ Read $(K,\Delta)$ here and $(K,\Delta)^2$ in the list of second transvectants be
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 408 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 408 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-411
 
@@ -1474,7 +1474,7 @@ The stated factor occurs in the first term. The last contains $(a\Delta)^2$, whi
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 412 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 412 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-408
 
@@ -1506,7 +1506,7 @@ In the next display, $\alpha_x\alpha_x$ should read $a_x\alpha_x$, as in the def
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 409 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 409 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-410
 
@@ -1538,7 +1538,7 @@ The second summand is missing a final factor $\Delta_{1x}$. The three convolutio
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 411 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 411 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-409
 
@@ -1570,7 +1570,7 @@ Read $(K,f)^3$ for $(Q,f)^3$ and $(K,\Delta^2)^3$ for $(K,\nabla^2)^3$. These ar
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 410 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 410 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-413
 
@@ -1602,7 +1602,7 @@ The last invariant should be $(K,f)^3$, the counterpart of $(Q,\varphi)^3$. The 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 414 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 414 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-412
 
@@ -1634,7 +1634,7 @@ The second product should contain $(f,\Theta)^2=(f,(f,\varphi)^2)^2$ in place of
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 413 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 413 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-415
 
@@ -1666,7 +1666,7 @@ The middle expression in (1) should read $-2\bigl((a\alpha)^2a_x\alpha_x,\Delta\
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 416 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 416 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-414
 
@@ -1698,7 +1698,7 @@ In the second line below read $\{a_x(\alpha\Delta)+\alpha_x(a\Delta)\}\{a_x(\alp
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 415 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 415 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-416
 
@@ -1724,7 +1724,7 @@ $(\alpha\Delta)^2(ab)^2$ auf
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 417 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 417 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-417
 
@@ -1750,7 +1750,7 @@ Nr. 311, (1)
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 418 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 418 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-418
 
@@ -1782,7 +1782,7 @@ The reference should be to no. 311, (5), the fundamental relation used here.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 419 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 419 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-057
 
@@ -1814,7 +1814,7 @@ The second binomial coefficient should be $\binom{n}{k}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 58 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 58 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-058
 
@@ -1846,7 +1846,7 @@ In the last denominator read $s_{l_1x}$ for $s_{k_1x}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 59 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 59 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-059
 
@@ -1878,7 +1878,7 @@ The exponent of $b_x$ should be $n-k$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 60 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 60 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-419
 
@@ -1910,7 +1910,7 @@ Read $(\varphi,p^2)^2$ for the first entry after the semicolon. A first transvec
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 420 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 420 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-420
 
@@ -1942,7 +1942,7 @@ The bracket identity is $(ap)\alpha_x=(a\alpha)p_x-(p\alpha)a_x$. Read $-a_x(p\a
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 421 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 421 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-421
 
@@ -1974,7 +1974,7 @@ The last term in (5) should be $-J(\Delta,\pi)$, by the corrected bracket expans
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 422 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 422 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-422
 
@@ -2006,7 +2006,7 @@ The intermediate terms in the next two displays should be $-((f,\pi),p)$ and $-(
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 423 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 423 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-423
 
@@ -2032,7 +2032,7 @@ $b_x\beta_x)^2+$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 424 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 424 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-424
 
@@ -2058,7 +2058,7 @@ $(a\beta)\}$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 425 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 425 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-425
 
@@ -2090,7 +2090,7 @@ The last terms involving $J$ on the third and fourth lines of (V) should be $-J(
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 426 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 426 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-426
 
@@ -2122,7 +2122,7 @@ The last term should read $(\Delta p)^2\pi^2$. The square of the second term on 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 427 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 427 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-427
 
@@ -2154,7 +2154,7 @@ With the binomial coefficients of a form of order four the middle term would be 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 428 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 428 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-429
 
@@ -2186,7 +2186,7 @@ Read “the square of the invariant $(p\pi)$.” Relation (3), together with $(p
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 430 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 430 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-428
 
@@ -2218,7 +2218,7 @@ On the second line read $(\vartheta,\varphi p)^4$ for the second transvectant, b
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 429 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 429 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-430
 
@@ -2244,7 +2244,7 @@ $-(p\pi)^3R_{F_1,F_2}=$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 431 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 431 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-433
 
@@ -2276,7 +2276,7 @@ Read $2\Omega=(p\pi)$, as in no. 322, (VII). The conclusion that $\Omega$ vanish
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 434 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 434 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-432
 
@@ -2308,7 +2308,7 @@ By no. 326, (1), $i_F=-4\Omega J$; thus the last term in the next display should
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 433 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 433 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-431
 
@@ -2334,7 +2334,7 @@ Nr. 256
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 432 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 432 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-434
 
@@ -2366,7 +2366,7 @@ The second summand should be $\lambda\cdot(\varphi,\pi)$. By linearity and the s
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 435 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 435 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-435
 
@@ -2398,7 +2398,7 @@ The left-hand sides of (1) and (2) should be $\pi$ and $\lambda p$, respectively
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 436 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 436 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-436
 
@@ -2430,7 +2430,7 @@ With (1) and (2) corrected, the quotient gives $\pi=\lambda\cdot\frac{(\nabla r)
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 437 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 437 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-438
 
@@ -2462,7 +2462,7 @@ The earlier identity from no. 322 gives $(\Delta,\Theta)=\frac12(f,p)=\frac12a_x
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 439 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 439 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-437
 
@@ -2488,7 +2488,7 @@ factor 2
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 438 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 438 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-439
 
@@ -2520,7 +2520,7 @@ The second row should read $(\Delta_2,-\Delta_1,0,0)$. The bracket with $\Delta$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 440 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 440 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-440
 
@@ -2546,7 +2546,7 @@ lineare Function von $f$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 441 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 441 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-441
 
@@ -2578,7 +2578,7 @@ The symbolic expression for $f_2$ should be $a_x^{n-1}a_2$, since differentiatin
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 442 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 442 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-442
 
@@ -2604,7 +2604,7 @@ $f\cdot u_0,$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 443 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 443 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-443
 
@@ -2636,7 +2636,7 @@ The first term on the right should read $nf_y U_\varrho$, by the product rule ap
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 444 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 444 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-444
 
@@ -2662,7 +2662,7 @@ $y_1$ durch $f_2$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 445 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 445 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-445
 
@@ -2694,7 +2694,7 @@ Read $u_5=((f,f)^4,f)\cdot f^2-(f,f)^2\cdot((f,f)^2,f)$. This follows by solving
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 446 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 446 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-446
 
@@ -2720,7 +2720,7 @@ sign $-$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 447 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 447 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-448
 
@@ -2746,7 +2746,7 @@ The range should be $1\le k\le\lfloor n/2\rfloor$ for $G_{2k}$ and $1\le k\le\lf
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 449 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 449 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-449
 
@@ -2778,7 +2778,7 @@ The large parenthesis opened in the penultimate line should close after the seco
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 450 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 450 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-060
 
@@ -2810,7 +2810,7 @@ The first coefficient should be written $\bar r_i$, with a bar, as in the expans
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 61 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 61 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-062
 
@@ -2836,7 +2836,7 @@ in (II)
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 63 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 63 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-061
 
@@ -2868,7 +2868,7 @@ The third entries should be $r_1^{k-2}\cdot r_2^2$ and $s_1^{k-2}\cdot s_2^2$, r
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 62 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 62 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-451
 
@@ -2900,7 +2900,7 @@ In the line for $H_4$ read $((f,f)^4,f)$, by the definition of $H_{2k}$.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 452 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 452 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-450
 
@@ -2932,7 +2932,7 @@ The final coefficient should be $(-1)^k\bigl[\binom{2k}{k}-\binom{2k}{k-1}\bigr]
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 451 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 451 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-064
 
@@ -2964,7 +2964,7 @@ The comma between $b_1^2$ and $b_2$ separates what should be the single product 
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 65 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 65 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-N01
 
@@ -2984,7 +2984,7 @@ In (3) on printed page 38, the last sign within the parentheses multiplying $x_1
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · translator's note, p. 37 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · translator's note, p. 37 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-063
 
@@ -3016,7 +3016,7 @@ In this display and in the display obtained below by substitution and multiplica
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 64 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 64 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-066
 
@@ -3048,7 +3048,7 @@ In the last term of the expansion below, read $-\bar a_3\bar a_0$. In specializi
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 67 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 67 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-067
 
@@ -3080,7 +3080,7 @@ In the second line of this display read $\bar\Delta_1$ for $\Delta_1$, and in th
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 68 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 68 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-068
 
@@ -3112,7 +3112,7 @@ In the value of $\bar\Delta_2$, the last term inside the parentheses should be $
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 69 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 69 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-065
 
@@ -3138,7 +3138,7 @@ $-\bar a_3\bar b_0$
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 66 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 66 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-069
 
@@ -3164,7 +3164,7 @@ $6\bar a_0\bar a_1\bar a_2\bar a_3$ etc.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 70 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 70 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-008
 
@@ -3196,7 +3196,7 @@ Read $\bar A_k$. The relations that follow hold for every coefficient.
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 9 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 9 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-070
 
@@ -3228,7 +3228,7 @@ Let $A,B,C$ be the three bracket products in braces, in the order printed. The e
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 71 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 71 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-072
 
@@ -3260,7 +3260,7 @@ The binomial terms in the expansion of $F_{y^k}$ are to be divided by $\binom{m+
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 73 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 73 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-071
 
@@ -3292,7 +3292,7 @@ The last factor in the displayed form of $L_s$ should be $(b\alpha)^{\nu_4}$. Ea
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 72 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 72 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-073
 
@@ -3324,7 +3324,7 @@ The binomial terms in the expansion of $F_{y^k}$ are to be divided by $\binom{m+
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 74 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 74 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-074
 
@@ -3356,7 +3356,7 @@ The fourth bracket factor should again be $(b\alpha)^{\nu_4}$. This pairing uses
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 75 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 75 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-075
 
@@ -3388,7 +3388,7 @@ The right-hand side of the first display should be $-\alpha_x(ab)$. The identity
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 76 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 76 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-076
 
@@ -3420,7 +3420,7 @@ Read $n-2\mu$ for $n-\mu$ here, in the displayed power below, and in the subsequ
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 77 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 77 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-077
 
@@ -3452,7 +3452,7 @@ The last expression should read $-G_i(aa_1)b_x$. The cyclic identity gives $a_x(
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 78 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 78 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-078
 
@@ -3478,7 +3478,7 @@ rechts in den Differenzen
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 79 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 79 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-079
 
@@ -3504,7 +3504,7 @@ The differences stand on the right. The condition should read $\varepsilon_1,\va
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 80 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 80 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-080
 
@@ -3530,7 +3530,7 @@ For the product $F=a_x^3b_x^3$, expansion of the normalized second polar shows t
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 81 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 81 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-082
 
@@ -3562,7 +3562,7 @@ The bottom row should read $(x_1^2,+2x_1x_2,x_2^2)$. The stated interchange swap
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 83 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 83 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-081
 
@@ -3594,7 +3594,7 @@ The last entry of the bottom row should be $x_1^2$, not $x_2^2$. With that entry
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 82 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 82 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-084
 
@@ -3620,7 +3620,7 @@ Nr. 35, III
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 85 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 85 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
 
 ## GOR1887-083
 
@@ -3652,4 +3652,4 @@ The bottom rows of the first and second determinants should read $(x_2^2,-x_1x_2
 **Attribution**  
 Found by Anthropic Claude Opus 5.6 at effort max in one reading of the whole text against the scan of the print (21 and 22 December 2026), for the bilingual edition of 2026 (KokunoYumeto/paul-gordan). No human has checked it.
 
-[Source](../../SOURCES.md#src-6aa1925becd50d) · row 84 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)
+[Source](../../SOURCES.md#src-0077e77b303ffe) · row 84 · [Original passage or record](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/pdf/Gordan_Vorlesungen_Band_II_German_English_Reader.pdf)

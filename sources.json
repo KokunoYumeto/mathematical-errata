@@ -1,4 +1,10 @@
 {
+  "src-0077e77b303ffe": {
+    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
+    "sha256": "0077e77b303ffe59a68455d0b5ee2265e755f9735b10c5b876138bd09bf6c64e",
+    "title": "Gordan, Vorlesungen über Invariantentheorie II (1887) · misprints and slips of the print, from the bilingual edition of 2026",
+    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_II/appendix.tex"
+  },
   "src-00d5d07b2384a7": {
     "attribution": "OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.",
     "sha256": "00d5d07b2384a7dafff82d2770ea3484b1e4c8dc209b443a88b30a69ef0d5191",
@@ -527,12 +533,6 @@
     "title": "SGA 6 · printed readings",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga6/MISPRINTS_6.json"
   },
-  "src-6aa1925becd50d": {
-    "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
-    "sha256": "6aa1925becd50d807b63659723771130d77bf4d5064224237cd4d752189fb886",
-    "title": "Gordan, Vorlesungen über Invariantentheorie II (1887) · misprints and slips of the print, from the bilingual edition of 2026",
-    "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_II/appendix.tex"
-  },
   "src-6ad5b7ea73f9e8": {
     "attribution": "OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.",
     "sha256": "6ad5b7ea73f9e83a7617973bc31994e8d445dfd663a4c26835a571c8ee5219bb",
@@ -740,7 +740,7 @@
   "src-870328b2a9cb66": {
     "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
     "sha256": "870328b2a9cb6668353d106724959157e19f43246f66ac7ecc8bc2a76e5f4315",
-    "title": "Theory of Operator Algebras I to III · possible corrections and extensions, December 2026",
+    "title": "Theory of Operator Algebras I to III · possible corrections, December 2026",
     "url": "https://github.com/KokunoYumeto/mathematical-errata/tree/main/documents/takesaki-theory-of-operator-algebras"
   },
   "src-872c048ec565e3": {

@@ -370,13 +370,13 @@ Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole tex
 
 c1f70d6ea9cc66a0ad6dbceeabe4aff16ebd914a72433f277d5f2238bf9672c8
 
-## src-6aa1925becd50d
+## src-0077e77b303ffe
 
 [Gordan, Vorlesungen über Invariantentheorie II (1887) · misprints and slips of the print, from the bilingual edition of 2026](https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_II/appendix.tex)
 
 Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.
 
-6aa1925becd50d807b63659723771130d77bf4d5064224237cd4d752189fb886
+0077e77b303ffe59a68455d0b5ee2265e755f9735b10c5b876138bd09bf6c64e
 
 ## src-af36dd1336990e
 
@@ -1790,7 +1790,7 @@ The credit of each record names who found it. The rows were taken over from the 
 
 ## src-870328b2a9cb66
 
-[Theory of Operator Algebras I to III · possible corrections and extensions, December 2026](https://github.com/KokunoYumeto/mathematical-errata/tree/main/documents/takesaki-theory-of-operator-algebras)
+[Theory of Operator Algebras I to III · possible corrections, December 2026](https://github.com/KokunoYumeto/mathematical-errata/tree/main/documents/takesaki-theory-of-operator-algebras)
 
 The credit of each record names the readers and what they compared. No human has checked the list.
 

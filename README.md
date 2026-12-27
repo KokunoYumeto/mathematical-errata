@@ -51,7 +51,7 @@ Within each field we start with entries that, if they hold, change what you can 
 
 ## Documents
 
-[M. Takesaki, *Theory of Operator Algebras* I to III: possible corrections and extensions](documents/takesaki-theory-of-operator-algebras/README.md) (December 2026, PDF and LaTeX). The corrections stand in the order of the pages, each with the reason and with what remains true; a second part shows how results of the volumes can be carried further.
+[M. Takesaki, *Theory of Operator Algebras* I to III: possible corrections](documents/takesaki-theory-of-operator-algebras/README.md) (December 2026, PDF and LaTeX). The corrections stand in the order of the pages, each with the reason and with what remains true. Results that carry the volumes further are no errata; they stand in [notes of their own](https://github.com/KokunoYumeto/operator-algebras-reference/tree/main/notes/takesaki-extensions) with the books on operator algebras.
 
 ## Reading a record
 
