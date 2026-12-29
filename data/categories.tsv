@@ -1,10 +1,10 @@
 category	count
-misprint in a formula	7964
+misprint in a formula	8335
 printed reading	6000
 mathematics	1765
 Reading of the English text	1735
-misprint in a word	1660
-error in the mathematics	1594
+misprint in a word	1687
+error in the mathematics	1606
 faithful_error	1493
 misprint of the original	1104
 typography or wording	817
@@ -13,7 +13,7 @@ misprint	722
 copyedit	616
 ambiguity	604
 source comparison	504
-misprint in a number	475
+misprint in a number	503
 markup fix	436
 misprint in the print	404
 notation	398
@@ -66,6 +66,7 @@ candidate reading	34
 misprint named in the errata of the edition	32
 mathematical correction	30
 misprint in the text	30
+omission	29
 mathematical	26
 uncategorized	26
 grammar	23

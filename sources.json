@@ -71,6 +71,12 @@
     "title": "Gauss, Werke V to VII · wrong numbers in the tables, December 2026",
     "url": "https://github.com/KokunoYumeto/gauss-collected-works"
   },
+  "src-08fc290053d0bf": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "08fc290053d0bfaa64ee02205119c22cbc2ee66364e0b9fa266989b5d7d7ba57",
+    "title": "EGA IV, FGA, SGA 5 and Les Dérivateurs · eight errors in the mathematics, December 2026",
+    "url": ""
+  },
   "src-09b9d46eb43d5b": {
     "attribution": "The credit of each record names who found it and what was compared.",
     "sha256": "09b9d46eb43d5b8b956ffe4099c75898fad46c23b26d94349ddb819d58af4616",
@@ -1306,6 +1312,12 @@
     "sha256": "c860a29ebf34b360eeccb457e9f7ec6a060bc7fa6c5c787be1e40dcb84fc3831",
     "title": "Embeddings into categories with fixed points in representations · mathematical argument",
     "url": ""
+  },
+  "src-ca14af849debaf": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "ca14af849debaf03f872b9b3465bbca09315e9caac925c6125d87a67b9bc57f9",
+    "title": "SGA 1 · the corrections of our English and Spanish editions, each compared with the print of 1971, December 2026",
+    "url": "https://github.com/KokunoYumeto/sga-fr/tree/main/records/sga1/corrections_20261223"
   },
   "src-caed813f38f71d": {
     "attribution": "Alexander Grothendieck, with Jean Dieudonné. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",

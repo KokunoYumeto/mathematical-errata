@@ -244,6 +244,14 @@ Alexander Grothendieck, with Jean Dieudonné. AI-produced notes on the printed F
 
 df5b50180672fd2282b5fd6b1603de04eea6046a0ab2a62def1a3ebaf27d3d3d
 
+## src-08fc290053d0bf
+
+EGA IV, FGA, SGA 5 and Les Dérivateurs · eight errors in the mathematics, December 2026
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+08fc290053d0bfaa64ee02205119c22cbc2ee66364e0b9fa266989b5d7d7ba57
+
 ## src-422ea537f728da
 
 [EGA IV, parts 2 and 4 · four findings of the English edition, December 2026](https://github.com/KokunoYumeto/ega-en)
@@ -1111,6 +1119,14 @@ AI-translated edition and AI-produced editorial annotations. The original author
 The credit of each record names who found it and what was compared. No human has checked the list.
 
 efd5eb55ebddd6d6ffbf0f5342b01ef8a74578b4c35a77e2c84d2989baee69ac
+
+## src-ca14af849debaf
+
+[SGA 1 · the corrections of our English and Spanish editions, each compared with the print of 1971, December 2026](https://github.com/KokunoYumeto/sga-fr/tree/main/records/sga1/corrections_20261223)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+ca14af849debaf03f872b9b3465bbca09315e9caac925c6125d87a67b9bc57f9
 
 ## src-b8896e8872b18a
 
