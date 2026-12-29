@@ -108,6 +108,14 @@ AI-translated edition and AI-produced editorial annotations. The original author
 
 23a2f4afa6955ecd729e1716dfa19610b7c0b728668b694f27af5aad409242b7
 
+## src-394405a1bb68e1
+
+[Cantor, Vérification jusqu’à 1000 du théorème empirique de Goldbach (1894) · one finding, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+394405a1bb68e1136ad7c36bc8f1ba8bfe70d19b7ec752f6f0a638724f3cc6a9
+
 ## src-e51233e1dba0bc
 
 [Classical works · the lists of misprints that stand in our LaTeX editions, 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts)
@@ -187,6 +195,14 @@ Crystalline cohomology and binomial rings · observations on the literature
 OpenAI GPT-6 Astra (ChatGPT Pro mode). Source claims and proposed counterexamples are distinct.
 
 fe751470051e55acaa711b1be3c73c8e55f77e9c9b0bc5ec8cdc11fa8366f517
+
+## src-d414364f5ec4f9
+
+[Dedekind, papers of 1852 to 1912 · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-papers)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+d414364f5ec4f9dad671e281f7705b658e016049885f1cdbd61e86fb263d9ded
 
 ## src-b98af80ad91df3
 
@@ -346,6 +362,14 @@ OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produ
 
 04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771
 
+## src-8d967a3a669207
+
+[Gauss, Werke II · wrong and missing numbers in the tables, second list, December 2026](https://github.com/KokunoYumeto/gauss-collected-works)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+8d967a3a6692070bc23413581eee1947b994b8d26415cab802bcc54e21a63150
+
 ## src-df2481ea127103
 
 [Gauss, Werke II · wrong numbers in the tables of primes and of classes of quadratic forms, December 2026](https://github.com/KokunoYumeto/gauss-collected-works)
@@ -354,6 +378,22 @@ The credit of each record names who found it and what was compared. No human has
 
 df2481ea1271036099b78fe6e33fd285da345555fa9d583e79edbf4e5ab8c563
 
+## src-0891ce087ed1f9
+
+[Gauss, Werke V to VII · wrong numbers in the tables, December 2026](https://github.com/KokunoYumeto/gauss-collected-works)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+0891ce087ed1f919608c5c8f3cf4f07e75405cd9f2f1c283ef8c40c8aee31229
+
+## src-ae37e090479833
+
+[Gauss, Werke · formulas and tables calculated again, December 2026](https://github.com/KokunoYumeto/gauss-collected-works)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+ae37e0904798338abb3d5485373988e0a75686b87813adeba9a8a97eccaabf3d
+
 ## src-0c46881ad7d19f
 
 Gauss, Werke · the Gauss commentary run, checkpoint 9 of 14 December 2026 · SOURCE\_FINDINGS.tsv
@@ -361,6 +401,14 @@ Gauss, Werke · the Gauss commentary run, checkpoint 9 of 14 December 2026 · SO
 Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the Gauss commentary run. Each entry states its check level.
 
 0c46881ad7d19f3308d0ee7ee0185c4e5102d800b7cbf8ca2e9eb196214902cf
+
+## src-534f1df4ba85e5
+
+[Gauss, Werke, volumes II, IV to VII and IX to XII · misprints, and errors in the mathematics, additions, December 2026](https://github.com/KokunoYumeto/gauss-collected-works)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+534f1df4ba85e52874eafc4e0466384fab420469bb04f6898a9d5c4a54fbb2c8
 
 ## src-9a6140ced7a992
 
@@ -674,6 +722,22 @@ The credit of each record names who found it and what was compared. No human has
 
 5e639df93a0a7d8b41925e522c6928205ce22cf7442e71f36ebbb854e5778ee4
 
+## src-aea4fe7547ee7e
+
+[Kronecker, Grundzüge einer arithmetischen Theorie der algebraischen Grössen (1882) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+aea4fe7547ee7e9d51e7184aeb747a176fbd1e6e0a560b73b3c1749bf343e0f3
+
+## src-6c6671dcd638d4
+
+[Kummer, papers and letters on the theory of numbers, 1837 to 1874 · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+6c6671dcd638d40a8473ef330a0ab1274b94ba31a22036ce57e1bb54b4abf5f6
+
 ## src-b902aa7574510a
 
 Le superficie algebriche · 1949 print and transcription
@@ -714,6 +778,14 @@ The credit of each record names who found it and what was compared. No human has
 
 c5b4cecd7136793a284e57d417e985f4efb5725517a320dbf4296bdd3be15384
 
+## src-6c62c97a745c51
+
+[Linear PDE and microlocal analysis · findings on sources, made while the first books were written, second list, December 2026](https://kokunoyumeto.github.io/microlocal-analysis-reference/)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+6c62c97a745c510cc3deb937902a91931bc4275cd37266d9730ce4e25fe98871
+
 ## src-db814d0daa6edc
 
 Linear PDE and microlocal analysis · the PDE series run 10, checkpoint 14 of 13 December 2026 · SOURCE\_FINDINGS.tsv
@@ -744,13 +816,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-bb119f137109c4
+## src-644ceeba1e85a5
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-bb119f137109c4ea720afbd18239f6b63e3a8bcb50d0fb02c9b850c351dd1352
+644ceeba1e85a5ad45aa659c37dbb2edab5b72143f163be69f3fa740c28af99a
 
 ## src-34af52516347a1
 
@@ -808,6 +880,14 @@ Written by Anthropic Claude Opus 5.6 at effort max, 22 December 2026. No human h
 
 12bf897332d0322595f1f36e75e3ca8ca0f1a243b388134d300963976af8471b
 
+## src-3387ff5d86c852
+
+[Operator algebras · findings on sources, made while the books were written, December 2026](https://kokunoyumeto.github.io/operator-algebras-reference/)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+3387ff5d86c852c965884b48edaf4d9a063ad7bd0596b56c7ffafc7a966a794f
+
 ## src-fcc664601eec95
 
 Operator algebras · probability, metric spaces and measurable structures
@@ -864,6 +944,14 @@ AI-translated edition and AI-produced annotations. Source-specific readings iden
 
 f263fa90d8e903c8084ef7abdb3146cc65c901086a2970e5ee5e10c63f1d46d1
 
+## src-04ec88078f0070
+
+[Picard, Traité d’analyse, volume I (1891) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+04ec88078f0070cc4e208a99acededf6c1f56622c9cfa7d8828ba0cce6def261
+
 ## src-936ab30cf3927e
 
 [Pierre Deligne, Théorie de Hodge I to III, La conjecture de Weil I and II · corrections found while the papers were set in LaTeX, 2026](https://github.com/KokunoYumeto/pierre-deligne/tree/main/corrections)
@@ -871,6 +959,14 @@ f263fa90d8e903c8084ef7abdb3146cc65c901086a2970e5ee5e10c63f1d46d1
 The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
 
 936ab30cf3927e7dfeeb8534fbe2cd852c83f6d9c244f0797d570cef43f72c3d
+
+## src-6ede2a1e6acf0c
+
+[Poincaré, Œuvres, volume I · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/poincare-oeuvres-tome-1)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+6ede2a1e6acf0ce1e594bd710562e3fc2262b6e01df708a001f170899b6e3663
 
 ## src-7130ce5c55ac84
 
@@ -960,6 +1056,14 @@ AI-translated edition and AI-produced editorial annotations. The original author
 
 23c3fc8eea576a939a78e7948dc9e15efe90c80809316484750a98cab4af801e
 
+## src-efd5eb55ebddd6
+
+[Seki Takakazu, Hatsubi sanpō · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/seki)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+efd5eb55ebddd6d6ffbf0f5342b01ef8a74578b4c35a77e2c84d2989baee69ac
+
 ## src-b8896e8872b18a
 
 [SGA 4 · found on the printed pages during the comparison, December 2026](https://github.com/KokunoYumeto/sga-fr)
@@ -983,6 +1087,14 @@ SGA 4 · individually proposed readings
 Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators. AI-produced by the Opus and Sol readers as indicated by the original identifiers.
 
 7c37767b324a247effd5c13a292ae5c811e85a4043a8a53de174ec0750a88a42
+
+## src-bd692a2cd6ac04
+
+[SGA 4 · one finding on Exposé IX, December 2026](https://github.com/KokunoYumeto/sga-fr)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+bd692a2cd6ac042f58d7e55e68c7d4d6cd4de53913ec032d8057d60f4b907ea2
 
 ## src-09b9d46eb43d5b
 
@@ -1787,6 +1899,14 @@ Sur quelques points d’algèbre homologique · review of the printed original
 Alexander Grothendieck. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.
 
 94e02f79955e558df521da6f65fed48cb2b64558b6be2ca1ea48c4aa15ea69b2
+
+## src-7739332126bd4e
+
+[Sylvester, papers of 1854 to 1897 (Collected Papers, volumes II to IV) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/sylvester)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+7739332126bd4ed682973f876ed11b8dcf8caa9c5d9be9b955aabd5fb8e77027
 
 ## src-12e99fab130e68
 

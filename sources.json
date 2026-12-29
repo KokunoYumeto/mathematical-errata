@@ -23,6 +23,12 @@
     "title": "Studies of mathematical statements and proofs · 02e1336b",
     "url": ""
   },
+  "src-04ec88078f0070": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "04ec88078f0070cc4e208a99acededf6c1f56622c9cfa7d8828ba0cce6def261",
+    "title": "Picard, Traité d’analyse, volume I (1891) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard"
+  },
   "src-04f53cde2f1a3d": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). Local proofs and comparisons are AI-produced. Individual prior sources are credited in the reports.",
     "sha256": "04f53cde2f1a3dc4769e87dc1eab2f9d45c4eddb80370b7159097f876a3cb771",
@@ -58,6 +64,12 @@
     "sha256": "07c48e230f0ca32d2b01a6d6942ee1dd144bc87f3d6696e2b25fd41bd97137aa",
     "title": "Microlocal analysis · course source comparisons",
     "url": ""
+  },
+  "src-0891ce087ed1f9": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "0891ce087ed1f919608c5c8f3cf4f07e75405cd9f2f1c283ef8c40c8aee31229",
+    "title": "Gauss, Werke V to VII · wrong numbers in the tables, December 2026",
+    "url": "https://github.com/KokunoYumeto/gauss-collected-works"
   },
   "src-09b9d46eb43d5b": {
     "attribution": "The credit of each record names who found it and what was compared.",
@@ -299,6 +311,12 @@
     "title": "Operator algebras and analysis · the operator algebras series run, checkpoint 12 of 14 December 2026 · SOURCE_FINDINGS.tsv",
     "url": ""
   },
+  "src-3387ff5d86c852": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "3387ff5d86c852c965884b48edaf4d9a063ad7bd0596b56c7ffafc7a966a794f",
+    "title": "Operator algebras · findings on sources, made while the books were written, December 2026",
+    "url": "https://kokunoyumeto.github.io/operator-algebras-reference/"
+  },
   "src-33a91f0d0dff2f": {
     "attribution": "Alexander Grothendieck, with Jean Dieudonné. The historical corrections predate this index.",
     "sha256": "33a91f0d0dff2f7a132fdb93c4064c9638ec367176aa5adcdc7c386d558de5af",
@@ -352,6 +370,12 @@
     "sha256": "386a2c1222b148ebda252fee6484a1c26732d18953d2fd03bae3a89521376c24",
     "title": "Studies of mathematical statements and proofs · 386a2c12",
     "url": ""
+  },
+  "src-394405a1bb68e1": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "394405a1bb68e1136ad7c36bc8f1ba8bfe70d19b7ec752f6f0a638724f3cc6a9",
+    "title": "Cantor, Vérification jusqu’à 1000 du théorème empirique de Goldbach (1894) · one finding, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/cantor"
   },
   "src-39cd61d37155ae": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -473,6 +497,12 @@
     "title": "Studies of mathematical statements and proofs · 50ad7c49",
     "url": ""
   },
+  "src-534f1df4ba85e5": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "534f1df4ba85e52874eafc4e0466384fab420469bb04f6898a9d5c4a54fbb2c8",
+    "title": "Gauss, Werke, volumes II, IV to VII and IX to XII · misprints, and errors in the mathematics, additions, December 2026",
+    "url": "https://github.com/KokunoYumeto/gauss-collected-works"
+  },
   "src-548f4ef136d322": {
     "attribution": "OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s source on 4 December 2026 by Anthropic Claude Opus 5.5 at effort high.",
     "sha256": "548f4ef136d3223c88de5556c50538d38c9b0e20865c97b31678bb065efd5df1",
@@ -539,6 +569,12 @@
     "title": "Stacks Project · correction proposals 27",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r27/source-map.jsonl"
   },
+  "src-644ceeba1e85a5": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "644ceeba1e85a5ad45aa659c37dbb2edab5b72143f163be69f3fa740c28af99a",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
+  },
   "src-65351a6b2f1587": {
     "attribution": "Written by Anthropic Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.",
     "sha256": "65351a6b2f1587fdf836977eb26c37ca33e5506de97171c33ba85db415e6b4b6",
@@ -599,6 +635,18 @@
     "title": "Studies of mathematical statements and proofs · 6c1b9635",
     "url": ""
   },
+  "src-6c62c97a745c51": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "6c62c97a745c510cc3deb937902a91931bc4275cd37266d9730ce4e25fe98871",
+    "title": "Linear PDE and microlocal analysis · findings on sources, made while the first books were written, second list, December 2026",
+    "url": "https://kokunoyumeto.github.io/microlocal-analysis-reference/"
+  },
+  "src-6c6671dcd638d4": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "6c6671dcd638d40a8473ef330a0ab1274b94ba31a22036ce57e1bb54b4abf5f6",
+    "title": "Kummer, papers and letters on the theory of numbers, 1837 to 1874 · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kummer"
+  },
   "src-6cf46a64569961": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "6cf46a64569961d983805ad20672f66bc2245a71e46cc05e1908fbf5a25c65d6",
@@ -622,6 +670,12 @@
     "sha256": "6edbb601f44d4e1c5050322bef7e90e0920887b3c2c6dc767bb9121829046a49",
     "title": "Grothendieck archive series · Book V · hexagon:2612.03195v1, as posted on 17 December 2026",
     "url": "https://hexagonmath.org/pdf/2612.03195v1"
+  },
+  "src-6ede2a1e6acf0c": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "6ede2a1e6acf0ce1e594bd710562e3fc2262b6e01df708a001f170899b6e3663",
+    "title": "Poincaré, Œuvres, volume I · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/poincare-oeuvres-tome-1"
   },
   "src-6f3551f77f369b": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -676,6 +730,12 @@
     "sha256": "7672d402780207a6cfdbb57a6f80699d4e9fbe30b1501b34537b132a6847fe04",
     "title": "Arithmetic dynamics · source comparisons and local repairs",
     "url": ""
+  },
+  "src-7739332126bd4e": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "7739332126bd4ed682973f876ed11b8dcf8caa9c5d9be9b955aabd5fb8e77027",
+    "title": "Sylvester, papers of 1854 to 1897 (Collected Papers, volumes II to IV) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/sylvester"
   },
   "src-787ec4489ea377": {
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.",
@@ -808,6 +868,12 @@
     "sha256": "8aec77764c4979f115c6ead631d98072079d2e0ed7316118e2a874df15e1aa96",
     "title": "Stacks Project · correction proposals 34",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r34/source-map.jsonl"
+  },
+  "src-8d967a3a669207": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "8d967a3a6692070bc23413581eee1947b994b8d26415cab802bcc54e21a63150",
+    "title": "Gauss, Werke II · wrong and missing numbers in the tables, second list, December 2026",
+    "url": "https://github.com/KokunoYumeto/gauss-collected-works"
   },
   "src-8f8c2428963bf2": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -1001,6 +1067,18 @@
     "title": "Studies of mathematical statements and proofs · aace7d95",
     "url": ""
   },
+  "src-ae37e090479833": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "ae37e0904798338abb3d5485373988e0a75686b87813adeba9a8a97eccaabf3d",
+    "title": "Gauss, Werke · formulas and tables calculated again, December 2026",
+    "url": "https://github.com/KokunoYumeto/gauss-collected-works"
+  },
+  "src-aea4fe7547ee7e": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "aea4fe7547ee7e9d51e7184aeb747a176fbd1e6e0a560b73b3c1749bf343e0f3",
+    "title": "Kronecker, Grundzüge einer arithmetischen Theorie der algebraischen Grössen (1882) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker"
+  },
   "src-af36dd1336990e": {
     "attribution": "Written by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the series run for Book I, Tome A. Each entry states its check level.",
     "sha256": "af36dd1336990efd23ba30429e3b2fc75093a25fcd150d03602566f73663bd06",
@@ -1085,12 +1163,6 @@
     "title": "Stacks Project · correction proposals 10",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r10/source-map.jsonl"
   },
-  "src-bb119f137109c4": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "bb119f137109c4ea720afbd18239f6b63e3a8bcb50d0fb02c9b850c351dd1352",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
-  },
   "src-bb4a72899f3704": {
     "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
     "sha256": "bb4a72899f3704457288c084ddfa970850ce08260fe30731016a216fdbe15281",
@@ -1102,6 +1174,12 @@
     "sha256": "bd3472669dc12f988a3d3feecec38c062acdb3169b5d1ee6d746224590f68347",
     "title": "SGA 7II · additional printed reading on page 342",
     "url": ""
+  },
+  "src-bd692a2cd6ac04": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "bd692a2cd6ac042f58d7e55e68c7d4d6cd4de53913ec032d8057d60f4b907ea2",
+    "title": "SGA 4 · one finding on Exposé IX, December 2026",
+    "url": "https://github.com/KokunoYumeto/sga-fr"
   },
   "src-bdfafbd909209e": {
     "attribution": "OpenAI GPT-6 Astra (ChatGPT Pro mode). The original manuscripts and the cited literature are distinguished for each item.",
@@ -1234,6 +1312,12 @@
     "sha256": "d22ffae2b8b3ade0ae1d63274e8ad4ae1dd11d016baff38000b58448c022cda6",
     "title": "Clebsch and Gordan, Theorie der Abelschen Functionen, and Gordan, De linea geodetica · errors in the mathematics, December 2026",
     "url": "https://github.com/KokunoYumeto/paul-gordan"
+  },
+  "src-d414364f5ec4f9": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "d414364f5ec4f9dad671e281f7705b658e016049885f1cdbd61e86fb263d9ded",
+    "title": "Dedekind, papers of 1852 to 1912 · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/dedekind-papers"
   },
   "src-d4efb0c8fdd3d1": {
     "attribution": "Written by Anthropic Claude Opus 5.6 at effort max while comparing the whole text with the scan of the print (21 and 22 December 2026). No human has checked it.",
@@ -1384,6 +1468,12 @@
     "sha256": "eed6a7793cfc24ebc0031470c82da923fc62cc9adf2b50355c9492a88054973e",
     "title": "Enriques, Le superficie algebriche (1949) · misprints, errors and gaps found while every page was read beside two scans, December 2026",
     "url": "https://github.com/KokunoYumeto/enriques-superficie-algebriche"
+  },
+  "src-efd5eb55ebddd6": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "efd5eb55ebddd6d6ffbf0f5342b01ef8a74578b4c35a77e2c84d2989baee69ac",
+    "title": "Seki Takakazu, Hatsubi sanpō · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/seki"
   },
   "src-f06c93c135d279": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
