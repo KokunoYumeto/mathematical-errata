@@ -4,7 +4,7 @@ Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 editorial · 4 rejected · 114 reported
+3 editorial · 6 rejected · 111 reported
 
 ## SGA4-OM-SOL-1081
 
@@ -1077,7 +1077,7 @@ The final reference in 6.3.4 is visibly SGA 1 IV 3.
 
 ## SGA4-OM-SOL-1148
 
-**Reported** · misprint in the print
+**Editorial** · misprint in the print
 
 tome 3 · exposé XVII · p. 436 · Proposition 6.3.7, formule finale
 
@@ -1099,7 +1099,7 @@ u(\sigma(\mathcal{F}))
 **Evidence**
 
 ~~~~text
-The print applies u directly to a section of the symmetric power. Functoriality requires the map induced by u on that symmetric power.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): this is a manner of writing and not an error.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1148
@@ -2171,12 +2171,14 @@ The final line omits the base T, which appears when Z is defined just above.
 
 ## SGA4-OM-SOL-1194
 
-**Reported** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 3 · exposé XVII · p. 462 · 7.0.1, phrase « Ceci posé »
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -2193,7 +2195,7 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The category following Ceci pose has no section-topos Gamma symbol in the print, unlike the earlier definition of the ringed topos.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1194
@@ -2901,12 +2903,14 @@ The first term of the chain prints index 3. The construction immediately precedi
 
 ## SGA4-OM-SOL-1215
 
-**Reported** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 3 · exposé XVII · p. 471 · Chaîne d'isomorphismes, première ligne, après j'\_{1!}
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -2923,7 +2927,7 @@ j'_{1!}\circ j''_{2!}
 **Evidence**
 
 ~~~~text
-The first line of the chain prints single prime on its second j.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1215

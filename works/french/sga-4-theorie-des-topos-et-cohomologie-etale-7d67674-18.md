@@ -4,7 +4,7 @@ Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-8 rejected · 110 reported · 2 unresolved
+9 rejected · 110 reported · 1 unresolved
 
 ## PRINT-SGA4-0878
 
@@ -2162,7 +2162,7 @@ The print has 1.4, 3). Proposition 1.4 is Yoneda and has no third assertion. The
 
 ## SGA4-OM-SOL-0018
 
-**Unresolved** · mathematics
+**Reported** · mathematics
 
 tome 1 · exposé I · p. 29 · Remark 5.7(b), reference following « démonstration de »
 
@@ -2178,13 +2178,13 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-5.1 or 5.4
+5.4
 ~~~~
 
 **Evidence**
 
 ~~~~text
-1.4 is Yoneda’s lemma and constructs neither of the two functors. The construction is in the proof of 5.1, the explicit formulas are in 5.4; which of the two is meant is open.
+1.4 is Yoneda’s lemma and constructs neither of the two functors. The explicit formulas for \(u_!\) and \(u_*\) are in 5.4.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0018
@@ -3136,13 +3136,13 @@ I followed by a blank
 **Correction or proposal**
 
 ~~~~text
-I 8.10.10
+I 8.3.2.3
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print leaves the I reference unfilled. I 8.10.10 develops the category of pairs (X,u) for a covariant functor and its source functor. Applied to the left exact fiber functor, a finite diagram has the limit object in E with its uniquely induced compatible element, so the source functor preserves that limit. This supplies the cited formalism.
+The number was left blank in the print. I 8.3.2.3 says the same for the opposite category, and also deduces that it is filtered.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0232
@@ -3219,12 +3219,14 @@ Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 ## SGA4-OM-SOL-0247
 
-**Reported** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 1 · exposé IV · p. 422 · 8.4.3, renvoi après $B\_G$
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3241,7 +3243,7 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-$G$ is a monoid here. The topos of the sets on which a monoid acts is in 2.6; 2.4 is about groups.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0247

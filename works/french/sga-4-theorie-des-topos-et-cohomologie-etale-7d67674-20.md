@@ -4,7 +4,7 @@ Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-118 reported · 2 unresolved
+2 editorial · 6 rejected · 112 reported
 
 ## SGA4-OM-SOL-0900
 
@@ -166,12 +166,14 @@ The print has uppercase S in both products, although the morphism just defined i
 
 ## SGA4-OM-SOL-0907
 
-**Reported** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 3 · exposé XVII · p. 276 · Première phrase, morphisme de triangles
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -188,7 +190,7 @@ Delta' ->[s] Delta''_0, component s_X
 **Evidence**
 
 ~~~~text
-The opening line visibly has s_1, Delta-double-prime subscript 1, and component s.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0907
@@ -544,12 +546,14 @@ Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 ## SGA4-OM-SOL-0934
 
-**Unresolved** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 3 · exposé XVII · p. 287 · Definition 2.2.3(ii), citation after « catégorie triangulée »
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -566,7 +570,7 @@ CD 1.1
 **Evidence**
 
 ~~~~text
-The number of the chapter is missing; the text of Verdier’s Catégories dérivées was not compared.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0934
@@ -674,12 +678,14 @@ Corrected also in Fabrice Orgogozo's LaTeX edition of SGA 4 (state 71766d9).
 
 ## SGA4-OM-SOL-0943
 
-**Unresolved** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 3 · exposé XVII · p. 298 · End of 2.4.0, reference for a saturated multiplicative system
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -696,7 +702,7 @@ CD 1.2.1
 **Evidence**
 
 ~~~~text
-The number of the chapter is missing; the text of Verdier’s Catégories dérivées was not compared.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0943
@@ -2715,7 +2721,7 @@ The print omits Rf-star before K and uses plain L before the pullback.
 
 ## SGA4-OM-SOL-1034
 
-**Reported** · misprint in the print
+**Editorial** · misprint in the print
 
 tome 3 · exposé XVII · p. 339 · Final conclusion
 
@@ -2737,7 +2743,7 @@ SGA 4 · French print
 **Evidence**
 
 ~~~~text
-The final printed symbol has no q. The immediately preceding argument proves that the degree-q sheaf map is an isomorphism from its stalks.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): this is a manner of writing and not an error.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1034
@@ -3499,7 +3505,7 @@ The lower right vertex lacks subscript 1 on h in the print.
 
 ## SGA4-OM-SOL-1067
 
-**Reported** · misprint in the print
+**Editorial** · misprint in the print
 
 tome 3 · exposé XVII · p. 370 · Explanation of Lemme 5.4.3.5, “les flèches de Künneth”
 
@@ -3521,7 +3527,7 @@ la flèche de Künneth
 **Evidence**
 
 ~~~~text
-Of the two horizontal arrows one is the Künneth arrow, the other the arrow of base change.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): this is a manner of writing and not an error.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1067
@@ -3592,12 +3598,14 @@ The print has I 1 pg.226 for the definition of a polynomial law.
 
 ## SGA4-OM-SOL-1070
 
-**Reported** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 3 · exposé XVII · p. 373 · Définition d'une loi polynôme homogène, référence à Roby
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3614,7 +3622,7 @@ Roby I 8 p.226
 **Evidence**
 
 ~~~~text
-The print has I 1 pg.226 for homogeneity.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1070
@@ -3654,12 +3662,14 @@ The print has IV 1 pg.226 for the universal polynomial law. Only the SGA4 printe
 
 ## SGA4-OM-SOL-1073
 
-**Reported** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 3 · exposé XVII · p. 375 · 5.5.2.6, référence pour l'isomorphisme canonique
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3676,7 +3686,7 @@ Roby III 9 p.262
 **Evidence**
 
 ~~~~text
-The print cites III 4.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1073
@@ -3685,12 +3695,14 @@ The print cites III 4.
 
 ## SGA4-OM-SOL-1075
 
-**Reported** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 3 · exposé XVII · p. 375 · 5.5.2.7, référence pour l'extension des scalaires
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3707,7 +3719,7 @@ Roby III 8 p.262
 **Evidence**
 
 ~~~~text
-The print cites III 3 pg.262 for extension of scalars.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-1075

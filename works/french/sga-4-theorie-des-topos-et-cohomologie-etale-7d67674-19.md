@@ -4,7 +4,7 @@ Michael Artin, Alexander Grothendieck, Jean-Louis Verdier and collaborators
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 editorial · 20 rejected · 95 reported · 2 unresolved
+3 editorial · 20 rejected · 96 reported · 1 unresolved
 
 ## SGA4-OM-SOL-0290
 
@@ -1899,13 +1899,13 @@ SGA 4 · French print
 **Correction or proposal**
 
 ~~~~text
-(\mathcal O.X^\circ)
+\mathcal O.X^\circ : D\to\mathcal E^\circ
 ~~~~
 
 **Evidence**
 
 ~~~~text
-The print puts the opposite-category circle outside the composite.
+\(\mathcal O\) is a section of \(\mathcal E^\circ\) over \(B^\circ\). It is composed with \(X^\circ:D\to B^\circ\), so the target is \(\mathcal E^\circ\) too.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0442
@@ -1978,14 +1978,12 @@ The print has c. In this cardinality argument c is a transparent abbreviation fo
 
 ## SGA4-OM-SOL-0710
 
-**Rejected** · language
+**Reported** · misprint in the print
 
 tome 3 · exposé IX · p. 32 · Corollaire 4.2, annonce de la suite spectrale
 
 *Version*  
 SGA 4 · French print
-
-> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -1996,13 +1994,13 @@ Leray ( ).
 **Correction or proposal**
 
 ~~~~text
-spectrale de Leray.
+Leray (V 5.3).
 ~~~~
 
 **Evidence**
 
 ~~~~text
-Deleting the empty reference would hide a documented lacuna without recovering its target.
+The number was left blank in the print. The spectral sequence of Leray is in V 5.3.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0710
@@ -3626,12 +3624,14 @@ The print has I 1.10.
 
 ## SGA4-OM-SOL-0884
 
-**Unresolved** · misprint in the print
+**Rejected** · misprint in the print
 
 tome 3 · exposé XVII · p. 255 · Première ligne, référence après « complétant »
 
 *Version*  
 SGA 4 · French print
+
+> The review found grounds to keep the original reading. The proposal is included for reference.
 
 **Reading or claim**
 
@@ -3648,7 +3648,7 @@ CD I 1.1
 **Evidence**
 
 ~~~~text
-The LaTeX edition of 2026 gives this number in place of I 1.1; the text of Verdier’s Catégories dérivées was not compared.
+Compared once more with the print for the French edition (Anthropic Claude Opus 5.6 at effort max, 27 December 2026): the print is right, and nothing has to be changed.
 ~~~~
 
 [Source](../../SOURCES.md#src-756912855d5c1c) · OM-SOL-0884

@@ -15,3 +15,4 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Théorie de Hodge, II](theorie-de-hodge-ii-bb26aad.md) | Pierre Deligne | [36](theorie-de-hodge-ii-bb26aad.md) |
 | [Théorie de Hodge, III](theorie-de-hodge-iii-752fa50.md) | Pierre Deligne | [53](theorie-de-hodge-iii-752fa50.md) |
 | [Théorie de Hodge. I](theorie-de-hodge-i-26794bc.md) | Pierre Deligne | [6](theorie-de-hodge-i-26794bc.md) |
+| [Théorie des topos et cohomologie étale des schémas (SGA 4), tome 3](theorie-des-topos-et-cohomologie-etale-des-sc-be3d876.md) | M. Artin, A. Grothendieck, J.-L. Verdier | [1](theorie-des-topos-et-cohomologie-etale-des-sc-be3d876.md) |
