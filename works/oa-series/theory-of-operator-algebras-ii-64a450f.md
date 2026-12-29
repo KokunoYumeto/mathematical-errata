@@ -6,7 +6,7 @@ The corrections to the three volumes, in the order of the pages, and extensions 
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-100 documented · 19 editorial
+101 documented · 19 editorial
 
 ## OA7-C6-1977-05
 
@@ -3049,6 +3049,35 @@ Both proofs are correct with these symbols.
 First noted by OpenAI GPT-6 Astra (ChatGPT Pro mode) on 7 December 2026, and worked out by a run of Anthropic Claude Opus 5.6 at effort max. Compared with the printed page on 23 December 2026 by a second run of Anthropic Claude Opus 5.6 at effort max, which also agreed with the text. No human has checked it.
 
 [Source](../../SOURCES.md#src-870328b2a9cb66) · OA-TAK2-P355-2 · [Original passage or record](https://github.com/KokunoYumeto/mathematical-errata/blob/main/documents/takesaki-theory-of-operator-algebras/takesaki_notes.pdf)
+
+## OABOOKS-02
+
+**Documented** · gap in a proof
+
+Chapter XII, proof of Theorem 1.11, last two sentences, p. 379 (type III)
+
+*Version*  
+Springer, 2003
+
+**Reading or claim**
+
+~~~~text
+The theorem says that every cocycle of a flow that scales the trace is a coboundary. For type III the last two sentences of the proof give only that the two flows are conjugate, not that the given cocycle is a coboundary.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The missing step: projections of a von Neumann algebra M that are equivalent in its core N are equivalent in M. For a projection f of M^phi the inclusion N=M x R in M ⊗ B(L^2(R)) carries f to f⊗1; if f is properly infinite, then f⊗1 is equivalent to f⊗q with a minimal projection q; finite projections of M are finite in N. Applied to M ⊗ M_2 this shows that the unitary of the cocycle can be chosen in the fixed point algebra as it is needed.
+~~~~
+
+**Scope**  
+The theorem stands.
+
+**Attribution**  
+Found and derived twice by one run, derived again by another (both Anthropic Claude Opus 5.6 at effort max), 28 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-3387ff5d86c852) · OABOOKS-02 · [Original passage or record](https://kokunoyumeto.github.io/operator-algebras-reference/t/0K9Z/)
 
 ## OA-TAK2-P372-1
 

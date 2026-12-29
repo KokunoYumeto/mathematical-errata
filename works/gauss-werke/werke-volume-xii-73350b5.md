@@ -4,7 +4,868 @@ Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-15 documented · 43 reported
+16 documented · 72 reported
+
+## GAUSS-XII-M104
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 439)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+65^0$, $X$ at $220^0$: $+273{,}3$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+237{,}3$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M104 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M105
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 439)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+40^0$, $Y$ at $280^0$: $+17{,}7$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-17{,}7$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M105 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M106
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 439)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $0^0$, $X$ at $360^0$: $+824{,}2$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+804{,}2$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M106 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M107
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 439)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $0^0$, $Z$ at $110^0$: $+293{,}6$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-293{,}6$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M107 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M108
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 439)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $0^0$, $Z$ at $170^0$: $+125{,}9$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-125{,}9$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M108 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M109
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 440)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-5^0$, $Z$ at $170^0$: $-372{,}4$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-272{,}4$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M109 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M110
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 440)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-25^0$, $Z$ at $350^0$: $356{,}0$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-356{,}0$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M110 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M111
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 440)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-30^0$, $X$ at $350^0$: $+789{,}5$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+689{,}5$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M111 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M112
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 440)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-65^0$, $Y$ at $160^0$: $-71{,}6$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-76{,}6$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M112 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M113
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 440)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-80^0$, $Z$ at $90^0$: $+2009{,}9$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-2009{,}9$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M113 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M114
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 441)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+75^0$, inclination at $120^0$: $-82^0\,10'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+82^0\,10'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M114 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M115
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 441)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+60^0$, declination at $340^0$: $+3^0\,1\;8$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+37^0\,18'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Part of the type has not printed.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M115 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M116
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 441)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+60^0$, inclination at $340^0$: $+7^0\,4\;1$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+76^0\,41'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Part of the type has not printed.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M116 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M117
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 441)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+60^0$, horizontal intensity at $190^0$: $375{,}0$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$475{,}0$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M117 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M118
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 441)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+55^0$, declination at $240^0$: $+26^0\,13'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-26^0\,13'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M118 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M119
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 441)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+40^0$, declination at $80^0$: $+5^0\,47'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-5^0\,47'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M119 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M120
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 441)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+25^0$, declination at $50^0$: $+3^0\,2{,}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+3^0\,22'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Part of the type has not printed.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M120 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M121
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 441)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $+25^0$, inclination at $20^0$: $+33^0\,17'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+33^0\,7'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M121 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M122
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 442)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-5^0$, declination at $230^0$: $+6^0\,5'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-6^0\,5'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M122 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M123
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 442)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-10^0$, intensity at $300^0$: $864{,}7$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$964{,}7$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M123 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M124
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 442)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-55^0$, inclination at $110^0$: $-75^0\,12'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-75^0\,42'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M124 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M125
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 442)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-55^0$, inclination at $120^0$: $-76^0\,38'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-76^0\,48'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M125 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M126
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 442)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-60^0$, inclination at $310^0$: $57^0\,45'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-57^0\,45'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M126 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M127
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 442)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-60^0$, horizontal intensity at $210^0$: $553{,}0$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$575{,}6$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M127 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M128
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 442)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-80^0$, inclination at $70^0$: $+75^0\,50'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-75^0\,50'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M128 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M129
+
+**Reported** · misprint in a formula
+
+number table of the atlas (plate without page number, scan leaf 442)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $-85^0$, inclination at $70^0$: $76^0\,44'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-76^0\,44'$
+~~~~
+
+**Evidence**
+
+~~~~text
+Calculated from the coefficients in vol. V, p. 150.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M129 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-R05
+
+**Documented** · error in the mathematics
+
+number tables of the atlas (four plates, scan leaves 439 to 442)
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The tables give the values that follow from the elements of the theory.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The four number tables of the atlas (scan leaves 439 to 442) have 10 656 values. Calculated again from the 24 coefficients in vol. V, p. 150, 515 of them deviate by more than the rounding (more than $0{,}16$ or $1{,}6'$). The 26 plain misprints among them stand in the list. 342 others recur in the same row 60, 90 or 180 degrees further on, probably because a term of the series was calculated wrongly once and then carried along: at $-20^0$, for example, $Y$ is off by $46{,}9$ at $50^0$, $140^0$, $230^0$ and $320^0$.
+~~~~
+
+**Scope**  
+Single values of these tables are not reliable to the last places.
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-R05 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-XII-M024
 
@@ -1476,6 +2337,41 @@ Found by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a rea
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-XII-R04 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
+## GAUSS-XII-M103
+
+**Reported** · misprint in a formula
+
+p. 398
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: item 8: $+152{,}589$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-152{,}589$
+~~~~
+
+**Evidence**
+
+~~~~text
+So in vol. V, p. 150, and in the expression “viertens” on p. 399; the tables of the atlas are calculated with the minus sign.
+~~~~
+
+**Scope**  
+None: the expression on the next page and the tables have the right sign.
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M103 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
 ## GAUSS-XII-M099
 
 **Reported** · misprint in a word
@@ -1507,6 +2403,73 @@ The 24 numbers stand in § 39; the numbers of the original edition were one too 
 Found by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a reader of the new English beside the original (Anthropic Claude Opus 5.6 at effort high), judged a second time by Claude Opus 5.6 at effort high; the print was looked up in the scan, and the correction worked out from the text, by hand or by calculation, by Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-XII-M099 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M130
+
+**Reported** · misprint in a formula
+
+p. 411
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: table, Hammerfest, longitude: $36^\circ46'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$23^\circ46'$
+~~~~
+
+**Evidence**
+
+~~~~text
+So in volume V, p. 157, with the same calculated declination $+12^\circ23'$; Hammerfest lies at $23^\circ41'$ east.
+~~~~
+
+**Scope**  
+Whoever calculates the values at the printed longitude does not get those of the table.
+
+**Attribution**  
+Found on 28 December 2026 by a program that compared the table with the one in volume V and calculated the differences; seen in the copy of the Hong Kong University of Science and Technology by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M130 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XII-M131
+
+**Reported** · misprint in a formula
+
+p. 411
+
+*Version*  
+Berlin: Julius Springer, 1929
+
+**Reading or claim**
+
+~~~~text
+The print has: table, Stockholm, difference of the inclination: $+0^\circ48'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-0^\circ48'$
+~~~~
+
+**Evidence**
+
+~~~~text
+$70^\circ52'-71^\circ40'$.
+~~~~
+
+**Attribution**  
+Found on 28 December 2026 by a program that compared the table with the one in volume V and calculated the differences; seen in the copy of the Hong Kong University of Science and Technology by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XII-M131 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-XII-M100
 

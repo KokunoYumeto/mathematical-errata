@@ -4,7 +4,7 @@ Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-32 documented · 50 reported
+37 documented · 61 reported
 
 ## GAUSS-XI1-M002
 
@@ -1304,6 +1304,274 @@ Found by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a rea
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-XI1-M050 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
+## GAUSS-XI1-M093
+
+**Reported** · misprint in a formula
+
+p. 347
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table, column $E$, Castor: $119$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$111$
+~~~~
+
+**Evidence**
+
+~~~~text
+Mean of the seven periods with the weights $p$: $(1\cdot52+4{,}6\cdot91+5{,}6\cdot118+1\cdot221)/12{,}2=110{,}9$.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M093 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-M094
+
+**Reported** · misprint in a formula
+
+p. 347
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table, column $E$, $\alpha$ Tauri: $89$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$99$
+~~~~
+
+**Evidence**
+
+~~~~text
+Mean of the seven periods with the weights $p$: $(3{,}7\cdot69+4{,}6\cdot93+2\cdot129+1\cdot176)/11{,}3=98{,}9$.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M094 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-M095
+
+**Reported** · misprint in a formula
+
+p. 347
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table, column $E$, $\alpha$ Serpentis: $184$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$180$
+~~~~
+
+**Evidence**
+
+~~~~text
+Mean of the seven periods with the weights $p$: $(3{,}8\cdot139+3{,}4\cdot173+1{,}8\cdot208+1{,}7\cdot228+0{,}9\cdot232)/11{,}6=179{,}9$.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M095 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-M096
+
+**Reported** · misprint in a formula
+
+p. 347
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table, column $E$, $\alpha^2$ Librae: $179$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$189$
+~~~~
+
+**Evidence**
+
+~~~~text
+Mean of the seven periods with the weights $p$: $(1\cdot125+2{,}7\cdot188+2{,}6\cdot214)/6{,}3=188{,}7$.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M096 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-F02
+
+**Documented** · slip of calculation
+
+p. 347, table \[4\] (declinations of the principal stars by periods), Castor, fourth column (mean epoch E)
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: 119.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+By the table itself: 111
+~~~~
+
+**Evidence**
+
+~~~~text
+E is the mean of the epochs of the periods weighted by p; the periods give 52, 91, 118, 221 with weights 1.0, 4.6, 5.6, 1.0 (sum 12.2, as printed), mean 110.9.
+~~~~
+
+**Scope**  
+None on the declination, which agrees with the weighted mean of the periods.
+
+**Attribution**  
+Found on 28 December 2026 by calculating all 35 rows of the table: A and p are the sums of the periods, delta and E the means weighted by p; all agree to the last figure or within 1.5 days except four values of E. The figure seen in two scans by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-ae37e090479833) · GAUSS-XI1-F02 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-F04
+
+**Documented** · slip of calculation
+
+p. 347, table \[4\] (declinations of the principal stars by periods), α Serpentis, fourth column (mean epoch E)
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: 184.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+By the table itself: 180
+~~~~
+
+**Evidence**
+
+~~~~text
+E is the mean of the epochs of the periods weighted by p; the periods give 139, 173, 208, 228, 232 with weights 3.8, 3.4, 1.8, 1.7, 0.9 (sum 11.6, as printed), mean 179.9.
+~~~~
+
+**Scope**  
+None on the declination, which agrees with the weighted mean of the periods.
+
+**Attribution**  
+Found on 28 December 2026 by calculating all 35 rows of the table: A and p are the sums of the periods, delta and E the means weighted by p; all agree to the last figure or within 1.5 days except four values of E. The figure seen in two scans by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-ae37e090479833) · GAUSS-XI1-F04 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-F03
+
+**Documented** · slip of calculation
+
+p. 347, table \[4\] (declinations of the principal stars by periods), α Tauri, fourth column (mean epoch E)
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: 89.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+By the table itself: 99
+~~~~
+
+**Evidence**
+
+~~~~text
+E is the mean of the epochs of the periods weighted by p; the periods give 69, 93, 129, 176 with weights 3.7, 4.6, 2.0, 1.0 (sum 11.3, as printed), mean 98.9.
+~~~~
+
+**Scope**  
+None on the declination, which agrees with the weighted mean of the periods.
+
+**Attribution**  
+Found on 28 December 2026 by calculating all 35 rows of the table: A and p are the sums of the periods, delta and E the means weighted by p; all agree to the last figure or within 1.5 days except four values of E. The figure seen in two scans by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-ae37e090479833) · GAUSS-XI1-F03 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-F05
+
+**Documented** · slip of calculation
+
+p. 347, table \[4\] (declinations of the principal stars by periods), α² Librae, fourth column (mean epoch E)
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: 179.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+By the table itself: 189
+~~~~
+
+**Evidence**
+
+~~~~text
+E is the mean of the epochs of the periods weighted by p; the periods give 125, 188, 214 with weights 1.0, 2.7, 2.6 (sum 6.3, as printed), mean 188.7.
+~~~~
+
+**Scope**  
+None on the declination, which agrees with the weighted mean of the periods.
+
+**Attribution**  
+Found on 28 December 2026 by calculating all 35 rows of the table: A and p are the sums of the periods, delta and E the means weighted by p; all agree to the last figure or within 1.5 days except four values of E. The figure seen in two scans by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-ae37e090479833) · GAUSS-XI1-F05 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
 ## GAUSS-XI1-M054
 
 **Reported** · misprint in a formula
@@ -2017,6 +2285,227 @@ Found by a program that compared all numbers of the tables with the scans and te
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-XI1-M092 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
+## GAUSS-XI1-R11
+
+**Documented** · error in the mathematics
+
+p. 469, table h 2)
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The printed apices follow from the printed normal equations.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Not all apices printed on this page solve the printed equations. Solved again, the equations of the decades 2, 4, 5, 8, 14, 15, 18 (both rows), 30, 34 and 36 give values that differ from the printed ones by more than the rounding. The largest difference is in decade 5: $A=251^0\,32', D=+42^0\,2'$, printed $235^0\,30', +38^0\,1'$. In decade 39 $\log X$ belongs to a negative number, so that $A=274^0\,57'$, printed $265^0\,3'$.
+~~~~
+
+**Scope**  
+Single values of these tables are not reliable to the last places.
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-R11 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-M097
+
+**Reported** · misprint in a formula
+
+p. 470
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table $\mathfrak h$ 3), group 13, $\Sigma zz$: $8.17810$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$6.17810$
+~~~~
+
+**Evidence**
+
+~~~~text
+The three sums of squares of a group add up to $30$.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M097 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-M098
+
+**Reported** · misprint in a formula
+
+p. 470
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table $\mathfrak h$ 5), $\Sigma xz$ of the rows 121---180, 181---240, 241---300: $-1.11104$, $+4.52721$, $-2.57438$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-2.57438$, $-1.11104$, $+4.52721$
+~~~~
+
+**Evidence**
+
+~~~~text
+The three numbers have changed places: with this order the sum for 121---240 is $-3.68542$, as printed, and the printed apices come out.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M098 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-M099
+
+**Reported** · misprint in a formula
+
+p. 470
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table $\mathfrak h$ 5), row 241---300, $\Sigma yy$: $10.38033$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$16.38033$
+~~~~
+
+**Evidence**
+
+~~~~text
+The three sums of squares add up to $60$.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M099 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-M100
+
+**Reported** · misprint in a formula
+
+p. 470
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table $\mathfrak h$ 5), row 241---390, $\Sigma xz$: $-4.38055$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-4.38955$
+~~~~
+
+**Evidence**
+
+~~~~text
+$4.52721-8.91676$.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M100 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-M101
+
+**Reported** · misprint in a formula
+
+p. 470
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table $\mathfrak h$ 5), row 1---180, $\Sigma zz$: $49.19761$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$40.19761$
+~~~~
+
+**Evidence**
+
+~~~~text
+$28.18998+12.00763$.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M101 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-M102
+
+**Reported** · misprint in a formula
+
+p. 470
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: table $\mathfrak h$ 5), row 1---390, $\Sigma\eta$: $+150.69133$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$+150.60133$
+~~~~
+
+**Evidence**
+
+~~~~text
+$46.04847+49.12735+55.42551$.
+~~~~
+
+**Attribution**  
+Found by a program that calculated the numbers again; looked up in the scan by Anthropic Claude Opus 5.6 at effort max, 27 December 2026. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-XI1-M102 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
 ## GAUSS-XI1-R10
 
 **Documented** · error in the mathematics
@@ -2610,6 +3099,41 @@ The factor $T$ is missing; the next formula (p. 68) has it.
 Found by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a reader of the new English beside the original (Anthropic Claude Opus 5.6 at effort high), judged a second time by Claude Opus 5.6 at effort high; the print was looked up in the scan, and the correction worked out from the text, by hand or by calculation, by Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-XI1-M010 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI1-F01
+
+**Reported** · misprint in a formula
+
+p. 69 (Physik, Berechnung magnetischer Kräfte), second equation of condition
+
+*Version*  
+Berlin: Julius Springer, 1927
+
+**Reading or claim**
+
+~~~~text
+The print has: $0=aAB+bAC-cAB-bAC-aBC$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$0=aAB+aAC-cAB-bAC-aBC$
+~~~~
+
+**Evidence**
+
+~~~~text
+This is $0=\frac aA+\frac bB+\frac cC-\frac aB-\frac aC$, which stands beside it, multiplied by $-ABC$.
+~~~~
+
+**Scope**  
+As printed the two middle terms would cancel and the equation is false; the forms beside and below it are right.
+
+**Attribution**  
+Found on 28 December 2026 by calculation with exact fractions from the definitions of the page (e=3, E=7, r=2, R=5): as printed the sum is -245/408, with aAC it is 0; all other equations of the page hold. The page seen in the scan by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-ae37e090479833) · GAUSS-XI1-F01 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-XI1-M011
 

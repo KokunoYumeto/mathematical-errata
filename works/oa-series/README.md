@@ -97,6 +97,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Introduction to Mathematical Reasoning](introduction-to-mathematical-reasoning-5143ad7.md) | Chris Woodward | [14](introduction-to-mathematical-reasoning-5143ad7.md) |
 | [Introduction to Spectral Theory](introduction-to-spectral-theory-678887f.md) | Stéphane Nonnenmacher | [1](introduction-to-spectral-theory-678887f.md) |
 | [Introduction to Tensor Products of Banach Spaces](introduction-to-tensor-products-of-banach-spa-a14f28d.md) | Raymond A. Ryan | [13](introduction-to-tensor-products-of-banach-spa-a14f28d.md) |
+| [Kadison’s problem and ergodicity of the bicentralizer flow](kadisons-problem-and-ergodicity-of-the-bicent-61c7472.md) | Amine Marrakchi | [1](kadisons-problem-and-ergodicity-of-the-bicent-61c7472.md) |
 | [KechrisMarks2020 (the run cites the work by this key; the record gives no title)](kechrismarks2020-the-run-cites-the-work-by-th-17f500c.md) | Alexander S. Kechris, Andrew S. Marks | [1](kechrismarks2020-the-run-cites-the-work-by-th-17f500c.md) |
 | [Kempf2023TensorProductMultilevel (the run cites the work by this key; the record gives no title)](kempf2023tensorproductmultilevel-the-run-cite-4de5551.md) | Rüdiger Kempf | [7](kempf2023tensorproductmultilevel-the-run-cite-4de5551.md) |
 | [Krieger’s finite generator theorem for actions of countable groups I](kriegers-finite-generator-theorem-for-actions-e0bdaec.md) | Brandon Seward | [1](kriegers-finite-generator-theorem-for-actions-e0bdaec.md) |
@@ -228,7 +229,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [The optimal differentiation basis and liftings of L-infinity](the-optimal-differentiation-basis-and-lifting-a8ec940.md) | Jürgen Bliedtner and Peter A. Loeb | [8](the-optimal-differentiation-basis-and-lifting-a8ec940.md) |
 | [The theory of integration in a space of an infinite number of dimensions](the-theory-of-integration-in-a-space-of-an-in-06b0c37.md) | Børge Jessen | [1](the-theory-of-integration-in-a-space-of-an-in-06b0c37.md) |
 | [Theory of Operator Algebras I](theory-of-operator-algebras-i-7195682.md) | Masamichi Takesaki | [1–120](theory-of-operator-algebras-i-7195682.md), [121–156](theory-of-operator-algebras-i-7195682-2.md) |
-| [Theory of Operator Algebras II](theory-of-operator-algebras-ii-64a450f.md) | Masamichi Takesaki | [119](theory-of-operator-algebras-ii-64a450f.md) |
+| [Theory of Operator Algebras II](theory-of-operator-algebras-ii-64a450f.md) | Masamichi Takesaki | [120](theory-of-operator-algebras-ii-64a450f.md) |
 | [Theory of Operator Algebras III](theory-of-operator-algebras-iii-f81a905.md) | Masamichi Takesaki | [88](theory-of-operator-algebras-iii-f81a905.md) |
 | [TolandWilliams1998preprint (the run cites the work by this key; the record gives no title)](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) | John F. Toland, David Williams | [6](tolandwilliams1998preprint-the-run-cites-the-d405b77.md) |
 | [Topics in the theory of Pettis integration](topics-in-the-theory-of-pettis-integration-8a70c16.md) | Kazimierz Musiał | [6](topics-in-the-theory-of-pettis-integration-8a70c16.md) |

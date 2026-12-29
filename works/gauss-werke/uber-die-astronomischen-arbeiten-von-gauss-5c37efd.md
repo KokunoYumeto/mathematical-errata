@@ -4,7 +4,7 @@ Martin Brendel
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-19 documented · 31 reported
+19 documented · 32 reported
 
 ## GAUSS-XI2-M083
 
@@ -887,6 +887,38 @@ $y=C\sqrt{1-u^2}$ just before; $x$ and $y$ must have the same factor.
 Found by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a reader of the new English beside the original (Anthropic Claude Opus 5.6 at effort high), judged a second time by Claude Opus 5.6 at effort high; the print was looked up in the scan, and the correction worked out from the text, by hand or by calculation, by Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-XI2-M115 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-XI2-F01
+
+**Reported** · misprint in a formula
+
+p. III 224 (interpolation of periodic functions)
+
+*Version*  
+in: Carl Friedrich Gauss, Werke, volume XI, part 2, 1924–1929
+
+**Reading or claim**
+
+~~~~text
+The print has: $\alpha_i=\alpha_i\varepsilon^i$, $\beta_i=b_i\varepsilon^i$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\alpha_i=a_i\varepsilon^i$, $\beta_i=b_i\varepsilon^i$.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Attribution**  
+Found on 28 December 2026: the letter after the equals sign has the shape of the other alphas of the page in the scan; seen by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-ae37e090479833) · GAUSS-XI2-F01 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-XI2-M116
 

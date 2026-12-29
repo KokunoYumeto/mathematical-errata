@@ -4,7 +4,7 @@ Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-22 documented · 84 reported
+22 documented · 90 reported
 
 ## GAUSS-IV-M020
 
@@ -568,6 +568,73 @@ Found by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a rea
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-IV-M042 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
+## GAUSS-IV-M116
+
+**Reported** · misprint in a formula
+
+p. 174 (Tafeln zur Bestimmung des Zeitwerthes von einfachen Leibrenten und von Verbindungsrenten, Frauen)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1873
+
+**Reading or claim**
+
+~~~~text
+The print has: women, age $55$, $3\tfrac{1}{2}$ per cent: $11{,}2634$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$11{,}2663$
+~~~~
+
+**Evidence**
+
+~~~~text
+The logarithm beside it, $1{,}05177$, belongs to $11{,}2663$, and the mortality table of p. 174 gives $11{,}2663$ too.
+~~~~
+
+**Scope**  
+The value of the annuity is 0.003 too small.
+
+**Attribution**  
+Found on 28 December 2026 by calculating the whole table from the printed numbers of the living (316 single and 3,098 joint annuities); seen in the scan by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-IV-M116 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-IV-M117
+
+**Reported** · misprint in a formula
+
+p. 175 (Tafeln zur Bestimmung des Zeitwerthes von einfachen Leibrenten und von Verbindungsrenten, Männer)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1873
+
+**Reading or claim**
+
+~~~~text
+The print has: men, age $79$, decrement: $6364\;50$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$6364\;90$
+~~~~
+
+**Evidence**
+
+~~~~text
+$3{,}05576\;05-2{,}99211\;15=0{,}06364\;90$.
+~~~~
+
+**Attribution**  
+Found on 28 December 2026 by taking the differences of the printed logarithms; seen in the scan by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-IV-M117 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
 ## GAUSS-IV-M095
 
 **Reported** · misprint in a formula
@@ -858,6 +925,41 @@ $F$ is taken at the age $M$ of the man, as on the right side.
 Found by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a reader of the new English beside the original (Anthropic Claude Opus 5.6 at effort high), judged a second time by Claude Opus 5.6 at effort high; the print was looked up in the scan, and the correction worked out from the text, by hand or by calculation, by Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-IV-M049 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-IV-M115
+
+**Reported** · misprint in a formula
+
+p. 186 (Tafeln zur Bestimmung des Zeitwerthes von einfachen Leibrenten und von Verbindungsrenten, Einrichtung und Gebrauch der Tafeln)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1873
+
+**Reading or claim**
+
+~~~~text
+The print has: $P^0-\tfrac{1}{99}\tfrac{105}{104}P^0-\tfrac{11}{1152}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$P^0-\tfrac{1}{90}\tfrac{105}{104}P^0-\tfrac{11}{1152}$
+~~~~
+
+**Evidence**
+
+~~~~text
+$\tfrac{1}{90}\cdot\tfrac{105}{104}=\tfrac{7}{624}$, the factor given above for 4 per cent; for $P^0=11.7179$ it gives the printed $0.1314\,5$, while $\tfrac{1}{99}$ would give $0.1195$.
+~~~~
+
+**Scope**  
+Whoever corrects an older value with the printed factor gets a wrong value of the pension.
+
+**Attribution**  
+Found on 28 December 2026 by calculating the fractions of the page; seen in the copy of the University of Richmond (archive.org) by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-IV-M115 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-IV-M050
 
@@ -1520,6 +1622,76 @@ Found by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a rea
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-IV-M068 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
+## GAUSS-IV-M118
+
+**Reported** · misprint in a formula
+
+p. 296 (Untersuchungen über Gegenstände der höhern Geodaesie, erste Abhandlung, Tafel)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1873
+
+**Reading or claim**
+
+~~~~text
+The print has: $Q+q=53^\circ18^\prime$, $\log m$: $14$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$13$
+~~~~
+
+**Evidence**
+
+~~~~text
+The formulas of the treatise give $12{,}68$; the neighbours $12$, $14$, $15$ agree with $11{,}70$, $13{,}70$, $14{,}79$.
+~~~~
+
+**Scope**  
+One unit of the tenth decimal.
+
+**Attribution**  
+Found on 28 December 2026 by calculating the whole table from the formulas of the treatise (2,186 values); seen in the scan by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-IV-M118 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-IV-M119
+
+**Reported** · misprint in a formula
+
+p. 300 (Untersuchungen über Gegenstände der höhern Geodaesie, erste Abhandlung, Tafel)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1873
+
+**Reading or claim**
+
+~~~~text
+The print has: $Q+q=58^\circ39^\prime$, $k$: $7^{\prime\prime}484$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$7^{\prime\prime}494$
+~~~~
+
+**Evidence**
+
+~~~~text
+It stands between $7{,}451$ and $7{,}536$, with equal steps of $0{,}042$; the formula gives $7{,}495$.
+~~~~
+
+**Scope**  
+The reduction taken from this line is 0.01 of a second too small for the unit of the table.
+
+**Attribution**  
+Found on 28 December 2026 by calculating the whole table from the formulas of the treatise (2,186 values); seen in the scan by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-IV-M119 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
 ## GAUSS-IV-M069
 
 **Reported** · misprint in a formula
@@ -1714,6 +1886,41 @@ By the numbers above and below.
 Found by a program that compared all numbers of the tables with the scans and tested smooth columns, sums and differences; looked up in the scan and calculated by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-IV-M097 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-IV-M120
+
+**Reported** · misprint in a formula
+
+p. 337 (Untersuchungen über Gegenstände der höhern Geodaesie, zweite Abhandlung, Tafel)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1873
+
+**Reading or claim**
+
+~~~~text
+The print has: $B=51^\circ37^\prime$, $\log(3)$: $72$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$73$
+~~~~
+
+**Evidence**
+
+~~~~text
+The lines before and after have $73$, and the formula of p. 329 gives $1{,}948729$.
+~~~~
+
+**Scope**  
+One unit of the last place.
+
+**Attribution**  
+Found on 28 December 2026 by calculating the whole table from the formulas of p. 329 (1,104 values); seen in the scan by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
+
+[Source](../../SOURCES.md#src-534f1df4ba85e5) · GAUSS-IV-M120 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-IV-M074
 
