@@ -300,6 +300,14 @@ Jean-Pierre Serre. AI-produced readings from the French and English edition revi
 
 5e06c9d20f41bcb06ff2014c9c321685dbc0dc5851bd6d3af1431c7374058bbc
 
+## src-0a306472c0f1ad
+
+[Floquet, papers on linear differential equations with periodic coefficients, 1883 and 1884 · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/floquet-papers)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+0a306472c0f1adffafac2412e12df95713ca4985f3cb993d2aaf97fb77cd67de
+
 ## src-177ec9f424310e
 
 Fondements de la géométrie algébrique · review of the printed original
@@ -690,6 +698,22 @@ The credit of each record names the readers and what they compared. No human has
 
 f2706fabc97fbb72f0271855c80c0a64b6f0df93ec1731bd8cecdd518f7a28f9
 
+## src-bc99e362548fae
+
+[Hecke, papers of 1917 to 1928 · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hecke-papers)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+bc99e362548fae9a2e0f432eb79f93148132a1319e6c26b3e3af610ad3e9be76
+
+## src-4ed57021ffd845
+
+[Hensel, papers of 1897 to 1904 and Theorie der algebraischen Zahlen (1908) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+4ed57021ffd84572cd630d1026b4501d18a672a34d72a390aea0d1037c34b1f8
+
 ## src-fe3754be9e3c3b
 
 Jiří Lebl · Basic Analysis and Guide to Cultivating Complex Analysis · review of 4 December 2026
@@ -738,6 +762,14 @@ The credit of each record names who found it and what was compared. No human has
 
 6c6671dcd638d40a8473ef330a0ab1274b94ba31a22036ce57e1bb54b4abf5f6
 
+## src-ff92d0795be7ad
+
+[Landau, papers of 1903 to 1918 · misprints, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau-papers)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+ff92d0795be7adbabf98bde60a4bf2e35d6b2b965b704e3311a6911e2975a260
+
 ## src-b902aa7574510a
 
 Le superficie algebriche · 1949 print and transcription
@@ -769,6 +801,14 @@ OpenAI Codex GPT-5.6 Sol at reasoning effort ultra. Compared with the author’s
 The credit of each record names who found it and what was compared. No human has checked the list.
 
 951b435a531361c2e5a9df729313eb089b8d8ea41a991482c9b2f5410a927c74
+
+## src-520d06b071e547
+
+[Lindelöf, papers of 1894 and 1908 · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/lindelof-papers)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+520d06b071e547d6fcd972cd5d9ad5f27dd9ef3fae15c5cc0a52c0c2c1c980c6
 
 ## src-c5b4cecd713679
 
@@ -816,13 +856,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-644ceeba1e85a5
+## src-c46f3724e57a1c
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-644ceeba1e85a5ad45aa659c37dbb2edab5b72143f163be69f3fa740c28af99a
+c46f3724e57a1c71effe5f1811f1436fcdfbe879e3f77d528e9d2fb5bc42d077
 
 ## src-34af52516347a1
 
@@ -959,6 +999,14 @@ The credit of each record names who found it and what was compared. No human has
 The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
 
 936ab30cf3927e7dfeeb8534fbe2cd852c83f6d9c244f0797d570cef43f72c3d
+
+## src-f995c52b66be9a
+
+[Poincaré, papers on Fuchsian functions, uniformization, algebraic curves and his last theorem of geometry, 1887 to 1912 · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+f995c52b66be9a35e7814ceea3e3c453db630075657c1567aa8a1b176807733e
 
 ## src-6ede2a1e6acf0c
 
@@ -1203,6 +1251,14 @@ Pierre Deligne, Nicholas Katz and collaborators. These AI-produced readings iden
 Pierre Deligne, Nicholas Katz and collaborators. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.
 
 3b3b843448794582b26a51cea9e508c9dd6ca01db11ab8b681c867f698a131b8
+
+## src-182a5c64f33880
+
+Single findings in published papers and books, December 2026
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+182a5c64f338808c0cc656cb745720fc3fa1eb383cdfbc1cbcabcfb97556a260
 
 ## src-d02ababaae3e61
 
@@ -1741,6 +1797,14 @@ Stacks Project · Schemes
 [Stacks Project · Stratifications](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/extensions/stratifications/STACKS_ERRATA.tsv)
 
 2d2d9b1b9b11f7b73c5b5100a1aac83c467e0a154f4a35e3c6f03ae9c75e698d
+
+## src-97ee4e2be3684b
+
+[Steiner, Gesammelte Werke · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steiner-werke)
+
+The credit of each record names who found it and what was compared. No human has checked the list.
+
+97ee4e2be3684b727ba491e0f539e85e6b1d1052ed46dc93a3ce73ee6cde08c7
 
 ## src-32685e7c19764e
 

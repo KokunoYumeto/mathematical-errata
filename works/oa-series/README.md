@@ -63,6 +63,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Diameter 2 Properties](diameter-2-properties-ff3bb52.md) | Johann Langemets | [1](diameter-2-properties-ff3bb52.md) |
 | [Duality for crossed products and the structure of von Neumann algebras of type III](duality-for-crossed-products-and-the-structur-dad4ffd.md) | Masamichi Takesaki | [1](duality-for-crossed-products-and-the-structur-dad4ffd.md) |
 | [Dualizability and index of subfactors](dualizability-and-index-of-subfactors-86f58ef.md) | Arthur Bartels, Christopher L. Douglas and André Henriques | [1](dualizability-and-index-of-subfactors-86f58ef.md) |
+| [Dynamical entropy of C\*-algebras and von Neumann algebras](dynamical-entropy-of-c-algebras-and-von-neuma-b9556da.md) | Alain Connes, Heide Narnhofer and Walter Thirring | [1](dynamical-entropy-of-c-algebras-and-von-neuma-b9556da.md) |
 | [Entanglement of Formation of an Arbitrary State of Two Rebits](entanglement-of-formation-of-an-arbitrary-sta-c04d06d.md) | Carlton M. Caves, Christopher A. Fuchs and Pranaw Rungta | [5](entanglement-of-formation-of-an-arbitrary-sta-c04d06d.md) |
 | [Equivariant measurable liftings](equivariant-measurable-liftings-7b2812f.md) | Nicolas Monod | [10](equivariant-measurable-liftings-7b2812f.md) |
 | [Ergodic Decomposition of Dirichlet Forms via Direct Integrals and Applications](ergodic-decomposition-of-dirichlet-forms-via-299ea06.md) | Lorenzo Dello Schiavo | [3](ergodic-decomposition-of-dirichlet-forms-via-299ea06.md) |
@@ -82,6 +83,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Grothendieck inequality, random matrices and quantum expanders](grothendieck-inequality-random-matrices-and-q-1ec96bd.md) | Gilles Pisier; recorded by Kei Hasegawa | [3](grothendieck-inequality-random-matrices-and-q-1ec96bd.md) |
 | [Grothendieck1955\_1966 (the run cites the work by this key; the record gives no title)](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) | Alexander Grothendieck | [1](grothendieck1955-1966-the-run-cites-the-work-47b5767.md) |
 | [Grothendieck’s theorem, past and present, expanded version](grothendiecks-theorem-past-and-present-expand-6dd6492.md) | Gilles Pisier | [3](grothendiecks-theorem-past-and-present-expand-6dd6492.md) |
+| [Groupe modulaire d’une espérance conditionnelle dans une algèbre de von Neumann](groupe-modulaire-dune-esperance-conditionnell-5a625b3.md) | François Combes and Claire Delaroche | [1](groupe-modulaire-dune-esperance-conditionnell-5a625b3.md) |
 | [Grundzüge der Mengenlehre](grundzuge-der-mengenlehre-9885167.md) | Felix Hausdorff | [1](grundzuge-der-mengenlehre-9885167.md) |
 | [Hahn–Banach Theorem](hahnbanach-theorem-1c47bc8.md) | Stefano Bianchini | [13](hahnbanach-theorem-1c47bc8.md) |
 | [Higher moments of Banach space valued random variables](higher-moments-of-banach-space-valued-random-0fc0ef4.md) | Svante Janson and Sten Kaijser | [1](higher-moments-of-banach-space-valued-random-0fc0ef4.md) |
@@ -158,6 +160,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [On integration in vector spaces](on-integration-in-vector-spaces-decf7cb.md) | B. J. Pettis | [3](on-integration-in-vector-spaces-decf7cb.md) |
 | [On reduction theory and Brown measure for closed unbounded operators](on-reduction-theory-and-brown-measure-for-clo-937528c.md) | K. Dykema, J. Noles, F. Sukochev and D. Zanin | [9](on-reduction-theory-and-brown-measure-for-clo-937528c.md) |
 | [On the Modular Theory of von Neumann Algebras](on-the-modular-theory-of-von-neumann-algebras-f87da00.md) | Edward Boey | [9](on-the-modular-theory-of-von-neumann-algebras-f87da00.md) |
+| [On the dual weights for crossed products of von Neumann algebras I. Removing separability conditions](on-the-dual-weights-for-crossed-products-of-v-69a1f3e.md) | Uffe Haagerup | [4](on-the-dual-weights-for-crossed-products-of-v-69a1f3e.md) |
 | [On the existence of lower densities in noncomplete measure spaces](on-the-existence-of-lower-densities-in-noncom-af52c4c.md) | Siegfried Graf and Heinrich von Weizsäcker | [2](on-the-existence-of-lower-densities-in-noncom-af52c4c.md) |
 | [On the existence of strong liftings in second countable topological spaces](on-the-existence-of-strong-liftings-in-second-73f2a80.md) | Siegfried Graf | [2](on-the-existence-of-strong-liftings-in-second-73f2a80.md) |
 | [On the lifting property](on-the-lifting-property-49d9ade.md) | William F. Donoghue, Jr. | [1](on-the-lifting-property-49d9ade.md) |
@@ -169,6 +172,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Operator Algebras: Theory of C\*-Algebras and von Neumann Algebras, revised author version](operator-algebras-theory-of-c-algebras-and-vo-1f1d2c2.md) | Bruce Blackadar | [28](operator-algebras-theory-of-c-algebras-and-vo-1f1d2c2.md) |
 | [Operator Theoretic Aspects of Ergodic Theory](operator-theoretic-aspects-of-ergodic-theory-b5736a3.md) | Tanja Eisner, Bálint Farkas, Markus Haase and Rainer Nagel | [5](operator-theoretic-aspects-of-ergodic-theory-b5736a3.md) |
 | [Operator valued weights without structure theory](operator-valued-weights-without-structure-the-3f5e1f9.md) | Tony Falcone, Masamichi Takesaki | [1](operator-valued-weights-without-structure-the-3f5e1f9.md) |
+| [Operator-valued weights in von Neumann algebras, II](operator-valued-weights-in-von-neumann-algebr-ce363f1.md) | Uffe Haagerup | [3](operator-valued-weights-in-von-neumann-algebr-ce363f1.md) |
 | [Operators which are the difference of two projections](operators-which-are-the-difference-of-two-pro-982bad2.md) | Esteban Andruchow | [4](operators-which-are-the-difference-of-two-pro-982bad2.md) |
 | [Ordinary Differential Equations and Dynamical Systems](ordinary-differential-equations-and-dynamical-96f1c37.md) | Gerald Teschl | [3](ordinary-differential-equations-and-dynamical-96f1c37.md) |
 | [Pisier2013UNCUT (the run cites the work by this key; the record gives no title)](pisier2013uncut-the-run-cites-the-work-by-thi-ef94e4e.md) | Gilles Pisier | [1](pisier2013uncut-the-run-cites-the-work-by-thi-ef94e4e.md) |

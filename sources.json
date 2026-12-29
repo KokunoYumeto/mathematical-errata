@@ -83,6 +83,12 @@
     "title": "Stacks Project · correction proposals 40",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r40/source-map.jsonl"
   },
+  "src-0a306472c0f1ad": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "0a306472c0f1adffafac2412e12df95713ca4985f3cb993d2aaf97fb77cd67de",
+    "title": "Floquet, papers on linear differential equations with periodic coefficients, 1883 and 1884 · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/floquet-papers"
+  },
   "src-0a4709162345c3": {
     "attribution": "Oscar Levin and contributors listed in the original errata.",
     "sha256": "0a4709162345c3536125cbf6ab10985ae8a051ea13447d86f662dfdccc3d3f5a",
@@ -153,6 +159,12 @@
     "attribution": "Alexander Grothendieck. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
     "sha256": "177ec9f424310e8f88d7a585e73b0f5d6d7e9ccea2f2aa79777efb828802ab4e",
     "title": "Fondements de la géométrie algébrique · review of the printed original",
+    "url": ""
+  },
+  "src-182a5c64f33880": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "182a5c64f338808c0cc656cb745720fc3fa1eb383cdfbc1cbcabcfb97556a260",
+    "title": "Single findings in published papers and books, December 2026",
     "url": ""
   },
   "src-19a92563cff77c": {
@@ -485,6 +497,12 @@
     "title": "The (3,4,∞) family of complex six-spheres · Paper V, v7, TeX as released on 15 December 2026",
     "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/V/v7/S6_series_V.tex"
   },
+  "src-4ed57021ffd845": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "4ed57021ffd84572cd630d1026b4501d18a672a34d72a390aea0d1037c34b1f8",
+    "title": "Hensel, papers of 1897 to 1904 and Theorie der algebraischen Zahlen (1908) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers"
+  },
   "src-4f695d1d65f71c": {
     "attribution": "Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run writing the readable proof of VP versus VNP. Each entry states its check level.",
     "sha256": "4f695d1d65f71cc66fea62d92668ea84297291de9e69d4db325393ef15a5c88b",
@@ -496,6 +514,12 @@
     "sha256": "50ad7c49ba92ed8b56b13eb7d3b8bf1c49c59ea54aa67e04ee385d7b88e47d97",
     "title": "Studies of mathematical statements and proofs · 50ad7c49",
     "url": ""
+  },
+  "src-520d06b071e547": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "520d06b071e547d6fcd972cd5d9ad5f27dd9ef3fae15c5cc0a52c0c2c1c980c6",
+    "title": "Lindelöf, papers of 1894 and 1908 · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/lindelof-papers"
   },
   "src-534f1df4ba85e5": {
     "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
@@ -568,12 +592,6 @@
     "sha256": "63fea7a31c3a687a66847fe2aa2a675b3e4b6099390fef01975b07c4b36c0f2a",
     "title": "Stacks Project · correction proposals 27",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r27/source-map.jsonl"
-  },
-  "src-644ceeba1e85a5": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "644ceeba1e85a5ad45aa659c37dbb2edab5b72143f163be69f3fa740c28af99a",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
   },
   "src-65351a6b2f1587": {
     "attribution": "Written by Anthropic Claude Opus 5.6 at effort max, 23 December 2026. No human has checked it.",
@@ -935,6 +953,12 @@
     "title": "Bianchi, Lezioni di geometria differenziale, volume II · errors in the mathematics, December 2026",
     "url": "https://github.com/KokunoYumeto/bianchi-lezioni"
   },
+  "src-97ee4e2be3684b": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "97ee4e2be3684b727ba491e0f539e85e6b1d1052ed46dc93a3ce73ee6cde08c7",
+    "title": "Steiner, Gesammelte Werke · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/steiner-werke"
+  },
   "src-97fa0d3600b9be": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "97fa0d3600b9be9a1ee54e0a5956fe70266fd27a1d891c0df3cf69cdeed8b018",
@@ -1169,6 +1193,12 @@
     "title": "Gordan, De linea geodetica (1862) · misprints and slips of the print, from the bilingual edition of 2026",
     "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/short-works/reader/appendix.tex"
   },
+  "src-bc99e362548fae": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "bc99e362548fae9a2e0f432eb79f93148132a1319e6c26b3e3af610ad3e9be76",
+    "title": "Hecke, papers of 1917 to 1928 · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hecke-papers"
+  },
   "src-bd3472669dc12f": {
     "attribution": "Pierre Deligne, Nicholas Katz and collaborators. AI-produced comparison with the French printing.",
     "sha256": "bd3472669dc12f988a3d3feecec38c062acdb3169b5d1ee6d746224590f68347",
@@ -1234,6 +1264,12 @@
     "sha256": "c3fca50ecf9a6859b20e3754e6ddfd12e38eb658e263959bed625672d3a77928",
     "title": "Stacks Project · correction proposals 18",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl"
+  },
+  "src-c46f3724e57a1c": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "c46f3724e57a1c71effe5f1811f1436fcdfbe879e3f77d528e9d2fb5bc42d077",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
   },
   "src-c47f71d3855abd": {
     "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",
@@ -1559,6 +1595,12 @@
     "title": "Stacks Project · correction proposals 12",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r12/source-map.jsonl"
   },
+  "src-f995c52b66be9a": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "f995c52b66be9a35e7814ceea3e3c453db630075657c1567aa8a1b176807733e",
+    "title": "Poincaré, papers on Fuchsian functions, uniformization, algebraic curves and his last theorem of geometry, 1887 to 1912 · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers"
+  },
   "src-fb10561fabe559": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",
     "sha256": "fb10561fabe559d0d469688eb652b6169343050b62098d91906ec47f9c5937e8",
@@ -1606,5 +1648,11 @@
     "sha256": "ff5ee0242c1c82a241d15f3fa779886db6dd8878e63c09ef79ba7ec64b9972be",
     "title": "VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7 · SOURCE_FINDINGS.tsv",
     "url": ""
+  },
+  "src-ff92d0795be7ad": {
+    "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
+    "sha256": "ff92d0795be7adbabf98bde60a4bf2e35d6b2b965b704e3311a6911e2975a260",
+    "title": "Landau, papers of 1903 to 1918 · misprints, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/landau-papers"
   }
 }

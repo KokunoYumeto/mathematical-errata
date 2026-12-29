@@ -211,6 +211,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Harman and Snowden, Pre-Galois categories and Fraisse theorem](harman-and-snowden-pre-galois-categories-and-36bfc1a.md) | Nate Harman, Andrew Snowden | [1](harman-and-snowden-pre-galois-categories-and-36bfc1a.md) |
 | [Hiroaki Nakamura; C6ANakamura2013](hiroaki-nakamura-c6anakamura2013-bee6440.md) | Hiroaki Nakamura | [2](hiroaki-nakamura-c6anakamura2013-bee6440.md) |
 | [Hironori Matsuue](hironori-matsuue-81e0720.md) | Hironori Matsuue | [1](hironori-matsuue-81e0720.md) |
+| [Homotopy Type and Homology](homotopy-type-and-homology-8c347d5.md) | Hans-Joachim Baues | [1](homotopy-type-and-homology-8c347d5.md) |
 | [Hossein Movasati, A Differential Introduction to Modular Forms and Elliptic Curves](hossein-movasati-a-differential-introduction-829fdb3.md) | Hossein Movasati | [5](hossein-movasati-a-differential-introduction-829fdb3.md) |
 | [Howard, Millson, Snowden and Vakil](howard-millson-snowden-and-vakil-d7bbdab.md) | Benjamin Howard, John Millson, Andrew Snowden, Ravi Vakil | [1](howard-millson-snowden-and-vakil-d7bbdab.md) |
 | [J. Peter May, Finite spaces and larger contexts](j-peter-may-finite-spaces-and-larger-contexts-9f49d01.md) | J. Peter May | [2](j-peter-may-finite-spaces-and-larger-contexts-9f49d01.md) |
@@ -382,6 +383,8 @@ Choose a work or section to see the passage, the observation and the reasons for
 | [Tien-Cuong Dinh; Viet-Anh Nguyen](tien-cuong-dinh-viet-anh-nguyen-501d1f9.md) | Tien-Cuong Dinh, Viet-Anh Nguyen | [1](tien-cuong-dinh-viet-anh-nguyen-501d1f9.md) |
 | [Timothy B. P. Clark and Alexandre Tchernev, Regular CW-complexes and poset resolutions of monomial ideals](timothy-b-p-clark-and-alexandre-tchernev-regu-3065887.md) | Timothy B. P. Clark, Alexandre Tchernev | [1](timothy-b-p-clark-and-alexandre-tchernev-regu-3065887.md) |
 | [TomeAStacksPDDetector](tomeastackspddetector-7305613.md) | Not stated separately in the record | [1](tomeastackspddetector-7305613.md) |
+| [Topology, intersections and flat modules](topology-intersections-and-flat-modules-376bc6b.md) | Carmelo A. Finocchiaro and Dario Spirito | [1](topology-intersections-and-flat-modules-376bc6b.md) |
+| [Towards 2-derivators for formal ∞-category theory](towards-2-derivators-for-formal-category-theo-fb1eaec.md) | Nicola Di Vittorio | [3](towards-2-derivators-for-formal-category-theo-fb1eaec.md) |
 | [Université des sciences et techniques du Languedoc, cote71; separately identified supplied dossier](universite-des-sciences-et-techniques-du-lang-5298c63.md) | Université des sciences et techniques du Languedoc | [1](universite-des-sciences-et-techniques-du-lang-5298c63.md) |
 | [Université des sciences et techniques du Languedoc, personnel circular in cote74](universite-des-sciences-et-techniques-du-lang-f56c9e1.md) | Université des sciences et techniques du Languedoc | [1](universite-des-sciences-et-techniques-du-lang-f56c9e1.md) |
 | [Unnumbered inserted draft leaf in the Grothendieck archive, cote71; individual hand not attributed here](unnumbered-inserted-draft-leaf-in-the-grothen-572101f.md) | Not stated separately in the record | [2](unnumbered-inserted-draft-leaf-in-the-grothen-572101f.md) |
