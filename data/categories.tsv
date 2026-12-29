@@ -1,10 +1,11 @@
 category	count
+misprint in a formula	7268
 printed reading	6000
-misprint in a formula	4927
 mathematics	1765
 Reading of the English text	1735
+misprint in a word	1632
 faithful_error	1493
-misprint in a word	1473
+error in the mathematics	1245
 misprint of the original	1104
 typography or wording	817
 corrected_in_target_not_reported	782
@@ -12,23 +13,23 @@ misprint	722
 copyedit	616
 ambiguity	604
 source comparison	504
-error in the mathematics	445
+misprint in a number	470
 markup fix	436
-misprint in the print	403
+misprint in the print	404
 notation	398
 source defect correction	392
 source-content-repair	368
 resolved doubt	326
-language	302
+language	301
 slip of the pen in a formula	300
-misprint in a number	280
 misprint_in_print	273
 printing error	272
 provenance	265
 published errata	242
+gap in a proof	213
 source correction	211
-gap in a proof	206
 typo that changes the mathematics	203
+wrong number in a table	180
 missing hypothesis	175
 source defect	169
 wrong reference or number	145
@@ -43,15 +44,16 @@ clarification	99
 slip of the pen	96
 tagged passage	94
 wording	79
-counterexample	70
+counterexample	76
 mathematical source correction	64
 an exercise	63
 a step in a proof	61
 faithful	59
+slip of calculation	58
 argument or statement	57
 source-link-repair	56
-wrong number in a table	55
 spelling or wording of the print	52
+missing number or mark in a table	49
 editorial or notational clarification	48
 author’s notice	43
 transcription error	43
