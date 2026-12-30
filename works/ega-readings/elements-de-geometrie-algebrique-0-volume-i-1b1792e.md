@@ -4,7 +4,42 @@ Alexander Grothendieck, with Jean Dieudonné
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-31 reported
+1 documented · 31 reported
+
+## EGA4-CORR-001
+
+**Documented** · error in the mathematics
+
+EGA I, Chapter 0, 4.1.5, p. 38
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: on vérifie aisément que l'application canonique du préfaisceau $U\to\bigwedge^p\Gamma(U,\mathscr{F})$ dans le faisceau associé $\bigwedge^p\mathscr{F}$ est injective, et que pour tout $x\in X$, on a $(\bigwedge^p\mathscr{F})_x=\bigwedge^p(\mathscr{F}_x)$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+on vérifie aisément que pour tout $x\in X$, on a $(\bigwedge^p\mathscr{F})_x=\bigwedge^p(\mathscr{F}_x)$
+~~~~
+
+**Evidence**
+
+~~~~text
+The map to the associated sheaf need not be injective. On the projective line $X$ over a field $k$ take $\mathscr{A}=\mathscr{O}_X$, $\mathscr{F}=\mathscr{O}_X(1)$, $p=2$, $U=X$. Then $\Gamma(X,\mathscr{F})$ has rank 2 over $\Gamma(X,\mathscr{O}_X)=k$, so $\bigwedge^2\Gamma(X,\mathscr{F})$ has rank 1; but the sheaf $\bigwedge^2\mathscr{F}$ is 0, because the fibres of $\mathscr{F}$ are free of rank 1. The statement on the fibres is right.
+~~~~
+
+**Scope**  
+The definition of the exterior powers is not affected.
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-701e0e638b3117) · EGA4-CORR-001 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
 
 ## PRINT-EGA-0100
 

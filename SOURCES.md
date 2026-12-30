@@ -244,6 +244,14 @@ Alexander Grothendieck, with Jean Dieudonné. AI-produced notes on the printed F
 
 df5b50180672fd2282b5fd6b1603de04eea6046a0ab2a62def1a3ebaf27d3d3d
 
+## src-701e0e638b3117
+
+[EGA IV and EGA I · corrections of the French print, each compared with its page, December 2026](http://www.numdam.org/item/PMIHES_1964__20__5_0/)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+701e0e638b31177ec7c0cdb577b74f01b5e51709900449279831b2ee41a24084
+
 ## src-08fc290053d0bf
 
 EGA IV, FGA, SGA 5 and Les Dérivateurs · eight errors in the mathematics, December 2026

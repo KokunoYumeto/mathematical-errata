@@ -707,6 +707,12 @@
     "title": "Stacks Project · correction proposals 42",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r42/source-map.jsonl"
   },
+  "src-701e0e638b3117": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "701e0e638b31177ec7c0cdb577b74f01b5e51709900449279831b2ee41a24084",
+    "title": "EGA IV and EGA I · corrections of the French print, each compared with its page, December 2026",
+    "url": "http://www.numdam.org/item/PMIHES_1964__20__5_0/"
+  },
   "src-7130ce5c55ac84": {
     "attribution": "Kyle Siegrist, Random, and QuantEcon contributors. AI-produced adaptations and corrections.",
     "sha256": "7130ce5c55ac84158e268acf1778ea15c76290ae659d17c2c77494c0946511a3",

@@ -4,7 +4,74 @@ Alexander Grothendieck, with Jean Dieudonné
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 historical · 1 rejected · 97 reported · 3 unresolved
+1 documented · 4 historical · 1 rejected · 98 reported · 3 unresolved
+
+## EGA4-CORR-002
+
+**Reported** · misprint in a word
+
+EGA I, 7.2.2, after the proof, p. 159
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: le morphisme $U_0\to Y$ défini dans (7.2.2) est l'unique morphisme de la classe $f$ qui ne puisse être prolongé à un morphisme d'une partie ouverte de $X$ contenant strictement $U_0$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+le morphisme $U_0\to Y$ défini dans (7.2.2) est l'unique morphisme de la classe $f$ qui ne puisse être prolongé à un morphisme d'une partie ouverte de $X$ contenant strictement l'ouvert où il est défini
+~~~~
+
+**Evidence**
+
+~~~~text
+As $U_0$ is the domain of definition, no morphism of the class can be extended to an open set strictly larger than $U_0$, so the property as printed belongs to all of them. For $t\rightsquigarrow1/t$ on the affine line, with values in the affine line, $U_0$ is the complement of the origin; the restriction to $U_0$ minus the point 1 is another morphism of the class with this property. What is unique is the morphism that cannot be extended beyond its own open set, as the next sentence says.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-701e0e638b3117) · EGA4-CORR-002 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
+
+## EGA4-CORR-003
+
+**Documented** · error in the mathematics
+
+EGA I, 7.4.4, p. 163
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Soient $X$ un préschéma intègre, $\mathscr{L}$, $\mathscr{L}'$ deux $\mathscr{O}_X$-Modules sans torsion
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Soient $X$ un préschéma intègre, $\mathscr{L}$, $\mathscr{L}'$ deux $\mathscr{O}_X$-Modules quasi-cohérents sans torsion
+~~~~
+
+**Evidence**
+
+~~~~text
+Without « quasi-cohérents » the statement is false. Let $X=\operatorname{Spec}(\boldsymbol{Q}[t])$, $K=\boldsymbol{Q}(t)$, and let $\mathscr{L}$ and $\mathscr{L}'$ be the Modules with the only fibre $K$ at the point $t=0$ and at the point $t=1$ respectively. Both are « sans torsion » in the sense of (7.4.1), since $K\to K\otimes K$ over the local ring is injective, and the section 1 of each is not 0. But $\mathscr{L}\otimes\mathscr{L}'=0$, because at every point one of the fibres is 0. The proof concludes $f=0$ from $f_x=0$ at the generic point $x$, which holds for quasi-coherent Modules without torsion. The proof also regards the fibres at $x$ as submodules of the field, which is so only for rank 1; in general they are vector spaces over it, and $f_x\otimes f'_x=0$ still gives $f_x=0$ or $f'_x=0$.
+~~~~
+
+**Scope**  
+With the added word the corollary is right.
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-701e0e638b3117) · EGA4-CORR-003 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
 
 ## PRINT-EGA-098-109-0002
 
