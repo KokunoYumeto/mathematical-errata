@@ -6,6 +6,7 @@ Choose a work or section to see the passage, the observation and the reasons for
 
 | Work or section | Author | Entries |
 | --- | --- | ---: |
+| [Cohomologie locale des faisceaux cohérents et théorèmes de Lefschetz locaux et globaux (SGA 2)](cohomologie-locale-des-faisceaux-coherents-et-f1fac86.md) | Alexander Grothendieck, with an exposé by Michèle Raynaud; edited by Yves Laszlo | [1–120](cohomologie-locale-des-faisceaux-coherents-et-f1fac86.md), [121–197](cohomologie-locale-des-faisceaux-coherents-et-f1fac86-2.md) |
 | [Géométrie formelle et géométrie algébrique](geometrie-formelle-et-geometrie-algebrique-e8e46dd.md) | Alexander Grothendieck | [1](geometrie-formelle-et-geometrie-algebrique-e8e46dd.md) |
 | [La conjecture de Weil. I](la-conjecture-de-weil-i-987fdda.md) | Pierre Deligne | [14](la-conjecture-de-weil-i-987fdda.md) |
 | [La conjecture de Weil. II](la-conjecture-de-weil-ii-7d1f9c7.md) | Pierre Deligne | [92](la-conjecture-de-weil-ii-7d1f9c7.md) |

@@ -1128,6 +1128,14 @@ The credit of each record names who found it and what was compared. No human has
 
 ca14af849debaf03f872b9b3465bbca09315e9caac925c6125d87a67b9bc57f9
 
+## src-f7a9621f762ec1
+
+[SGA 2 · corrections of the edition of 2005, each compared with its page, December 2026](https://arxiv.org/abs/math/0511279)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+f7a9621f762ec1cc9f97d341b39ac52f83ae25924e3865e94b9d332f8554cc13
+
 ## src-b8896e8872b18a
 
 [SGA 4 · found on the printed pages during the comparison, December 2026](https://github.com/KokunoYumeto/sga-fr)

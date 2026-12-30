@@ -1601,6 +1601,12 @@
     "title": "Stacks Project · correction proposals 21",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r21/source-map.jsonl"
   },
+  "src-f7a9621f762ec1": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "f7a9621f762ec1cc9f97d341b39ac52f83ae25924e3865e94b9d332f8554cc13",
+    "title": "SGA 2 · corrections of the edition of 2005, each compared with its page, December 2026",
+    "url": "https://arxiv.org/abs/math/0511279"
+  },
   "src-f8d99c9cd6a4fd": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "f8d99c9cd6a4fd275f9d3b4495a2b9e03898b6038b6cfb0c36b6333f1addda96",
