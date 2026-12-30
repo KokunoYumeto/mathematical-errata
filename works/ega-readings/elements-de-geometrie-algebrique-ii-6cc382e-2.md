@@ -4,7 +4,679 @@ Alexander Grothendieck, with Jean Dieudonné
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-17 reported · 2 unresolved
+2 documented · 36 reported · 2 unresolved
+
+## EGA13-CORR-009
+
+**Reported** · misprint in a word
+
+EGA II, 1.2.7, p. 7
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Soient $X$ un $S$-schéma affine au-dessus de $S$. Pour tout $S$-préschéma $Y$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Soit $X$ un $S$-schéma affine au-dessus de $S$. Pour tout $S$-préschéma $Y$
+~~~~
+
+**Evidence**
+
+~~~~text
+Only one object, $X$, is introduced, so the verb is singular. In (1.2.5) and (1.2.6) on the same page the plural is right, because there $f$ is introduced as well.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-009 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-010
+
+**Reported** · misprint in a word
+
+EGA II, 2.2.2, end of the proof, p. 24
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: cela démontre la première partie de la proposition; la seconde s'établit de même
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+cela démontre la première partie du lemme; la seconde s'établit de même
+~~~~
+
+**Evidence**
+
+~~~~text
+(2.2.2) is headed « Lemme ».
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-010 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-011
+
+**Reported** · misprint in a formula
+
+EGA II, 2.6.4, pp. 37-38
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: la restriction à $D_+(f)$ de la section $\alpha_d(f^n)$ de $\mathscr{O}_X(nd)$ … la section $(z|D_+(f))(\alpha_d(f^k)|D_+(f))$ de $\mathscr{F}((n+k)d)$ … la section $(z|D_+(f))(\alpha_d(f^n)|D_+(f))^{-1}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+la restriction à $D_+(f)$ de la section $\alpha_{nd}(f^n)$ de $\mathscr{O}_X(nd)$ … la section $(z|D_+(f))(\alpha_{kd}(f^k)|D_+(f))$ de $\mathscr{F}((n+k)d)$ … la section $(z|D_+(f))(\alpha_{nd}(f^n)|D_+(f))^{-1}$
+~~~~
+
+**Evidence**
+
+~~~~text
+By (2.6.2.2) $\alpha_n$ is defined on the elements of degree $n$. For $f\in S_d$ the powers $f^n$ and $f^k$ have the degrees $nd$ and $kd$. The sheaves named in the text, $\mathscr{O}_X(nd)$ and $\mathscr{F}((n+k)d)$, agree with this.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-011 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-013
+
+**Reported** · omission
+
+EGA II, 3.4.6, p. 60
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: en outre que l'espace sous-jacent $Y$ soit quasi-compact
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+en outre que l'espace sous-jacent à $Y$ soit quasi-compact
+~~~~
+
+**Evidence**
+
+~~~~text
+$Y$ is a prescheme and not the name of the space, so « sous-jacent » needs « à », as in « l'espace sous-jacent à $X'$ » in (8.1.10).
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-013 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-012
+
+**Reported** · misprint in a formula
+
+EGA II, 3.4.7, p. 60
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: il existe un entier $n>0$ et des sections $s_i$ de $\mathscr{F}$ au-dessus de $X$ telles que $t_i$ soit la restriction à $p^{-1}(U)$ de $s_ig^n$, avec $g=\theta(f)$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+il existe un entier $n>0$ et des sections $s_i$ de $\mathscr{F}$ au-dessus de $X$ telles que $t_ig^n$ soit la restriction à $p^{-1}(U)$ de $s_i$, avec $g=\theta(f)$
+~~~~
+
+**Evidence**
+
+~~~~text
+By (I, 1.4.1), applied to $p_*(\mathscr{F})$ and $U=D(f)$, it is $f^nt_i$ that extends to a section $s_i$ over all of $X$. A section $t_i$ need not be the restriction of a multiple $s_ig^n$: on $\operatorname{Spec}(\mathbf{Z})$ with $f=2$, $1/2$ is not. The formula $b_i=a_i(g|W)^{-n}$ two lines below is the one that follows from $t_i=(s_i|p^{-1}(U))g^{-n}$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-012 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-015
+
+**Reported** · misprint in a formula
+
+EGA II, 3.6.2, proof of (i), p. 65
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: donc (3.5.1) on a $G(\varphi)=X$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+donc (3.5.1) on a $G(\varphi)=\operatorname{Proj}(\mathscr{S}')$
+~~~~
+
+**Evidence**
+
+~~~~text
+For $\varphi:\mathscr{S}\to\mathscr{S}'$ the open set $G(\varphi)$ on which $\operatorname{Proj}(\varphi)$ is defined lies in $\operatorname{Proj}(\mathscr{S}')$, while $X=\operatorname{Proj}(\mathscr{S})$ is the target. The statement (i) says accordingly that the morphism is defined on all of $\operatorname{Proj}(\mathscr{S}')$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-015 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-014
+
+**Reported** · wrong reference
+
+EGA II, 3.6.4, proof, p. 65
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: En effet, $\overline{u}$ est surjectif par hypothèse et on applique (3.6.1, (i)).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+En effet, $\overline{u}$ est surjectif par hypothèse et on applique (3.6.2, (i)).
+~~~~
+
+**Evidence**
+
+~~~~text
+(3.6.2, (i)) says that a (TN)-surjective homomorphism of graded algebras gives a closed immersion of the homogeneous spectra, which is the assertion of the corollary. (3.6.1) is a definition and has no part (i).
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-014 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-016
+
+**Reported** · misprint in a formula
+
+EGA II, 3.8.5, a), p. 70
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: (où $j_n:\mathscr{E}\to\mathscr{S}$ est l'injection canonique)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(où $j_n:\mathscr{E}\to\mathscr{S}_n$ est l'injection canonique)
+~~~~
+
+**Evidence**
+
+~~~~text
+$\mathscr{E}$ is a submodule of $\mathscr{S}_n$, and $q^*(j_n)$ is composed with $\psi_n$, which is defined on $q^*(\mathscr{S}_n)$ only.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-016 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-019
+
+**Reported** · misprint in a formula
+
+EGA II, 3.8.5, end of the proof, p. 71
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: pour tout $x\in X_{f_{ij}}$, il y a un voisinage affine $V\subset X_{f_{ij}}$ de $x$ tel que $f|V$ soit une base de $\Gamma(V,\mathscr{L}^{\otimes n})$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+pour tout $x\in X_{f_{ij}}$, il y a un voisinage affine $V\subset X_{f_{ij}}$ de $x$ tel que $f_{ij}|V$ soit une base de $\Gamma(V,\mathscr{L}^{\otimes n})$
+~~~~
+
+**Evidence**
+
+~~~~text
+The sentence is about « chaque section $f_{ij}$ »; no $f$ without indices occurs in the proof. It is $f_{ij}$ that does not vanish on $X_{f_{ij}}$ and therefore generates $\mathscr{L}^{\otimes n}$ there.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-019 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-017
+
+**Reported** · misprint in a word
+
+EGA II, 3.8.5, proof, p. 70
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Comme $q^{-1}(U_i)$ est compact
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Comme $q^{-1}(U_i)$ est quasi-compact
+~~~~
+
+**Evidence**
+
+~~~~text
+$q$ is a morphism of finite type and $U_i$ is affine, so $q^{-1}(U_i)$ is quasi-compact; it is not a Hausdorff space. Quasi-compactness is what gives the finite family $(s_{ij})$, as in the proof of (3.8.4), which has « Comme $X$ est quasi-compact ».
+~~~~
+
+**Attribution**  
+Seen by Anthropic Claude Opus 5.6 at effort high while it compared other places, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-017 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-018
+
+**Reported** · misprint in a word
+
+EGA II, 3.8.5, proof, pp. 70-71
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Il existe un sous-$\mathscr{O}_Y$-Module cohérent de type fini $\mathscr{E}_i$ de $\mathscr{S}_n$ tel que $\mathscr{E}_i|U_i=(E_i)^\sim$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Il existe un sous-$\mathscr{O}_Y$-Module quasi-cohérent de type fini $\mathscr{E}_i$ de $\mathscr{S}_n$ tel que $\mathscr{E}_i|U_i=(E_i)^\sim$
+~~~~
+
+**Evidence**
+
+~~~~text
+$Y$ is not supposed locally noetherian, so a submodule of finite type need not be coherent. (I, 9.4.7), which is cited, gives a quasi-coherent submodule of finite type, and the statement asks for no more.
+~~~~
+
+**Attribution**  
+Seen by Anthropic Claude Opus 5.6 at effort high while it compared other places, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-018 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-020
+
+**Reported** · misprint in a word
+
+EGA II, 4.2.5, end, p. 74
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: les schémas « grassmanniennes »
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+les schémas « grassmanniens »
+~~~~
+
+**Evidence**
+
+~~~~text
+The adjective belongs to the masculine « schémas ».
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-020 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-021
+
+**Reported** · misprint in a formula
+
+EGA II, 4.2.7, p. 75
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: tel que l'homomorphisme correspondant $\psi^\sharp$ de $\mathscr{O}_{\mathbf{P}(\mathscr{F})}$-Modules soit surjectif
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+tel que l'homomorphisme correspondant $\psi^\sharp$ de $\mathscr{O}_{\mathbf{P}(\mathscr{E})}$-Modules soit surjectif
+~~~~
+
+**Evidence**
+
+~~~~text
+The morphism described goes from $P=\mathbf{P}(\mathscr{E})$ to $\mathbf{P}(\mathscr{F})$. By (4.2.3) it is given by a surjection from the inverse image of $\mathscr{F}$ on $\mathbf{P}(\mathscr{E})$ onto an invertible sheaf on $\mathbf{P}(\mathscr{E})$, here $p^*(\mathscr{L}')\otimes\mathscr{O}_P(m)$. So $\psi^\sharp$ is a homomorphism of Modules on $\mathbf{P}(\mathscr{E})$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-021 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-022
+
+**Reported** · wrong reference
+
+EGA II, 5.4.10, p. 103
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: où $j$ est l'injection canonique (I, 5.2.2), et $v$ est donc propre et surjectif (5.4.5)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+où $j$ est l'injection canonique (I, 5.2.2), et $v$ est donc propre et surjectif (5.4.3, (i))
+~~~~
+
+**Evidence**
+
+~~~~text
+$u|T=j\circ v$ is proper and $j$ is separated, so $v$ is proper by (5.4.3, (i)), which is cited three lines above in the same way. $v$ is surjective because $T''$ has the underlying space $u(Z)$. (5.4.5) is the criterion for a prescheme that is a finite union of closed subpreschemes; it is not used here.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-022 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-023
+
+**Reported** · omission
+
+EGA II, 5.6.3, first part of the proof, p. 109
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Mais l'immersion $j$ est composée de $q_2$ et du morphisme $f\times1$ de $X'\times_SP$ dans $X\times_SP$; or $f$, étant projectif, est propre (5.5.3), donc $f\times1$ est fermé. On en conclut que $j$ est une immersion fermée
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Mais l'immersion $j$ est composée de $q_2$, du morphisme $f\times1$ de $X'\times_SP$ dans $X\times_SP$ et du morphisme graphe $\Gamma_j:X'\to X'\times_SP$, qui est une immersion fermée puisque $P$ est séparé sur $S$ (I, 5.4.3); or $f$, étant projectif, est propre (5.5.3), donc $f\times1$ est fermé. On en conclut que $j$ est une immersion fermée
+~~~~
+
+**Evidence**
+
+~~~~text
+$q_2\circ(f\times1)$ is the projection of $X'\times_SP$ on $P$ and not $j$, which starts from $X'$. One has $j=q_2\circ(f\times1)\circ\Gamma_j$. That $j$ is closed follows only when $\Gamma_j$ is closed too, and this holds because $P$ is projective, hence separated, over $S$. The corollary is not affected.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-023 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-024
+
+**Reported** · wrong reference
+
+EGA II, 6.2.3, sentence after the definition, p. 115
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Il est clair que tout morphisme fini est quasi-fini (6.1.8).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Il est clair que tout morphisme fini est quasi-fini (6.1.7).
+~~~~
+
+**Evidence**
+
+~~~~text
+(6.1.7) says that the fibres of a finite morphism are finite algebraic schemes over $\boldsymbol{k}(y)$, with discrete underlying space, which is the definition of quasi-finite through (6.2.2). (6.1.8) is about the fields of rational functions of integral preschemes.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-024 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-025
+
+**Documented** · error in the mathematics
+
+EGA II, 7.1.4, end of the proof, p. 139
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: $A'$ est un anneau de valuation dominant $\mathscr{O}_{y'}$ et qui est complet et a un corps des restes algébriquement clos extension de $\boldsymbol{k}(x)$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$A'$ est un anneau de valuation dominant $\mathscr{O}_{y'}$ et qui est complet, a un corps des restes algébriquement clos et un corps des fractions extension de $\boldsymbol{k}(x)$
+~~~~
+
+**Evidence**
+
+~~~~text
+Condition (i) asks for a homomorphism of $\boldsymbol{k}(x)$ into $\boldsymbol{k}(b)$, which is the field of fractions of $A'$, not its residue field. A ring as printed need not exist: for $X=Y=\operatorname{Spec}(\mathbf{Z}_{(p)})$, $x=y$ the generic point and $y'$ the closed point, the residue field of $A'$ has characteristic $p$ and cannot contain $\boldsymbol{k}(x)=\mathbf{Q}$. The ring needed comes from (7.1.2) in two steps: a valuation ring $B$ with field of fractions $\boldsymbol{k}(x)$ that dominates $\mathscr{O}_{y'}$, then a complete valuation ring $A'$ with algebraically closed residue field that dominates $B$. The proposition is right.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-025 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-026
+
+**Documented** · error in the mathematics
+
+EGA II, 8.3.9, second part, p. 167
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: (avec $\psi_n(s)=0$ sauf pour un nombre fini d'indices pour toute section $s\in\Gamma(U,\mathscr{S})$, $U$ ouvert dans $Y$)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+(avec $\psi_n(s)=0$ sauf pour un nombre fini d'indices pour toute section $s\in\Gamma(U,\mathscr{S})$, $U$ ouvert affine dans $Y$)
+~~~~
+
+**Evidence**
+
+~~~~text
+A section of an infinite direct sum of sheaves has only locally finitely many components different from 0. Let $Y$ be the sum of preschemes $Y_i=\operatorname{Spec}(k)$, $i=0,1,2,\ldots$, let $\mathscr{S}=\mathscr{O}_Y[X]$ with its usual grading, so that $\psi_n$ is the projection on degree $n$, and let $s$ be the section over $U=Y$ equal to $X^i$ on $Y_i$. Then $\psi_n(s)\neq0$ for every $n\geqslant0$. For $U$ affine, or quasi-compact, the assertion is right, and this is enough to define the grading.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-026 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-027
+
+**Reported** · wrong reference
+
+EGA II, 8.7.3, beginning of the proof, p. 174
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: La définition (8.2.7.4) montre que l'on a alors, avec les notations de (8.2.6), $\mathscr{S}^\natural=(S^\natural)^\sim$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+La définition (8.7.2.4) montre que l'on a alors, avec les notations de (8.2.6), $\mathscr{S}^\natural=(S^\natural)^\sim$
+~~~~
+
+**Evidence**
+
+~~~~text
+There is no (8.2.7.4): the formulas of (8.2.7) end with (8.2.7.3). (8.7.2.4) is the definition $\mathscr{I}_n=(\mathscr{S}_{[n]})^\sim$ of the summands of $\mathscr{S}^\natural=\bigoplus_{n\geqslant0}\mathscr{I}_n$, and gives the equality.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-027 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-029
+
+**Reported** · misprint in a word
+
+EGA II, Errata et Addenda, Liste 1, addendum (I, 1.8.11), p. 221
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: La proposition (1.8.7) entraîne aussi (1.6.3)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Le corollaire (1.8.7) entraîne aussi (1.6.3)
+~~~~
+
+**Evidence**
+
+~~~~text
+(1.8.7) is headed « Corollaire » on p. 220.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-029 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
+
+## EGA13-CORR-028
+
+**Reported** · misprint in a formula
+
+EGA II, Errata et Addenda, Liste 1, addendum (I, 1.8.3), proof, p. 219
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: On sait que cela entraîne l'existence d'un isomorphisme canonique $X\to\operatorname{Spec}(A)$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+On sait que cela entraîne l'existence d'un isomorphisme canonique $Y\to\operatorname{Spec}(A)$
+~~~~
+
+**Evidence**
+
+~~~~text
+$X$ is the variable of the two functors $X\mapsto\operatorname{Hom}(X,Y)$ and $X\mapsto\operatorname{Hom}(X,\operatorname{Spec}(A))$. An isomorphism between them gives an isomorphism of the objects that represent them, $Y$ and $\operatorname{Spec}(A)$; and it is $Y$ that has to be shown to be an affine scheme.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-028 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__8__5_0/)
 
 ## PRINT-EGA-0184
 

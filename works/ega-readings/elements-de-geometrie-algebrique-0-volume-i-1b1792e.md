@@ -4,7 +4,71 @@ Alexander Grothendieck, with Jean Dieudonné
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented · 31 reported
+1 documented · 33 reported
+
+## EGA13-CORR-001
+
+**Reported** · misprint in a formula
+
+EGA 0\_I, 5.4.7, second paragraph, p. 51
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: l'automorphisme $u$ de $\mathscr{O}_X|U$ tel que $u_x(s_x)=\varepsilon_xs_x$ pour tout $x\in X$ et tout $s_x\in\mathscr{O}_x$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+l'automorphisme $u$ de $\mathscr{O}_X|U$ tel que $u_x(s_x)=\varepsilon_xs_x$ pour tout $x\in U$ et tout $s_x\in\mathscr{O}_x$
+~~~~
+
+**Evidence**
+
+~~~~text
+$\varepsilon$ is a section of $\mathscr{O}_X^*$ over $U$ and $u$ an automorphism of $\mathscr{O}_X|U$, so $\varepsilon_x$ and $u_x$ are defined only for $x\in U$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-001 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
+
+## EGA13-CORR-002
+
+**Reported** · misprint in a formula
+
+EGA 0\_I, 5.5.4, p. 54
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: On en conclut que l'ensemble des $x\in X$ tels que $s_1(x),\ldots,s_p(x)$ soient linéairement indépendants est ouvert dans $X$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+On en conclut que l'ensemble des $x\in U$ tels que $s_1(x),\ldots,s_p(x)$ soient linéairement indépendants est ouvert dans $X$
+~~~~
+
+**Evidence**
+
+~~~~text
+The sections $s_1,\ldots,s_p$ are given over an open set $U$ of $X$, so $s_i(x)$ is defined only for $x\in U$. The set in question is open in $U$ and therefore in $X$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-002 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
 
 ## EGA4-CORR-001
 

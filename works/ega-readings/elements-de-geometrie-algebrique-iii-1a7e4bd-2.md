@@ -4,7 +4,423 @@ Alexander Grothendieck, with Jean Dieudonné
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-42 reported · 3 unresolved
+7 documented · 48 reported · 3 unresolved
+
+## EGA13-CORR-037
+
+**Documented** · error in the mathematics
+
+EGA III\_1, 2.2.5, (ii), p. 102
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: $H^r(X,\mathscr{O}_X^{\otimes n})=H^r(X,\mathscr{O}_X)=A\neq0$ pour tout $n$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$H^r(X,\mathscr{O}_X^{\otimes n})=H^r(X,\mathscr{O}_X)\neq0$ pour tout $n$
+~~~~
+
+**Evidence**
+
+~~~~text
+No $A$ is defined in this remark, and for $r\geqslant1$ the group is neither $K$ nor the ring $K[T_0,\ldots,T_r]$. By (1.4.3.1) and (1.1.3.5) it is the inductive limit of the $K[T_0,\ldots,T_r]/(T_0^m,\ldots,T_r^m)$, a vector space over $K$ with the basis $T_0^{-a_0}\cdots T_r^{-a_r}$, all $a_i\geqslant1$. It has infinite dimension, and each of its elements is annihilated by a power of $T_0$. That the group is not 0 is all that the example needs.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-037 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__11__5_0/)
+
+## EGA13-CORR-038
+
+**Documented** · error in the mathematics
+
+EGA III\_2, 6.5.14, proof of (i), p. 152
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Sous les hypothèses de (i), $S$, $X$ et $Z$ sont noethériens.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Sous les hypothèses de (i), $X$ et $Z$ sont noethériens.
+~~~~
+
+**Evidence**
+
+~~~~text
+Condition (i) of (6.5.13) supposes $X$ and $Z=X\times_SY$ locally noetherian and $X$ flat over $S$, and says nothing about $S$. Let $S=Y$ be the spectrum of a valuation ring that is not noetherian and $X$ the spectrum of its field of fractions. Then $X$ is flat over $S$ and $X=Z$ is noetherian, but $S$ is not. The proof uses only that $X$ and $Z$ are noetherian, so the corollary is right.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-038 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-041
+
+**Documented** · error in the mathematics
+
+EGA III\_2, 6.7.10, p. 163
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Il est clair que le bicomplexe $C^\bullet(\mathfrak{U}^{(i)},\mathscr{P}_\bullet^{(i)})=L_{\bullet\bullet}^{(i)}$ peut être considéré canoniquement comme un sous-bicomplexe de $C^\bullet(u_i^{-1}(\mathfrak{U}^{(i)}),u_i^*(\mathscr{P}_\bullet^{(i)}))$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Il est clair que l'on a un homomorphisme canonique du bicomplexe $C^\bullet(\mathfrak{U}^{(i)},\mathscr{P}_\bullet^{(i)})=L_{\bullet\bullet}^{(i)}$ dans $C^\bullet(u_i^{-1}(\mathfrak{U}^{(i)}),u_i^*(\mathscr{P}_\bullet^{(i)}))$
+~~~~
+
+**Evidence**
+
+~~~~text
+The map $\Gamma(U,\mathscr{P})\to\Gamma(u^{-1}(U),u^*(\mathscr{P}))$ need not be injective. For $X=\operatorname{Spec}(\mathbf{Z})$, $X'=\operatorname{Spec}(\mathbf{Z}/2\mathbf{Z})$, $\mathscr{P}=\mathscr{O}_X$ in degree 0 and the covering of $X$ by $X$ alone, it is $\mathbf{Z}\to\mathbf{Z}/2\mathbf{Z}$. The text uses only that there is a homomorphism, which is composed with another one, so the rest is not affected.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-041 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-042
+
+**Reported** · misprint in a word
+
+EGA III\_2, 6.7.11, p. 164
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: pour chaque $i$ un complexe de $\mathscr{O}_{X^{(i)}}$-Modules quasi-cohérents $\mathscr{P}_\bullet^{(i)}$ limités inférieurement
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+pour chaque $i$ un complexe de $\mathscr{O}_{X^{(i)}}$-Modules quasi-cohérents $\mathscr{P}_\bullet^{(i)}$ limité inférieurement
+~~~~
+
+**Evidence**
+
+~~~~text
+It is the complex that is bounded below, not the Modules, so the adjective is singular, as in (6.7.3).
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-042 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-039
+
+**Reported** · misprint in a formula
+
+EGA III\_2, 6.7.3, p. 158
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: $f_i:X_i\to Y_i$ un $S$-morphisme séparé et quasi-compact de $S$-préschémas
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$f_i:X^{(i)}\to Y^{(i)}$ un $S$-morphisme séparé et quasi-compact de $S$-préschémas
+~~~~
+
+**Evidence**
+
+~~~~text
+The preschemes are called $X^{(i)}$ and $Y^{(i)}$ in all of 6.7 and in the rest of this theorem, which goes on with « $\mathscr{O}_{X^{(i)}}$-Modules » and « $Y=Y^{(1)}\times_SY^{(2)}$ ».
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-039 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-040
+
+**Documented** · error in the mathematics
+
+EGA III\_2, 6.7.3, pp. 158-159
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: tel que si $V^{(i)}$ est un ouvert affine de $Y^{(i)}$ ($i=1,2$) et $V=V^{(1)}\times_SV^{(2)}$, on ait $\mathscr{T}\!or_\bullet^S(f_1,f_2;\mathscr{P}_\bullet^{(1)},\mathscr{P}_\bullet^{(2)})|V=(\mathbf{Tor}_\bullet^S(f_1^{-1}(V^{(1)}),f_2^{-1}(V^{(2)});\ldots))^\sim$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+tel que si $S_0$ est un ouvert affine de $S$, $V^{(i)}$ un ouvert affine de $Y^{(i)}$ au-dessus de $S_0$ ($i=1,2$) et $V=V^{(1)}\times_{S_0}V^{(2)}$, on ait $\mathscr{T}\!or_\bullet^S(f_1,f_2;\mathscr{P}_\bullet^{(1)},\mathscr{P}_\bullet^{(2)})|V=(\mathbf{Tor}_\bullet^{S_0}(f_1^{-1}(V^{(1)}),f_2^{-1}(V^{(2)});\ldots))^\sim$
+~~~~
+
+**Evidence**
+
+~~~~text
+The right side is the Module on an affine scheme $V$ that belongs to a module, and the $\mathbf{Tor}$ of preschemes was defined only over an affine base. For $S$ not separated $V$ need not be affine: if $S$ is the affine plane with doubled origin and $V^{(1)}=Y^{(1)}$, $V^{(2)}=Y^{(2)}$ are the two planes from which it is glued, then $V$ is the plane without the origin. The construction in (6.7.2), which the theorem sums up, takes the $Y^{(i)}$ over one affine open set of $S$. The existence of the functor is not affected.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-040 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-043
+
+**Reported** · misprint in a formula
+
+EGA III\_2, 7.3.11, end of the proof, p. 185
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: $\operatorname{rang}_{\boldsymbol{k}(x_j)}(T_{q+1}(A)\otimes_A\boldsymbol{k}(x_j))=\operatorname{rang}_kT_{q+1}(k)$ pour tout $i$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\operatorname{rang}_{\boldsymbol{k}(x_j)}(T_{q+1}(A)\otimes_A\boldsymbol{k}(x_j))=\operatorname{rang}_kT_{q+1}(k)$ pour tout $j$
+~~~~
+
+**Evidence**
+
+~~~~text
+The generic points of the irreducible components are called $x_j$, and there is no $i$ in the formula.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-043 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-044
+
+**Documented** · error in the mathematics
+
+EGA III\_2, 7.4.2, proof that b) implies c), p. 187
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Comme les $P_i$ sont plats, on a $Z'_i(P_\bullet\otimes M)=Z'_i(P_\bullet)\otimes M$, $Z_i(P_\bullet\otimes M)=Z_i(P_\bullet)\otimes M$ et $B_i(P_\bullet\otimes M)=B_i(P_\bullet)\otimes M$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Comme $P_p$, $Z'_p(P_\bullet)$ et $B_p(P_\bullet)$ sont plats, on a $Z'_p(P_\bullet\otimes M)=Z'_p(P_\bullet)\otimes M$, $Z_{p+1}(P_\bullet\otimes M)=Z_{p+1}(P_\bullet)\otimes M$ et $B_p(P_\bullet\otimes M)=B_p(P_\bullet)\otimes M$
+~~~~
+
+**Evidence**
+
+~~~~text
+Flatness of the $P_i$ gives the first formula, for all $i$, but not the other two. Take $A=\mathbf{Z}$, $M=\mathbf{Z}/2\mathbf{Z}$, $P_1=P_0=\mathbf{Z}$, all other $P_i=0$, and multiplication by 2 as differential; condition b) holds for $p=1$. Then $Z_1(P_\bullet)=0$, but $Z_1(P_\bullet\otimes M)=\mathbf{Z}/2\mathbf{Z}$; and $B_0(P_\bullet)\otimes M=\mathbf{Z}/2\mathbf{Z}$, but $B_0(P_\bullet\otimes M)=0$. In the degrees $p$ and $p+1$, where $P'_\bullet$ differs from $P_\bullet$, the formulas follow from the exact sequences $0\to B_p\to P_p\to Z'_p\to0$ and $0\to Z_{p+1}\to P_{p+1}\to B_p\to0$ with $Z'_p$ and $B_p$ flat, and this is enough for $H_i(P_\bullet\otimes M)=H_i(P'_\bullet\otimes M)$. The proposition is right. Under condition b) $B_p(P_\bullet)$ is flat, as the text notes after the proof.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-044 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-045
+
+**Documented** · error in the mathematics
+
+EGA III\_2, 7.4.2, proof that b) implies c), p. 187
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Si $Z_{p+1}(P_\bullet)=\operatorname{Ker}(P_{p+1}\to P_p)$, on a une suite exacte $0\to Z_{p+1}(P_\bullet)\to P_{p+1}\to Z'_p(P_\bullet)\to0$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Si $Z_{p+1}(P_\bullet)=\operatorname{Ker}(P_{p+1}\to P_p)$, on a une suite exacte $0\to Z_{p+1}(P_\bullet)\to P_{p+1}\to P_p\to Z'_p(P_\bullet)\to0$
+~~~~
+
+**Evidence**
+
+~~~~text
+$Z'_p(P_\bullet)$ is the cokernel of $P_{p+1}\to P_p$, so there is no such map from $P_{p+1}$ onto it: for $P_{p+1}=P_p=A$ with the identity as differential, $Z_{p+1}$ and $Z'_p$ are 0, while $P_{p+1}$ is not. The conclusion that $Z_{p+1}(P_\bullet)$ is flat holds: the image $B_p$ of $P_{p+1}$ in $P_p$ is the kernel of $P_p\to Z'_p$ and is flat, and $Z_{p+1}$ is the kernel of $P_{p+1}\to B_p$.
+~~~~
+
+**Attribution**  
+Seen by Anthropic Claude Opus 5.6 at effort high while it compared other places, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-045 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-046
+
+**Reported** · misprint in a formula
+
+EGA III\_2, 7.6.11, proof that c) implies a), p. 197
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: appliquons (7.6.11.6) en remplaçant $P_0$ et $P_1$ par $P_p$ et $P_{p-1}$; l'hypothèse c) appliquée au module $Z'_p$ donne $\operatorname{rang}_kR\geqslant\operatorname{rang}_kS$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+appliquons (7.6.11.6) en remplaçant $P_0$ et $P_1$ par $P_{p-1}$ et $P_p$; l'hypothèse c) appliquée au module $Z'_{p-1}$ donne $\operatorname{rang}_kR\geqslant\operatorname{rang}_kS$
+~~~~
+
+**Evidence**
+
+~~~~text
+The lemma is about a complex $P_1\to P_0$, and here it is applied to $P_p\to P_{p-1}$, so $P_1$ becomes $P_p$ and $P_0$ becomes $P_{p-1}$. Then $Z'_0=\operatorname{Coker}(P_1\to P_0)$ becomes $Z'_{p-1}=\operatorname{Coker}(P_p\to P_{p-1})$. The exact sequence (7.6.11.7) reads $0\to\operatorname{Tor}_2^A(Z'_{p-1},k)\to S\to R\to\operatorname{Tor}_1^A(Z'_{p-1},k)\to0$, which gives the inequality.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-046 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-047
+
+**Reported** · misprint in a formula
+
+EGA III\_2, 7.7.9, (i), p. 203
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: et $\mathscr{G}$ par $\mathscr{G}'=\mathscr{G}\otimes_{\mathscr{O}_Y}\mathscr{O}_{X'}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+et $\mathscr{G}$ par $\mathscr{G}'=\mathscr{G}\otimes_{\mathscr{O}_X}\mathscr{O}_{X'}$
+~~~~
+
+**Evidence**
+
+~~~~text
+$\mathscr{G}'$ is the inverse image on $X'$ of the $\mathscr{O}_X$-Module $\mathscr{G}$, so the tensor product is over $\mathscr{O}_X$, as for $\mathscr{F}\otimes_{\mathscr{O}_X}\mathscr{O}_{X'}$ just before. With $\mathscr{O}_Y$ one would get a Module on $X\times_YX'$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-047 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-048
+
+**Reported** · misprint in a formula
+
+EGA III\_2, 7.7.9, (i), p. 203
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: $\mathscr{E}'_1\to\mathscr{E}'_0\to\mathscr{G}'\to0$ avec $\mathscr{E}'_i=\mathscr{E}_i\otimes_{\mathscr{O}_Y}\mathscr{O}_{X'}$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$\mathscr{E}'_1\to\mathscr{E}'_0\to\mathscr{G}'\to0$ avec $\mathscr{E}'_i=\mathscr{E}_i\otimes_{\mathscr{O}_X}\mathscr{O}_{X'}$
+~~~~
+
+**Evidence**
+
+~~~~text
+The $\mathscr{E}_i$ are $\mathscr{O}_X$-Modules and the $\mathscr{E}'_i$ their inverse images on $X'$. The exact sequence is the inverse image of $\mathscr{E}_1\to\mathscr{E}_0\to\mathscr{G}\to0$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-048 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
+
+## EGA13-CORR-049
+
+**Documented** · error in the mathematics
+
+EGA III\_2, Errata et Addenda, Liste 2, (Err\_III, 10), correction to (I, 5.3.9), p. 220 (88)
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: pour tout $x\in X$ et tout voisinage affine $U$ de $x$ dans $X$, $U\times_SU$ est un voisinage affine de $\Delta_X(x)$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+pour tout $x\in X$, tout voisinage affine $W$ de l'image de $x$ dans $S$ et tout voisinage affine $U$ de $x$ dans $X$ dont l'image dans $S$ est contenue dans $W$, $U\times_SU=U\times_WU$ est un voisinage affine de $\Delta_X(x)$
+~~~~
+
+**Evidence**
+
+~~~~text
+If $S$ is not separated, $U\times_SU$ need not be affine for $U$ affine. Let $S$ be the affine plane with doubled origin and $X=U$ the sum of the two affine planes $U_1,U_2$ from which it is glued. Then $U$ is affine, but $U_1\times_SU_2$, which is open and closed in $U\times_SU$, is the plane without the origin and is not affine. With $U$ over an affine open set $W$ of $S$ the argument is right, and $S$ may indeed be replaced by an affine scheme, as the text does next. The proposition (I, 5.3.9) is not affected.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-049 · [Original passage or record](http://www.numdam.org/item/PMIHES_1963__17__5_0/)
 
 ## PRINT-EGA-0480
 

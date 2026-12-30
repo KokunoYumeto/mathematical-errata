@@ -6,12 +6,12 @@ Choose a work or section to see the passage, the observation and the reasons for
 
 | Work or section | Author | Entries |
 | --- | --- | ---: |
-| [Éléments de géométrie algébrique · 0 (volume I)](elements-de-geometrie-algebrique-0-volume-i-1b1792e.md) | Alexander Grothendieck, with Jean Dieudonné | [32](elements-de-geometrie-algebrique-0-volume-i-1b1792e.md) |
-| [Éléments de géométrie algébrique · 0 (volume III)](elements-de-geometrie-algebrique-0-volume-iii-dba3aa6.md) | Alexander Grothendieck, with Jean Dieudonné | [81](elements-de-geometrie-algebrique-0-volume-iii-dba3aa6.md) |
+| [Éléments de géométrie algébrique · 0 (volume I)](elements-de-geometrie-algebrique-0-volume-i-1b1792e.md) | Alexander Grothendieck, with Jean Dieudonné | [34](elements-de-geometrie-algebrique-0-volume-i-1b1792e.md) |
+| [Éléments de géométrie algébrique · 0 (volume III)](elements-de-geometrie-algebrique-0-volume-iii-dba3aa6.md) | Alexander Grothendieck, with Jean Dieudonné | [88](elements-de-geometrie-algebrique-0-volume-iii-dba3aa6.md) |
 | [Éléments de géométrie algébrique · 0 (volume IV-1)](elements-de-geometrie-algebrique-0-volume-iv-4b840cf.md) | Alexander Grothendieck, with Jean Dieudonné | [1–120](elements-de-geometrie-algebrique-0-volume-iv-4b840cf.md), [121–170 (added later)](elements-de-geometrie-algebrique-0-volume-iv-4b840cf-2.md) |
-| [Éléments de géométrie algébrique · I](elements-de-geometrie-algebrique-i-2daec9a.md) | Alexander Grothendieck, with Jean Dieudonné | [107](elements-de-geometrie-algebrique-i-2daec9a.md) |
-| [Éléments de géométrie algébrique · II](elements-de-geometrie-algebrique-ii-6cc382e.md) | Alexander Grothendieck, with Jean Dieudonné | [1–120](elements-de-geometrie-algebrique-ii-6cc382e.md), [121–139](elements-de-geometrie-algebrique-ii-6cc382e-2.md) |
-| [Éléments de géométrie algébrique · III](elements-de-geometrie-algebrique-iii-1a7e4bd.md) | Alexander Grothendieck, with Jean Dieudonné | [1–120](elements-de-geometrie-algebrique-iii-1a7e4bd.md), [121–165](elements-de-geometrie-algebrique-iii-1a7e4bd-2.md) |
+| [Éléments de géométrie algébrique · I](elements-de-geometrie-algebrique-i-2daec9a.md) | Alexander Grothendieck, with Jean Dieudonné | [113](elements-de-geometrie-algebrique-i-2daec9a.md) |
+| [Éléments de géométrie algébrique · II](elements-de-geometrie-algebrique-ii-6cc382e.md) | Alexander Grothendieck, with Jean Dieudonné | [1–120](elements-de-geometrie-algebrique-ii-6cc382e.md), [121–160 (added later)](elements-de-geometrie-algebrique-ii-6cc382e-2.md) |
+| [Éléments de géométrie algébrique · III](elements-de-geometrie-algebrique-iii-1a7e4bd.md) | Alexander Grothendieck, with Jean Dieudonné | [1–120](elements-de-geometrie-algebrique-iii-1a7e4bd.md), [121–178 (added later)](elements-de-geometrie-algebrique-iii-1a7e4bd-2.md) |
 | [Éléments de géométrie algébrique · IV](elements-de-geometrie-algebrique-iv-11af0ca.md) | Alexander Grothendieck, with Jean Dieudonné | [29](elements-de-geometrie-algebrique-iv-11af0ca.md) |
 | [Éléments de géométrie algébrique · IV-1](elements-de-geometrie-algebrique-iv-1-9feb60b.md) | Alexander Grothendieck, with Jean Dieudonné | [16](elements-de-geometrie-algebrique-iv-1-9feb60b.md) |
 | [Éléments de géométrie algébrique · IV-2](elements-de-geometrie-algebrique-iv-2-2532fc2.md) | Alexander Grothendieck, with Jean Dieudonné | [1–120](elements-de-geometrie-algebrique-iv-2-2532fc2.md), [121–144 (added later)](elements-de-geometrie-algebrique-iv-2-2532fc2-2.md) |

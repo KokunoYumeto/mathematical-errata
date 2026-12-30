@@ -4,7 +4,231 @@ Alexander Grothendieck, with Jean Dieudonné
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-81 reported
+1 documented · 87 reported
+
+## EGA13-CORR-031
+
+**Reported** · misprint in a formula
+
+EGA 0\_III, 10.2.6, end of the proof, p. 19
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: $v_n$ est injectif pour tout $n$, donc il en est de même de $v$, le foncteur $\varprojlim$ étant exact à gauche
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$v_n$ est injectif pour tout $n$, donc il en est de même de $\widehat{v}$, le foncteur $\varprojlim$ étant exact à gauche
+~~~~
+
+**Evidence**
+
+~~~~text
+Two lines above it is said that it suffices to prove that $\widehat{v}$ is injective, and that $\widehat{v}=\varprojlim v_n$. So it is $\widehat{v}$ that is shown to be injective here; $v$ follows because the modules are separated.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-031 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__11__5_0/)
+
+## EGA13-CORR-032
+
+**Reported** · misprint in a formula
+
+EGA 0\_III, 11.3.3, end, p. 31
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: dès que $p-r+1+j_0<n$, donc $B_r^{pq}=B_\infty(E_2^{pq})$ pour $r<j_0-q+1$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+dès que $p-r+1+j_0<n$, donc $B_r^{pq}=B_\infty(E_2^{pq})$ pour $r>j_0-q+1$
+~~~~
+
+**Evidence**
+
+~~~~text
+With $n=p+q$ the inequality $p-r+1+j_0<n$ says $r>j_0-q+1$. The $B_r^{pq}$ increase with $r$ and are equal to $B_\infty(E_2^{pq})$ from some $r$ on.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-032 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__11__5_0/)
+
+## EGA13-CORR-033
+
+**Reported** · misprint in a formula
+
+EGA 0\_III, 11.4.1, p. 32
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Lorsqu'une résolution droite $(L_i)_{i\geqslant0}$ d'un objet $A$ est telle que $L_i=0$ pour $i\geqslant n+1$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Lorsqu'une résolution droite $(L^i)_{i\geqslant0}$ d'un objet $A$ est telle que $L^i=0$ pour $i\geqslant n+1$
+~~~~
+
+**Evidence**
+
+~~~~text
+A right resolution is written $0\to L^0\to L^1\to L^2\ldots$ in the definition above. Lower indices are used for left resolutions, which come in the next sentence.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-033 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__11__5_0/)
+
+## EGA13-CORR-034
+
+**Reported** · misprint in a formula
+
+EGA 0\_III, 11.4.6, p. 35
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: dans ce dernier cas, on peut en outre omettre l'hypothèse que les limites inductives existent dans $\mathbf{C}$ et $\mathbf{C}'$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+dans ce dernier cas, on peut en outre omettre l'hypothèse que les limites inductives existent dans $\mathbf{C}''$
+~~~~
+
+**Evidence**
+
+~~~~text
+In (11.4.6) inductive limits are supposed to exist, and to be exact, only in the category $\mathbf{C}''$ in which $T$ takes its values (p. 34). They are needed there to form the simple complex of $T(L^{\bullet\bullet},L'^{\bullet\bullet})$. For complexes bounded below each total degree has finitely many terms and the hypothesis can be left out.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-034 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__11__5_0/)
+
+## EGA13-CORR-035
+
+**Documented** · error in the mathematics
+
+EGA 0\_III, 11.5.4, second paragraph, p. 38
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: les termes de degré total $n$ du bicomplexe $T(L_{(r)}^{\bullet\bullet})$ sont égaux à ceux de $T(L^{\bullet\bullet})$ et en nombre fini, dès que $r$ est assez grand … $H^n(T(L^{\bullet\bullet}))=H^n(T(L_{(r)}^{\bullet\bullet}))$ dès que $r$ est assez grand … $\mathbf{R}^nT(K_{(r)}^\bullet)=\mathbf{R}^nT(K^\bullet)$ pour $r$ assez grand (dépendant de $n$)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+les termes de degré total $n$ du bicomplexe $T(L_{(r)}^{\bullet\bullet})$ sont égaux à ceux de $T(L^{\bullet\bullet})$ et en nombre fini, dès que $-r$ est assez grand … $H^n(T(L^{\bullet\bullet}))=H^n(T(L_{(r)}^{\bullet\bullet}))$ dès que $-r$ est assez grand … $\mathbf{R}^nT(K_{(r)}^\bullet)=\mathbf{R}^nT(K^\bullet)$ pour $-r$ assez grand (dépendant de $n$)
+~~~~
+
+**Evidence**
+
+~~~~text
+By (11.5.1) $K_{(r)}^i=0$ for $i<r$ and $K_{(r)}^i=K^i$ for $i\geqslant r$, and the limit is taken for $r$ tending to $-\infty$. The terms $L^{ij}$ with $i+j=n$ and $0\leqslant j\leqslant m$ have $n-m\leqslant i\leqslant n$, so the two complexes agree in degree $n$ for $r<n-m$. For $r>n$, on the other hand, $L_{(r)}^{\bullet\bullet}$ has only zeros in total degree $n$. The conclusion of the remark is right.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-035 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__11__5_0/)
+
+## EGA13-CORR-036
+
+**Reported** · misprint in a formula
+
+EGA 0\_III, 13.2.3, proof, p. 67
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Or il est clair que $\varprojlim B^n(K_\alpha^\bullet)$ s'identifie à un sous-groupe de $K^{n+1}$ contenant $B^n(K^\bullet)$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Or il est clair que $\varprojlim B^n(K_\alpha^\bullet)$ s'identifie à un sous-groupe de $K^n$ contenant $B^n(K^\bullet)$
+~~~~
+
+**Evidence**
+
+~~~~text
+$B^n(K_\alpha^\bullet)$ is the image of $K_\alpha^{n-1}$ in $K_\alpha^n$, so the limit lies in $K^n=\varprojlim K_\alpha^n$. Further down on the page the print has the injection $\varprojlim B^n(K_\alpha^\bullet)\to K^n$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-036 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__11__5_0/)
+
+## EGA13-CORR-030
+
+**Reported** · misprint in a formula
+
+EGA 0\_III, 8.1.3, p. 6
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: $(F(vu))(\xi)=(F(v)\circ F(u))(\xi)$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$(F(vu))(\xi)=(F(u)\circ F(v))(\xi)$
+~~~~
+
+**Evidence**
+
+~~~~text
+$F$ is contravariant. For $u:Y\to Y'$ and $v:Y'\to X$ one has $F(v):F(X)\to F(Y')$ and $F(u):F(Y')\to F(Y)$, so $F(v)$ is applied first to $\xi\in F(X)$. This is what the diagram (8.1.3.1) requires.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-030 · [Original passage or record](http://www.numdam.org/item/PMIHES_1961__11__5_0/)
 
 ## PRINT-EGA-0262
 

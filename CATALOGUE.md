@@ -2,7 +2,7 @@
 
 [Specialist field guide](README.md) · [Further passages](fields/further.md) · [Guide to the data](fields/README.md) · [Sources](SOURCES.md) · [Supplementary registers](registers/README.md) · [External comparisons](comparisons/README.md)
 
-The catalogue has 42,288 entries across 56 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
+The catalogue has 42,346 entries across 56 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
 
 Register 7 of the earlier Stacks series is missing. The [French translation register](registers/README.md) covers those chapters separately. It cannot establish that all the same observations were recorded.
 
@@ -13,7 +13,7 @@ The field questions below link to 138 catalogue entries. The next column counts 
 | Subject | Field questions | Other catalogue entries | Supplementary lines |
 | --- | ---: | ---: | ---: |
 | [Algebraic algorithms and finite fields](fields/computation.md) | 2 | 51 | 0 |
-| [Algebraic geometry and group actions](fields/geometry.md) | 7 | 13,037 | 10,010 |
+| [Algebraic geometry and group actions](fields/geometry.md) | 7 | 13,095 | 10,010 |
 | [Arithmetic dynamics and Collatz maps](fields/dynamics.md) | 3 | 166 | 0 |
 | [Arithmetic geometry and Galois representations](fields/arithmetic.md) | 9 | 198 | 0 |
 | [Calculus, numerical analysis and modelling](fields/teaching.md) | 2 | 1,769 | 304 |
@@ -38,9 +38,9 @@ The field questions below link to 138 catalogue entries. The next column counts 
 
 Start with the edition and locator. Each entry gives the source wording or a summary, followed by any proposed correction and available evidence. A blank field means the report supplied no separate value. The original classification of a record is separate from the notice search and the question of mathematical consequence.
 
-- **Documented** (7,456)  
+- **Documented** (7,475)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
-- **Reported** (25,155)  
+- **Reported** (25,194)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
 - **Proposed** (3,815)  
   A proposed change to a specific text. It may concern exposition or typography.
@@ -89,7 +89,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Erdman · Functional Analysis and Operator Algebras](works/erdman/README.md) | 216 | 36 | 0 | 15 |
 | [Feldman, Rechnitzer and Yeager · CLP Calculus](works/calculus/README.md) | 781 | 2 | 122 | 0 |
 | [Fremlin · Measure Theory](works/fremlin/README.md) | 417 | 3 | 0 | 0 |
-| [French printings · Grothendieck, Illusie, Serre and Verdier](works/printing/README.md) | 835 | 0 | 269 | 2 |
+| [French printings · Grothendieck, Illusie, Serre and Verdier](works/printing/README.md) | 844 | 0 | 269 | 2 |
 | [Frobenius · papers of 1871 to 1917](works/frobenius/README.md) | 798 | 0 | 0 | 0 |
 | [Further observations on mathematical statements and proofs](works/studies/README.md) | 51 | 0 | 0 | 0 |
 | [Galois · Œuvres mathématiques](works/galois/README.md) | 79 | 9 | 0 | 3 |
@@ -130,7 +130,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [The exotic four-sphere construction, the readable monograph · source findings (2026)](works/s4/README.md) | 12 | 0 | 0 | 0 |
 | [Umbral, ghost-symmetry and transverse Hopf calculus · symbolic verification of published sources, December 2026](works/umbral-hopf/README.md) | 7 | 0 | 0 | 0 |
 | [VP versus VNP, the readable proof · source findings (2026)](works/vpvnp/README.md) | 82 | 0 | 0 | 0 |
-| [Éléments de géométrie algébrique · readings of the printed volumes](works/ega-readings/README.md) | 1,327 | 0 | 17 | 5 |
+| [Éléments de géométrie algébrique · readings of the printed volumes](works/ega-readings/README.md) | 1,376 | 0 | 17 | 5 |
 
 ## Attribution and scope
 

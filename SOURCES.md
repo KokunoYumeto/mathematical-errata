@@ -236,6 +236,14 @@ Alexander Grothendieck, with Jean Dieudonné. AI-produced observations in the Ch
 
 b819ac6300a598b1810e75b0e61338e2e48185bd36c392ed63220b30da9b3443
 
+## src-ef1df31916b67b
+
+[EGA I to III and FGA · corrections of the French print, each compared with its page, December 2026](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+ef1df31916b67bed25df218e1f67406ae7bbb8478cdb226371d7e47601ef0c46
+
 ## src-df5b50180672fd
 
 EGA I · edition decisions on the French printing

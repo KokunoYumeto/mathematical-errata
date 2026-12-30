@@ -4,7 +4,167 @@ Alexander Grothendieck, with Jean Dieudonné
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented · 4 historical · 1 rejected · 98 reported · 3 unresolved
+5 documented · 4 historical · 1 rejected · 100 reported · 3 unresolved
+
+## EGA13-CORR-007
+
+**Reported** · misprint in a word
+
+EGA I, 10.3.6, end of the proof, p. 185
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: le corollaire en résulte, puisque les $\mathfrak{D}(f)$ forment une base de la topologie
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+la proposition en résulte, puisque les $\mathfrak{D}(f)$ forment une base de la topologie
+~~~~
+
+**Evidence**
+
+~~~~text
+The sentence ends the proof of (10.3.6), which is headed « Proposition » on p. 184. There is no corollary at this place.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-007 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
+
+## EGA13-CORR-008
+
+**Reported** · misprint in a word
+
+EGA I, 10.6.2, proof, before (10.6.2.1), p. 189
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: est le seul rendant commutatif les diagrammes
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+est le seul rendant commutatifs les diagrammes
+~~~~
+
+**Evidence**
+
+~~~~text
+The adjective belongs to the plural « les diagrammes ». Further down in the same proof the print has « rendant commutatifs les diagrammes ».
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-008 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
+
+## EGA13-CORR-003
+
+**Documented** · error in the mathematics
+
+EGA I, 2.4.5, first paragraph, p. 102
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: Les morphismes $\operatorname{Spec}(K)\to\operatorname{Spec}(A)$ correspondent donc biunivoquement aux monomorphismes de corps $A/\mathfrak{m}\to K$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Les morphismes $\operatorname{Spec}(K)\to\operatorname{Spec}(A)$ dont l'image est le point fermé de $\operatorname{Spec}(A)$ correspondent donc biunivoquement aux monomorphismes de corps $A/\mathfrak{m}\to K$.
+~~~~
+
+**Evidence**
+
+~~~~text
+The preceding sentence treats only local homomorphisms $A\to K$, and these correspond to the morphisms that send the point of $\operatorname{Spec}(K)$ to the closed point. For $A=k[t]_{(t)}$ and $K=k(t)$ the inclusion $A\to K$ gives a morphism $\operatorname{Spec}(K)\to\operatorname{Spec}(A)$ whose image is the generic point; its kernel is 0 and not $\mathfrak{m}$, so it does not factor through $A/\mathfrak{m}$. The corollary that follows is not affected: it uses (2.4.4), where the homomorphisms are local.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-003 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
+
+## EGA13-CORR-004
+
+**Documented** · error in the mathematics
+
+EGA I, 3.3.1, p. 108, with the last sentence of 3.3.10, p. 110
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: toutes les propriétés énoncées dans cette section, sauf (3.3.13) et (3.3.15), sont valables sans modification dans toute catégorie, chaque fois que les produits qui interviennent dans les énoncés existent
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+toutes les propriétés énoncées dans cette section, sauf (3.3.13), (3.3.15) et la compatibilité avec les sommes à la fin de (3.3.10), sont valables sans modification dans toute catégorie, chaque fois que les produits qui interviennent dans les énoncés existent
+~~~~
+
+**Evidence**
+
+~~~~text
+The last sentence of (3.3.10) says that the change of base commutes with sums. This is not so in every category. In the category of abelian groups take $S=0$ and $X=Y=S'=\mathbf{Z}$: the sum of $X$ and $Y$ is $\mathbf{Z}^2$ and its product with $S'$ is $\mathbf{Z}^3$, while the sum of $X\times S'$ and $Y\times S'$ is $\mathbf{Z}^4$, and the canonical map $\mathbf{Z}^4\to\mathbf{Z}^3$ is not an isomorphism. For preschemes the sentence is right, by (3.2.8).
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-004 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
+
+## EGA13-CORR-005
+
+**Documented** · error in the mathematics
+
+EGA I, 7.1.2, third paragraph after the definition, p. 155
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: les restrictions $f_1|(U\cap V)$, $f_2|(U\cap W)$ coïncident dans $U\cap V\cap W$ qui est dense dans $U$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+les restrictions $f_1|(U\cap V)$, $f_2|(U\cap W)$ coïncident dans un ouvert dense dans $U\cap V\cap W$, donc dense dans $U$
+~~~~
+
+**Evidence**
+
+~~~~text
+By (7.1.1) two morphisms are equivalent when they agree on some dense open subset of $V\cap W$; they need not agree on all of $V\cap W$. Take $X=U=V=W$ the affine line over a field, $Y$ the affine line with doubled origin, and $f_1,f_2$ the two open immersions of $X$ in $Y$: they agree outside the origin, so they are equivalent, but they differ at the origin. The conclusion, that the class of $f_1|(U\cap V)$ depends only on the class $f$, holds because the open set where $f_1$ and $f_2$ agree is dense in $X$ and so meets $U$ in a dense open subset of $U$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-005 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
 
 ## EGA4-CORR-002
 
@@ -37,6 +197,38 @@ As $U_0$ is the domain of definition, no morphism of the class can be extended t
 Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Not yet reviewed by a human reader.
 
 [Source](../../SOURCES.md#src-701e0e638b3117) · EGA4-CORR-002 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
+
+## EGA13-CORR-006
+
+**Documented** · error in the mathematics
+
+EGA I, 7.4.3, p. 163
+
+*Version*  
+French print · EGA
+
+**Reading or claim**
+
+~~~~text
+The print has: tout $\mathscr{O}_X$-Module quasi-cohérent sans torsion et de rang 1 … est isomorphe à un sous-$\mathscr{O}_X$-Module de $\mathscr{R}(X)$, et réciproquement
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+tout $\mathscr{O}_X$-Module quasi-cohérent sans torsion et de rang 1 … est isomorphe à un sous-$\mathscr{O}_X$-Module quasi-cohérent non nul de $\mathscr{R}(X)$, et réciproquement
+~~~~
+
+**Evidence**
+
+~~~~text
+The converse fails for the submodule 0, which has rank 0. It also fails for submodules that are not quasi-coherent: for $X$ the spectrum of a discrete valuation ring with fraction field $K$, the submodule of $\mathscr{R}(X)$ with fibre 0 at the closed point and $K$ at the generic point is not quasi-coherent. For quasi-coherent submodules different from 0 the converse is right, since the fibre at the generic point is a subspace different from 0 of the one-dimensional space $R(X)$.
+~~~~
+
+**Attribution**  
+Found by OpenAI Codex in August and September 2026, while it transcribed and translated the volumes. Anthropic Claude Opus 5.6 at effort high compared it with the page of the print and wrote the reason, 30 December 2026. Claude Opus 5.6 at effort max followed the argument once more at the page. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-ef1df31916b67b) · EGA13-CORR-006 · [Original passage or record](http://www.numdam.org/item/PMIHES_1960__4__5_0/)
 
 ## EGA4-CORR-003
 
