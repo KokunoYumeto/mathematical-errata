@@ -377,6 +377,12 @@
     "title": "Weber, Lehrbuch der Algebra · errors and gaps in the mathematics, December 2026",
     "url": "https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra"
   },
+  "src-370e631237b1d0": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "370e631237b1d02dbf5a734a9615a02210ebaf1683c527e9a5b6a29720c27906",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
+    "url": ""
+  },
   "src-37a4abd2985474": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "37a4abd2985474e694be26f389cca88e8117557fe0113221b6b4676995ba3d35",
@@ -893,6 +899,12 @@
     "title": "Galois · critical catalogue of the 1897 edition",
     "url": "https://github.com/KokunoYumeto/evariste-galois-fr/blob/c66b6dda49009b2dd7c388d1aa54ba384f909cae/evidence/post_p13/r2_authority/ledgers/CRITICAL_ERRATA_CATALOGUE.csv"
   },
+  "src-89d2d55752644a": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "89d2d55752644a405dfc6e09fca2efd76dbe8218d8d3e39e7a8f1d88a24b7d8f",
+    "title": "SGA 3 · corrections of the re-edition by Gille and Polo, each compared with its page, December 2026",
+    "url": "https://webusers.imj-prg.fr/~patrick.polo/SGA3/"
+  },
   "src-8aec77764c4979": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "8aec77764c4979f115c6ead631d98072079d2e0ed7316118e2a874df15e1aa96",
@@ -1276,12 +1288,6 @@
     "sha256": "c3fca50ecf9a6859b20e3754e6ddfd12e38eb658e263959bed625672d3a77928",
     "title": "Stacks Project · correction proposals 18",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r18/source-map.jsonl"
-  },
-  "src-c46f3724e57a1c": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "c46f3724e57a1c71effe5f1811f1436fcdfbe879e3f77d528e9d2fb5bc42d077",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
   },
   "src-c47f71d3855abd": {
     "attribution": "The credit of each record names the readers and what they compared. No human has checked the list.",

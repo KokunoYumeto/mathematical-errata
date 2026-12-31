@@ -53,6 +53,8 @@ Within each field we start with entries that, if they hold, change what you can 
 
 [M. Takesaki, *Theory of Operator Algebras* I to III: possible corrections](documents/takesaki-theory-of-operator-algebras/README.md) (December 2026, PDF and LaTeX). The corrections stand in the order of the pages, each with the reason and with what remains true. Results that carry the volumes further are no errata; they stand in [notes of their own](https://github.com/KokunoYumeto/operator-algebras-reference/tree/main/notes/takesaki-extensions) with the books on operator algebras.
 
+[SGA 3, *Schémas en groupes*, in the re-edition by Philippe Gille and Patrick Polo: list of possible corrections](documents/sga-3/README.md) (December 2026, in French, PDF and LaTeX). 206 places in the files that the editors keep online, in the order of the exposés: 17 statements or steps of proofs, each with the reason, and 189 misprints, references and notations.
+
 ## Reading a record
 
 A counterexample may concern one implication or a single auxiliary claim. Each field note explains the consequence and links to the argument, the exact version and the passage, and each record says what it rests on and how it was checked, so that its weight can be judged. The [archive](CATALOGUE.md#reading-a-record) also includes typographical and editorial notes, historical corrections, open questions and rejected suggestions. Those stay outside the field guide.

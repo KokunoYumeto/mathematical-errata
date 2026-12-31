@@ -880,13 +880,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-c46f3724e57a1c
+## src-370e631237b1d0
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-c46f3724e57a1c71effe5f1811f1436fcdfbe879e3f77d528e9d2fb5bc42d077
+370e631237b1d02dbf5a734a9615a02210ebaf1683c527e9a5b6a29720c27906
 
 ## src-34af52516347a1
 
@@ -1151,6 +1151,14 @@ ca14af849debaf03f872b9b3465bbca09315e9caac925c6125d87a67b9bc57f9
 The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
 
 f7a9621f762ec1cc9f97d341b39ac52f83ae25924e3865e94b9d332f8554cc13
+
+## src-89d2d55752644a
+
+[SGA 3 · corrections of the re-edition by Gille and Polo, each compared with its page, December 2026](https://webusers.imj-prg.fr/~patrick.polo/SGA3/)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+89d2d55752644a405dfc6e09fca2efd76dbe8218d8d3e39e7a8f1d88a24b7d8f
 
 ## src-b8896e8872b18a
 

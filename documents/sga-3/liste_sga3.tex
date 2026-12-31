@@ -1,0 +1,624 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathrsfs}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{microtype}
+\usepackage[french]{babel}
+% capitales droites dans les formules, comme dans SGA 3
+\newcount\capcode \capcode=65
+\loop
+  \mathcode\capcode=\numexpr"7000+\capcode\relax
+  \advance\capcode by 1
+\ifnum\capcode<91 \repeat
+\emergencystretch=2.5em
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\newcommand{\Or}{\ifhmode\unskip~\fi\textup{(O)}}
+\newcommand{\Ed}{\ifhmode\unskip~\fi\textup{(E)}}
+\newcommand{\lieu}[1]{\textbf{#1} : }
+\renewcommand{\leq}{\leqslant}\renewcommand{\geq}{\geqslant}
+\newcommand{\exposehead}[1]{\subsection*{#1}}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\Large\bfseries SGA 3, réédition de P. Gille et P. Polo :\\[3pt] coquilles et erreurs relevées dans les fichiers en ligne}\\[8pt]
+30 décembre 2026
+\end{center}
+
+\medskip
+Cette liste porte sur les fichiers de la page \texttt{webusers.imj-prg.fr/\~{}patrick.polo/SGA3/} : fichiers d'octobre 2024 pour les Exposés I à VII$_{\mathrm{B}}$ et XIX à XXVI, fichiers de 2008 et 2009 pour les Exposés VIII à XVIII. Les numéros de page sont ceux qui sont imprimés dans ces fichiers. Les corrections déjà données dans les deux listes d'errata du 13 octobre 2024 n'y sont pas reprises.
+
+La marque (O) signifie que le passage se trouve aussi dans l'original de 1970 ; la marque (E), qu'il est apparu avec la réédition (texte ou note ajoutés, notation changée, recomposition). Pour le tome 2 (Exposés VIII à XVIII), la comparaison avec l'original n'a été faite que pour les points de la première partie ; les autres n'y portent pas de marque.
+
+Ces relevés ont été faits par des modèles d'OpenAI (Codex et GPT-6 Astra) et d'Anthropic (Claude Opus~5.5 et~5.6) au cours d'une transcription et de traductions du texte original et de l'étude de certains exposés ; Claude Opus~5.6 (Anthropic) les a tous comparés avec les fichiers en ligne. Aucun mathématicien humain n'a encore relu cette liste.
+
+\section*{1. Énoncés et étapes de démonstration à corriger}
+
+\medskip
+\textbf{Exposé V, 10.4.1, démonstration de a), p.~289}\Ed{}
+
+\textit{Imprimé :} Alors le morphisme $G_X\times_{X^2}G_X\to X^2$ est un $F\times_XX^2$-torseur sur $X^2$, et est donc plat et de type fini.
+
+\textit{Lire :} la première projection $G_X\times_{X^2}G_X\to G_X$ est un $F\times_XG_X$-torseur sur $G_X$, et est donc plate et de type fini.
+
+L'application $((g,x),f)\mapsto((g,x),(gf,x))$ identifie $G_X\times_XF$ à $G_X\times_{X^2}G_X$, donc la première projection sur $G_X$ est un torseur. Le morphisme vers $X^2$ n'en est pas un en général : pour $G=\{e\}$, c'est la diagonale $X\to X^2$, qui n'est en général ni surjective ni plate (elle est plate si $X$ est étale sur $S$). Pour appliquer 10.1.1 au morphisme $d$, on a besoin de la platitude de la projection sur $G_X$ ; la démonstration est donc correcte après cette modification.
+
+\medskip
+\textbf{Exposé VI$_{\mathrm{B}}$, 11.10.1, dernier alinéa, p.~419}\Ed{}
+
+\textit{Imprimé :} si $V$ est un $B$-comodule, libre de base $(v_1,\dots,v_n)$ comme $A$-module, et si $\mu_V(v_1)\neq v_1\otimes1$, alors $Av_1$ n'est pas un sous-comodule de $V$.
+
+\textit{Lire :} si $V$ est un $B'$-comodule, libre de base $(v_1,\dots,v_n)$ comme $A$-module, et si $\mu_V(v_1)\notin v_1\otimes B'$, alors $Av_1$ n'est pas un sous-comodule de $V$.
+
+La construction a lieu sur $B'$ : un $B$-comodule en est un aussi, mais sur $B$, qui est libre sur $A$, il existe toujours un plus petit sous-comodule contenant $v_1$, d'après le lemme 11.8. Si $v_1$ est semi-invariant de poids $\lambda\neq1$, c'est-à-dire si $\mu_V(v_1)=v_1\otimes\lambda$, alors $Av_1$ est un sous-comodule, et c'est le plus petit qui contienne $v_1$. Exemple : $B=A[T,T^{-1}]$, algèbre de $\mathbb{G}_{m,A}$, et $\mu_V(v_1)=v_1\otimes T$. Sous la condition $\mu_V(v_1)\notin v_1\otimes B'$, la construction est correcte, car les composantes de $\mu_V(v_1)$ suivant $v_2,\dots,v_n$ appartiennent au noyau de l'augmentation de $B'$, qui est un espace vectoriel sur $K$. Les deux exemples (a) et (b) ne sont pas en cause.
+
+\medskip
+\textbf{Exposé VII$_{\mathrm{A}}$, 7.2.3, suite exacte $(\dagger)$ et formule (2), p.~491}\Ed{}
+
+\textit{Imprimé :} la suite $0\to[\mathscr{L},\mathscr{L}]\to\mathscr{L}\to\mathscr{J}/\mathscr{J}^2\to0$ est exacte ; $J^2\cap L=[L,L]$ ; $\mathrm{Hom}_p(\mathscr{L},\mathscr{F})=\mathrm{Hom}_{\mathscr{O}_S}(\mathscr{L}/[\mathscr{L},\mathscr{L}],\mathscr{F})$.
+
+\textit{Lire :} remplacer aux trois endroits $[\mathscr{L},\mathscr{L}]$ (resp. $[L,L]$) par le sous-module engendré par les crochets $[x,y]$ et les puissances symboliques $x^{(p)}$.
+
+Dans $U_p(L)$ on a $x^{(p)}=x^p\in J^2$ pour tout $x\in L$. Si par exemple $L=kx$ avec $x^{(p)}=x$, on a $U_p(L)=k[x]/(x^p-x)$ et $J=J^2$, alors que $L/[L,L]$ est de dimension $1$. Le sous-module $K$ de la démonstration n'est pas un idéal, puisque $x_i\cdot x_i^{p-1}=x_i^{(p)}$. L'égalité $\mathrm{Hom}_p(\mathscr{L},\mathscr{F})=\mathrm{Hom}_{\mathscr{O}_S}(\mathscr{J}/\mathscr{J}^2,\mathscr{F})$, seule utilisée ensuite, reste vraie, car la puissance $p$-ième symbolique est nulle dans $\mathbf{W}(\mathscr{F})$. Au même endroit, avant (1), \og s'annule sur $1_{\mathscr{U}}$ et sur $\mathscr{J}/\mathscr{J}^2$\fg{} doit être \og s'annule sur $1_{\mathscr{U}}$ et sur $\mathscr{J}^2$\fg{}.
+
+\medskip
+\textbf{Exposé VII$_{\mathrm{A}}$, 8.4, Proposition et note (82), p.~498}\Ed{}
+
+\textit{Imprimé :} Alors $n_G:G\to G$ est un morphisme étale.
+
+\textit{Lire :} Alors $n_G:G\to G$ est étale à l'origine ; si $G$ est commutatif, $n_G$ est étale.
+
+La réduction à l'origine au moyen de VI$_{\mathrm{B}}$ 1.3 suppose que $n_G$ soit un morphisme de groupes, ce qui n'est le cas que si $G$ est commutatif. Dans $\mathrm{SL}_2$ sur un corps de caractéristique $\neq2$, la fibre de $g\mapsto g^2$ en $-1$ est formée des matrices de trace $0$ et de déterminant $1$ ; elle est de dimension $2$. L'énoncé original portait \og étale à l'origine\fg{}.
+
+\medskip
+\textbf{Exposé VII$_{\mathrm{B}}$, 0.2.D, démonstration de 0.2.B, p.~507}\Ed{}
+
+\textit{Imprimé :} il s'agit de montrer que la topologie quotient $\mathcal{Q}$ est plus fine que la topologie $\mathcal{T}$ induite par celle de $N$.
+
+\textit{Lire :} il s'agit de montrer que la topologie $\mathcal{T}$ induite par celle de $N$ est plus fine que la topologie quotient $\mathcal{Q}$.
+
+Comme $M/K\to\mathrm{Im}(f)$ est continu, $\mathcal{Q}$ est toujours plus fine que $\mathcal{T}$. Ce qu'il faut voir, et ce que la suite démontre (\og Ceci montre que $P$ est ouvert pour $\mathcal{T}$\fg{}), est que tout sous-module ouvert pour $\mathcal{Q}$ l'est pour $\mathcal{T}$.
+
+\medskip
+\textbf{Exposé VII$_{\mathrm{B}}$, 1.6.F, démonstration de (ii), p.~544}\Ed{}
+
+\textit{Imprimé :} donc toute sous-algèbre $B$ de $K\otimes L$ est radicielle sur $K_e\otimes L_e$.
+
+\textit{Lire :} donc toute sous-algèbre $B$ de $K\otimes L$ contenant $K_e\otimes L_e$ est radicielle sur $K_e\otimes L_e$.
+
+La condition n'a de sens que si $B$ contient $K_e\otimes L_e$, ce qui n'est pas le cas, en général, de $B=k$. On l'applique à $B=(K\otimes L)_e$, qui contient $K_e\otimes L_e$.
+
+\medskip
+\textbf{Exposé VII$_{\mathrm{B}}$, 4.3.2, p.~580 et p.~581}\Or{}
+
+\textit{Imprimé :} $x\otimes a+x^{(p)}\otimes b\mapsto\sum_{0\leq i,j<p}a^ib^j\,x^{i+pj}$ (p.~580) et $\sum_{0\leq i,j<p}(\lambda a)^i(\mu b)^j\,x^{i+pj}$ (p.~581).
+
+\textit{Lire :} $\sum_{0\leq i,j<p}\frac{a^ib^j}{i!\,j!}\,x^{i+pj}$ et $\sum_{0\leq i,j<p}\frac{(\lambda a)^i(\mu b)^j}{i!\,j!}\,x^{i+pj}$.
+
+La bijection de 4.3.1 est $\sum_ix_i\otimes\xi_i\mapsto\sum_n\xi^n\,\frac{x^n}{n!}$, avec les factorielles. Sans elles, l'image $\xi$ ne vérifie pas $\Delta(\xi)=\xi\otimes\xi$ si $p\geq3$ : pour $b=0$, le coefficient de $x\otimes x$ est $2a^2$ dans $\Delta(\xi)$ et $a^2$ dans $\xi\otimes\xi$. La suite de l'argument n'en est pas affectée.
+
+\medskip
+\textbf{Exposé X, 2.5, p.~69}\Or{}
+
+\textit{Imprimé :} Soit $S'\to S$ un morphisme fidèlement plat et radiciel.
+
+\textit{Lire :} Soit $S'\to S$ un morphisme fidèlement plat, quasi-compact et radiciel.
+
+La démonstration utilise la descente le long de $S'\to S$ et affirme que ce morphisme est quasi-compact (la note (11) porte sur ce point). Il ne l'est pas toujours, et l'énoncé est alors faux. Soit $S$ le spectre de l'anneau des fonctions localement constantes sur un espace profini infini $E$, à valeurs dans $\mathbb{F}_2$, et soit $S'$ la somme des spectres de ses corps résiduels. Les anneaux locaux de $S$ sont tous égaux à $\mathbb{F}_2$, donc $S'\to S$ est plat, surjectif et radiciel. Mais $\mathrm{Hom}(\mathbb{G}_{m,S},\mathbb{G}_{m,S})$ est formé des fonctions localement constantes $E\to\mathbb{Z}$, et $\mathrm{Hom}(\mathbb{G}_{m,S'},\mathbb{G}_{m,S'})$ de toutes les fonctions $E\to\mathbb{Z}$ ; le foncteur de (i) n'est donc pas plein.
+
+\medskip
+\textbf{Exposé X, 5.11 b), p.~85}\Or{}
+
+\textit{Imprimé :} On a (i) $\Leftrightarrow$ (ii) $\Leftrightarrow$ (iii) si $S$ est localement noethérien.
+
+\textit{Lire :} On a (ii) $\Leftrightarrow$ (iii) si $S$ est localement noethérien.
+
+La démonstration donne (iii) $\Rightarrow$ (ii) dans ce cas ; l'implication (ii) $\Rightarrow$ (i) n'est démontrée que si $R$ est à engendrement fini, ce qui est l'assertion c). Sans cette hypothèse (i) n'en résulte pas, même sur un corps. Soient $S=\mathrm{Spec}\,\mathbb{Q}$ et $R$ le groupe constant tordu défini par toutes les racines de l'unité de $\overline{\mathbb{Q}}$ : il est somme des schémas finis étales des racines primitives $n$-ièmes de l'unité, donc vérifie (ii) et (iii), mais il ne devient constant sur aucun corps de nombres.
+
+\medskip
+\textbf{Exposé XII, 2.3, p.~128}\Or{}
+
+\textit{Imprimé :} Soient $G$ un groupe algébrique affine lisse sur un corps algébriquement clos $k$, $R\subset T$ deux sous-tores, \dots\ Alors $W(R)$ est isomorphe à un quotient d'un sous-groupe de $W(T)$.
+
+\textit{Lire :} $R\subset T$ deux sous-tores, $T$ étant un tore maximal de $G$, \dots
+
+La démonstration utilise que $T$ et $\mathrm{int}(g)T$ sont des tores maximaux de $G$, et le lemme n'est appliqué, dans 2.1 a), qu'à un tel $T$. Sans cette hypothèse il est faux. Dans $\mathrm{GL}_4$, soient $R$ le tore des $\mathrm{diag}(a,a,a^{-1},a^{-1})$ et $T$ celui des $\mathrm{diag}(ab,ab^2,a^{-1}b^3,a^{-1}b^5)$. Une matrice de permutation induit $a\mapsto a^{-1}$ sur $R$, donc $W(R)=\mathbb{Z}/2\mathbb{Z}$. Un automorphisme de $T$ provenant de $N(T)$ permute les quatre poids $(1,1)$, $(1,2)$, $(-1,3)$, $(-1,5)$, donc laisse fixe leur somme $(0,11)$ ; seule l'identité possède ces deux propriétés, donc $W(T)=1$.
+
+\medskip
+\textbf{Exposé XV, 6.4, démonstration, b), et 6.10, p.~279}\Or{}
+
+\textit{Imprimé :} ${}_{F^n}(H)$ est contenu dans le voisinage infinitésimal d'ordre $p^n$ de la section unité de $H$ ; et, dans 6.10 : A fortiori, $\mathscr{LC}$ est contenu dans $\mathscr{L}^{p^m}$.
+
+\textit{Lire :} \og d'ordre $r(p^n-1)$\fg{}, où $r$ est la dimension relative de $H$ ; et \og est contenu dans $\mathscr{L}^{d(p^m-1)}$, où $d=\dim G$\fg{}.
+
+En coordonnées locales, ${}_{F^n}(H)$ est défini par $x_1^{p^n}=\dots=x_r^{p^n}=0$. Le monôme $(x_1\cdots x_r)^{p^n-1}$ n'y est pas nul et il est de degré $r(p^n-1)$, ce qui est plus grand que $p^n$ si $r\geq3$, ou si $r=2$ et $p^n\geq3$. La démonstration ne donne donc que la seconde borne ; de même p.~281, 1\ier\ cas, où la fonction $d$ est dite majorée par $p^m$. Le théorème 6.4 n'utilise que l'existence d'une borne et n'est pas affecté.
+
+\medskip
+\textbf{Exposé XVII, 5.9 a), p.~357}\Or{}
+
+\textit{Imprimé :} Prenons pour $H$ le groupe $(\mathbb{Z}/p\mathbb{Z})^\times$ que l'on fait opérer par multiplication sur $U=\mathbb{Z}/p\mathbb{Z}$.
+
+\textit{Lire :} Supposons $p\neq2$ et prenons pour $H$ le groupe $(\mathbb{Z}/p\mathbb{Z})^\times$ \dots
+
+Si $p=2$, le groupe $H$ est trivial, et l'extension $E_a$ l'est aussi. Si $p\neq2$, il existe un $h\neq1$ dans $H$, et $(1-h)a$ n'est pas trivial.
+
+\medskip
+\textbf{Exposé XVII, 5.9 b), p.~357}\Or{}
+
+\textit{Imprimé :} supposant pour simplifier que $k$ contient les racines $(p-1)$ièmes de l'unité.
+
+\textit{Lire :} supposant pour simplifier que $k$ contient les racines $(p-1)$ièmes de $-1$.
+
+Le noyau de $(x,y)\mapsto y$ est défini par $x^p+x=0$ ; ses points non nuls sont donc les racines $(p-1)$ièmes de $-1$. Les racines $(p-1)$ièmes de l'unité appartiennent à $\mathbb{F}_p$, donc à tout $k$ ; mais pour $k=\mathbb{F}_3(t)$ ce noyau n'est pas isomorphe à $\mathbb{Z}/3\mathbb{Z}$.
+
+\medskip
+\textbf{Exposé XVII, 5.9 b), p.~357}\Or{}
+
+\textit{Imprimé :} Supposons de plus $p\neq2$, il est alors clair que $t^2$ est un élément de $k$ qui n'appartient pas à $\mathfrak{P}(k)+tk^p$ ; et : l'extension $K$ définie par l'équation $X^p+X+t^2=0$.
+
+\textit{Lire :} $t^{-1}$ au lieu de $t^2$ aux deux endroits.
+
+Si l'anneau de valuation est complet, l'équation $X^p+X=t^2$ y a une solution d'après le lemme de Hensel, donc $t^2\in\mathfrak{P}(k)$ et $K=k$. L'élément $t^{-1}$ convient pour tout anneau de valuation discrète : si $x^p+x$ (resp. $ty^p$) est de valuation négative, cette valuation est congrue à $0$ (resp. à $1$) modulo $p$ ; toute valuation négative d'un élément de $\mathfrak{P}(k)+tk^p$ est donc congrue à $0$ ou $1$ modulo $p$, alors que $v(t^{-1})=-1$ et $p\neq2$.
+
+\medskip
+\textbf{Exposé XXII, 5.6.9 (ii), fin de la démonstration, p.~148}\Or{}
+
+\textit{Imprimé :} le quotient $H/U$ étant commutatif, $U$ est un sous-faisceau du faisceau des commutateurs de $H$, qui est $H^u$.
+
+\textit{Lire :} le quotient $H/U$ étant commutatif, $U$ contient le faisceau des commutateurs de $H$, qui est $H^u$ ; comme $H=H^u\cdot T$ et $U\cap T=e$ (5.6.10), on a $U=H^u$.
+
+Si $H/U$ est commutatif, les commutateurs de $H$ sont dans $U$ ; on obtient donc $H^u\subset U$, et non $U\subset H^u$. L'inclusion cherchée résulte du lemme 5.6.10 : si $u=vt$ est une section de $U$, avec $v\in H^u\subset U$ et $t\in T$, on a $t\in U\cap T=e$, donc $u=v\in H^u$.
+
+\medskip
+\textbf{Exposé XXV, 2.7, démonstration, p.~273}\Or{}
+
+\textit{Imprimé :} $d(u)=\alpha(t)+x_\alpha x_{-\alpha}$.
+
+\textit{Lire :} $d(u)=\alpha(t)^{-1}+x_\alpha x_{-\alpha}$.
+
+D'après Exp.~XX, 3.12, auquel la démonstration renvoie, on a $d(\exp(Y)\cdot t\cdot\exp(X))=\alpha(t)^{-1}+XY$. Avec la formule imprimée, la condition (ii) est déjà en défaut sur $T$ : pour $u=t$ on aurait $b(u)=t\cdot\alpha^*(\alpha(t))$, alors que $\mathrm{int}(w_\alpha)(t)=t\cdot\alpha^*(\alpha(t)^{-1})$. Pour $\mathrm{SL}_2$ et $t=\mathrm{diag}(a,a^{-1})$, on trouverait $t^3$ au lieu de $t^{-1}$.
+
+\medskip
+\textbf{Exposé XXVI, 5.5 (iii), énoncé et démonstration, p.~318}\Or{}
+
+\textit{Imprimé :} Si les couples $(P,P')$ et $(Q,Q')$ sont en position transversale (resp. osculatrice), il existe $g\in G(S)$ tel que $\mathrm{int}(g)P=P'$ et $\mathrm{int}(g)Q=Q'$ ; et, dans la démonstration : tels que $P_1$ et $P'_1$ soient opposés, ainsi que $Q_1$ et $Q'_1$.
+
+\textit{Lire :} \og Si les couples $(P,Q)$ et $(P',Q')$ sont en position transversale (resp. osculatrice)\fg{} ; et \og tels que $P_1$ et $Q_1$ soient opposés, ainsi que $P'_1$ et $Q'_1$\fg{}.
+
+Tel qu'il est imprimé, l'énoncé est faux : dans $\mathrm{SL}_2$ sur un corps, soient $P=Q$ un sous-groupe de Borel et $P'\neq Q'$ deux sous-groupes de Borel distincts de $P$. Ils ont tous le même type, et $P,P'$ (resp. $Q,Q'$) sont opposés, mais on ne peut avoir à la fois $\mathrm{int}(g)P=P'$ et $\mathrm{int}(g)P=Q'$. Les deux configurations à comparer sont $(P,Q)$ et $(P',Q')$ ; avec elles, la démonstration est correcte.
+
+\section*{2. Coquilles, renvois et notations}
+
+\exposehead{Avertissement et introduction}
+
+\lieu{p.~xix, Avertissement, 2\ieme{} alinéa}\og ce qui rend inutile certains passages\fg{} doit être \og ce qui rend inutiles certains passages\fg{}. \Or{}
+
+\lieu{p.~xxii, §~1}l'appel de la note (2) figure deux fois dans la même phrase ; supprimer le second, après l'appel (***). \Ed{}
+
+\exposehead{Exposé II}
+
+\lieu{p.~87, 4.8, démonstration}$L=\underline{\mathrm{Lie}}(G/S)=\underline{\mathrm{Aut}}_{\mathbf{O}_S\text{-mod.}}(F)$ doit être $L=\underline{\mathrm{Lie}}(G/S)=\underline{\mathrm{End}}_{\mathbf{O}_S\text{-mod.}}(F)$. \Ed{}
+
+\exposehead{Exposé III}
+
+\lieu{p.~130, 1.3.6 (ii)}$Z^2(G,M)$ (resp. $H^2(G,M)$) doit être $Z^2(Y,M)$ (resp. $H^2(Y,M)$). \Or{}
+
+\lieu{p.~151, 4.6.6}$XY-ZT+\lambda\varepsilon$ doit être $XZ-YT+\lambda\varepsilon$, puisque $g_1=XZ-YT$. \Ed{}
+
+\lieu{p.~154, 4.8, démonstration, après le diagramme}\og où $i_{T_0}$ etc.\fg{} doit être \og où $\tau_{T_0}$ etc.\fg{} ; de même, un peu plus bas, $i_{T_0}^*(\mathscr{J}\mathscr{O}_T)$ (deux fois) doit être $\tau_{T_0}^*(\mathscr{J}\mathscr{O}_T)$. \Ed{}
+
+\lieu{p.~154, 4.8, démonstration de (ii)}l'immersion $i':Y\hookrightarrow X$ doit être $i':Y'\hookrightarrow X$. \Ed{}
+
+\lieu{p.~167, 4.22}$\mathfrak{n}^\vee_{Y_0/X_0}=\mathscr{H}\!om_{\mathscr{O}_{Y_0}}(\mathfrak{n}_{Y_0/X_0},\mathscr{O}_{Y_0})$ doit être $\mathscr{H}\!om_{\mathscr{O}_{S_0}}(\mathfrak{n}_{Y_0/X_0},\mathscr{O}_{S_0})$, car $\mathfrak{n}_{Y_0/X_0}$ est un $\mathscr{O}_{S_0}$-module. \Ed{}
+
+\lieu{p.~170, 4.28}\og deux sous-groupes $Y$ et $Y'$ de $G$\fg{} doit être \og de $X$\fg{}. \Or{}
+
+\lieu{p.~176, 4.38, 4)}$\mathfrak{n}_{K_0/X_0}$ (trois fois, dans $C^1$, $Z^1$ et $H^1$) doit être $\mathfrak{n}^\vee_{K_0/G_0}$, comme dans la suite exacte de la p.~174. Dans l'original on lit $\mathfrak{n}_{Y_0/X_0}$ ; le dual y manque déjà. \Or{}
+
+\exposehead{Exposé IV}
+
+\lieu{p.~187, 3.1.3}\og une relation d'équivalence $R$ dans $X$ tel que\fg{} doit être \og telle que\fg{}. \Or{}
+
+\lieu{p.~190, 3.2.3}\og Les condition suivantes\fg{} doit être \og Les conditions suivantes\fg{}. \Or{}
+
+\lieu{p.~206, 4.3.10, note (26)}$LP\to LQ$ doit être $LQ\to LP$. \Ed{}
+
+\lieu{p.~235, 5.2.7, démonstration}le produit fibré $K\times_{G'}G$ doit être $K'\times_{G'}G$. \Or{}
+
+\lieu{p.~237, 5.3.1}\og L'application réciproque est $K'\mapsto K\times_{G'}G$\fg{} : $K$ doit être $K'$ dans le produit fibré. \Or{}
+
+\lieu{p.~247, 6.7, (i) (2)}\og (cf. RefIV.4.4.8bis.bis)\fg{} doit être \og (cf. 4.4.8.bis)\fg{}. \Ed{}
+
+\lieu{p.~248, 6.7, démonstration de (ii) $\Rightarrow$ (i), diagramme}le terme en haut à droite, $G_i\times_{S_i}X_i$, doit être $X_i\times_{S_i}X_i$. \Ed{}
+
+\lieu{p.~248, 6.7}\og les morphisme définis\fg{} doit être \og les morphismes définis\fg{}. \Ed{}
+
+\exposehead{Exposé V}
+
+\lieu{p.~256, note (9) ; p.~287, 10.2.1 ; p.~288, 10.3.1, démonstration}le renvoi à Exp.~III, 3.2.1 doit être à Exp.~IV, 3.2.1. \Ed{}
+
+\lieu{p.~270, §~6, avant 6.1}\og (cf. III 1.12)\fg{} doit être \og (cf. IV 1.12)\fg{}. \Ed{}
+
+\lieu{p.~270, §~6, note (31)}$d_1(x)=x$ doit être $d_1(z)=x$. \Ed{}
+
+\lieu{p.~271, §~6, avant 6.1}\og d'après III 6.3.2\fg{} doit être \og d'après IV 6.3.2\fg{}. \Ed{}
+
+\lieu{p.~273, 6.1, démonstration de (i), diagramme}dans la ligne du bas, $V=d_0^{-1}(U)\to U'$ doit être $V=d_0^{-1}(U)\to U$. \Ed{}
+
+\lieu{p.~273, 6.1, démonstration de (i)}\og et on le diagramme commutatif suivant\fg{} doit être \og et on a le diagramme commutatif suivant\fg{}. \Ed{}
+
+\lieu{p.~286, 10.1.2, démonstration}la première projection $p_1:G\times_SG\to G$ doit être $p_1:G\times_XG\to G$ ; c'est elle qui provient de $G\times_SH\simeq G\times_XG$. \Ed{}
+
+\lieu{p.~288, 10.3.1, fin de la démonstration}\og Pour établir (iv)\fg{} doit être \og Pour établir (v)\fg{}. \Ed{}
+
+\lieu{p.~288, 10.4}$(g^{-1}g'x,x)\in F(T)$ doit être $(g^{-1}g',x)\in F(T)$, et $G_X(T)/F_X(T)$ doit être $G_X(T)/F(T)$. \Ed{}
+
+\exposehead{Exposé VI$_{\mathrm{A}}$}
+
+\lieu{p.~298, 1.3.1 (1), énoncé et démonstration}$\overline{G}=G\otimes_k\overline{k}$ doit être $G\otimes_A\overline{k}$, et $\mathscr{O}_{G,e}\otimes_k\overline{k}$ doit être $\mathscr{O}_{G,e}\otimes_A\overline{k}$ : on ne s'est pas encore ramené au cas $A=k$. \Ed{}
+
+\lieu{p.~305, 2.5.2, démonstration de (c)}l'idéal premier \og correspondant à $\eta$\fg{} doit être \og correspondant à $\xi$\fg{}. \Ed{}
+
+\lieu{p.~305, 2.5.2, démonstration de (c)}\og on a donc $u(U_x)=V_x$\fg{} doit être \og on a donc $u(U_x)=u(G)\cap V_x$\fg{} ; c'est ce que donne la phrase, et cela suffit pour $U_x=u^{-1}(V_x)$. \Ed{}
+
+\lieu{p.~307, 2.5.4, démonstration}\og l'orbite $G^0y$ est l'image de $G^0$ par la translation $\ell_g$\fg{} doit être \og est l'image de $G^0x$\fg{}. \Ed{}
+
+\lieu{p.~308, 2.6.1, fin de la démonstration}\og $X$ est géométriquement irréductible sur $k$\fg{} doit être \og $C$ est géométriquement irréductible sur $k$\fg{} ; dans ce qui suit, $e$ et $e_K$ doivent être $x$ et $x_K$. \Ed{}
+
+\lieu{p.~314, 3.2.1}\og $F\backslash G$ est de type fini sur $k$\fg{} doit être \og de type fini sur $A$\fg{}. \Ed{}
+
+\lieu{p.~322, note (49), et p.~325, 5.4.2}\og le titre de de cette section\fg{} doit être \og le titre de cette section\fg{} ; \og quelque soit $u$\fg{} doit être \og quel que soit $u$\fg{}. \Ed{}
+
+\lieu{p.~324, 5.4, après 5.4.1}\og la section unité $e:\mathrm{Spec}\,A\to G$ de $G$\fg{} doit être \og $e:\mathrm{Spec}\,A\to H$ de $H$\fg{}, et \og un sous-schéma en groupes fermé $K$ de $G$\fg{} doit être \og de $H$\fg{}. \Ed{}
+
+\exposehead{Exposé VI$_{\mathrm{B}}$}
+
+\lieu{p.~337, 1.4.2 (iii) et démonstration}\og le $k$-groupe unité\fg{} (deux fois) doit être \og le $A$-groupe unité\fg{}. \Ed{}
+
+\lieu{p.~359, 5.6.1 ; p.~380, note (69) ; p.~393, 8.4 ; p.~426, 11.17, (d)}\og par le le changement de base\fg{} : supprimer un \og le\fg{} ; \og sous l'hypothèses additionnelle\fg{} : \og l'hypothèse\fg{} ; \og Nous somme donc ramenés\fg{} : \og Nous sommes\fg{} ; \og lequel est est affine\fg{} : supprimer un \og est\fg{}. \Ed{}
+
+\lieu{p.~361, 5.6.1, démonstration}EGA IV$_2$, 8.10.5 doit être EGA IV$_3$, 8.10.5. \Ed{}
+
+\lieu{p.~384, 7.3, démonstration de (iii)}\og il contient donc $\Gamma_G(f)$\fg{} doit être \og il contient donc $\Gamma_G(\phi)$\fg{}. \Ed{}
+
+\lieu{p.~385, 7.4, démonstration, deuxième cas}$g'^{\,n}(Y^n)$ doit être $g'^{\,n}(Y'^{\,n})$. \Ed{}
+
+\lieu{p.~389, 7.8, démonstration}dans le morphisme $(A_{\overline{k}},B^0_{\overline{k}})\times_{\overline{k}}(A_{\overline{k}},B^0_{\overline{k}})\to(A_{\overline{k}},B_{\overline{k}})^0$, le second facteur doit être $(A^0_{\overline{k}},B_{\overline{k}})$. \Ed{}
+
+\lieu{p.~390, 7.9, fin de la démonstration de (i)}$(A,B)_0=A_0\cdot B_0$ doit être $(A\cdot B)_0=A_0\cdot B_0$. \Or{}
+
+\lieu{p.~390, 7.9, démonstration de (ii)}EGA IV$_4$, 1.9.5 (viii) doit être EGA IV$_1$, 1.9.5 (viii). \Or{}
+
+\lieu{p.~393, 8.4, démonstration}$K_s^p=(G,K_s^{p-1})$ doit être $K_s^p=(G_s,K_s^{p-1})$. \Or{} De même p.~404, 10.12.1 : $(G,K_\eta^{p-1})$ doit être $(G_\eta,K_\eta^{p-1})$. \Ed{}
+
+\lieu{p.~394, 8.4, démonstration}\og $G'_\alpha$ est plat et séparé sur $A$\fg{} doit être \og $G'$ est plat et séparé sur $A$\fg{}. \Or{}
+
+\lieu{p.~396, 9.2 (vii)}$\pi':G'\to S'$ doit être $\pi':G'\to S$. \Or{}
+
+\lieu{p.~400, 10.7, démonstration}EGA IV$_2$, 8.8.2, 8.8.3, 8.10.5 et 11.2.6 doit être EGA IV$_3$. \Or{}
+
+\lieu{p.~401, 10.9, démonstration}\og le morphisme structural $H_i\to S$\fg{} doit être \og $H_i\to S_i$\fg{}. \Or{}
+
+\lieu{p.~405, 10.14 (ii)}\og sur $(G,X)$\fg{} doit être \og sur $(G,H)$\fg{}, comme dans l'original. \Ed{}
+
+\lieu{p.~406, 11.0 (c), démonstration}$\mathscr{F}'(q'^{-1}(U))$ doit être $\mathscr{F}'(q'^{-1}(U'))$. \Ed{}
+
+\lieu{p.~411, 11.7}\og la restriction $\delta_0$ de $\mu$ à $\mathscr{E}_0$\fg{} doit être \og la restriction $\delta_0$ de $\delta$\fg{}. \Ed{}
+
+\lieu{p.~413, 11.8, fin de la démonstration}$\psi(e_i)$ (deux fois) doit être $\psi(q(e_i))$, où $q$ désigne la projection de $L=C\oplus R$ sur $C$ : $\psi$ n'est définie que sur $C$, et les $e_i$ forment une base de $L$. \Ed{}
+
+\lieu{p.~417, 11.10.bis, démonstration}$\tau$ doit être $\delta$ dans la suite $\mathscr{E}\to f_*f^*(\mathscr{E})\to\mathscr{E}$ et dans la ligne du bas du diagramme qui suit : $\mathscr{E}_\alpha$ est défini au moyen de $\delta$, et 11.6 (2) dit que $f_*(u)\circ\delta$ est l'identité. \Ed{}
+
+\lieu{p.~419, 11.10.1 (b)}$\mu(m)=1\otimes m+T\otimes u(m)$ doit être $\mu(m)=m\otimes1+u(m)\otimes T$, puisque $\mu$ va de $V$ dans $V\otimes\mathscr{A}(G)$. \Ed{}
+
+\lieu{p.~421, 11.12, fin de la démonstration}$a_j=\sum_{i\in I}\varepsilon(a_j)b_{ij}$ doit être $a_j=\sum_{i\in J}\varepsilon(a_i)b_{ji}$ ; on applique $\mathrm{id}\otimes\varepsilon$ à (2). \Ed{}
+
+\lieu{p.~423, 11.16, démonstration}$\rho(e_j)=\sum_{i=1}^ne_i\otimes b_{ij}$ doit être $\rho(e_j)=\sum_{i=0}^ne_i\otimes b_{ij}$. \Ed{}
+
+\lieu{p.~424, 11.16, démonstration, réciproque}\og Montrons que $H'=H$\fg{} doit être \og Montrons que $H'\subset H$\fg{}. \Ed{}
+
+\lieu{p.~424, 11.16, démonstration, réciproque}\og si $e_0$ est invariant sous $H'$ de poids $\lambda'$\fg{} doit être \og si $e_0$ est semi-invariant sous $H'$ de poids $\lambda'$\fg{}. \Ed{}
+
+\lieu{p.~425, 11.17, (c)}\og d'après (a)\fg{} doit être \og d'après (b)\fg{}, car $G$ n'est pas supposé connexe. \Ed{}
+
+\lieu{p.~428, 11.18.2, démonstration de (i)}dans la suite exacte $1\to N\to G\to G/N$, le dernier terme doit être $G'$. \Ed{}
+
+\lieu{p.~429, 11.18.2, démonstration de (ii)}dans le carré, le terme en bas à droite, $G'$, doit être $H$, et \og la section unité de $G'$\fg{} doit être \og la section unité de $H$\fg{}. \Ed{}
+
+\lieu{p.~435, 13.1 (i)}l'inclusion $U\hookrightarrow X$ doit être $U\hookrightarrow S$. \Ed{}
+
+\lieu{p.~438, 13.5 (ii)}\og $\mathscr{V}=\mathscr{O}_S^{\oplus d}$ pour un certain $n$\fg{} doit être \og pour un certain $d$\fg{}. \Ed{}
+
+\exposehead{Exposé VII$_{\mathrm{A}}$}
+
+\lieu{p.~468, 4.1.4 d)}\og Soient $\mathscr{U}$ une $\mathscr{O}_S$-coalgèbre (3.1) et $T$ un schéma de caractéristique $p$\fg{} doit être \og Soient $S$ un schéma de caractéristique $p$ et $\mathscr{U}$ une $\mathscr{O}_S$-coalgèbre (3.1)\fg{}. \Or{}
+
+\lieu{p.~485, 6.3, fin}$G$ (quatre fois) doit être $X$, qui est le nom du groupe considéré depuis la p.~484. \Or{}
+
+\lieu{p.~485, 6.4.2}\og le morphisme $i$ de 6.1\fg{} doit être \og le morphisme $i$ de 6.2\fg{}. \Or{}
+
+\lieu{p.~486, 6.4.3}$\mathscr{O}_S[d]/(d^2)$ (deux fois) et $\mathscr{O}_S[d_1,\dots,d_p]/(d_1^2,\dots,d_p^2)$ doivent être $\mathscr{O}_X[d]/(d^2)$ et $\mathscr{O}_X[d_1,\dots,d_p]/(d_1^2,\dots,d_p^2)$. \Or{}
+
+\lieu{p.~490, 7.2.1, fin}l'action $\mu:G\times X\to X$ doit être $\mu:G_p\times X\to X$. \Ed{}
+
+\lieu{p.~492, note (71), et p.~493, 7.4.2}\og On ajouté\fg{} doit être \og On a ajouté\fg{} ; \og qui s'incrit\fg{} doit être \og qui s'inscrit\fg{}. \Ed{}
+
+\lieu{p.~493, 7.4.3}$\omega_{G/A}$ (trois fois) doit être $\omega_{G/S}$ ; $A$ est ici l'algèbre de $G$. \Ed{}
+
+\exposehead{Exposé VII$_{\mathrm{B}}$}
+
+\lieu{p.~535, 1.3.6.B}$\bigcap_{i=0}^n(E_i\otimes M+M\otimes E_i)$ doit être $\bigcap_{i=0}^n(E_i\otimes M+M\otimes E_{n-i})$ ; avec l'indice imprimé, le terme $i=0$ est nul. \Ed{}
+
+\lieu{p.~536, 1.3.6 ; p.~543, note (73) ; p.~551, 2.3.2 ; p.~590, 5.1.4 ; p.~592, 5.2.1}\og une morphisme\fg{} : \og un morphisme\fg{} \Ed{} ; \og contruction\fg{} : \og construction\fg{} \Ed{} ; \og des éléments inversible\fg{} : \og inversibles\fg{} \Or{} ; \og d'après hypothèse\fg{} : \og d'après l'hypothèse\fg{} \Ed{} ; \og formé des $x$ tels $x^{p^r}=0$\fg{} : \og tels que $x^{p^r}=0$\fg{} \Or{}
+
+\lieu{p.~553, 2.3.2, fin de la démonstration}$\mu\circ(\phi\circ\mathrm{pr}_1,\phi\circ\mathrm{pr}_2)$ (deux fois) doit être $\mu\circ(\theta\circ\mathrm{pr}_1,\theta\circ\mathrm{pr}_2)$. \Ed{}
+
+\lieu{p.~553, 2.3.2, diagramme}la première flèche $H\otimes H\to H\otimes H\otimes H\otimes H$, notée $\mathrm{id}_H\circ\sigma_{23}\circ\mathrm{id}_H$, doit être $\sigma_{23}\circ(\Delta_H\otimes\Delta_H)$. \Ed{}
+
+\lieu{p.~554, 2.4.A}\og $\theta\circ\sigma':N\to G/Q$ est un isomorphisme\fg{} : on a $\theta\circ\sigma'=\mathrm{id}_N$ ; l'isomorphisme est le composé de $\sigma'$ et de la projection $G\to G/Q$. \Ed{}
+
+\lieu{p.~556, 2.4.B}$\alpha(q,x')=qxq^{-1}$ doit être $\alpha(q,x')=qx'q^{-1}$. \Ed{}
+
+\lieu{p.~560, 2.5.2.A}$\boldsymbol{\alpha}_{p,k}=\mathrm{Spf}\,k[x]/(x^p-x)$ doit être $\mathrm{Spf}\,k[y]/(y^p)$ ; $x^p-x$ définit $(\mathbb{Z}/p\mathbb{Z})_k$. \Ed{}
+
+\lieu{p.~561, 2.5.3.B, démonstration}$\mathscr{A}\,\widehat{\otimes}_kK\simeq D(T_K)$ doit être $\mathscr{A}\,\widehat{\otimes}_kK\simeq\mathscr{A}(D(T_K))$, l'algèbre affine de $D(T_K)$. \Ed{}
+
+\lieu{p.~562, 2.6 c)}$1_D^*$ (deux fois) et $d^*$ doivent être $1_D^\dagger$ et $d^\dagger$. \Ed{}
+
+\lieu{p.~565, 2.7, démonstration}dans $(*)$, $(m_U\circ(c_n\otimes\mathrm{id}_U)\circ\Delta_U)(x)$ doit être $(m_U\circ(c_U\otimes\mathrm{id}_U)\circ\Delta_U)(u)$ ; à la fin, l'inverse à droite est donné par $m_U\circ(\mathrm{id}_U\otimes c)\circ\Delta_U=\eta$, et non par $m_U\circ(c_n\otimes\mathrm{id}_U)\circ\Delta_U=\eta$. \Ed{}
+
+\lieu{p.~567, 2.9}\og la composante irréductible de $C$ correspondant à $C_0$\fg{} doit être \og correspondant à $S_0$\fg{}. \Ed{}
+
+\lieu{p.~580, 4.3.2}$U_p(L(C))\cong k[x]/(x^{p^2})$ doit être $C[x]/(x^{p^2})$. \Ed{}
+
+\lieu{p.~580, 4.3.2}dans \og $\mathscr{G}_p(L)(C)=\mathrm{Prim}\,U_p(L(C))$\fg{}, supprimer \og $=\mathrm{Prim}\,U_p(L(C))$\fg{} : d'après 4.3.1, $\mathscr{G}_p(L)(C)$ est formé des $\xi$ tels que $\varepsilon(\xi)=1$ et $\Delta(\xi)=\xi\otimes\xi$, et non des éléments primitifs. \Ed{}
+
+\lieu{p.~585, 5.1, Proposition, (ii)}dans $(*)$, la flèche $(\pi\,\widehat{\otimes}\,\mathrm{id}_A)\Delta_A$ doit être $(\mathrm{id}_A\,\widehat{\otimes}\,\pi)\Delta_A$. \Ed{}
+
+\lieu{p.~587, 5.1.2, démonstration du lemme, diagramme}$\bigoplus_{i=0}^n\overline{W}_{i,n-1}$ doit être $\bigoplus_{i=0}^n\overline{W}_{i,n-i}$. \Ed{}
+
+\lieu{p.~587, 5.1.2, fin de la démonstration du lemme}$W'_n=\sum_{i=1}^nW_{i,n+1-i}$ doit être $W'_n=\sum_{i=1}^{n+1}W_{i,n+1-i}$ ; il manque le terme $W_{n+1,0}$. \Ed{}
+
+\lieu{p.~588, 5.1.4, après (2)}$a'_n\,\widehat{\otimes}\,a'_n\mapsto a'_na_0$ doit être $a'_n\,\widehat{\otimes}\,a_0\mapsto a'_na_0$. \Ed{}
+
+\lieu{p.~590, 5.1.4, fin}$A'_i=(B\cap\overline{J^n})/(B\cap\overline{J^{n+1}})$ doit être $A'_n=(B\cap\overline{J^n})/(B\cap\overline{J^{n+1}})$. \Ed{}
+
+\lieu{p.~591, 5.2, Notations (a)}$((x^{p^r}))_{r\in\omega_r}$ doit être $((x^{p^r}))_{x\in\omega_r}$. \Or{}
+
+\lieu{p.~592, 5.2.1}$\Delta(x)-1\,\widehat{\otimes}\,x\in A\,\widehat{\otimes}\,\overline{AI}$ doit être $\Delta(x)-x\,\widehat{\otimes}\,1\in A\,\widehat{\otimes}\,\overline{AI}$, puisqu'il s'agit maintenant de $G/H$ (cf. 2.4, p.~553). \Ed{}
+
+\lieu{p.~593, 5.2.1.B, fin}\og de sorte que $e_{n+1}\in F_j$\fg{} doit être \og de sorte que $x\in F_j$\fg{} ; on a alors $e_{n+1}=f+x\in F_{\leqslant j}$. \Ed{}
+
+\lieu{p.~595, 5.2.4}$\overline{\omega}_n=\delta(I_n)$ doit être $\overline{\omega}_n=\delta(J_n)$. \Or{}
+
+\exposehead{Exposé VIII}
+
+\lieu{p.~8, 2.1, fin de la démonstration}$\boldsymbol{\mu}_i(k)$ (deux fois) doit être $\boldsymbol{\mu}_{n_i}(k)$.
+
+\exposehead{Exposé XI}
+
+\lieu{p.~92, 2.2, démonstration}\og en vertu de VIII 3.6\fg{} doit être \og en vertu de IX 3.6\fg{}.
+
+\exposehead{Exposé XIII}
+
+\lieu{p.~179, 2.10}\og le morphisme $(g,h)\to\mathrm{ad}(g)\cdot h$ de $G\times H_i$ dans $G$\fg{} doit être \og le morphisme de $G\times^{H^0}H_i$ dans $G$ déduit de $(g,h)\mapsto\mathrm{ad}(g)\cdot h$\fg{} ; le morphisme $G\times H_i\to G$ n'est jamais quasi-fini si $\dim H>0$.
+
+\lieu{p.~180 et p.~181, §~3}\og nous donne on ouvert\fg{} : \og un ouvert\fg{} ; \og Si $g\in U(k)$, voit que\fg{} : \og on voit que\fg{} ; \og ensemble des sous-groupe de Cartan\fg{} : \og sous-groupes\fg{} (p.~180) ; \og certaines combinaisons linéaires \dots\ sont nuls\fg{} : \og nulles\fg{} (p.~181).
+
+\lieu{p.~181, 3.1, démonstration}$b_1t^{n-r-1}$ doit être $b_1t^{n-\rho-1}$.
+
+\lieu{p.~182, 3.3}$G_{\overline{K}}$ doit être $G_{\overline{k}}$.
+
+\lieu{p.~185, §~4, après 4.2}$\mathrm{rang}_k(\mathrm{Nil}(a,\mathfrak{g})=r$ : il manque une parenthèse après $\mathfrak{g}$.
+
+\lieu{p.~187, 4.7, démonstration}$\mathfrak{d}'=u(\mathfrak{d}_A)$ doit être $\mathfrak{d}'=u^{-1}(\mathfrak{d}_A)$ : l'hypothèse est $u(a_A)\in\mathfrak{d}_A$, et l'on a besoin de $a_A\in\mathfrak{d}'$.
+
+\lieu{p.~187, 4.7, démonstration}\og $\mathrm{ad}(b)\,\mathfrak{d}$ soit nilpotent\fg{} doit être \og $\mathrm{ad}(b)_{\mathfrak{d}'}$ soit nilpotent\fg{}.
+
+\exposehead{Exposé XIV}
+
+\lieu{p.~198, §~1, après 1.3}$C'\mapsto C=u^{-1}(C)$ doit être $C'\mapsto C=u^{-1}(C')$.
+
+\lieu{p.~198, §~1, après 1.3}\og En vertu de 1.3, $G$ admet un sous-groupe $D$ de type (C)\fg{} doit être \og En vertu de 1.2\fg{}.
+
+\lieu{p.~199, fin du §~1}\og dans un en un seul sous-groupe\fg{} doit être \og dans un et un seul sous-groupe\fg{}.
+
+\lieu{p.~217, 4.10}\og Avec les notations de 4.7\fg{} doit être \og Avec les notations de 4.9\fg{}.
+
+\lieu{p.~222, 6.1, démonstration, cas d'un corps fini}\og la partie déjà prouvée de 7.1\fg{} doit être \og la partie déjà prouvée de 6.1\fg{}.
+
+\lieu{p.~222, 6.1, démonstration, cas d'un corps fini}\og une extension transcendante pur de $k$\fg{} doit être \og une extension transcendante pure de $k$\fg{}.
+
+\exposehead{Exposé XVI}
+
+\lieu{p.~309, 1.3 b), démonstration}\og D'après 1.2 a)\fg{} doit être \og D'après 1.3 a)\fg{}.
+
+\lieu{p.~322, 6.4, démonstration}\og un ouvert non vide $V$ de $T$\fg{} doit être \og un ouvert non vide $V$ de $T^N$\fg{}.
+
+\exposehead{Exposé XVII}
+
+\lieu{p.~331, 3.3}\og schématiquement dense dans $G$\fg{} doit être \og schématiquement dense dans $(\mathbb{G}_a)_S$\fg{}.
+
+\exposehead{Exposé XVIII}
+
+\lieu{p.~376, 1.1 (ii)}\og si $S\to T$ est un morphisme\fg{} doit être \og si $T\to S$ est un morphisme\fg{}.
+
+\lieu{p.~379, 2.3, démonstration}\og si $(a,d)$ et $(c,d)$ sont contenus dans $V(S')$\fg{} doit être \og si $(a,b)$ et $(c,d)$\fg{}.
+
+\lieu{p.~380, 2.4, démonstration}\og Soit $a\in U(S')$\fg{} doit être \og Soit $a\in U'(S')$\fg{}.
+
+\lieu{p.~380, 2.4, démonstration}\og il suffit de démontrer que $U'$ est non vide\fg{} doit être \og que $\mathrm{pr}_2\bigl((a\times U')\cap V'\bigr)$ est non vide\fg{}.
+
+\lieu{p.~382, 3.2}$W\cap(X'\times X')$ doit être $W\cap(X'\times X'\times X')$.
+
+\lieu{p.~388, 3.8, démonstration de (i)}\og c'est-à-dire, $(xc)a\sim(xc)a'$\fg{} doit être \og c'est-à-dire, $(xc)a=(xc)a'$\fg{}.
+
+\lieu{p.~388, 3.8, démonstration de (ii)}l'application birationnelle, introduite sous le nom $\psi_{ji}$, est ensuite notée $\varphi_{ji}$ (quatre fois).
+
+\lieu{p.~389, 3.9, démonstration}\og Pour démontrer que $G\to S$ et quasi-séparé\fg{} doit être \og est quasi-séparé\fg{}.
+
+\lieu{p.~390, 3.12, démonstration}\og la même dimension $u$\fg{} doit être \og la même dimension $n$\fg{}.
+
+\lieu{p.~391, 3.13 (iv)}\og $G_{S'}$ soit représentable et affine au-dessus de $S$\fg{} doit être \og affine au-dessus de $S'$\fg{}.
+
+\exposehead{Exposé XIX}
+
+\lieu{p.~12, 2.6}\og L'ensemble des points $s\in G$\fg{} doit être \og L'ensemble des points $s\in S$\fg{}. \Or{}
+
+\lieu{p.~13, 3.3, note (29)}\og les condition du lemme\fg{} doit être \og les conditions du lemme\fg{}. \Ed{}
+
+\lieu{p.~19, 4.12 c)}le but de $W(h)$, noté $(\mathscr{L}')_U$, doit être $W(\mathscr{L}')_U$. \Or{}
+
+\lieu{p.~23, 5.12}\og La section $w$ de $G$ définie en 5.9\fg{} doit être \og définie en 5.10\fg{}. \Or{}
+
+\lieu{p.~24, 6.1, démonstration}$\underline{\mathrm{Centr}}_G(u_0)=T_0$ doit être $\underline{\mathrm{Centr}}_{G_0}(u_0)=T_0$. \Or{}
+
+\lieu{p.~24, 6.1, démonstration, lissité de $H$}$S'=\mathrm{Spec}(A)$ et $S'_J=\mathrm{Spec}(A/J)$ doivent être $S'=\mathrm{Spec}(A')$ et $S'_J=\mathrm{Spec}(A'/J)$, car $S=\mathrm{Spec}(A)$. \Ed{}
+
+\exposehead{Exposé XX}
+
+\lieu{p.~27, 1.1}$t\,p_\alpha(x)\,t^{-1}=p(\alpha(t)x)$ doit être $t\,p_\alpha(x)\,t^{-1}=p_\alpha(\alpha(t)x)$. \Or{}
+
+\lieu{p.~30, 1.6}\og tel $f|_U$ soit un monomorphisme\fg{} doit être \og tel que $f|_U$ soit un monomorphisme\fg{}. \Or{}
+
+\lieu{p.~33, 1.14}dans la formule donnant $\delta f$, $x_ix_{i+1}$ doit être $x_i+x_{i+1}$, puisqu'il s'agit du groupe additif. \Or{}
+
+\lieu{p.~45, 3.1 (v), première formule}$\alpha^\vee$ doit être $\alpha^*$, notation employée partout ailleurs dans cet exposé. \Ed{}
+
+\lieu{p.~48, 3.6 (iii), note (28)}\og $a_{-\alpha}(w)$ et $a_{-\alpha}(w)$ sont appariés\fg{} doit être \og $a_\alpha(w)$ et $a_{-\alpha}(w)$ sont appariés\fg{}. \Ed{}
+
+\lieu{p.~49, 3.8, démonstration}$\exp(-X^{-1})\,t\,\exp(H)$ doit être $\exp(-X^{-1})\,t\,\exp\bigl((\alpha(t)^{-1}-1)X\bigr)$ ; $H$ n'est pas défini. \Or{}
+
+\lieu{p.~50, 3.11, démonstration de (i) $\Rightarrow$ (ii)}$p_-(x)=f(\exp(yY))$ doit être $p_-(y)=f(\exp(yY))$. \Or{}
+
+\lieu{p.~50, 3.11, démonstration de (i) $\Rightarrow$ (ii)}$p_+,p_-:\mathbb{G}_{a,S}\to G$ doit être $p_+,p_-:\mathbb{G}_{a,S}\to G'$. \Or{}
+
+\lieu{p.~52, 4.1}$f(w_\alpha(Z))=w_\alpha(h(Z^q))$ doit être $f(w_\alpha(Z))=w_{\alpha'}(h(Z^q))$. \Or{}
+
+\lieu{p.~52, 4.4, démonstration}$\mathrm{Ker}(f_T\circ\alpha')$ doit être $\mathrm{Ker}(\alpha'\circ f_T)$. \Or{}
+
+\lieu{p.~52, 4.4, démonstration}$(G/Q,T/Q,r/Q)$ doit être $(G/Q,T/Q,\alpha/Q)$. \Or{}
+
+\lieu{p.~54, 5.4}$(G,t_G(\mathbb{G}_{m,S}^2),\alpha_G)$ doit être $(G_{\mathscr{L}},t_G(\mathbb{G}_{m,S}^2),\alpha_G)$. \Or{}
+
+\lieu{p.~58, 6.1}\og pour tout $S'\to$ et $t\in T(S')$\fg{} doit être \og pour tout $S'\to S$ et $t\in T(S')$\fg{}. \Ed{}
+
+\lieu{p.~59, 6.2, démonstration}$f_T(s_\alpha(t^{-1}))=f_T\bigl(t\cdot\alpha^*(\alpha(t)\bigr)$ doit être $f_T\bigl(t^{-1}\cdot\alpha^*(\alpha(t))\bigr)$. \Ed{}
+
+\lieu{p.~60, après 6.2.1}$f_T\bigl(\alpha(-y^{-1})\bigr)$ doit être $f_T\bigl(\alpha^*(-y^{-1})\bigr)$. \Or{}
+
+\lieu{p.~60, démonstration de 6.2, après 6.2.1}$f_{-\alpha}\bigl(\frac{y}{1+xy}\,u\bigr)$ (dans les deux dernières formules avant \og Enfin\fg{}) doit être $f_{-\alpha}\bigl(\frac{y}{1+xy}\,\widetilde{u}\bigr)$. \Ed{}
+
+\lieu{p.~60, démonstration de 6.2, après 6.2.1}\og $s_\alpha\circ\alpha^*=-\alpha^*$ (cf. 6.2.1)\fg{} doit être \og (cf. 3.1 (iii))\fg{}. \Ed{}
+
+\exposehead{Exposé XXI}
+
+\lieu{p.~103, 7.2.9}$2^{-1}\ell(\alpha_i)^{-1}(p(x),y)$ doit être $2\,\ell(\alpha_i)^{-1}(p(x),y)$, d'après 7.2.7 et 1.2.1 (10). \Or{}
+
+\exposehead{Exposé XXII}
+
+\lieu{p.~121, 4.1.9, démonstration}\og $a_{\alpha'}$ est nul au voisinage de $S$\fg{} doit être \og au voisinage de $s$\fg{}. \Or{}
+
+\lieu{p.~122, 4.1.12}$t'\in T_\alpha(S'')$ doit être $t'\in T_\alpha(S')$. \Ed{}
+
+\lieu{p.~122, 4.1.12}\og si et seulement $x_\beta=0$\fg{} doit être \og si et seulement si $x_\beta=0$\fg{}. \Ed{}
+
+\lieu{p.~122, 4.1.12}$X\in\Gamma(X,\mathfrak{g}^\alpha)$ doit être $X\in\Gamma(S,\mathfrak{g}^\alpha)$. \Or{}
+
+\lieu{p.~123, 4.2.4, diagramme}$W_G(T')$ doit être $W_{G'}(T')$. \Or{}
+
+\lieu{p.~126, 4.3.1 (ii)}\og $(G',T',N,R)$ est un déploiement de $G$\fg{} doit être \og de $G'$\fg{}. \Or{}
+
+\lieu{p.~138, 5.4.9}$\alpha+i\beta\in R$ doit être $\beta+i\alpha\in R$. \Or{}
+
+\lieu{p.~143, 5.5.7, démonstration}$Q_i(x_i,\dots,x_{i-1},0,\dots,0,y_1,\dots,y_{i-1},\dots,0)$ doit être $Q_i(x_1,\dots,x_{i-1},0,\dots,0,y_1,\dots,y_{i-1},0,\dots,0)$. \Or{}
+
+\lieu{p.~143, 5.5.7, démonstration}$\mathrm{int}(\exp(-y_iY_i))$ doit être $\mathrm{int}(\exp(-y_iX_i))$. \Or{}
+
+\lieu{p.~143, 5.5.7, démonstration}\og un produit de $N-i-1$ sections de $U_{\geqslant i+1}$\fg{} doit être \og un produit de $N-i$ sections\fg{}. \Or{}
+
+\lieu{p.~146, 5.6.1, démonstration de (ii) $\Rightarrow$ (vi), après 5.6.2}$-\overline{\alpha}_m(X)\,x_mX_m$ doit être $-\overline{\alpha}_m(H)\,x_mX_m$. \Ed{}
+
+\lieu{p.~161, 5.9.5, démonstration, cas général}$(U_{i',j}/U_{i',j+1})\times_{S_i}S_{ii'}$ doit être $(U_{i',j}/U_{i',j+1})\times_{S_{i'}}S_{ii'}$. \Or{}
+
+\lieu{p.~169, 6.1.2, démonstration}$\mathrm{rad}(T)\to T/T'$ doit être $\mathrm{rad}(G)\to T/T'$. \Or{}
+
+\lieu{p.~175, 6.3.3}\og l'ensemble des sous-tores de $\mathrm{corad}(H)$\fg{} doit être \og de $\mathrm{corad}(G)$\fg{}. \Or{}
+
+\lieu{p.~175, 6.3.4}\og $T\cap H$ est un tore maximal de $G$\fg{} doit être \og un tore maximal de $H$\fg{}. \Or{}
+
+\exposehead{Exposé XXIII}
+
+\lieu{p.~195, 3.3.6}$(\alpha^*,\beta)=2$ doit être $(\alpha^*,\beta)=-2$. \Ed{}
+
+\lieu{p.~197, 3.4.5, formule (9)}$p_\beta(1)p_\alpha(x)p_\alpha(-1)$ doit être $p_\beta(1)p_\alpha(x)p_\beta(-1)$. \Or{}
+
+\lieu{p.~210, 6.1, avant 6.2}$X_{-\alpha}=\pm X_\alpha$ doit être $X_{-\alpha}=\pm X_\alpha^{-1}$. \Or{}
+
+\lieu{p.~213, Bibliographie, [Ti66]}\og J. Algebra 4 (1969)\fg{} doit être \og J. Algebra 4 (1966)\fg{}. \Ed{}
+
+\exposehead{Exposé XXIV}
+
+\lieu{p.~224, §~2}\og $X'$ un sous-foncteur de $G$\fg{} doit être \og un sous-foncteur de $G'$\fg{}. \Ed{}
+
+\lieu{p.~231, 3.9.1, note (18)}$A'\to\prod_i\kappa(s_i)$ doit être $A'\to\prod_i\kappa(s'_i)$. \Ed{}
+
+\lieu{p.~231, 3.9.1, note (18)}\og ses point fermés\fg{} doit être \og ses points fermés\fg{}. \Ed{}
+
+\lieu{p.~236, 3.16.1}\og Exp.~XXII, 5.9.1\fg{} doit être \og Exp.~XXII, 5.9.2\fg{}. \Or{}
+
+\lieu{p.~236, 3.16.1, Remarque}\og Exp.~XIX, 3.1\fg{} doit être \og Exp.~XX, 3.1\fg{}. \Or{}
+
+\lieu{p.~251, 6.3, démonstration}\og Par 5.1, la restriction de cet isomorphisme à $B$ est $u$\fg{} doit être \og Par 6.1\fg{}. \Or{}
+
+\lieu{p.~252, 6.6, diagramme}dans la ligne du bas, $\underline{\mathrm{Aut}}_{S\text{-gr.}}(G)$ doit être $\underline{\mathrm{Aut}}_{S\text{-gr.}}(B)$. \Or{}
+
+\lieu{p.~254, 7.1.4, fin de la démonstration}$f_\alpha\bigl(\alpha(t)u_\alpha+\alpha(t)\alpha(t')u_\alpha\bigr)$ doit être $f_\alpha\bigl(\alpha(t)u_\alpha+\alpha(t')u_\alpha\bigr)$. \Ed{}
+
+\lieu{p.~255, 7.1.8}\og $i=1,\dots,n$\fg{} : ce $n$ n'est pas le nombre $n=\mathrm{Card}(\Delta)$ de 7.1.1 ; mettre par exemple \og $i=1,\dots,m$\fg{}. \Ed{}
+
+\lieu{p.~257, 7.2.2}$T'=T\cap G$ doit être $T'=T\cap G'$. \Or{}
+
+\lieu{p.~260, 7.3.5}\og alors $G$ est un $k$-groupe semi-simple\fg{} doit être \og alors $K$ est un $k$-groupe semi-simple\fg{}. \Ed{}
+
+\lieu{p.~260, 7.3.5, diagramme}dans la ligne du bas, $Z^1(G,\mathfrak{h})$ doit être $Z^1(\mathfrak{g},\mathfrak{h})$. \Ed{}
+
+\lieu{p.~264, 8.1.3}\og Considérons le S-faisceau en groupes $H=\underline{\mathrm{Isom}}_{G\text{-fibrés}}(P,Q)$\fg{} : supprimer \og en groupes\fg{}. \Or{}
+
+\lieu{p.~265, 8.1.8, démonstration}\og l'application cobord correspondante : $H^1(S'/S,M_u)\to H^1(S'/S,G)$\fg{} : supprimer \og cobord\fg{} ; cette application se déduit de $M_u\to G_u$ et de la torsion par $u$. \Or{}
+
+\lieu{p.~268, 8.5, dernier alinéa}\og 8.2 devient faux\fg{} doit être \og 8.4 devient faux\fg{} ; 8.2 ne suppose pas $f$ fini. \Or{}
+
+\exposehead{Exposé XXV}
+
+\lieu{p.~273, 2.7, démonstration}\og un morphisme $d:\Omega\to\mathrm{Spec}(\mathbb{Z})$\fg{} doit être \og un morphisme $d:\Omega\to\mathbb{G}_{a,\mathbb{Z}}$\fg{}. \Or{}
+
+\lieu{p.~276, 2.10, démonstration}\og par 2.10 (iii)\fg{} doit être \og par 2.9 (iii)\fg{}. \Or{}
+
+\exposehead{Exposé XXVI}
+
+\lieu{p.~310 et p.~311, 4.5.1, démonstration}$P\cap Q$, $P=H_{R_1}$ et $Q=H_{R_2}$ doivent être $P_1\cap P_2$, $P_1=H_{R_1}$ et $P_2=H_{R_2}$ ; $P'=K\cdot\mathrm{rad}^u(P)$ doit être $P'=K\cdot\mathrm{rad}^u(P_1)$. \Ed{}
+
+\lieu{p.~311, 4.5.1, fin de la démonstration}\og l'assertions (iv)\fg{} doit être \og l'assertion (iv)\fg{}. \Ed{}
+
+\lieu{p.~315, 5.1.8}\og $G=\prod_{D/K}G_0$, où $D$ est un $K$-schéma fini\fg{} doit être \og $G=\prod_{D/k}G_0$, où $D$ est un $k$-schéma fini\fg{}. \Or{}
+
+\lieu{p.~315, 5.1.8}$B'^u(k)=B_0^u(D)$ doit être $B^u(k)=B_0^u(D)$. \Or{}
+
+\lieu{p.~317, 5.3, démonstration, cas d'un corps fini}$\underline{\mathrm{Bor}}(Q)\simeq\underline{\mathrm{Bor}}(Q/\mathrm{rad}^u(Q))$ doit être $\underline{\mathrm{Bor}}(P')\simeq\underline{\mathrm{Bor}}(P'/\mathrm{rad}^u(P'))$. \Or{}
+
+\lieu{p.~322, 6.8, démonstration}\og $G_1$ le groupe dérivé de $G$\fg{} doit être \og $G_1$ le groupe dérivé de $L'$\fg{} : on utilise ensuite que $\mathrm{rad}(L')\cap G_1$ est fini. \Or{}
+
+\lieu{p.~325, 7.1.1}$(\underline{\mathrm{Norm}}_G(Q)/Q)(\overline{k})=\mathbb{Z}/2\mathbb{Z}$ doit être $(\underline{\mathrm{Norm}}_G(Q)/L)(\overline{k})=\mathbb{Z}/2\mathbb{Z}$. \Or{}
+
+\exposehead{Plusieurs exposés : caractères accentués}
+
+\lieu{Exp.~III, p.~128 et 176 ; Exp.~V, p.~263, 265 et 269 ; Exp.~VI$_{\mathrm{B}}$, p.~412, 419, 421 et 440 ; Exp.~XXIV, p.~268}dans \og entraîne\fg{}, \og entraînent\fg{}, \og remplaçant\fg{}, \og façon\fg{}, \og coünité\fg{}, \og Lütkebohmert\fg{} et \og Birkhäuser\fg{}, la lettre accentuée est remplacée par deux autres signes (problème de codage UTF-8). \Ed{}
+
+\exposehead{Table des matières du tome 3}
+
+\lieu{p.~ii et p.~iii}à partir de l'Exposé XXIV, §~4, les numéros de page ne correspondent plus à ceux des fichiers. Il faut : XXIV, §§~4 à 8 : 238, 245, 250, 252, 263 ; Bibliographie : 268 ; XXV : 269, §§~1 à 4 : 269, 271, 276, 278 ; Bibliographie : 279 ; XXVI : 281, §§~1 à 7 : 281, 287, 291, 298, 313, 320, 325 ; Bibliographie : 333. De plus : XXI, §§~3 et 4 : 70 et 83 ; XXII, Bibliographie : 176. \Ed{}
+
+\end{document}
