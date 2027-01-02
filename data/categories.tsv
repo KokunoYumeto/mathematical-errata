@@ -1,10 +1,10 @@
 category	count
-misprint in a formula	8650
+misprint in a formula	9833
 printed reading	6000
-misprint in a word	1794
+error in the mathematics	2002
+misprint in a word	1877
 mathematics	1765
 Reading of the English text	1735
-error in the mathematics	1660
 faithful_error	1493
 misprint of the original	1104
 typography or wording	817
@@ -12,7 +12,7 @@ corrected_in_target_not_reported	782
 misprint	722
 copyedit	616
 ambiguity	604
-misprint in a number	512
+misprint in a number	520
 source comparison	504
 markup fix	436
 misprint in the print	404
@@ -59,8 +59,8 @@ missing number or mark in a table	49
 editorial or notational clarification	48
 author’s notice	43
 transcription error	43
+wrong citation	39
 words	38
-wrong citation	38
 wrong reference in the print	38
 wrong word, number, name or date	38
 a statement that has to be changed	37
@@ -167,6 +167,7 @@ bounded source hypothesis, formula or proof-comparison correction	4
 build_configuration	4
 domain-symbol misprint	4
 duplicated word	4
+error in the calculation	4
 exact retained theorem reuse and bounded typed source comparison	4
 false intermediate assertion	4
 false intermediate proof formula	4
@@ -187,6 +188,7 @@ missing definite article	4
 missing terminal punctuation	4
 retained qualified source theorem with exact map comparison	4
 scope of a claim	4
+slip of the pen or misprint	4
 source confirmation and full comparison	4
 source confirmation with full inverse maps	4
 source-typographical-error	4
@@ -587,6 +589,7 @@ missing divisibility qualification	2
 missing domain intersection	2
 missing endpoint restriction	2
 missing equality sign	2
+missing exception	2
 missing exponent-ideal preservation condition	2
 missing factor	2
 missing factor two in tube normalization	2
@@ -3070,7 +3073,6 @@ missing endpoint	1
 missing endpoint condition	1
 missing endpoint definition	1
 missing equality	1
-missing exception	1
 missing exclusion of the coefficient	1
 missing exponent	1
 missing exponent domain	1
@@ -4350,6 +4352,7 @@ well-definedness of a kernel	1
 whole-space case	1
 withdrawn cancelled construction	1
 withdrawn inference	1
+withdrawn, a misreading of ours	1
 withdrawn-trial clarification	1
 word domain	1
 word misprint	1

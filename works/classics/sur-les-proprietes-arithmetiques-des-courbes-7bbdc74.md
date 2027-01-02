@@ -4,7 +4,7 @@ Henri Poincaré
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-13 documented · 49 reported
+15 documented · 49 reported
 
 ## POINCARE-P-S041
 
@@ -1570,6 +1570,32 @@ Worked out by Anthropic Claude Opus 5.6 at effort high at the page and in the ca
 
 [Source](../../SOURCES.md#src-f995c52b66be9a) · POINCARE-P-M106 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)
 
+## POINCARE-P-S104
+
+**Documented** · error in the mathematics
+
+p. 220
+
+*Version*  
+J. Math. Pures Appl. (5) 7 (1901), pp. 161–233
+
+**Reading or claim**
+
+~~~~text
+The text has: ⟦puisqu'on n'en peut faire qu'un nombre fini sur les idéaux⟧
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+An ideal fixes a number only up to a unit, and there can be infinitely many units. But $h_1$ may be multiplied by the cube of a unit if $\xi_0$ is divided by that unit, and by Dirichlet's theorem the units fall into finitely many classes modulo cubes. So the result stands. First noticed by François Châtelet and Albert Châtelet.
+~~~~
+
+**Attribution**  
+Worked out twice by Anthropic Claude Opus 5.6 at effort high, in separate runs, 29 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-c96b7254db9414) · POINCARE-P-S104 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)
+
 ## POINCARE-P-S051
 
 **Documented** · error in the mathematics
@@ -1947,3 +1973,29 @@ Possible for one fixed degree $q$, but not in general for two at once, as used o
 Worked out twice by Anthropic Claude Opus 5.6 at effort high, in separate runs, 29 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-f995c52b66be9a) · POINCARE-P-S053 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)
+
+## POINCARE-P-S105
+
+**Documented** · error in the mathematics
+
+p. 233
+
+*Version*  
+J. Math. Pures Appl. (5) 7 (1901), pp. 161–233
+
+**Reading or claim**
+
+~~~~text
+The text has: ainsi ⟦entièrement déterminée⟧, et
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Only the group cut out on $C$ can be determined, since multiples of $f$ may be added to the curve. Nor is that group determined when its $p$ residual points lie on an adjoint curve of degree $m-3$: they then move in a linear series, for $p=2$ the pairs of the involution on $C$. First noticed by André Néron.
+~~~~
+
+**Attribution**  
+Worked out twice by Anthropic Claude Opus 5.6 at effort high, in separate runs, 29 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-c96b7254db9414) · POINCARE-P-S105 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)

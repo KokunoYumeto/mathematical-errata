@@ -4,7 +4,42 @@ Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented · 37 reported
+5 documented · 41 reported
+
+## GAUSS-VI-R06
+
+**Reported** · misprint in a formula
+
+p. 163, art. 8 (Summarische Übersicht der zur Bestimmung der Bahnen der beiden neuen Hauptplaneten angewandten Methoden, 1809)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1874
+
+**Reading or claim**
+
+~~~~text
+The print has: der berechnete Ort für die Zeit $\tau$ in Länge $=\lambda^{\prime}+\mathfrak L$, in Breite $=\beta^{\prime}+\mathfrak B$, da der beobachtete $\lambda^{\prime}$ und $\beta^{\prime}$ ist.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The time $\tau^{\prime}$ of the middle observation: $\lambda^{\prime}$, $\beta^{\prime}$ are its observed coordinates, and the article begins with the place for the time $\tau^{\prime}$.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+None for a reader who follows the argument.
+
+**Attribution**  
+Found on 29 December 2026 while our English was read beside an older one, and seen in the scan of the Göttingen copy, by Anthropic Claude Opus 5.6 at effort max. The printing of 1809 was not compared. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VI-R06 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-VI-T1
 
@@ -134,6 +169,131 @@ Found by a program that compared all numbers of the tables with the scans and te
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-VI-T3 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
+## GAUSS-VI-R04
+
+**Documented** · error in the calculation
+
+p. 23, art. 14, $\[ce\]$ and $\[df\]$ (Disquisitio de elementis ellipticis Palladis, presented on 25 November 1810)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1874
+
+**Reading or claim**
+
+~~~~text
+The print has $[ce]=+0.06400$ and $[df]=-0.11762$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The equations of art. 12 give $[ce]=+0.05862$ and $[df]=-0.12040$. The other sums agree to within a few units of the last places.
+~~~~
+
+**Scope**  
+Small. Earlier accounts: none found: the German translation of A. Börsch and P. Simon (1887, pp. 126 and 127) and the English one of H. F. Trotter (1957, from the French of J. Bertrand) have the same numbers without a remark; P. Maennchen (Werke X, 2, Gauss als Zahlenrechner, section XI) says in general that there are many errors of calculation in the astronomical papers. Six web searches on 29 December 2026 found nothing; Stewart 1995, Farebrother 1999, Chabert 1999 and Nievergelt 2000 were not at hand.
+
+**Attribution**  
+Found on 29 December 2026 by calculating the example again from the eleven equations of art. 12 (numpy; the equations and the table typed from the scan of the Göttingen copy, pp. 18, 19, 23, 24, and read once more there) by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VI-R04 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-VI-R02
+
+**Documented** · error in the calculation
+
+p. 23, art. 14, $\[dn,1\]$ and $\[ce,1\]$ (Disquisitio de elementis ellipticis Palladis, presented on 25 November 1810)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1874
+
+**Reading or claim**
+
+~~~~text
+The print has $[dn,1]=-125.18$ and $[ce,1]=-0.05852$, and the next step is done with these signs ($[dn,2]=-153.95$, $[ce,2]=-0.06392$).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$[dn,1]=[dn]-[an][ad]/[aa]=268.53-143.35=+125.18$ and $[ce,1]=[ce]-[ac][ae]/[aa]=0.06400-0.00548=+0.05852$.
+~~~~
+
+**Scope**  
+See the entry before this one. Earlier accounts: none found: the German translation of A. Börsch and P. Simon (1887, pp. 126 and 127) and the English one of H. F. Trotter (1957, from the French of J. Bertrand) have the same numbers without a remark; P. Maennchen (Werke X, 2, Gauss als Zahlenrechner, section XI) says in general that there are many errors of calculation in the astronomical papers. Six web searches on 29 December 2026 found nothing; Stewart 1995, Farebrother 1999, Chabert 1999 and Nievergelt 2000 were not at hand.
+
+**Attribution**  
+Found on 29 December 2026 by calculating the example again from the eleven equations of art. 12 (numpy; the equations and the table typed from the scan of the Göttingen copy, pp. 18, 19, 23, 24, and read once more there) by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VI-R02 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-VI-R05
+
+**Reported** · misprint in a formula
+
+p. 23, art. 14, the fifth of the six equations (Disquisitio de elementis ellipticis Palladis, presented on 25 November 1810)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1874
+
+**Reading or claim**
+
+~~~~text
+The print has: $0=-13854^{\prime\prime}+2458225\,\mathrm d\mu+\ldots$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+$-138534^{\prime\prime}$, the $[bn,1]$ of the table; the solution $+0^{\prime\prime}.054335$ comes from it.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+Whoever uses the number takes a wrong one. Noticed before: the German translation of A. Börsch and P. Simon (1887, p. 127) has the right number, without a remark.
+
+**Attribution**  
+Found on 29 December 2026 by calculating the example again from the eleven equations of art. 12 (numpy; the equations and the table typed from the scan of the Göttingen copy, pp. 18, 19, 23, 24, and read once more there) by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VI-R05 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-VI-R01
+
+**Documented** · error in the calculation
+
+p. 23, art. 14, the numbers $\[bn,1\]$, $\[bb,1\]$, $\[bc,1\]$, $\[bd,1\]$, $\[be,1\]$, $\[bf,1\]$; p. 24, $\\mathrm dL$ (Disquisitio de elementis ellipticis Palladis, presented on 25 November 1810)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1874
+
+**Reading or claim**
+
+~~~~text
+The table has $[ab]=+7203.91$, which is right, but the first step of the elimination is not done with it. The printed $[bn,1]=-138534$, $[bb,1]=+2458225$, $[bc,1]=+62.13$, $[bd,1]=-510.58$, $[be,1]=+213.84$, $[bf,1]=+73.45$ come out if $[ab]$ is put at about 7039.2, and so does $\mathrm dL=-3^{\prime\prime}06$ from the last equation.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+With $[ab]=7203.91$ and the other printed numbers: $[bn,1]=-128204$, $[bb,1]=+2061568$, $[bc,1]=+64.73$, $[bd,1]=-446.99$, $[be,1]=+223.49$, $[bf,1]=+78.51$.
+~~~~
+
+**Scope**
+
+~~~~text
+Together with the two signs of the next entry it changes the result. The eleven equations have the least squares solution $\mathrm dL=-15^{\prime\prime}.59$, $\mathrm d\mu=+0^{\prime\prime}.05399$, $\mathrm d\Pi=+218^{\prime\prime}.41$, $\mathrm d\varphi=-33^{\prime\prime}.09$, $\mathrm d\Omega=-51^{\prime\prime}.20$, $\mathrm di=-7^{\prime\prime}.70$ (Gauss: $-3.06$, $+0.054335$, $+166.44$, $-4.29$, $-34.37$, $-3.15$), with the sum of squares 85094; his corrections give 92921, not the $[nn,6]=96364$ of the table. The elements on p. 24 are therefore not those that fit the oppositions best. The method is not touched. Earlier accounts: none found: the German translation of A. Börsch and P. Simon (1887, pp. 126 and 127) and the English one of H. F. Trotter (1957, from the French of J. Bertrand) have the same numbers without a remark; P. Maennchen (Werke X, 2, Gauss als Zahlenrechner, section XI) says in general that there are many errors of calculation in the astronomical papers. Six web searches on 29 December 2026 found nothing; Stewart 1995, Farebrother 1999, Chabert 1999 and Nievergelt 2000 were not at hand.
+~~~~
+
+**Attribution**  
+Found on 29 December 2026 by calculating the example again from the eleven equations of art. 12 (numpy; the equations and the table typed from the scan of the Göttingen copy, pp. 18, 19, 23, 24, and read once more there) by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VI-R01 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
 ## GAUSS-VI-T4
 
 **Reported** · misprint in a number
@@ -197,6 +357,38 @@ The differences of the column give it.
 Found by a program that compared all numbers of the tables with the scans and tested smooth columns, sums and differences; looked up in the scan and calculated by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-VI-T5 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-VI-R03
+
+**Documented** · error in the calculation
+
+p. 24, art. 15, difference of the longitude for 1809 (Disquisitio de elementis ellipticis Palladis, presented on 25 November 1810)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1874
+
+**Reading or claim**
+
+~~~~text
+The print has $-216^{\prime\prime}.54$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+With Gauss's own corrections the equation of p. 19 gives $-204^{\prime\prime}.63$; the printed number comes out if the term $-1.38787\,\mathrm d\varphi$ is taken with the wrong sign. The other ten differences are right to a few hundredths of a second, the latitude of 1809 to $0^{\prime\prime}.43$ (print $+83.01$, calculated $+83.44$).
+~~~~
+
+**Scope**
+
+~~~~text
+The largest of the remaining differences is printed too large by $11^{\prime\prime}.9$. Earlier accounts: none found: the German translation of A. Börsch and P. Simon (1887, pp. 126 and 127) and the English one of H. F. Trotter (1957, from the French of J. Bertrand) have the same numbers without a remark; P. Maennchen (Werke X, 2, Gauss als Zahlenrechner, section XI) says in general that there are many errors of calculation in the astronomical papers. Six web searches on 29 December 2026 found nothing; Stewart 1995, Farebrother 1999, Chabert 1999 and Nievergelt 2000 were not at hand.
+~~~~
+
+**Attribution**  
+Found on 29 December 2026 by calculating the example again from the eleven equations of art. 12 (numpy; the equations and the table typed from the scan of the Göttingen copy, pp. 18, 19, 23, 24, and read once more there) by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VI-R03 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-VI-T6
 
@@ -1040,6 +1232,41 @@ Found on 28 December 2026 by calculation: the time of culmination was calculated
 
 [Source](../../SOURCES.md#src-0891ce087ed1f9) · GAUSS-VI-C09 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
+## GAUSS-VI-R07
+
+**Reported** · misprint in a formula
+
+p. 79, first exception (Berechnung des Osterfestes, 1800)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1874
+
+**Reading or claim**
+
+~~~~text
+The print has: (z. B. 1609. 1989).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+1981: the case $d=29$, $e=6$ occurs in 1609, 1981, 2076, 2133. For 1989 the rule gives $d=1$. Gauss himself has 1981 in the paper of 1807, p. 85 of the same volume.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+Whoever tests the exception with 1989 finds that it does not apply. Earlier accounts: none known to us; whether the printing of 1800 has the same year was not checked.
+
+**Attribution**  
+Found on 29 December 2026 while our English was read beside R. Bien, Gauß and Beyond (Arch. Hist. Exact Sci. 58, 2004); both exceptions calculated for all years from 1583 to 2299 with the rule as Gauss corrected it in 1816, and the place seen in the scan of the Göttingen copy, by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VI-R07 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
 ## GAUSS-VI-T08
 
 **Reported** · misprint in a number
@@ -1284,3 +1511,38 @@ The number is uncertain by the difference.
 Found on 28 December 2026 by a program that looks for table rows standing twice in the fourteen volumes; both places seen in the scan of the Göttingen copy by Anthropic Claude Opus 5.6 at effort max. No human has checked it.
 
 [Source](../../SOURCES.md#src-0891ce087ed1f9) · GAUSS-VI-T13 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-VI-R08
+
+**Reported** · misprint in a word
+
+pp. 84 and 85 (Noch etwas über die Bestimmung des Osterfestes, 1807)
+
+*Version*  
+Edited by Ernst Schering, Göttingen 1874
+
+**Reading or claim**
+
+~~~~text
+The print has: statt der Zahl 23, die in der ersten Regel für das achtzehnte und neunzehnte Jahrhundert gilt.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The second rule: the number 23 is added there (p. 83), and the two sentences before this one say so (in der zweiten Regel ... nicht 23 sondern 22).
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+None for a reader who follows the rules.
+
+**Attribution**  
+Found on 29 December 2026 while our English was read beside R. Bien, Gauß and Beyond (Arch. Hist. Exact Sci. 58, 2004); seen in the scan of the Göttingen copy, by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VI-R08 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)

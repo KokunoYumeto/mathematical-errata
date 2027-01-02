@@ -317,6 +317,12 @@
     "title": "Stacks Project · correction proposals 59",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r59/source-map.jsonl"
   },
+  "src-312d4a77b9d0a5": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "312d4a77b9d0a5c5a29a76a4afb2ad8fead4aca90486b38b12093e92ce6132dc",
+    "title": "Schottky, papers of 1877 to 1912, three of them with Heinrich Jung · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/schottky-papers"
+  },
   "src-32685e7c19764e": {
     "attribution": "",
     "sha256": "32685e7c19764e633b1fb37cfe3825dbb98a60b50611cf8b220fcb527931b468",
@@ -449,6 +455,12 @@
     "title": "EGA IV, parts 2 and 4 · four findings of the English edition, December 2026",
     "url": "https://github.com/KokunoYumeto/ega-en"
   },
+  "src-43883b72c2bdbf": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "43883b72c2bdbfa777a9d3630e2b298733ec457725a9ee74c0560a0806daba1b",
+    "title": "Weierstrass, papers of 1856 to 1886 · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/weierstrass-papers"
+  },
   "src-449491eff2efc7": {
     "attribution": "Luc Illusie. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
     "sha256": "449491eff2efc76d3e1e78551331591959cef3c78a2c22c8ee78221c283cab76",
@@ -473,6 +485,12 @@
     "title": "Stacks Project · correction proposals 9",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r9/source-map.jsonl"
   },
+  "src-491973051c7368": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "491973051c73689e8630333592e29b0f2eac48a4d9c199936c503d83aca4565c",
+    "title": "Fricke, Lehrbuch der Algebra, volume III (1928) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/fricke-algebra-3"
+  },
   "src-491fa373e4d54f": {
     "attribution": "Pierre Deligne, with the collaboration of J.-F. Boutot, A. Grothendieck, L. Illusie and J.-L. Verdier. Printed readings from the AI-produced comparison.",
     "sha256": "491fa373e4d54f1050dd166dfc21bc7fa7d7c30e0d06bab97a2f83e6fd76ff57",
@@ -485,11 +503,23 @@
     "title": "The (3,4,∞) family of complex six-spheres · Paper IV, v2, TeX as released on 15 December 2026",
     "url": "https://github.com/KokunoYumeto/s6-complex-structure-workbench/blob/7b15214d0b649d1c3dea5de25d8b7196c4f86144/papers/IV/v2/S6_series_IV.tex"
   },
+  "src-4ab7f38a2b6aa6": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "4ab7f38a2b6aa61bf17948401cdf3059e87beb055ded7f93e59e353ec5541029",
+    "title": "Hancock, Development of the Minkowski Geometry of Numbers (1939), volume I · places compared with Minkowski, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/minkowski-papers"
+  },
   "src-4aef705a3ea0a8": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "4aef705a3ea0a84037b25d46e2b47fe0ce6f40ee9919a262d4f43aeaa9093ed2",
     "title": "Stacks Project · correction proposals 33",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r33/source-map.jsonl"
+  },
+  "src-4bdcddeec3f48c": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "4bdcddeec3f48c83d269128a71eb269e375fe58093a52658273e15006b9c5650",
+    "title": "Möbius, Gesammelte Werke, volume II (1886) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke-2"
   },
   "src-4bef34007cee75": {
     "attribution": "Seminar of I. M. Gelʹfand. The speakers and writers of the individual seminar records are credited in the underlying edition. AI-produced comparison and commentary.",
@@ -527,6 +557,12 @@
     "title": "Lindelöf, papers of 1894 and 1908 · misprints, and errors in the mathematics, December 2026",
     "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/lindelof-papers"
   },
+  "src-52e0f13c8dec17": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "52e0f13c8dec173fcd3ccd787da738354eb6968dc3ffd966b1b032612effa1fa",
+    "title": "Gauss, Werke, volumes I to III, V to VIII and X · places found while translations were compared and formulas calculated again, December 2026 and January 2027",
+    "url": "https://github.com/KokunoYumeto/gauss-collected-works"
+  },
   "src-534f1df4ba85e5": {
     "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
     "sha256": "534f1df4ba85e52874eafc4e0466384fab420469bb04f6898a9d5c4a54fbb2c8",
@@ -550,6 +586,12 @@
     "sha256": "56d95f6050cccf199843c3d41d5f7ce56f296a2bbbe4cbb25ccefa9fbb7a4497",
     "title": "SGA 7I · Groupes de monodromie en géométrie algébrique I · MISPRINTS 7I",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga7i/MISPRINTS_7I.json"
+  },
+  "src-59f128273f19f0": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "59f128273f19f06e49ceb4ca41ea4daa4ac5c22b14ffe02d2ca78fe890e4e04e",
+    "title": "Dirichlet, Werke, volume I · seven places found while translations were compared, December 2026",
+    "url": "https://github.com/KokunoYumeto/dirichlet-collected-works"
   },
   "src-5a72997da51983": {
     "attribution": "Alexander Grothendieck, with Jean Dieudonné. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
@@ -622,6 +664,18 @@
     "sha256": "66cc628ee9bc31a6659f08949bf0cbee2d605bbeca8075a3e123a7a6500cbbc5",
     "title": "Stacks Project · correction proposals 52",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r52/source-map.jsonl"
+  },
+  "src-677e6ecd5488d2": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "677e6ecd5488d23db741b705a67fb9e62dc9a9b5f681bfff0655e7f0d6efc14a",
+    "title": "Möbius, Gesammelte Werke, volume I (1885) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke-1"
+  },
+  "src-69bca856d3765f": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "69bca856d3765fd60ede2d9c2fd3194606c3f5d64b3704a764f5b3b946e31965",
+    "title": "Fricke, Lehrbuch der Algebra, volume II (1926) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/fricke-algebra-2"
   },
   "src-6a72347eb96d36": {
     "attribution": "Pierre Berthelot, Alexander Grothendieck, Luc Illusie and collaborators. These AI-produced readings identify proposals in the printed text. The collection of edition notes designates its own contributions CC0 1.0 where rights are held. Quoted sources retain their respective rights.",
@@ -773,6 +827,12 @@
     "title": "VP versus VNP, the readable proof · the run writing the readable proof of VP versus VNP, checkpoint 7, reading of the Anthropic argument · OPERATIONAL_SOURCE_FINDINGS.tsv",
     "url": ""
   },
+  "src-799cd0b8c290bb": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "799cd0b8c290bbdf5bbae4f15cb2e7998fd2aac0c236654af073028876165974",
+    "title": "Minkowski, papers on the geometry of numbers and on convex bodies, 1891 to 1911 · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/minkowski-papers"
+  },
   "src-7b902be604ee28": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "7b902be604ee288032f5625046175211c06c157cf302a0895d94828d203cc81f",
@@ -862,6 +922,12 @@
     "sha256": "839946b7810ace1496395742b264bfa005db110b8903a9718654910c4a7c8295",
     "title": "Analysis · printed readings from the operator algebra study",
     "url": ""
+  },
+  "src-840920f400389f": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "840920f400389fa6bbb33c55f64f70405db5b1bfc9e3353c7b5441f32767059d",
+    "title": "Kronecker, Grundzüge einer arithmetischen Theorie der algebraischen Grössen (1882) · additions, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker"
   },
   "src-85f764b0e202da": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
@@ -1163,6 +1229,12 @@
     "title": "SGA 5 · Cohomologie ℓ-adique et fonctions L · MISPRINTS 5",
     "url": "https://github.com/KokunoYumeto/sga-fr/blob/62f39cfc851c/records/sga5/MISPRINTS_5.json"
   },
+  "src-b6919c47681f1c": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "b6919c47681f1cfb8d46d6bf6889f375a6bfa627fdb19d7649ad49e19295d415",
+    "title": "Fricke, Lehrbuch der Algebra, volume I (1924) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/fricke-algebra-1"
+  },
   "src-b73350f2f88f63": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "b73350f2f88f635349a9de39767ac1a0c83d22713314ef5e81e33f07c523232c",
@@ -1229,6 +1301,12 @@
     "title": "Hecke, papers of 1917 to 1928 · misprints, and errors in the mathematics, December 2026",
     "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hecke-papers"
   },
+  "src-bcfa4ca4013203": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "bcfa4ca40132034905a5d9f11bf39aacea5901d1c6163de9a965e4bcaf8425ec",
+    "title": "Möbius, Gesammelte Werke, volume IV (1887) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke-4"
+  },
   "src-bd3472669dc12f": {
     "attribution": "Pierre Deligne, Nicholas Katz and collaborators. AI-produced comparison with the French printing.",
     "sha256": "bd3472669dc12f988a3d3feecec38c062acdb3169b5d1ee6d746224590f68347",
@@ -1276,6 +1354,12 @@
     "sha256": "c1f70d6ea9cc66a0ad6dbceeabe4aff16ebd914a72433f277d5f2238bf9672c8",
     "title": "Gordan, Vorlesungen über Invariantentheorie I (1885) · misprints and slips of the print, from the bilingual edition of 2026",
     "url": "https://github.com/KokunoYumeto/paul-gordan/blob/88b098f3be5e1bdb1c0b1f3c73820f69be4004d4/vorlesungen/reader/volume_I/appendix.tex"
+  },
+  "src-c2d938572dbc93": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "c2d938572dbc937853b01e53b2fa5de7a118e787b50c991cf503b931995e3810",
+    "title": "Picard, Traité d’analyse, volume I (1891) · additions, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard"
   },
   "src-c311a6b5b61ce0": {
     "attribution": "Source notes of the S6 papers; who wrote and checked them is in each paper's PROVENANCE.md.",
@@ -1325,11 +1409,23 @@
     "title": "Stacks Project · correction proposals 30",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r30/source-map.jsonl"
   },
+  "src-c842722cfa033f": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "c842722cfa033fa352ecd5f499cd8d15946026de9758b762c0a141f0272fa589",
+    "title": "Hermite, papers of 1843 to 1900 · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hermite-papers"
+  },
   "src-c860a29ebf34b3": {
     "attribution": "AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.",
     "sha256": "c860a29ebf34b360eeccb457e9f7ec6a060bc7fa6c5c787be1e40dcb84fc3831",
     "title": "Embeddings into categories with fixed points in representations · mathematical argument",
     "url": ""
+  },
+  "src-c96b7254db9414": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "c96b7254db941470a1967b26faff98243a40aabaaaea1578a0ce7dec82c45f89",
+    "title": "Poincaré, papers of 1887 to 1912 · additions, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers"
   },
   "src-ca14af849debaf": {
     "attribution": "The credit of each record names who found it and what was compared. No human has checked the list.",
@@ -1613,6 +1709,12 @@
     "title": "Stacks Project · correction proposals 39",
     "url": "https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/4802f38a6f35b7928c6f3bde7a46d8a1989b5466/ai-integrated/candidates/commons/stacks/errata/r39/source-map.jsonl"
   },
+  "src-f58a15f5684ed5": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "f58a15f5684ed51d8e8b592fece35461e0d6995219ccc9f6ea7cfb13ac12fca0",
+    "title": "Möbius, Gesammelte Werke, volume III (1886) · misprints, and errors in the mathematics, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke-3"
+  },
   "src-f64fa0fb6a5390": {
     "attribution": "AI-produced mathematical comparison of the cited passage. The authors of the work are identified in the entry.",
     "sha256": "f64fa0fb6a539099de15a9a044e3d82be6fe0f8b6bf73fc2a66b208e57b295be",
@@ -1642,6 +1744,12 @@
     "sha256": "f995c52b66be9a35e7814ceea3e3c453db630075657c1567aa8a1b176807733e",
     "title": "Poincaré, papers on Fuchsian functions, uniformization, algebraic curves and his last theorem of geometry, 1887 to 1912 · misprints, and errors in the mathematics, December 2026",
     "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers"
+  },
+  "src-fa55d669e41c5b": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "fa55d669e41c5b7f2ff34937519aafec9e2eb3c0efb007cc382a2ec5dc67dfa0",
+    "title": "Hensel, Theorie der algebraischen Zahlen (1908) · additions, December 2026",
+    "url": "https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers"
   },
   "src-fb10561fabe559": {
     "attribution": "AI-produced mathematical notes. Each entry identifies the authors and version of the work discussed. The source fingerprint identifies the report of the observation.",

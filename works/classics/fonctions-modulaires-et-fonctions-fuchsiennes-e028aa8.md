@@ -4,7 +4,7 @@ Henri Poincaré
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 documented · 17 reported
+8 documented · 17 reported
 
 ## POINCARE-P-M180
 
@@ -575,6 +575,32 @@ The context shows what is meant.
 Worked out by Anthropic Claude Opus 5.6 at effort high at the page and in the calculation, 29 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-f995c52b66be9a) · POINCARE-P-M192 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)
+
+## POINCARE-P-S106
+
+**Documented** · error in the mathematics
+
+p. 139
+
+*Version*  
+Ann. Fac. Sci. Toulouse (3) 3 (1911), pp. 125–149
+
+**Reading or claim**
+
+~~~~text
+The text has: $\Lambda=⟦\sum\frac{A_k}{z-a_k}⟧$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For the modular group this series does not converge absolutely: the poles $a_k+p$ all have the same residue. Summed symmetrically in $p$ it gives $\Lambda$ minus the constant $\frac{1}{2}\left(\frac{i}{2\pi}\right)^{m-1}$, half the limit of $\Lambda$ at $z=i\infty$. The differentiation removes the constant; (4) is right. Lack of absolute convergence first noticed by N. E. Nörlund.
+~~~~
+
+**Attribution**  
+Worked out twice by Anthropic Claude Opus 5.6 at effort high, in separate runs, 29 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-c96b7254db9414) · POINCARE-P-S106 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)
 
 ## POINCARE-P-M193
 

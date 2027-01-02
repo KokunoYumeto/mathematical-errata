@@ -4,7 +4,7 @@ Leopold Kronecker
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-2 documented · 25 reported
+6 documented · 26 reported
 
 ## KRONECKER-M012
 
@@ -37,6 +37,64 @@ The bracket closes too late; multiplying out shows it.
 Read on photographs of the print and worked out or looked up by Anthropic Claude Opus 5.6 at effort max; many of them tested by Claude Opus 5.5 or 5.6 at effort high, whose task was to refute them. 27 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-aea4fe7547ee7e) · KRONECKER-M012 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
+
+## KRONECKER-E005
+
+**Documented** · error in the mathematics
+
+p. 116
+
+*Version*  
+Berlin: G. Reimer, 1882
+
+**Reading or claim**
+
+~~~~text
+Formula (A⁰) gives the irreducible divisors of any irreducible quantity P of the domain, with their exponents, from the factors of the fundamental equation modulo P; only for genera with conjugates are the numbers 2, …, n − 2 set aside.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+It fails for P = 2 in the Galois genus of √r and √s over [r, s]: the fundamental equation is a square modulo 2, but 2 is irreducible in the genus.
+~~~~
+
+**Scope**  
+As for Theorem III. Noticed before: H. M. Edwards, Divisor Theory (1990), knew of no proof for the general case (quoted by Penchèvre, p. 38).
+
+**Attribution**  
+Worked out by Anthropic Claude Opus 5.6 at effort max, 27 to 29 December 2026; calculated with sympy. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-840920f400389f) · KRONECKER-E005 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
+
+## KRONECKER-E006
+
+**Documented** · error in the mathematics
+
+p. 117
+
+*Version*  
+Berlin: G. Reimer, 1882
+
+**Reading or claim**
+
+~~~~text
+Those and only those irreducible quantities of the domain that divide the discriminant form are said to contain an irreducible divisor of the genus more than once.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+For the genus of √r over [r] the discriminant form is 4r, and 2 divides it, but 2 is irreducible in the genus. An irreducible function modulo P can have a divisor in common with its derivative when variables occur in its coefficients (the residue field is then inseparable).
+~~~~
+
+**Scope**  
+Right for algebraic numbers; in general "ramified" has to include inseparable residue fields.
+
+**Attribution**  
+Worked out by Anthropic Claude Opus 5.6 at effort max, 27 to 29 December 2026; calculated with sympy. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-840920f400389f) · KRONECKER-E006 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
 
 ## KRONECKER-M002
 
@@ -611,6 +669,38 @@ Read on photographs of the print and worked out or looked up by Anthropic Claude
 
 [Source](../../SOURCES.md#src-aea4fe7547ee7e) · KRONECKER-M005 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
 
+## KRONECKER-M026
+
+**Reported** · misprint in a formula
+
+p. 33
+
+*Version*  
+Berlin: G. Reimer, 1882
+
+**Reading or claim**
+
+~~~~text
+The print has: Gleichungssystems $(C)$ repräsentiren
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Gleichungssystems $(\overline{C})$ repräsentiren
+~~~~
+
+**Evidence**
+
+~~~~text
+$(C)$ itself is of order $n!$, and its resolvent is all of $G$; an irreducible factor belongs to a system $(\overline{C})$, as on p. 37. Found by Erwan Penchèvre (2018).
+~~~~
+
+**Attribution**  
+Read on photographs of the print and worked out or looked up by Anthropic Claude Opus 5.6 at effort max; many of them tested by Claude Opus 5.5 or 5.6 at effort high, whose task was to refute them. 27 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-840920f400389f) · KRONECKER-M026 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
+
 ## KRONECKER-M006
 
 **Reported** · misprint in a formula
@@ -832,6 +922,35 @@ Read on photographs of the print and worked out or looked up by Anthropic Claude
 
 [Source](../../SOURCES.md#src-aea4fe7547ee7e) · KRONECKER-M001 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
 
+## KRONECKER-E003
+
+**Documented** · error in the mathematics
+
+p. 92
+
+*Version*  
+Berlin: G. Reimer, 1882
+
+**Reading or claim**
+
+~~~~text
+A form of level m is said to be representable, up to properly primitive factors, as a homogeneous linear function of m forms with the same coefficients; this is offered as a definition of the level, and theorem XIII⁰ (unique factorization of all forms) rests on it.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Not for every form. F = u xy + u′ xz + u″ yz (three lines through a point) has level 2. Two forms F₁, F₂ with the same coefficients vanish together on a fourth line through the point, where neither F nor a properly primitive form vanishes. So F is no linear function of F₁, F₂, and by definition IX⁰ no form contains it.
+~~~~
+
+**Scope**  
+Definitions IX⁰, X⁰ and theorem XIII⁰ need a restriction on the forms. Noticed before: Erwan Penchèvre, arXiv:1801.04327 (2018), p. 34, says that he cannot judge the statement.
+
+**Attribution**  
+Worked out by Anthropic Claude Opus 5.6 at effort max, 27 to 29 December 2026; calculated with sympy. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-840920f400389f) · KRONECKER-E003 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
+
 ## KRONECKER-M011
 
 **Reported** · misprint in a word
@@ -863,3 +982,32 @@ Gauss represents binary forms by ternary ones (Disquisitiones arithmeticae, art.
 Read on photographs of the print and worked out or looked up by Anthropic Claude Opus 5.6 at effort max; many of them tested by Claude Opus 5.5 or 5.6 at effort high, whose task was to refute them. 27 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-aea4fe7547ee7e) · KRONECKER-M011 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
+
+## KRONECKER-E004
+
+**Documented** · error in the mathematics
+
+pp. 112–113
+
+*Version*  
+Berlin: G. Reimer, 1882
+
+**Reading or claim**
+
+~~~~text
+Theorem III: for a Galois genus the discriminant 𝔇 of the fundamental equation has no number as a divisor beyond those of the discriminant form D. Kronecker adds that he has looked in vain for an example of such a superfluous numerical divisor in any genus.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Such divisors occur when the domain has two variables. Domain [r, s], genus of √r and √s, n = 4: D = 2⁸r²s², while 𝔇 contains 2¹². In the proof 𝔥′ contains 𝔊ₖ besides 𝔊ᵢ, and both change with the conjugate, so that the steps do not end with the coefficient of 𝔊ᵐ.
+~~~~
+
+**Scope**  
+The theorem holds for algebraic numbers (Hensel 1894; Hilbert, Zahlbericht, Theorem 35) and wherever the genus is locally generated by one element (Ferrand, Theorem 2.4). Noticed before: Daniel Ferrand, Monogenous Algebras. Back to Kronecker, arXiv:math/0310260 (2003), Remark 2.7, has the example modulo 2, without this conclusion.
+
+**Attribution**  
+Worked out by Anthropic Claude Opus 5.6 at effort max, 27 to 29 December 2026; calculated with sympy. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-840920f400389f) · KRONECKER-E004 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)

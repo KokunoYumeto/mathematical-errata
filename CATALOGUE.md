@@ -2,7 +2,7 @@
 
 [Specialist field guide](README.md) · [Further passages](fields/further.md) · [Guide to the data](fields/README.md) · [Sources](SOURCES.md) · [Supplementary registers](registers/README.md) · [External comparisons](comparisons/README.md)
 
-The catalogue has 42,553 entries across 56 collections. The 23,281 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
+The catalogue has 44,180 entries across 56 collections. The 23,281 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
 
 Register 7 of the earlier Stacks series is missing. The [French translation register](registers/README.md) covers those chapters separately. It cannot establish that all the same observations were recorded.
 
@@ -16,31 +16,31 @@ The field questions below link to 138 catalogue entries. The next column counts 
 | [Algebraic geometry and group actions](fields/geometry.md) | 7 | 13,295 | 10,010 |
 | [Arithmetic dynamics and Collatz maps](fields/dynamics.md) | 3 | 166 | 0 |
 | [Arithmetic geometry and Galois representations](fields/arithmetic.md) | 9 | 198 | 0 |
-| [Calculus, numerical analysis and modelling](fields/teaching.md) | 2 | 1,769 | 348 |
+| [Calculus, numerical analysis and modelling](fields/teaching.md) | 2 | 1,785 | 348 |
 | [Category theory and homotopy theory](fields/categories.md) | 2 | 2,508 | 1,836 |
 | [Combinatorics, graphs and discrete geometry](fields/discrete.md) | 8 | 512 | 0 |
-| [Commutative algebra and modules](fields/algebra.md) | 15 | 6,651 | 3,885 |
+| [Commutative algebra and modules](fields/algebra.md) | 15 | 8,224 | 3,885 |
 | [Connections, foliations and monodromy](fields/connections.md) | 9 | 38 | 0 |
 | [Derived algebra and crystalline cohomology](fields/derived.md) | 9 | 1,400 | 2,749 |
 | [Group cohomology and representation theory](fields/groups.md) | 5 | 818 | 0 |
 | [Log geometry and resolution of singularities](fields/log.md) | 5 | 233 | 0 |
 | [Logic and foundations](fields/logic.md) | 2 | 1,808 | 4,302 |
-| [Modular forms and analytic number theory](fields/modular.md) | 2 | 2,580 | 0 |
+| [Modular forms and analytic number theory](fields/modular.md) | 2 | 2,584 | 0 |
 | [Operator theory and functional analysis](fields/operators.md) | 3 | 1,832 | 0 |
-| [Partial differential equations and microlocal analysis](fields/pde.md) | 2 | 1,338 | 0 |
+| [Partial differential equations and microlocal analysis](fields/pde.md) | 2 | 1,342 | 0 |
 | [Probability and measure theory](fields/probability.md) | 2 | 1,199 | 0 |
-| [Real and complex analysis](fields/analysis.md) | 3 | 2,514 | 0 |
+| [Real and complex analysis](fields/analysis.md) | 3 | 2,539 | 0 |
 | Seminar records across fields | 0 | 2,415 | 0 |
-| [Topology and geometry of manifolds](fields/topology.md) | 3 | 867 | 151 |
+| [Topology and geometry of manifolds](fields/topology.md) | 3 | 872 | 151 |
 | [Valuations and nonarchimedean analysis](fields/valuation.md) | 22 | 223 | 0 |
 
 ## Reading a record
 
 Start with the edition and locator. Each entry gives the source wording or a summary, followed by any proposed correction and available evidence. A blank field means the report supplied no separate value. The original classification of a record is separate from the notice search and the question of mathematical consequence.
 
-- **Documented** (7,489)  
+- **Documented** (7,836)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
-- **Reported** (25,387)  
+- **Reported** (26,631)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
 - **Proposed** (3,815)  
   A proposed change to a specific text. It may concern exposition or typography.
@@ -48,9 +48,9 @@ Start with the edition and locator. Each entry gives the source wording or a sum
   An erratum already recorded in the source tradition, including authors’ own lists.
 - **Editorial** (2,818)  
   Style, notation, interpretation or clarification. Kept apart from claims of mathematical error.
-- **Unresolved** (2,545)  
+- **Unresolved** (2,580)  
   An ambiguity, uncertain reading or open question.
-- **Rejected** (147)  
+- **Rejected** (148)  
   The review discarded the allegation. Any proposed replacement is recorded for identification only.
 
 ## Search
@@ -81,7 +81,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Brenner · Algebraische Kurven and Bündel, Garben und Kohomologie](works/brenner/README.md) | 147 | 43 | 0 | 0 |
 | [Brin · Tea Time Numerical Analysis](works/brin/README.md) | 232 | 85 | 0 | 1 |
 | [Cantor · papers of 1867 to 1899 and letters of 1899](works/cantor/README.md) | 336 | 3 | 0 | 0 |
-| [Classical works in our LaTeX editions · Weber, Klein and Fricke, Lie and Engel, Eisenstein, Steiner, Kummer, Kronecker, Sylvester, Picard, Poincaré, Floquet, Lindelöf, Noether, Steinitz, Hermite, Weierstrass, Hensel, Hecke, Schottky, Landau, Kneser, Maxwell, Gibbs, Seki, al-Khwarizmi](works/classics/README.md) | 7,383 | 0 | 106 | 0 |
+| [Classical works in our LaTeX editions · Möbius, Dirichlet, Eisenstein, Steiner, Kummer, Kronecker, Weierstrass, Hermite, Weber, Klein and Fricke, Lie and Engel, Schottky, Sylvester, Picard, Poincaré, Floquet, Lindelöf, Noether, Steinitz, Hensel, Minkowski, Hecke, Landau, Kneser, Maxwell, Gibbs, Seki, al-Khwarizmi](works/classics/README.md) | 8,930 | 0 | 141 | 0 |
 | [Collatz and related dynamics · results and qualifications](works/collatz/README.md) | 144 | 0 | 12 | 0 |
 | [Crystalline cohomology and stratifications](works/stratifications/README.md) | 3 | 0 | 0 | 0 |
 | [Dedekind · works on ideals, fields and modules, 1863 to 1905, and papers of 1852 to 1912](works/dedekind/README.md) | 176 | 0 | 0 | 0 |
@@ -93,7 +93,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Frobenius · papers of 1871 to 1917](works/frobenius/README.md) | 798 | 0 | 0 | 0 |
 | [Further observations on mathematical statements and proofs](works/studies/README.md) | 51 | 0 | 0 | 0 |
 | [Galois · Œuvres mathématiques](works/galois/README.md) | 79 | 9 | 0 | 3 |
-| [Gauss · Werke, volumes II to VII and IX to XII](works/gauss-werke/README.md) | 1,205 | 0 | 0 | 0 |
+| [Gauss · Werke, volumes I to XII](works/gauss-werke/README.md) | 1,249 | 0 | 0 | 1 |
 | [Gauss, Werke · source findings of the commentary run (2026)](works/gauss-c3/README.md) | 15 | 0 | 0 | 0 |
 | [Gelʹfand seminar · Russian records and companion readings](works/gelfand/README.md) | 1,493 | 293 | 630 | 0 |
 | [Gordan · printed readings of five works, 1862–1887](works/gordan/README.md) | 1,089 | 52 | 0 | 0 |

@@ -4,7 +4,7 @@ Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-10 documented · 38 reported
+10 documented · 41 reported
 
 ## GAUSS-VII-T2
 
@@ -667,6 +667,41 @@ Found on 28 December 2026 by harmonic analysis: all 3,456 values of T, V, W on p
 
 [Source](../../SOURCES.md#src-0891ce087ed1f9) · GAUSS-VII-F07 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
+## GAUSS-VII-F09
+
+**Reported** · misprint in a number
+
+p. 530, the same table, M = 165°, M' = 225°
+
+*Version*  
+New edition, Göttingen 1906
+
+**Reading or claim**
+
+~~~~text
+The print has: +11,819.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
++12,819: the coefficients lead to 12,8196.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+None on the coefficients, which were calculated from the right value.
+
+**Attribution**  
+Found on 28 December 2026 by harmonic analysis: all 3,456 values of T, V, W on pp. 530 to 535 against all 3,456 coefficients on pp. 536 to 541 (rounding apart, everything else agrees). The editor writes on p. 604 that no check of the calculation had been made because of the immense work. The figures seen in the scan by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VII-F09 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
 ## GAUSS-VII-F08
 
 **Reported** · misprint in a number
@@ -769,6 +804,41 @@ Found on 28 December 2026 by harmonic analysis: all 3,456 values of T, V, W on p
 
 [Source](../../SOURCES.md#src-0891ce087ed1f9) · GAUSS-VII-F10 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
+## GAUSS-VII-F11
+
+**Reported** · misprint in a number
+
+p. 531, the same table, M = 330°, M' = 210°
+
+*Version*  
+New edition, Göttingen 1906
+
+**Reading or claim**
+
+~~~~text
+The print has: +4,356.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+-4,356 (sign): the coefficients lead to -4,3574.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+None on the coefficients, which were calculated from the right value.
+
+**Attribution**  
+Found on 28 December 2026 by harmonic analysis: all 3,456 values of T, V, W on pp. 530 to 535 against all 3,456 coefficients on pp. 536 to 541 (rounding apart, everything else agrees). The editor writes on p. 604 that no check of the calculation had been made because of the immense work. The figures seen in the scan by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VII-F11 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
 ## GAUSS-VII-F12
 
 **Reported** · misprint in a number
@@ -870,6 +940,41 @@ The differences of the column give it.
 Found by a program that compared all numbers of the tables with the scans and tested smooth columns, sums and differences; looked up in the scan and calculated by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-VII-T14 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-VII-F14
+
+**Reported** · misprint in a number
+
+p. 535, the same table, M = 195°, M' = 90°
+
+*Version*  
+New edition, Göttingen 1906
+
+**Reading or claim**
+
+~~~~text
+The print has: -37,023.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+-27,023: the coefficients lead to -27,024.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+None on the coefficients, which were calculated from the right value.
+
+**Attribution**  
+Found on 28 December 2026 by harmonic analysis: all 3,456 values of T, V, W on pp. 530 to 535 against all 3,456 coefficients on pp. 536 to 541 (rounding apart, everything else agrees). The editor writes on p. 604 that no check of the calculation had been made because of the immense work. The figures seen in the scan by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-VII-F14 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-VII-F15
 

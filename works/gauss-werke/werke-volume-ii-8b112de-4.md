@@ -4,7 +4,112 @@ Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-52 documented · 17 reported
+52 documented · 20 reported
+
+## GAUSS-II-R01
+
+**Reported** · misprint in a word
+
+p. 123 (Theoria residuorum biquadraticorum, commentatio secunda, 1832)
+
+*Version*  
+Edited by Ernst Schering, second printing, Göttingen 1876
+
+**Reading or claim**
+
+~~~~text
+The print has: sit gt multiplum ipsius u proxime maius quam u.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Multiplum ipsius t. gt is a multiple of t, the next one above u, so that gt - u is positive and less than t, as the sentence goes on.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+None for a reader who follows the proof. Noticed before: the English of Wikisource (2024) has the multiple of u as well, without a remark.
+
+**Attribution**  
+Found on 29 December 2026 while our English was read beside the English of Wikisource (2024); seen in a scan of the printing of 1876, by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-II-R01 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-II-R02
+
+**Reported** · slip of the pen or misprint
+
+p. 132 (Theoria residuorum biquadraticorum, commentatio secunda, 1832)
+
+*Version*  
+Edited by Ernst Schering, second printing, Göttingen 1876
+
+**Reading or claim**
+
+~~~~text
+The print has: quum moduli secundum modulum m congrui eundem characterem habeant.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Numeri (numbers): numbers that are congruent modulo m have the same character, and therefore a table needs the characters of the least residues only.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+The sentence makes no sense as it stands. Noticed before: the English of Wikisource (2024) has numbers, without a remark.
+
+**Attribution**  
+Found on 29 December 2026 while our English was read beside the English of Wikisource (2024); seen in a scan of the printing of 1876, by Anthropic Claude Opus 5.6 at effort max. The printing of 1863 has the same word. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-II-R02 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-II-R03
+
+**Reported** · misprint in a word
+
+p. 144 (Theoria residuorum biquadraticorum, commentatio secunda, 1832)
+
+*Version*  
+Edited by Ernst Schering, second printing, Göttingen 1876
+
+**Reading or claim**
+
+~~~~text
+The print has: manifestum est, x et 2a - x esse debere numeros positivos.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+A - 2x: p(a - 2x) was just written as a sum of positive terms, and the conclusion is that x is one of the numbers 1, 2, 3, ..., (a - 1)/2.
+~~~~
+
+**Evidence**
+
+~~~~text
+The context shows what is meant.
+~~~~
+
+**Scope**  
+The condition as printed does not give the range of x that is stated. Noticed before: the English of Wikisource (2024) has 2a - x as well, without a remark.
+
+**Attribution**  
+Found on 29 December 2026 while our English was read beside the English of Wikisource (2024); seen in a scan of the printing of 1876, by Anthropic Claude Opus 5.6 at effort max. The printing of 1863 has the same. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-II-R03 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
 ## GAUSS-II-logarithms-79
 

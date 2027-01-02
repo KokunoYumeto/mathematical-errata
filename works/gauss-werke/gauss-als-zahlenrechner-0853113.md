@@ -4,7 +4,7 @@ Philipp Maennchen
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-13 documented · 23 reported
+13 documented · 24 reported
 
 ## GAUSS-X2-R14
 
@@ -1172,3 +1172,38 @@ The factor is $\frac{12983008}{12983009}$; one zero too many in the first denomi
 Found by the translator (OpenAI GPT-6.2 Sol at reasoning effort max) or by a reader of the new English beside the original (Anthropic Claude Opus 5.6 at effort high), judged a second time by Claude Opus 5.6 at effort high; the print was looked up in the scan, and the correction worked out from the text, by hand or by calculation, by Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-X2-M074 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
+
+## GAUSS-X2-M102
+
+**Reported** · wrong citation
+
+title page of the essay (note to the title)
+
+*Version*  
+in: Carl Friedrich Gauss, Werke, volume X, part 2, 1922–1933
+
+**Reading or claim**
+
+~~~~text
+The print has: Heft VII, 1918 (of the Materialien für eine wissenschaftliche Biographie von Gauss)
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Heft VI, 1918
+~~~~
+
+**Evidence**
+
+~~~~text
+Heft VII of the Materialien is Brendel's essay on theoretical astronomy; the review in the Monatshefte für Mathematik und Physik (1922) has Heft VI for Maennchen's.
+~~~~
+
+**Scope**  
+Whoever looks for the essay's first printing is sent to the wrong number of the series.
+
+**Attribution**  
+Found on 2 January 2027 by Anthropic Claude Opus 5.6 at effort max in the search for earlier translations; the title page seen in the scan, the number confirmed by the review of 1922 and by the numbering of the other essays. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-52e0f13c8dec17) · GAUSS-X2-M102 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)

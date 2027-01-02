@@ -212,6 +212,14 @@ Jean-Louis Verdier. AI-produced readings from the French and English edition rev
 
 b98af80ad91df32e274e5634a8d24a2248b657e25791ff76ee2d9dc6abc3c79f
 
+## src-59f128273f19f0
+
+[Dirichlet, Werke, volume I · seven places found while translations were compared, December 2026](https://github.com/KokunoYumeto/dirichlet-collected-works)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+59f128273f19f06e49ceb4ca41ea4daa4ac5c22b14ffe02d2ca78fe890e4e04e
+
 ## src-0a4709162345c3
 
 [Discrete Mathematics · author’s errata for edition 2](https://github.com/KokunoYumeto/discrete-mathematics-open-introduction-id/blob/47497b6f257972eb99f6095fba2577c65b460015/errata2.md)
@@ -348,6 +356,30 @@ AI-translated edition and AI-produced editorial annotations. The original author
 
 75270bded9626bbfa7a3733fdd62859578cc101a47bca1dedcb64eb2d906dfa6
 
+## src-b6919c47681f1c
+
+[Fricke, Lehrbuch der Algebra, volume I (1924) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/fricke-algebra-1)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+b6919c47681f1cfb8d46d6bf6889f375a6bfa627fdb19d7649ad49e19295d415
+
+## src-69bca856d3765f
+
+[Fricke, Lehrbuch der Algebra, volume II (1926) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/fricke-algebra-2)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+69bca856d3765fd60ede2d9c2fd3194606c3f5d64b3704a764f5b3b946e31965
+
+## src-491973051c7368
+
+[Fricke, Lehrbuch der Algebra, volume III (1928) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/fricke-algebra-3)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+491973051c73689e8630333592e29b0f2eac48a4d9c199936c503d83aca4565c
+
 ## src-e804a72b9b6095
 
 Further source comparisons · Fürnsinn and Pannier
@@ -433,6 +465,14 @@ Gauss, Werke · the Gauss commentary run, checkpoint 9 of 14 December 2026 · SO
 Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the Gauss commentary run. Each entry states its check level.
 
 0c46881ad7d19f3308d0ee7ee0185c4e5102d800b7cbf8ca2e9eb196214902cf
+
+## src-52e0f13c8dec17
+
+[Gauss, Werke, volumes I to III, V to VIII and X · places found while translations were compared and formulas calculated again, December 2026 and January 2027](https://github.com/KokunoYumeto/gauss-collected-works)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+52e0f13c8dec173fcd3ccd787da738354eb6968dc3ffd966b1b032612effa1fa
 
 ## src-534f1df4ba85e5
 
@@ -714,6 +754,14 @@ Jean-Pierre Serre. AI-produced readings from the French and English edition revi
 
 419dcc496216b22ad62fca5b84dcc5e7f99905a5e4eec9284129d0aa6ffdfb5d
 
+## src-4ab7f38a2b6aa6
+
+[Hancock, Development of the Minkowski Geometry of Numbers (1939), volume I · places compared with Minkowski, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/minkowski-papers)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+4ab7f38a2b6aa61bf17948401cdf3059e87beb055ded7f93e59e353ec5541029
+
 ## src-f2706fabc97fbb
 
 [Hausdorff, Grundzüge der Mengenlehre (1914) · findings of the German and English edition of 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/blob/2a0bfba6d27237449048cfd87c2dbcbffc3fcb28/editions/hausdorff/reader/Hausdorff_Grundzuege_der_Mengenlehre_1914_German_English_Reader.pdf)
@@ -737,6 +785,22 @@ bc99e362548fae9a2e0f432eb79f93148132a1319e6c26b3e3af610ad3e9be76
 The credit of each record names who found it and what was compared. No human has checked the list.
 
 4ed57021ffd84572cd630d1026b4501d18a672a34d72a390aea0d1037c34b1f8
+
+## src-fa55d669e41c5b
+
+[Hensel, Theorie der algebraischen Zahlen (1908) · additions, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+fa55d669e41c5b7f2ff34937519aafec9e2eb3c0efb007cc382a2ec5dc67dfa0
+
+## src-c842722cfa033f
+
+[Hermite, papers of 1843 to 1900 · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hermite-papers)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+c842722cfa033fa352ecd5f499cd8d15946026de9758b762c0a141f0272fa589
 
 ## src-fe3754be9e3c3b
 
@@ -769,6 +833,14 @@ fd51a1aa9452d2d09ab9cd594c88569828f36074869d03583ce9407f24fbf5c0
 The credit of each record names who found it and what was compared. No human has checked the list.
 
 5e639df93a0a7d8b41925e522c6928205ce22cf7442e71f36ebbb854e5778ee4
+
+## src-840920f400389f
+
+[Kronecker, Grundzüge einer arithmetischen Theorie der algebraischen Grössen (1882) · additions, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/kronecker)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+840920f400389fa6bbb33c55f64f70405db5b1bfc9e3353c7b5441f32767059d
 
 ## src-aea4fe7547ee7e
 
@@ -912,6 +984,46 @@ AI-produced observations and local counterexamples. These records have no indepe
 
 07c48e230f0ca32d2b01a6d6942ee1dd144bc87f3d6696e2b25fd41bd97137aa
 
+## src-799cd0b8c290bb
+
+[Minkowski, papers on the geometry of numbers and on convex bodies, 1891 to 1911 · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/minkowski-papers)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+799cd0b8c290bbdf5bbae4f15cb2e7998fd2aac0c236654af073028876165974
+
+## src-677e6ecd5488d2
+
+[Möbius, Gesammelte Werke, volume I (1885) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke-1)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+677e6ecd5488d23db741b705a67fb9e62dc9a9b5f681bfff0655e7f0d6efc14a
+
+## src-4bdcddeec3f48c
+
+[Möbius, Gesammelte Werke, volume II (1886) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke-2)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+4bdcddeec3f48c83d269128a71eb269e375fe58093a52658273e15006b9c5650
+
+## src-f58a15f5684ed5
+
+[Möbius, Gesammelte Werke, volume III (1886) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke-3)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+f58a15f5684ed51d8e8b592fece35461e0d6995219ccc9f6ea7cfb13ac12fca0
+
+## src-bcfa4ca4013203
+
+[Möbius, Gesammelte Werke, volume IV (1887) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/moebius-werke-4)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+bcfa4ca40132034905a5d9f11bf39aacea5901d1c6163de9a965e4bcaf8425ec
+
 ## src-bdfafbd909209e
 
 Nonliftable surfaces · manuscript, bibliography and source comparisons
@@ -1016,6 +1128,14 @@ AI-translated edition and AI-produced annotations. Source-specific readings iden
 
 f263fa90d8e903c8084ef7abdb3146cc65c901086a2970e5ee5e10c63f1d46d1
 
+## src-c2d938572dbc93
+
+[Picard, Traité d’analyse, volume I (1891) · additions, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+c2d938572dbc937853b01e53b2fa5de7a118e787b50c991cf503b931995e3810
+
 ## src-04ec88078f0070
 
 [Picard, Traité d’analyse, volume I (1891) · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard)
@@ -1031,6 +1151,14 @@ The credit of each record names who found it and what was compared. No human has
 The credit of each record names who found it. The rows were taken over from the lists of our editions. Of a sample of 120, five from each list, 75 could be judged from the text and were right, none was found wrong, and 45 stayed undecided. No human has checked the lists.
 
 936ab30cf3927e7dfeeb8534fbe2cd852c83f6d9c244f0797d570cef43f72c3d
+
+## src-c96b7254db9414
+
+[Poincaré, papers of 1887 to 1912 · additions, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+c96b7254db941470a1967b26faff98243a40aabaaaea1578a0ce7dec82c45f89
 
 ## src-f995c52b66be9a
 
@@ -1135,6 +1263,14 @@ The credit of each record names the readers and what they compared. No human has
 AI-translated edition and AI-produced editorial annotations. The original authors retain credit for the works. Consult the linked edition for contributors, source versions and terms.
 
 23c3fc8eea576a939a78e7948dc9e15efe90c80809316484750a98cab4af801e
+
+## src-312d4a77b9d0a5
+
+[Schottky, papers of 1877 to 1912, three of them with Heinrich Jung · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/schottky-papers)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+312d4a77b9d0a5c5a29a76a4afb2ad8fead4aca90486b38b12093e92ce6132dc
 
 ## src-efd5eb55ebddd6
 
@@ -2195,6 +2331,14 @@ Source findings recorded by OpenAI GPT-6 Astra (ChatGPT Pro mode) in the run wri
 The credit of each record names who found it and what was compared. No human has checked the list.
 
 36be80956395fcec8bc0d8e9c3442451a26baad3cf2f97f52351ca823d7ecaee
+
+## src-43883b72c2bdbf
+
+[Weierstrass, papers of 1856 to 1886 · misprints, and errors in the mathematics, December 2026](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/weierstrass-papers)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+43883b72c2bdbfa777a9d3630e2b298733ec457725a9ee74c0560a0806daba1b
 
 ## src-00d5d07b2384a7
 

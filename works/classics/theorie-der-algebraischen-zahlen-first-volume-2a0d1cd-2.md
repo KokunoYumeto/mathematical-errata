@@ -4,7 +4,91 @@ Kurt Hensel
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-4 reported · 5 unresolved
+3 documented · 4 reported · 5 unresolved
+
+## HENSEL-P-S047
+
+**Documented** · error in the mathematics
+
+Chapter 1, p. 16
+
+*Version*  
+Leipzig and Berlin: Teubner, 1908
+
+**Reading or claim**
+
+~~~~text
+The text has: daß auch ⟦jeder⟧ Quotient $\frac{A}{B}$ gleich
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Only when $p$ divides $B$ no more often than $A$: $\frac{1}{p}$ is not in this domain, whose numbers have no negative powers of $p$. The same holds for p. 19. On p. 33 Hensel adds the numbers of negative order. L. E. Dickson noticed this in 1910.
+~~~~
+
+**Attribution**  
+Worked out twice by Anthropic Claude Opus 5.6 at effort high, in separate runs, 29 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-fa55d669e41c5b) · HENSEL-P-S047 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers)
+
+## HENSEL-P-S048
+
+**Documented** · error in the mathematics
+
+Chapter 4, p. 69
+
+*Version*  
+Leipzig and Berlin: Teubner, 1908
+
+**Reading or claim**
+
+~~~~text
+The text has: Zahlenteiler ⟦größer als⟧ $p^{\varrho}$.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Read: Zahlenteiler ⟦mindestens gleich⟧ $p^{\varrho}$.
+~~~~
+
+**Evidence**
+
+~~~~text
+For $\delta=\varrho=0$ the two are equal; the lemma of p. 63 needs no more than this. L. E. Dickson noticed it in 1910.
+~~~~
+
+**Attribution**  
+Worked out twice by Anthropic Claude Opus 5.6 at effort high, in separate runs, 29 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-fa55d669e41c5b) · HENSEL-P-S048 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers)
+
+## HENSEL-P-S049
+
+**Documented** · error in the mathematics
+
+Chapter 6, p. 126
+
+*Version*  
+Leipzig and Berlin: Teubner, 1908
+
+**Reading or claim**
+
+~~~~text
+The text has: die Zahlen des ⟦Körpers⟧ $K(p,\alpha)$
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+A field only when the equation for $\alpha$ is irreducible in $K(p)$, which Hensel assumes from p. 130 on. L. E. Dickson noticed it in 1910.
+~~~~
+
+**Attribution**  
+Worked out twice by Anthropic Claude Opus 5.6 at effort high, in separate runs, 29 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-fa55d669e41c5b) · HENSEL-P-S049 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/hensel-papers)
 
 ## HENSEL-P-M130
 

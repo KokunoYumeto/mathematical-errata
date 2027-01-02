@@ -4,7 +4,7 @@
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-3 documented · 92 reported
+3 documented · 95 reported
 
 ## PICARD-I-M001
 
@@ -293,6 +293,38 @@ A curve $\alpha$ has a fixed $\alpha$, a curve $\beta$ a fixed $\beta$.
 Read on photographs of the print and worked out or looked up by Anthropic Claude Opus 5.6 at effort max; many of them tested by Claude Opus 5.5 or 5.6 at effort high, whose task was to refute them. 27 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-04ec88078f0070) · PICARD-I-M036 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard)
+
+## PICARD-I-M094
+
+**Reported** · misprint in a word
+
+p. 104
+
+*Version*  
+First edition, Paris: Gauthier-Villars et fils, 1891
+
+**Reading or claim**
+
+~~~~text
+The print has: de coordonnées
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+d'ordonnées
+~~~~
+
+**Evidence**
+
+~~~~text
+Both points have the abscissa $x$.
+~~~~
+
+**Attribution**  
+Read on photographs of the print and worked out or looked up by Anthropic Claude Opus 5.6 at effort max; many of them tested by Claude Opus 5.5 or 5.6 at effort high, whose task was to refute them. 27 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-c2d938572dbc93) · PICARD-I-M094 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard)
 
 ## PICARD-I-M010
 
@@ -1404,6 +1436,38 @@ The osculating circle as a limit: end of \S 5, p. 325.
 Read on photographs of the print and worked out or looked up by Anthropic Claude Opus 5.6 at effort max; many of them tested by Claude Opus 5.5 or 5.6 at effort high, whose task was to refute them. 27 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-04ec88078f0070) · PICARD-I-M062 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard)
+
+## PICARD-I-M095
+
+**Reported** · misprint in a word
+
+p. 342
+
+*Version*  
+First edition, Paris: Gauthier-Villars et fils, 1891
+
+**Reading or claim**
+
+~~~~text
+The print has: les coordonnées
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+les paramètres
+~~~~
+
+**Evidence**
+
+~~~~text
+$t+h$ is a value of the parameter $t$, as $\lambda(t+h)$ in the same sentence shows.
+~~~~
+
+**Attribution**  
+Read on photographs of the print and worked out or looked up by Anthropic Claude Opus 5.6 at effort max; many of them tested by Claude Opus 5.5 or 5.6 at effort high, whose task was to refute them. 27 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-c2d938572dbc93) · PICARD-I-M095 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard)
 
 ## PICARD-I-M063
 
@@ -2614,6 +2678,38 @@ $\lambda$ has the degree $p-m+2$; so $p\ge2m-3$.
 Read on photographs of the print and worked out or looked up by Anthropic Claude Opus 5.6 at effort max; many of them tested by Claude Opus 5.5 or 5.6 at effort high, whose task was to refute them. 27 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-04ec88078f0070) · PICARD-I-M023 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard)
+
+## PICARD-I-M093
+
+**Reported** · misprint in a word
+
+p. 54
+
+*Version*  
+First edition, Paris: Gauthier-Villars et fils, 1891
+
+**Reading or claim**
+
+~~~~text
+The print has: les coordonnées
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+les ordonnées
+~~~~
+
+**Evidence**
+
+~~~~text
+All these points have the abscissa $a$.
+~~~~
+
+**Attribution**  
+Read on photographs of the print and worked out or looked up by Anthropic Claude Opus 5.6 at effort max; many of them tested by Claude Opus 5.5 or 5.6 at effort high, whose task was to refute them. 27 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-c2d938572dbc93) · PICARD-I-M093 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/picard)
 
 ## PICARD-I-M024
 

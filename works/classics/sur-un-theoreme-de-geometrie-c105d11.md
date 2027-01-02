@@ -4,7 +4,7 @@ Henri Poincaré
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-7 documented · 8 reported · 2 unresolved
+8 documented · 8 reported · 2 unresolved
 
 ## POINCARE-P-S097
 
@@ -31,6 +31,32 @@ Only one of the two surely lies inside. With $Y<y$ on $x=a$ and $Y>y$ on $x=b$, 
 Worked out twice by Anthropic Claude Opus 5.6 at effort high, in separate runs, 29 December 2026. No human has checked it.
 
 [Source](../../SOURCES.md#src-f995c52b66be9a) · POINCARE-P-S097 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)
+
+## POINCARE-P-S107
+
+**Documented** · error in the mathematics
+
+p. 502
+
+*Version*  
+Rend. Circ. Mat. Palermo 33 (1912), pp. 375–407
+
+**Reading or claim**
+
+~~~~text
+The text has: qu'elle doit en avoir un ⟦nombre pair⟧.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+Only the sum of the indices is zero; the number of points is even if all are simple. An area-preserving transformation of this kind can have exactly three invariant points, with indices $1$, $-1$, $0$. A single point of index 0 must be excluded by another argument. The theorem remains true. First noticed by G. D. Birkhoff.
+~~~~
+
+**Attribution**  
+Worked out twice by Anthropic Claude Opus 5.6 at effort high, in separate runs, 29 December 2026. Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-c96b7254db9414) · POINCARE-P-S107 · [Original passage or record](https://github.com/KokunoYumeto/modern-latex-manuscripts/tree/main/editions/poincare-papers)
 
 ## POINCARE-P-M197
 

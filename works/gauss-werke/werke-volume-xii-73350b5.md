@@ -4,7 +4,7 @@ Carl Friedrich Gauss
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-16 documented · 72 reported
+16 documented · 1 rejected · 71 reported
 
 ## GAUSS-XII-M104
 
@@ -2473,33 +2473,35 @@ Found on 28 December 2026 by a program that compared the table with the one in v
 
 ## GAUSS-XII-M100
 
-**Reported** · misprint in a formula
+**Rejected** · withdrawn, a misreading of ours
 
 p. 412
 
 *Version*  
 Berlin: Julius Springer, 1929
 
+> The review found grounds to keep the original reading. The proposal is included for reference.
+
 **Reading or claim**
 
 ~~~~text
-The print has: table, Urga: $-0^\circ10'$
+Withdrawn on 28 December 2026. This entry said that the table for Urga has $-0^\circ10'$ where $+0^\circ10'$ is meant.
 ~~~~
 
 **Correction or proposal**
 
 ~~~~text
-$+0^\circ10'$
+Nothing is to be corrected: $-1^\circ26'+1^\circ16'=-0^\circ10'$, as printed.
 ~~~~
 
 **Evidence**
 
 ~~~~text
-$-1^\circ6'+1^\circ16'$.
+The 2 in $-1^\circ26'$ is broken in the print, and we had read $-1^\circ6'$. The table in volume V, p. 157, has the same three numbers.
 ~~~~
 
 **Attribution**  
-Found by a program that compared all numbers of the tables with the scans and tested smooth columns, sums and differences; looked up in the scan and calculated by Anthropic Claude Opus 5.6 at effort max, 24 December 2026. No human has checked it.
+The place was seen again on 28 December 2026 in another copy of volume XII and in the table of volume V by Anthropic Claude Opus 5.6 at effort max. Not yet reviewed by a human reader.
 
 [Source](../../SOURCES.md#src-9a6140ced7a992) · GAUSS-XII-M100 · [Original passage or record](https://github.com/KokunoYumeto/gauss-collected-works)
 
