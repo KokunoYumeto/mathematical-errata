@@ -24,7 +24,7 @@ In the versions of June 2023 and 30 March 2024, Theorem F(ii) and Proposition 3.
 **Correction or proposal**
 
 ~~~~text
-Corrected by the authors. In the version dated 4 December 2026, Theorem F(ii) (p. 8) and Proposition 3.5(iii) (p. 79) say that s_Y arises from an Ω^H-rational point of the unique [up to unique isomorphism] smooth compactification of Y over K if and only if s_Z arises from an Ω^H-rational point of the unique [up to unique isomorphism] smooth compactification of Z over K. The first author had given this wording on 22 November 2026 (S. Mochizuki, private communication, cited with his permission). The remark after Theorem F on number fields now refers to the theorem “as stated above”. For points of Y and Z themselves a further hypothesis is needed, for instance that f is finite, so that no cusp of Y maps into Z.
+Corrected by the authors. In the version dated 4 December 2026, Theorem F(ii) (p. 8) and Proposition 3.5(iii) (p. 79) say that s_Y arises from an Ω^H-rational point of the unique [up to unique isomorphism] smooth compactification of Y over K if and only if s_Z arises from an Ω^H-rational point of the unique [up to unique isomorphism] smooth compactification of Z over K. The first author had given this wording on 22 November 2026 (S. Mochizuki, private communication, cited with his permission). The remark after Theorem F on number fields now refers to the theorem “as stated above”.
 ~~~~
 
 **Evidence**
