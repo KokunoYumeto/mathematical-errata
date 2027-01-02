@@ -377,12 +377,6 @@
     "title": "Weber, Lehrbuch der Algebra · errors and gaps in the mathematics, December 2026",
     "url": "https://github.com/KokunoYumeto/weber-lehrbuch-der-algebra"
   },
-  "src-370e631237b1d0": {
-    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
-    "sha256": "370e631237b1d02dbf5a734a9615a02210ebaf1683c527e9a5b6a29720c27906",
-    "title": "Mathematical literature · comparisons by work and passage, December 2026",
-    "url": ""
-  },
   "src-37a4abd2985474": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "37a4abd2985474e694be26f389cca88e8117557fe0113221b6b4676995ba3d35",
@@ -839,6 +833,12 @@
     "title": "Combinatorial geometry · records of a run on Grothendieck’s notes on three-nets, December 2026",
     "url": ""
   },
+  "src-82175f020f6c69": {
+    "attribution": "The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.",
+    "sha256": "82175f020f6c692ccee328f9828d97ff18bc4bbdd13d5e53e0abf2385f32e96b",
+    "title": "Linear PDE and microlocal analysis · findings on sources, third list, January 2027",
+    "url": "https://kokunoyumeto.github.io/microlocal-analysis-reference/"
+  },
   "src-826082cecc2819": {
     "attribution": "Stacks Project authors. AI-produced proposals in the unofficial drafts repository. The cited revision is the comparison witness, independent of later upstream decisions.",
     "sha256": "826082cecc2819b4be595dc842f9240d91836be6073e6afbe1a4580ad8932e20",
@@ -1203,6 +1203,12 @@
     "attribution": "Jean-Louis Verdier. AI-produced readings from the French and English edition reviews. The scope is limited to entries classified as a misprint of the original.",
     "sha256": "b98af80ad91df32e274e5634a8d24a2248b657e25791ff76ee2d9dc6abc3c79f",
     "title": "Des catégories dérivées des catégories abéliennes · review of the printed original",
+    "url": ""
+  },
+  "src-b9aa378a8494c8": {
+    "attribution": "Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.",
+    "sha256": "b9aa378a8494c8aa2ba31ca9f4cdcd726706253306c1451c5b5d6ec6a63ee858",
+    "title": "Mathematical literature · comparisons by work and passage, December 2026",
     "url": ""
   },
   "src-bae906322be42a": {

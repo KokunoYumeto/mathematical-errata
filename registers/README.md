@@ -16,11 +16,11 @@ Source SHA-256 a12a36ac7b4ae79ac18de7a9d8f1dcbbdc5f055f5fef97e7d9d78c55fa5a31c0
 
 An earlier Stacks review contains 10,461 readings in registers 1–6 and 8–12. Register 7 from that series is missing. The notes from the French translation below provide separate coverage of this part. Many are wording or notation proposals. Some recur in the [reviewed proposals](../works/stacks/README.md). Identifiers belong to the original reviews. Where the same ID labels different readings the suffix gives the register line. Withdrawals and explicit supersessions are marked. Two invalid JSON apostrophe escapes were decoded as literal apostrophes.
 
-The [OpenStax](openstax.jsonl) file contains 304 proposals about [Prealgebra 2e](https://openstax.org/details/books/prealgebra-2e) at source commit 38cae454e644abf9f0a623e876994553881597c9. The source record identifies [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The Stacks Project Authors and OpenStax authors retain credit for the works. The comparisons are AI-produced.
+The [OpenStax](openstax.jsonl) file contains 348 proposals about [Prealgebra 2e](https://openstax.org/details/books/prealgebra-2e) at source commit 38cae454e644abf9f0a623e876994553881597c9. The source record identifies [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The Stacks Project Authors and OpenStax authors retain credit for the works. The comparisons are AI-produced.
 
 | Register | Readings | Source SHA-256 |
 | --- | ---: | --- |
-| [OpenStax](openstax.jsonl) | 304 | c49ad8596aa8188c9a62a0b791a764d4497cffd797e3debb634ab045a3098879 |
+| [OpenStax](openstax.jsonl) | 348 | 4c3dcb03d4a63e1ae48456d70ed31868830a64138baa3b8a048a27fa5740fee7 |
 | [p01](p01.jsonl) | 1463 | 9b01d05fb5c2c1a514f5ca43c4b937469122141728e02f99b758924d90082778 |
 | [p02](p02.jsonl) | 1446 | 845665d56f6d98b9d6ab74674850665bb075cec161549a6c9983212001936878 |
 | [p03](p03.jsonl) | 1090 | 589358cccf25cb2bd2c74c6038834ed2449f3a547196528bc019d6f08cfdba24 |

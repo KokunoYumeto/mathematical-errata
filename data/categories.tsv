@@ -1,10 +1,10 @@
 category	count
-misprint in a formula	8646
+misprint in a formula	8650
 printed reading	6000
 misprint in a word	1794
 mathematics	1765
 Reading of the English text	1735
-error in the mathematics	1659
+error in the mathematics	1660
 faithful_error	1493
 misprint of the original	1104
 typography or wording	817
@@ -43,8 +43,8 @@ substantive	109
 clarification	99
 slip of the pen	96
 tagged passage	94
+counterexample	80
 wording	79
-counterexample	78
 wrong reference	72
 mathematical source correction	64
 omission	64

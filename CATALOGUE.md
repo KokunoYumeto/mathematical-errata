@@ -2,7 +2,7 @@
 
 [Specialist field guide](README.md) · [Further passages](fields/further.md) · [Guide to the data](fields/README.md) · [Sources](SOURCES.md) · [Supplementary registers](registers/README.md) · [External comparisons](comparisons/README.md)
 
-The catalogue has 42,546 entries across 56 collections. The 23,237 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
+The catalogue has 42,553 entries across 56 collections. The 23,281 supplementary records include overlaps. These are counts of records, and several may concern one issue. This archive also retains wording, typesetting and reference notes, questions and rejected proposals.
 
 Register 7 of the earlier Stacks series is missing. The [French translation register](registers/README.md) covers those chapters separately. It cannot establish that all the same observations were recorded.
 
@@ -16,7 +16,7 @@ The field questions below link to 138 catalogue entries. The next column counts 
 | [Algebraic geometry and group actions](fields/geometry.md) | 7 | 13,295 | 10,010 |
 | [Arithmetic dynamics and Collatz maps](fields/dynamics.md) | 3 | 166 | 0 |
 | [Arithmetic geometry and Galois representations](fields/arithmetic.md) | 9 | 198 | 0 |
-| [Calculus, numerical analysis and modelling](fields/teaching.md) | 2 | 1,769 | 304 |
+| [Calculus, numerical analysis and modelling](fields/teaching.md) | 2 | 1,769 | 348 |
 | [Category theory and homotopy theory](fields/categories.md) | 2 | 2,508 | 1,836 |
 | [Combinatorics, graphs and discrete geometry](fields/discrete.md) | 8 | 512 | 0 |
 | [Commutative algebra and modules](fields/algebra.md) | 15 | 6,651 | 3,885 |
@@ -26,8 +26,8 @@ The field questions below link to 138 catalogue entries. The next column counts 
 | [Log geometry and resolution of singularities](fields/log.md) | 5 | 233 | 0 |
 | [Logic and foundations](fields/logic.md) | 2 | 1,808 | 4,302 |
 | [Modular forms and analytic number theory](fields/modular.md) | 2 | 2,580 | 0 |
-| [Operator theory and functional analysis](fields/operators.md) | 3 | 1,827 | 0 |
-| [Partial differential equations and microlocal analysis](fields/pde.md) | 2 | 1,336 | 0 |
+| [Operator theory and functional analysis](fields/operators.md) | 3 | 1,832 | 0 |
+| [Partial differential equations and microlocal analysis](fields/pde.md) | 2 | 1,338 | 0 |
 | [Probability and measure theory](fields/probability.md) | 2 | 1,199 | 0 |
 | [Real and complex analysis](fields/analysis.md) | 3 | 2,514 | 0 |
 | Seminar records across fields | 0 | 2,415 | 0 |
@@ -38,9 +38,9 @@ The field questions below link to 138 catalogue entries. The next column counts 
 
 Start with the edition and locator. Each entry gives the source wording or a summary, followed by any proposed correction and available evidence. A blank field means the report supplied no separate value. The original classification of a record is separate from the notice search and the question of mathematical consequence.
 
-- **Documented** (7,485)  
+- **Documented** (7,489)  
   The entry includes an argument for the correction. Its scope depends on the assumptions and edition cited.
-- **Reported** (25,384)  
+- **Reported** (25,387)  
   The reader has identified a passage and explained a concern. The proposed reading is open to discussion.
 - **Proposed** (3,815)  
   A proposed change to a specific text. It may concern exposition or typography.
@@ -108,7 +108,7 @@ The [data files](data/) have one JSON object per line. Each entry has a stable I
 | [Lega · Introduction to Mathematical Modeling](works/lega/README.md) | 88 | 67 | 0 | 5 |
 | [Levin · Discrete Mathematics](works/levin/README.md) | 43 | 0 | 0 | 0 |
 | [Li · Methods of Algebra](works/li/README.md) | 125 | 15 | 0 | 2 |
-| [Linear PDE and microlocal analysis · source findings of the 2026 PDE series](works/pde-series/README.md) | 770 | 1 | 0 | 0 |
+| [Linear PDE and microlocal analysis · source findings of the 2026 PDE series](works/pde-series/README.md) | 777 | 1 | 0 | 0 |
 | [Nonliftable surfaces · manuscript corrections](works/surfaces/README.md) | 37 | 5 | 0 | 0 |
 | [Open Logic Project · English text](works/logic/README.md) | 1,297 | 0 | 0 | 0 |
 | [Operator algebras and analysis · source findings of the 2026 operator algebras series](works/oa-series/README.md) | 1,785 | 143 | 0 | 6 |

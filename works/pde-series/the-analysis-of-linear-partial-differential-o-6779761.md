@@ -4,7 +4,42 @@ Lars Hörmander
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-6 documented · 3 reported
+8 documented · 4 reported
+
+## PDE2-HORMANDER_II_12_6_C
+
+**Documented** · error in the mathematics
+
+Definition 12.6.5, p. 132, with the example on p. 133
+
+*Version*  
+Differential Operators with Constant Coefficients, Grundlehren der mathematischen Wissenschaften 257, Springer, 1983
+
+**Reading or claim**
+
+~~~~text
+The definition asks that a cycle is homologous to \(0\), and does not say with which coefficients.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The homology has to be taken with complex (or rational) coefficients.
+~~~~
+
+**Evidence**
+
+~~~~text
+With integers the wave operator in four variables does not satisfy the condition, although it is the example on p. 133.
+~~~~
+
+**Scope**  
+The definition has to be read in this way; nothing else changes.
+
+**Attribution**  
+Found by a run that read the book for which the source was used (Anthropic Claude Opus 5.6 at effort max, 29 December 2026), and derived again by the run that wrote the book (the same model and effort). Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-82175f020f6c69) · PDE2:HORMANDER\_II\_12\_6\_C · [Original passage or record](https://kokunoyumeto.github.io/microlocal-analysis-reference/)
 
 ## PDE2-HORMANDER_II_12_5_6
 
@@ -34,6 +69,41 @@ The existence and uniqueness statements of the theorem are not affected.
 Found by a run that read the book for which the source was used (Anthropic Claude Opus 5.6 at effort max, 29 December 2026), compared with the page and derived again by the run that wrote the book (the same model and effort). No human has checked it.
 
 [Source](../../SOURCES.md#src-6c62c97a745c51) · PDE2:HORMANDER\_II\_12\_5\_6 · [Original passage or record](https://kokunoyumeto.github.io/microlocal-analysis-reference/)
+
+## PDE2-HORMANDER_II_12_6_B
+
+**Documented** · misprint in a formula
+
+p. 131, the displayed formula for \\(E\_\\alpha(x)\\) in case b)
+
+*Version*  
+Differential Operators with Constant Coefficients, Grundlehren der mathematischen Wissenschaften 257, Springer, 1983
+
+**Reading or claim**
+
+~~~~text
+Both integrals are taken over \(\zeta=\xi-i\varepsilon\theta(\xi)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+The second integral is taken over \(\zeta=\xi+i\varepsilon\theta(\xi)\), as in (12.6.10)′.
+~~~~
+
+**Evidence**
+
+~~~~text
+As it is printed, the right side is \(0\) for all even \(n\).
+~~~~
+
+**Scope**  
+The theorems are not affected.
+
+**Attribution**  
+Found by a run that read the book for which the source was used (Anthropic Claude Opus 5.6 at effort max, 29 December 2026), and derived again by the run that wrote the book (the same model and effort). Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-82175f020f6c69) · PDE2:HORMANDER\_II\_12\_6\_B · [Original passage or record](https://kokunoyumeto.github.io/microlocal-analysis-reference/)
 
 ## PDE2-HORMANDER_II_12_7_8
 
@@ -217,6 +287,41 @@ The context shows what is meant.
 Found by a run that read the book for which the source was used (Anthropic Claude Opus 5.6 at effort max, 28 December 2026). No human has checked it.
 
 [Source](../../SOURCES.md#src-6c62c97a745c51) · PDE2:HORMANDER\_II\_07 · [Original passage or record](https://kokunoyumeto.github.io/microlocal-analysis-reference/)
+
+## PDE2-HORMANDER_II_12_6_A
+
+**Reported** · misprint in a formula
+
+pp. 130–132, from (12.6.10)′ to Theorem 12.6.6
+
+*Version*  
+Differential Operators with Constant Coefficients, Grundlehren der mathematischen Wissenschaften 257, Springer, 1983
+
+**Reading or claim**
+
+~~~~text
+The conditions on \(x\) and on the support are printed with the cones \(\Gamma(P_m,-N)\) and \(\Gamma(P_m,N)\).
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+It must be the dual cones \(\Gamma^\circ(P_m,\pm N)\).
+~~~~
+
+**Evidence**
+
+~~~~text
+So they stand on p. 129.
+~~~~
+
+**Scope**  
+A slip in the notation; the theorems are not affected.
+
+**Attribution**  
+Found by a run that read the book for which the source was used (Anthropic Claude Opus 5.6 at effort max, 29 December 2026), and derived again by the run that wrote the book (the same model and effort). Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-82175f020f6c69) · PDE2:HORMANDER\_II\_12\_6\_A · [Original passage or record](https://kokunoyumeto.github.io/microlocal-analysis-reference/)
 
 ## PDE2-HORMANDER_II_02
 

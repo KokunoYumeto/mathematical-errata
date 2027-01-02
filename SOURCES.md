@@ -850,6 +850,14 @@ The credit of each record names who found it and what was compared. No human has
 
 6c62c97a745c510cc3deb937902a91931bc4275cd37266d9730ce4e25fe98871
 
+## src-82175f020f6c69
+
+[Linear PDE and microlocal analysis · findings on sources, third list, January 2027](https://kokunoyumeto.github.io/microlocal-analysis-reference/)
+
+The credit of each record names who found it and what was compared. The list has not yet been reviewed by a human reader.
+
+82175f020f6c692ccee328f9828d97ff18bc4bbdd13d5e53e0abf2385f32e96b
+
 ## src-db814d0daa6edc
 
 Linear PDE and microlocal analysis · the PDE series run 10, checkpoint 14 of 13 December 2026 · SOURCE\_FINDINGS.tsv
@@ -880,13 +888,13 @@ f4a87a99e723539ea22948c9181afbd07b396b6d154173594dacfdd378ff7493
 
 9d799071101e39cb371b150941fea2c20181de56d58089d0315986a2ed59fbe4
 
-## src-370e631237b1d0
+## src-b9aa378a8494c8
 
 Mathematical literature · comparisons by work and passage, December 2026
 
 Collected source reports and proof challenges. Original authors and editions are identified in the records. The review summaries are AI-produced.
 
-370e631237b1d02dbf5a734a9615a02210ebaf1683c527e9a5b6a29720c27906
+b9aa378a8494c8aa2ba31ca9f4cdcd726706253306c1451c5b5d6ec6a63ee858
 
 ## src-34af52516347a1
 

@@ -4,7 +4,42 @@ Lars Gårding and Bernard Malgrange
 
 [Collection](README.md) · [All works](../../WORKS.md) · [How to read these records](../../README.md#reading-a-record)
 
-1 documented
+1 documented · 1 reported
+
+## PDE2-GARDING_MALGRANGE_1961_02
+
+**Reported** · misprint in a formula
+
+p. 12, remark after Theorem 1 of Section 4
+
+*Version*  
+Math. Scand. 9 (1961), 5-21
+
+**Reading or claim**
+
+~~~~text
+For a characteristic plane \(Q(\xi)\ne0\) is required.
+~~~~
+
+**Correction or proposal**
+
+~~~~text
+\(Q(\xi)=0\)
+~~~~
+
+**Evidence**
+
+~~~~text
+A plane is characteristic if the principal part vanishes at its normal.
+~~~~
+
+**Scope**  
+Nothing else changes.
+
+**Attribution**  
+Found by a run that read the book for which the source was used (Anthropic Claude Opus 5.6 at effort max, 29 December 2026), and derived again by the run that wrote the book (the same model and effort). Not yet reviewed by a human reader.
+
+[Source](../../SOURCES.md#src-82175f020f6c69) · PDE2:GARDING\_MALGRANGE\_1961\_02 · [Original passage or record](https://kokunoyumeto.github.io/microlocal-analysis-reference/)
 
 ## PDE2-GARDING_MALGRANGE_1961_01
 
